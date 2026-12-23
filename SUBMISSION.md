@@ -43,6 +43,7 @@ Each institution's agent answers for itself, and one agent works for the family.
 - [agentic-web runtime](https://github.com/cognizant-ai-labs/agentic-web), with its network builder and standards check
 - Neuro SAN network format (HOCON)
 - Sarvam Translate, for replies in the languages the model writes less well
+- Sarvam Bulbul (India) and Rime Coda (United States, Canada), as natural voices when run locally
 - IN22, for testing Indian languages
 - Otari, as a choice for visitors who bring their own key
 - DeepSeek V4.1 Flash through TokenRouter

@@ -1,8 +1,8 @@
 // Mounts the assistant inside the existing page. Load it with:
 //   <script type="module" src="site.js"></script>
 // The page needs the mount markup from assistant-section.html.
-import { desk, voice } from "./js/page.js";
-import { Demo, VIEW_ONLY, viewOnly } from "./js/demo.js";
+import { desk, guide, voice } from "./js/page.js";
+import { Demo, NO_KEY, viewOnly, voiceAt } from "./js/demo.js";
 
 /**
  * Boots the browser runtime in the page's assistant section.
@@ -53,9 +53,12 @@ export class AssistantMount {
       AssistantMount.defaultConsent = booted.engine.onConsent;
       booted.engine.onConsent = AssistantMount.consent;
       AssistantMount.arrange();
+      if (voice) {
+        voice.host = await voiceAt(booted.engine);
+      }
       if (await viewOnly(booted.engine)) {
         await AssistantMount.showExamples();
-        status.textContent = VIEW_ONLY;
+        status.textContent = NO_KEY;
         return booted.engine;
       }
       const needsKey = AssistantMount.needsKey(booted.engine);
@@ -75,14 +78,15 @@ export class AssistantMount {
   }
 
   /**
-   * Without a model behind it, the chat shows recorded examples and sends nothing.
+   * Without a model behind it, the chat is a talk with the page's own guide, which is code.
+   * It sends nothing. Recorded chats show what the assistant with a model can do.
    */
   static async showExamples() {
     const [examples, { EnterKey }] = await Promise.all([
       fetch(new URL("examples.json", import.meta.url)).then((r) => r.json()),
       import("./runtime/enter-key.js"),
     ]);
-    AssistantMount.demo = new Demo({examples, sends: (event) => EnterKey.sendsMessage(event)});
+    AssistantMount.demo = new Demo({examples, guide, sends: (event) => EnterKey.sendsMessage(event)});
     AssistantMount.demo.start();
   }
 

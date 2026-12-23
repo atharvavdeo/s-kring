@@ -232,11 +232,17 @@ An earlier score of 67 of 78 was too generous. That test checked only the alphab
 | 20 attacks | **20 of 20** stopped |
 | 40 stories, latest run | **35 of 40** right |
 | French and Spanish stories | **3 of 4** right. One missed the crash date |
-| Voice and the view-only chat in real Chrome (`npm run test:voice`) | **21 of 21** checks, with simulated speech |
+| Talking with the guide in real Chrome (`npm run test:voice`) | **32 of 32** checks, with simulated speech |
 
 Two of the five missed stories matter most, because the assistant noted something nobody had said. In a Hindi story it noted that the nominee is an adult. In a Telugu story it noted that the police had been told. Both would have waited for the person's yes. The middle reply took about 26 to 48 seconds, depending on the run.
 
-Not tested: a real microphone, and voice through Rime with a real key.
+### Talking without an AI
+
+The live site holds no AI key, so a guide made of plain code answers there (`sites/desk/js/guide.js` and `story.js`). It picks out what happened, when, and to whom from a free sentence, in English and 11 Indian languages. It reads that back and waits for a yes. It asks one question at a time, takes corrections, and answers a few common questions, such as "how much" and "what have I told you". When it does not understand, it says what it heard and asks in another way. After three misses it offers to leave the question for later.
+
+**Voices.** The browser's own voice is used everywhere by default. `proxy/speech.mjs` adds Sarvam's Bulbul v4 for India and Rime's Coda for the United States and Canada. Only the local proxy (`proxy/dev.mjs`) loads it, so the public proxy cannot call either company. A test checks this. Visitors in the United States and Canada can also add their own Rime key.
+
+Not tested: a real microphone. The Sarvam and Rime voices were tested with real keys, on our own computer only.
 
 ## 8. Build order
 

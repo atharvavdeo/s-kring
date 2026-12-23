@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sakring.vercel.app"><img alt="Live site" src="https://img.shields.io/badge/live-sakring.vercel.app-cc4722?style=for-the-badge&amp;labelColor=1d2b26&amp;logo=vercel&amp;logoColor=white"></a>
-  <a href="#tests-and-accuracy"><img alt="538 tests pass" src="https://img.shields.io/badge/tests-538_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
+  <a href="#tests-and-accuracy"><img alt="567 tests pass" src="https://img.shields.io/badge/tests-567_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="#features"><img alt="25 languages" src="https://img.shields.io/badge/languages-25-cf3560?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="COVERAGE.md"><img alt="India, USA, Canada" src="https://img.shields.io/badge/rules-India_%C2%B7_USA_%C2%B7_Canada-2b4c9b?style=for-the-badge&amp;labelColor=1d2b26"></a>
 </p>
@@ -42,7 +42,7 @@ flowchart TB
     key{{"Whose AI key?"}}:::ask
     key -- "visitor's" --> own["<b>Own provider</b><br/>sent directly"]:::ai
     key -- "the site's" --> proxy["<b>Proxy, DeepSeek</b><br/>limits, language"]:::ai
-    key -- "none" --> demo["<b>View only</b><br/>recorded chats"]:::out
+    key -- "none" --> demo["<b>Guide, no AI</b><br/>plain code talks"]:::code
     own & proxy --> tools["<b>Page tools</b><br/>nine, run by code"]:::code
   end
 
@@ -114,7 +114,7 @@ flowchart TB
 1. **Ways in.** The questions, voice answers and policy search need no AI and no key.
 2. **Other websites.** The extension reads one tab, after a click. Code drops any point whose quote is not on the page.
 3. **Policy search.** A full name or product number opens the policy. Anything else gives the closest names to pick from. The assistant can search here too.
-4. **The assistant.** It can only propose. It acts through nine tools that the page checks. The live site holds no AI key, so there the chat is view-only unless you add yours.
+4. **The assistant.** It can only propose. It acts through nine tools that the page checks. The live site holds no AI key. There a guide made of plain code holds the conversation, unless you add your own key.
 5. **Offices.** An insurer, a bank and a transport office answer through their own agents, after you allow each one.
 6. **Facts.** Every answer passes the same reader. What the AI noted waits for your yes. What you typed yourself counts at once if it has one clear meaning.
 7. **Rules.** The same facts always give the same result. "Don't know" is never treated as "no".
@@ -197,7 +197,7 @@ Meera is invented, but the results are what the app gave for her story.
 | Decisions | 78 rules in plain JavaScript | Same facts, same answer, easy to test |
 | AI model | DeepSeek V4.1 Flash through TokenRouter, or your own key with OpenRouter or Otari | Low cost, calls tools well |
 | Translation | Sarvam | For languages the model writes badly |
-| Voice | The browser's own speech, or [Rime](https://docs.rime.ai/docs/voices) with your key | Works with no key at all |
+| Voice | The browser's own speech. With a key, [Sarvam](https://docs.sarvam.ai) for India and [Rime](https://docs.rime.ai/docs/voices) Coda for the United States and Canada | Works with no key. The live site uses the browser's voice |
 | Storage | Memory, or IndexedDB locked with AES-256 if you ask to keep the case | We hold no database of people |
 | Proxy | Node on Vercel | 30 calls in 10 minutes per visitor, 1,500 a day, no message text logged |
 | Data | GitHub Actions, Scrapy, Trafilatura, SQLite | Set to check policies and rule pages daily |
@@ -220,9 +220,9 @@ The scout has run for eight countries. It is a good finder and a weak judge, so 
 | First steps after a crash | What to do now, an emergency call button and a private note of what happened | No |
 | Policy search | 4,327 Indian policies from 64 insurers, in the policy's own words | No |
 | Hospital lists | Links to insurers' official lists and government finders. It never ranks hospitals | No |
-| Answer by voice | Reads each question aloud and listens for the answer | No |
+| Talk it through | Say or type what happened. A guide reads it back, asks one thing at a time and remembers your answers | No |
 | 12 page languages | English and 11 Indian languages, translated by machine and marked so | No |
-| Assistant | Takes the whole story at once, in 22 Indian languages, English, French or Spanish | Yes |
+| AI assistant | Takes a longer story at once, in 22 Indian languages, English, French or Spanish | Yes |
 | Hands-free chat | Speak to the assistant and hear it answer | Yes |
 | Other offices | Asks an insurer, a transport office or a bank, after you agree | Yes |
 | Chrome extension | Explains any insurance, bank or hospital page and fills its form, after you check | Yes |
@@ -230,11 +230,11 @@ The scout has run for eight countries. It is a good finder and a weak judge, so 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/chat.webp" alt="The assistant in light colours, showing a recorded chat about a scooter crash."></td>
+    <td width="50%"><img src="docs/images/chat.webp" alt="The guide reads back a sentence about a road crash and asks if it understood."></td>
     <td width="50%"><img src="docs/images/phones.webp" alt="Three phones: first steps after a crash in English, results in Hindi, dates in Tamil."></td>
   </tr>
   <tr>
-    <td>With no key, the chat shows real recorded examples and says that nothing is sent.</td>
+    <td>With no AI key, the guide reads back what it understood. Nothing counts until you say yes.</td>
     <td>First steps in English, results in Hindi, dates in Tamil.</td>
   </tr>
 </table>
@@ -249,14 +249,14 @@ Results from 23 and 24 December 2026.
 
 | What we tested | Result |
 |---|---|
-| Code tests | **538 of 538** pass |
+| Code tests | **567 of 567** pass |
 | Attacks on the main assistant, such as hidden orders | **20 of 20** stopped |
 | Stories told to the main assistant, latest run | **35 of 40** right. In two of the five misses it noted a detail nobody had said |
 | Insurer's assistant, five rounds of 12 chats | **60 of 60** |
 | Chats in 22 Indian languages | **76 of 78** |
 | French and Spanish stories | **3 of 4**, all answered in the right language. One missed the crash date |
 | Extension in real Chrome, on our own test pages | **15 of 15** checks |
-| Voice and view-only chat in real Chrome | **21 of 21** checks, with simulated speech |
+| Talking with the guide in real Chrome | **32 of 32** checks, with simulated speech |
 | Policy facts, checked in insurers' own papers | **43 of 52** found, 2 not found, 7 papers would not open, 0 contradicted |
 | Challenge standards check, run locally | All four sites pass |
 
@@ -266,7 +266,7 @@ Results from 23 and 24 December 2026.
 - A wrong detail from the AI waits for your yes before it counts.
 - A full reply from the main assistant took about 26 to 48 seconds in the middle case.
 - No lawyer has checked the rules and no native speaker has checked the translations.
-- We have not tested a real microphone or a real Rime key.
+- We have not tested a real microphone. Sarvam and Rime voices were tested with real keys, on our own computer only.
 
 Method and weak spots: [ARCHITECTURE.md](ARCHITECTURE.md#7-how-we-prove-it-works) and [COVERAGE.md](COVERAGE.md).
 
@@ -325,7 +325,7 @@ It never fills passwords, codes, card, bank account or government ID numbers, an
 | `npm run live:desk` | 40 stories and 20 attacks on the main assistant |
 | `npm run live:languages` | The chats in 22 Indian languages. Uses paid Sarvam credit |
 | `npm run test:extension` | The extension in a hidden Chrome. Needs the proxy and the main site running |
-| `npm run test:voice` | Voice and the view-only chat in a hidden Chrome |
+| `npm run test:voice` | Talking with the guide in a hidden Chrome. Needs the main site running |
 | `npm run policy -- "acko life saral jeevan bima" --death 2026-10-01` | Looks up a policy and its last day |
 | `npm run register`, `npm run hospitals`, `npm run sources` | Update policies and hospital links, and re-read the rules' pages |
 | `npm run scout:install`, then `npm run scout -- KE` | Drafts rules for Kenya |
@@ -341,13 +341,13 @@ After changing a `.hocon` file or a manifest, rebuild that site's network. The c
 
 **Hosting.** The site runs as five Vercel projects that read this repository: `sites/desk`, `sites/insurer`, `sites/transport`, `sites/bank` and `proxy`. A push to `main` rebuilds them. The addresses are in [tools/addresses.json](tools/addresses.json).
 
-To switch on the chat for everyone, put `TOKENROUTER_API_KEY` in the proxy project's settings, and `SARVAM_API_KEY` for translated replies. Never put a key in a file. Set a spending limit at TokenRouter too, because the proxy counts visits in memory and a host may run several copies.
+To switch on the chat for everyone, put `TOKENROUTER_API_KEY` in the proxy project's settings, and `SARVAM_API_KEY` for translated replies. The voices of Sarvam and Rime work only on your own computer, through `npm run proxy` and a `.env` file that Git ignores. Never put a key in a file that Git tracks. Set a spending limit at TokenRouter too, because the proxy counts visits in memory and a host may run several copies.
 
 </details>
 
 ## Credits
 
-Built for the [Open Agentic Web Challenge](https://github.com/cognizant-ai-labs/agentic-web) on Cognizant AI Labs' agentic-web runtime. Policy data comes from [IndiaInsurances](https://indiainsurances.com), with links to the insurers' own papers. Fonts, patterns and other parts are listed with their licences in [NOTICES.md](NOTICES.md).
+Built for the [Open Agentic Web Challenge](https://github.com/cognizant-ai-labs/agentic-web) on Cognizant AI Labs' agentic-web runtime. Policy data comes from [IndiaInsurances](https://indiainsurances.com), with links to the insurers' own papers. Our code is under the [Apache License 2.0](LICENSE). Fonts, patterns and other parts are listed with their licences in [NOTICES.md](NOTICES.md).
 
 säkring is Swedish for a fuse: the small part that protects the rest.
 

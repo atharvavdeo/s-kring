@@ -1,7 +1,7 @@
 // Finds where a bad result began. It walks back from the bad record through its parents
 // and reports the earliest one that broke its contract, not the last one that touched it.
 export const FAULTS = Object.freeze({
-  FACT_WRONG: { who: "Desk agent", what: "The model misread what you said.", fix: "Correct the fact. Everything is worked out again." },
+  FACT_WRONG: { who: "Desk agent", what: "What you said was misread.", fix: "Correct the fact. Everything is worked out again." },
   FACT_MISSING: { who: "Case engine", what: "A needed fact was never asked for.", fix: "Answer the one question." },
   FACT_FALSE: { who: "Case details", what: "A confirmed detail turned out to be different.", fix: "Update it. Everything is worked out again." },
   RULE_WRONG: { who: "Rule reviewer", what: "A rule does not match its source.", fix: "The rule is switched off and affected cases are marked." },
@@ -24,7 +24,7 @@ function broken(e, ctx) {
     case "fact_confirmed": {
       const change = ctx.changes.find(c => c.detail.fact === d.fact && c.detail.replaces === e.id);
       if (!change || change.detail.value === d.value) return null;
-      return d.proposed_by === "model" ? "FACT_WRONG" : "FACT_FALSE";
+      return ["model", "guide"].includes(d.proposed_by) ? "FACT_WRONG" : "FACT_FALSE";
     }
     case "rules_run":
       for (const r of d.results) {

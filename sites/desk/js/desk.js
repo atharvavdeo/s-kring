@@ -126,7 +126,7 @@ export class Desk {
     for (const [raw] of String(this.lastWords()).matchAll(/(?<!\d)\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}(?!\d)/g)) { const own = read(def, raw, { today: this.today }); if (own.status === "choose" && own.options.some(o => o.value === got.value)) return raw; }
     return given;
   }
-  async note(list) {
+  async note(list, by = "model") {
     const noted = [], problems = [];
     for (const { detail, said: given } of (list || []).slice(0, 40)) {
       const def = this.facts[detail]; if (!def) { problems.push({ detail, problem: "There is no such detail. Use an id from details_you_can_note." }); continue; }
@@ -135,7 +135,7 @@ export class Desk {
       // Silence about a crash or a hospital is not a no. Only the page's own choice can say that.
       if (EVENTS.includes(detail) && reading.value === false && this.case.values[detail] !== true) { noted.push({ detail, not_needed: true }); continue; }
       if (["ok", "confirm"].includes(reading.status) && now && !now.unknown && now.value === reading.value) { noted.push({ detail, already_confirmed: true }); continue; }
-      const r = await this.case.propose(detail, String(said), "model");
+      const r = await this.case.propose(detail, String(said), by);
       if (r.status === "bad") { delete this.case.waiting[detail]; problems.push({ detail, problem: r.say }); }
       else noted.push({ detail, read_as: r.status === "choose" ? null : r.status === "unknown" ? "don't know" : this.say(detail, r.value), ...(r.status === "choose" && { ask_which: r.options.map(o => o.label) }) });
     }

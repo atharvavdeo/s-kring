@@ -1,15 +1,17 @@
-// The view-only chat. When this copy of the site has no key for a model, nobody can chat until they
-// add their own. Instead of failing on the first message, the chat shows real recorded examples and
-// says plainly that typing here sends nothing.
-export const VIEW_ONLY = "View only here: read an example below. To chat, add your own AI key. The questions on the page need no key.";
-export const NOT_SENT = "This chat is view only here, so your message was not sent to anyone. Add your own AI key to talk to the assistant, or answer the questions on the page. They work without a key.";
+// The chat without a model. When this copy of the site has no key, the chat is a talk with the guide
+// (guide.js), which is code: it understands plain answers and short stories, and nothing is sent anywhere.
+// Real recorded chats show what the AI assistant adds. People can bring their own key for that.
+export const NO_KEY = "A guide made of plain code answers here. Nothing you say is sent to an AI.";
 
-const PICK = "Pick an example to see how the assistant answers.";
-
-// The free service says whether it can answer. Any other reply means "do not know", and the normal chat stays.
+// The free service says whether it can answer. If it cannot be reached at all, the guide answers too, because it needs no network.
 export async function viewOnly(engine, get = fetch) {
   if (!engine?.publisherFundedLLM) return false;
-  try { return (await (await get(`${engine.userRouter.baseUrl.replace(/\/$/, "")}/models`)).json()).ready === false; } catch { return false; }
+  try { return (await (await get(`${engine.userRouter.baseUrl.replace(/\/$/, "")}/models`, { signal: AbortSignal.timeout(6000) })).json()).ready === false; } catch { return true; }
+}
+// Where natural voices can be had, or nothing. Only a copy on your own computer has them.
+export async function voiceAt(engine, get = fetch) {
+  if (!engine?.publisherFundedLLM) return ""; const base = engine.userRouter.baseUrl.replace(/\/$/, "");
+  try { return (await (await get(`${base}/models`)).json()).voice === true ? `${base}/speak` : ""; } catch { return ""; }
 }
 // Replies use ** for bold and nothing else that matters here.
 export const pieces = text => String(text).split(/\*\*(.+?)\*\*/s).map((words, i) => ({ words, bold: i % 2 === 1 })).filter(p => p.words);
@@ -24,29 +26,42 @@ export function openKeySettings() {
   const box = document.querySelector("#agent-app .ns-settings"); if (box) { box.open = true; box.querySelector("select, input")?.focus(); }
 }
 export class Demo {
-  constructor({ examples, sends }) { this.examples = examples; this.sends = sends; this.msgs = document.querySelector("#ns-msgs"); }
+  constructor({ examples, sends, guide }) { Object.assign(this, { examples, sends, guide }); this.msgs = document.querySelector("#ns-msgs"); this.box = document.querySelector("#agent-app .starters"); }
   start() {
     const bar = document.querySelector("#agent-app .ns-inputbar"), input = document.querySelector("#ns-input");
-    document.querySelector("#agent-app").classList.add("view-only");
-    const box = document.querySelector("#agent-app .starters");
-    box.replaceChildren(...this.examples.items.map(x => { const b = button("", () => this.show(x)); b.lang = x.lang; b.append(make("small", "", NAMES[x.lang]), x.title); return b; }), button("Add my own key", openKeySettings, "own"));
-    input.placeholder = "View only here"; const first = this.msgs.querySelector(".ns-msg.bot"); if (first) first.textContent = PICK;
+    document.querySelector("#agent-app").classList.add("guided"); this.starters(false);
+    const first = this.msgs.querySelector(".ns-msg.bot"); if (first) first.hidden = true;
+    this.guide.heard = (who, what) => who === "user" ? this.user(what) : this.reply(what);
     // These run before the runtime's own handlers, so nothing leaves the page.
-    const stop = e => { e.preventDefault(); e.stopImmediatePropagation(); this.refuse(input); };
-    bar.addEventListener("keydown", e => { if (e.target === input && this.sends(e)) stop(e); }, true);
-    bar.addEventListener("click", e => { if (e.target.closest("#ns-send")) stop(e); }, true);
+    const take = e => { e.preventDefault(); e.stopImmediatePropagation(); const text = input.value.trim(); input.value = ""; if (text) this.guide.send(text); };
+    bar.addEventListener("keydown", e => { if (e.target === input && this.sends(e)) take(e); }, true);
+    bar.addEventListener("click", e => { if (e.target.closest("#ns-send")) take(e); }, true);
+    // A new chat forgets the talk, not the answers. Those are deleted under My case.
+    document.querySelector("#talk-new").addEventListener("click", () => { this.msgs.querySelectorAll(".example, .example-note").forEach(e => e.remove()); this.starters(false); this.guide.forget(); this.reply(this.guide.open()); });
+    this.reply(this.guide.open());
   }
-  bubble(who, text, lang) { const b = make("div", `ns-msg ${who} example`, ...pieces(text).map(p => p.bold ? make("b", "", p.words) : p.words)); if (lang) b.lang = lang; return b; }
+  // Two quiet choices under the chat. The recorded chats open from the first.
+  starters(open) {
+    this.box.replaceChildren(...(open ? this.examples.items.map(x => { const b = button("", () => this.show(x)); b.lang = x.lang; b.append(make("small", "", NAMES[x.lang]), x.title); return b; }) : [button("Recorded AI chats", () => { this.starters(true); this.box.querySelector("button").focus(); }), button("Use my own AI key", openKeySettings)]));
+  }
+  bubble(who, className, ...inside) { return make("div", `ns-msg ${who} example ${className}`.trim(), ...inside); }
+  add(...rows) { this.msgs.append(...rows); this.msgs.scrollTop = rows[0].classList.contains("user") ? this.msgs.scrollHeight : rows[0].offsetTop - this.msgs.offsetTop - 60; }
+  user(text) { this.close(); this.msgs.querySelectorAll(".recorded").forEach(e => e.remove()); this.starters(false); this.add(this.bubble("user", "guided", text)); }
+  // Only the newest question can be answered by a tap.
+  close() { this.msgs.querySelectorAll(".guide-picks").forEach(e => e.remove()); }
+  reply(r) {
+    this.close(); const last = this.msgs.lastElementChild; if (last?.dataset.said === r.speech) last.remove();
+    const b = this.bubble("bot", "guided", ...r.lines.map(l => make("p", "", l)));
+    if (r.list.length) b.append(make("ul", "", ...r.list.map(([a, c]) => make("li", "", make("span", "", a), ...(c ? [make("b", "", c)] : [])))));
+    if (r.ask) b.append(make("p", "guide-ask", r.ask));
+    b.dataset.said = r.speech; b.lang = this.guide.lang; const rows = [b];
+    if (r.options.length) rows.push(make("div", "guide-picks", ...r.options.map((o, i) => button(o.label, () => this.guide.pick(i)))));
+    this.add(...rows);
+  }
   show(x) {
-    this.msgs.querySelectorAll(".example, .example-note").forEach(e => e.remove());
-    const rows = [make("p", "example-note", `Example, ${PLACES[x.country]}. A real chat with the assistant, recorded in December 2026.`), ...x.turns.map(([who, text]) => this.bubble(who === "user" ? "user" : "bot", text, x.lang))];
+    this.msgs.querySelectorAll(".recorded").forEach(e => e.remove());
+    const rows = [make("p", "example-note recorded", `Example, ${PLACES[x.country]}. A real chat with the AI assistant, recorded in December 2026.`), ...x.turns.map(([who, text]) => { const b = this.bubble(who === "user" ? "user" : "bot", "recorded", ...pieces(text).map(p => p.bold ? make("b", "", p.words) : p.words)); b.lang = x.lang; return b; }), make("div", "guide-back recorded", button("Back to my chat", () => { this.msgs.querySelectorAll(".recorded").forEach(e => e.remove()); this.starters(false); this.msgs.scrollTop = this.msgs.scrollHeight; }))];
     rows.forEach((r, i) => r.style.setProperty("animation-delay", `${i * 0.28}s`));
     this.msgs.append(...rows); this.msgs.scrollTop = rows[0].offsetTop - this.msgs.offsetTop;
-  }
-  refuse(input) {
-    const text = input.value.trim(); if (!text) return;
-    input.value = ""; const answer = this.bubble("bot", NOT_SENT);
-    answer.append(make("span", "example-row", button("Add my own key", openKeySettings), button("Answer the questions", () => { document.querySelector("#talk-close").click(); location.hash = "#ask"; }, "quiet")));
-    this.msgs.append(this.bubble("user", text), answer); this.msgs.scrollTop = this.msgs.scrollHeight;
   }
 }

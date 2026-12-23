@@ -1,10 +1,12 @@
 // Speak instead of typing. Two ways in:
-//   1. "Answer by voice" reads each question on the page aloud, listens, and fills in the answer.
-//      It needs no model and no key: the page's own code reads the words, as it does when they are typed.
-//   2. The microphone in the chat writes down what was said. With "Talk hands-free" on, it also
-//      sends it, reads the reply aloud and listens again.
-// Listening uses the browser's own speech recognition. Reading aloud uses the browser's voices, or
-// Rime's if the person adds their own Rime key. Rime only speaks. It cannot listen.
+//   1. "Answer by voice" is a talk with the guide (guide.js): it listens, says what it understood, asks
+//      the next thing and remembers the answers. It needs no model and no key. A chat without a model
+//      is the same talk, so its microphone starts it too.
+//   2. In a chat with a model, the microphone writes down what was said. With "Talk hands-free" on, it
+//      also sends it, reads the reply aloud and listens again.
+// Listening uses the browser's own speech recognition. Reading aloud uses the browser's voices.
+// In the United States and Canada, people can add their own Rime key. A copy on your own computer can use Rime
+// there and Sarvam for India, through the proxy. The public site has no key and calls neither.
 import { readYesNo, saysDontKnow } from "../engine/parse.js";
 import { clean } from "../engine/clean.js";
 
@@ -36,14 +38,18 @@ export function match(heard, labels) {
   return best >= 0.5 && scores.filter(s => s > best - 0.3).length === 1 ? { at: scores.indexOf(best), sure: false } : none;
 }
 // Yes or no, only when the whole answer says so.
-export const yesNo = heard => { const r = readYesNo(heard); return r.status === "ok" || r.status === "confirm" ? r.value : null; };
 export const sure = heard => { const r = readYesNo(heard); return r.status === "ok" ? r.value : null; };
 const STOP = /^(stop|stop it|stop listening|cancel|exit|bas|बस|रुको|बंद करो|arrête|arrete|para|détente)$/i, SKIP = /^(skip|skip it|skip for now|next|next question|आगे|छोड़ो|छोड़ दो|passer|saltar)$/i;
 export const command = heard => { const t = words(heard).join(" "); return STOP.test(t) ? "stop" : SKIP.test(t) ? "skip" : saysDontKnow(heard) ? "unsure" : null; };
 
-// ---- Rime, for people who bring their own key. These are the voices in Rime's public list for its Coda model.
-export const RIME = { en: "astra", hi: "nadi", fr: "aurelie", es: "abril" }, RIME_URL = "https://users.rime.ai/v1/rime-tts";
-export function rimeRequest(text, lang, key) { return [RIME_URL, { method: "POST", headers: { "Authorization": `Bearer ${key}`, "Content-Type": "application/json", "Accept": "audio/mpeg" }, body: JSON.stringify({ text, speaker: RIME[lang], modelId: "coda", lang }) }]; }
+// ---- Rime, for people who bring their own key. Coda is Rime's best model. These are the calm
+// voices on its public list, because most people here have had a bad week. Rime is for the United States and Canada.
+export const RIME = { en: "eyre", fr: "seraphine", es: "isla" }, RIME_URL = "https://users.rime.ai/v1/rime-tts";
+export function rimeRequest(text, lang, key) { return [RIME_URL, { method: "POST", headers: { "Authorization": `Bearer ${key}`, "Content-Type": "application/json", "Accept": "audio/mpeg" }, body: JSON.stringify({ text, speaker: RIME[lang], modelId: "coda", lang, timeScaleFactor: 1.05 }) }]; }
+
+// The least robotic voice this browser has. Makers name their better voices so.
+const rank = (v, tag) => (/natural|neural|premium|enhanced|siri/i.test(v.name) ? 4 : /google|online/i.test(v.name) ? 3 : 0) + (v.lang.replace("_", "-") === tag ? 2 : 0) - (/compact|espeak|eloquence/i.test(v.name) || /^(albert|bad news|bahh|bells|boing|bubbles|cellos|fred|good news|jester|junior|kathy|organ|ralph|superstar|trinoids|whisper|wobble|zarvox|eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley)\b/i.test(v.name) ? 5 : 0);
+export const best = (voices, tag) => [...voices].sort((a, b) => rank(b, tag) - rank(a, tag))[0];
 
 // ---- the browser side
 const $ = id => document.getElementById(id), wait = ms => new Promise(r => setTimeout(r, ms));
@@ -52,7 +58,7 @@ export const canListen = !!Recognition, canSpeak = "speechSynthesis" in globalTh
 const KEY = "sakring-rime-key", stored = (k, v) => { try { if (v === undefined) return sessionStorage.getItem(k) || ""; v ? sessionStorage.setItem(k, v) : sessionStorage.removeItem(k); } catch { /* private window */ } return v || ""; };
 
 export class Voice {
-  constructor({ pageLang, country }) { this.pageLang = pageLang; this.country = country; this.run = 0; this.on = false; this.audio = null; this.ears = null; this.why = ""; }
+  constructor({ pageLang, country, guide }) { this.guide = guide; this.pageLang = pageLang; this.country = country; this.run = 0; this.on = false; this.audio = null; this.ears = null; this.why = ""; }
   get chatLang() { const v = $("voice-lang")?.value; return !v || v === "page" ? this.pageLang() : v; }
 
   // Every way of stopping ends here: the button, Escape, a second tap, or leaving the page.
@@ -61,8 +67,8 @@ export class Voice {
   show(state, heard = "") { const bar = $("voice"); if (!bar) return; bar.hidden = !state; bar.dataset.state = state || ""; document.querySelectorAll("[data-mic]").forEach(b => b.setAttribute("aria-pressed", String(state === "hear"))); if (state) { $("voice-state").textContent = state === "hear" ? "Listening" : state === "say" ? "Speaking" : "One moment"; $("voice-heard").textContent = heard; } }
   tell(problem) { const bar = $("voice"); bar.hidden = false; bar.dataset.state = "problem"; $("voice-state").textContent = problem; $("voice-heard").textContent = ""; }
 
-  async listen(lang) {
-    const run = this.run; this.show("hear");
+  async listen(lang, about = "") {
+    const run = this.run; this.show("hear", about);
     const ears = this.ears = new Recognition(), tag = tagFor(lang, this.country()); ears.lang = tag; ears.interimResults = true; ears.maxAlternatives = 1;
     // New browsers can listen on the device itself. Then no sound leaves it.
     try { if (await Recognition.available?.({ langs: [tag], processLocally: true }) === "available") ears.processLocally = true; } catch { /* older browser */ }
@@ -81,21 +87,27 @@ export class Voice {
     });
   }
 
-  async say(text, lang) {
-    const run = this.run, l = textLang(text, lang); this.show("say");
-    for (const part of parts(text)) { if (run !== this.run) return false; if (!(await this.rime(part, l))) await this.local(part, l); }
-    return run === this.run;
+  async say(text, lang, about = "") {
+    const run = this.run, l = textLang(text, lang); this.show("say", about);
+    // Short parts start sooner. The next one is fetched while this one plays.
+    const list = parts(text, this.natural(l) ? 220 : 900), got = [], get = i => i < list.length ? got[i] ??= this.fetched(list[i], l) : null;
+    for (let i = 0; i < list.length; i++) { const sound = await get(i); if (run !== this.run) return false; get(i + 1); if (!sound || !(await this.play(sound))) await this.local(list[i], l); if (run !== this.run) return false; }
+    return true;
   }
-  async rime(text, l) {
-    const key = stored(KEY); if (!key || !RIME[l]) return false;
-    const run = this.run;
+  // A natural voice: Rime with the person's own key in the United States and Canada, or the voices of a
+  // copy that runs on your own computer. Otherwise the browser's own.
+  natural(l) { return this.country() !== "IN" && RIME[l] && stored(KEY) ? "own" : this.host ? "host" : ""; }
+  async fetched(text, l) {
+    const by = this.natural(l), key = stored(KEY); if (!by) return null; const note = t => { if (by === "own") $("rime-status").textContent = t; };
     try {
-      const r = await fetch(...rimeRequest(text, l, key));
-      if (!r.ok) { $("rime-status").textContent = r.status === 401 || r.status === 403 ? "Rime did not accept this key. The browser's own voice is used instead." : "Rime did not answer. The browser's own voice is used instead."; return false; }
-      const url = URL.createObjectURL(await r.blob()); if (run !== this.run) { URL.revokeObjectURL(url); return true; }
-      const played = await new Promise(done => { this.done = () => done(true); const a = this.audio = new Audio(url); a.onended = () => done(true); a.onerror = () => done(false); a.play().catch(() => done(false)); });
-      URL.revokeObjectURL(url); this.done = null; if (played) $("rime-status").textContent = "Reading aloud with Rime."; return played;
-    } catch { $("rime-status").textContent = "Rime did not answer. The browser's own voice is used instead."; return false; }
+      const r = by === "own" ? await fetch(...rimeRequest(text, l, key)) : await fetch(this.host, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ text, lang: l, country: this.country() }) });
+      if (!r.ok) { note(r.status === 401 || r.status === 403 ? "Rime did not accept this key. The browser's own voice is used instead." : "Rime did not answer. The browser's own voice is used instead."); return null; }
+      const sound = await r.blob(); note("Reading aloud with Rime."); return sound;
+    } catch { note("Rime did not answer. The browser's own voice is used instead."); return null; }
+  }
+  async play(sound) {
+    const url = URL.createObjectURL(sound), played = await new Promise(done => { this.done = () => done(true); const a = this.audio = new Audio(url); a.onended = () => done(true); a.onerror = () => done(false); a.play().catch(() => done(false)); });
+    URL.revokeObjectURL(url); this.done = null; return played;
   }
   async voices() { const now = speechSynthesis.getVoices(); if (now.length) return now; await Promise.race([new Promise(r => speechSynthesis.addEventListener("voiceschanged", r, { once: true })), wait(1200)]); return speechSynthesis.getVoices(); }
   async local(text, l) {
@@ -103,57 +115,33 @@ export class Voice {
     if (run !== this.run) return;
     // Without a voice for this language the words would come out as noise. They stay on the screen instead.
     if (!all.length) { this.why = l; await wait(600); return; }
-    const u = new SpeechSynthesisUtterance(text); u.voice = all.find(v => v.lang.replace("_", "-") === tag) || all[0]; u.lang = u.voice.lang;
+    const u = new SpeechSynthesisUtterance(text); u.voice = best(all, tag); u.lang = u.voice.lang;
     await new Promise(done => { this.done = done; u.onend = u.onerror = done; speechSynthesis.speak(u); // Some browsers never report the end.
       setTimeout(done, 4000 + text.length * 130); });
     this.done = null;
   }
 
-  // ---- the page's own questions, by voice
-  async questions(open) {
-    const run = this.begin(); let quiet = 0, last = "", repeats = 0;
+  // ---- a conversation with the guide, by voice: on the page and in a chat without a model
+  async questions(lang = () => this.pageLang()) {
+    const run = this.begin(), guide = this.guide; let quiet = 0;
+    await guide.tune("", lang()); let now = guide.open(); guide.heard("guide", now); if (run !== this.run) return;
+    let line = now.speech;
     while (run === this.run) {
-      const l = this.pageLang(), now = this.screen(); if (!now) break;
-      if (now.again) { await wait(500); continue; }
-      if (now.end) { await this.say(now.end, l); break; }
-      repeats = now.ask === last ? repeats + 1 : 0; last = now.ask;
-      if (repeats > 3) { this.stop(); this.tell("Let's do this one by touch. Start again after it."); return; }
-      if (!(await this.say(now.ask, l))) return;
-      const heard = await this.listen(l); if (heard === null) return;
-      if (!heard) { if (++quiet > 1) { this.stop(); this.tell("Nothing was heard, so listening stopped."); return; } continue; } quiet = 0;
-      this.show("wait", heard);
-      const c = command(heard); if (c === "stop") break;
-      await now.answer(heard, c); await wait(450);
+      if (!(await this.say(line, guide.lang, now.ask))) return;
+      const heard = await this.listen(lang(), now.ask); if (heard === null || run !== this.run) return;
+      // Silence twice ends it. When every question is answered, once is enough.
+      if (!heard) { if (guide.finished) break; if (++quiet > 1) { this.stop(); this.tell("Nothing was heard, so listening stopped."); return; } line = `${guide.tr("I did not hear anything.")} ${now.ask}`; continue; }
+      quiet = 0; this.show("wait", heard); if (command(heard) === "stop") break;
+      now = await guide.send(heard); line = now.speech;
     }
     if (run === this.run) this.stop();
-  }
-  // What the screen asks right now, and how an answer is given. It presses the same buttons a finger would.
-  screen() {
-    const say = e => e?.textContent.replace(/\s+/g, " ").trim() || "", list = b => b.map(say).join(". ");
-    if (!$("start").hidden) { const b = [...document.querySelectorAll("[data-event]")], names = b.map(x => say(x.querySelector("b"))); return { ask: `${say($("start-heading"))} ${names.join(". ")}.`, answer: h => this.press(b, names, h) }; }
-    const ask = $("ask"); if (ask.hidden) return null;
-    const head = say($("ask-heading")), quietly = i => ask.querySelectorAll(".row.small button")[i]?.click();
-    const fix = [...ask.querySelectorAll(".ask-status .pick")], status = say(ask.querySelector(".ask-status span"));
-    if (fix.length) return { ask: `${status} ${fix.length > 1 ? list(fix) : ""}`, answer: async h => { const y = yesNo(h); if (fix.length === 1 && y === true) fix[0].click(); else if (match(h, fix.map(say)).at >= 0) await this.press(fix, fix.map(say), h); else if (y === false) ask.querySelector(".ask-status").replaceChildren(); else { const box = $("ask-input"); if (box) { box.value = h; box.form.requestSubmit(); } } } };
-    const boxes = [...ask.querySelectorAll('.things input[type="checkbox"]')];
-    if (boxes.length) { const left = boxes.find(b => !b.dataset.heard), rest = [...ask.querySelectorAll(".row button")]; if (!left) { rest[boxes.every(b => b.dataset.heard !== "unsure") ? 1 : 0].click(); return { again: true }; } const first = boxes.indexOf(left) === 0; return { ask: `${first ? head : ""} ${say(left.parentElement.querySelector("b"))}?`.trim(), answer: (h, c) => { const y = c ? null : yesNo(h); if (y === null && !c) return; left.checked = y === true; left.dataset.heard = y === null ? "unsure" : String(y); } }; }
-    const picks = [...ask.querySelectorAll(".picks button")], box = $("ask-input");
-    if (picks.length) return { ask: picks.length === 2 && picks.every(b => say(b).length < 12) ? head : `${head} ${list(picks)}.`, answer: (h, c) => { if (c === "skip") return quietly(1); if (c === "unsure") return quietly(0); const y = picks.length === 2 && match(h, picks.map(say)).at < 0 ? yesNo(h) : null; return y === null ? this.press(picks, picks.map(say), h) : picks[y ? 0 : 1].click(); } };
-    if (box) return { ask: `${status} ${status ? "" : head}`.trim(), answer: (h, c) => { if (c === "skip") return quietly(1); if (c === "unsure") return quietly(0); box.value = h; box.form.requestSubmit(); } };
-    // Two answers clash, or the questions are finished. The person decides what to do next by touch.
-    return { end: `${head}. ${say(ask.querySelector("p"))} ${say($("ask-left"))}` };
-  }
-
-  async press(buttons, labels, heard) {
-    const { at, sure: exact } = match(heard, labels); if (at < 0) return;
-    if (!exact) { const l = this.pageLang(); if (!(await this.say(`${labels[at]}?`, l))) return; const h = await this.listen(l); if (!h || sure(h) !== true) return; }
-    buttons[at].click();
   }
 
   // ---- the chat, by voice
   async dictate() {
     if (this.on) return this.stop();
-    const run = this.begin(), input = $("ns-input"), free = $("voice-free").checked && !$("agent-app").classList.contains("view-only");
+    if ($("agent-app").classList.contains("guided")) return this.questions(() => this.chatLang);
+    const run = this.begin(), input = $("ns-input"), free = $("voice-free").checked;
     do {
       const heard = await this.listen(this.chatLang); if (heard === null || run !== this.run) return;
       if (!heard || command(heard) === "stop") break;
@@ -176,10 +164,10 @@ export class Voice {
   }
 }
 
-export function mount({ pageLang, country, languages }) {
+export function mount({ pageLang, country, languages, guide }) {
   if (!canListen) return null;
   document.documentElement.classList.add("can-listen");
-  const v = new Voice({ pageLang, country });
+  const v = new Voice({ pageLang, country, guide });
   $("voice-lang").append(...Object.entries({ en: "English", ...languages, fr: "Français", es: "Español" }).map(([id, name]) => Object.assign(document.createElement("option"), { value: id, textContent: name, lang: id })));
   $("voice-stop").addEventListener("click", () => v.stop()); addEventListener("pagehide", () => v.stop());
   document.addEventListener("click", e => { if (e.target.closest?.("[data-speak]")) v.on ? v.stop() : v.questions(); });

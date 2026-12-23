@@ -32,7 +32,7 @@ function withNote(messages, note) {
   return note && at >= 0 ? messages.map((m, i) => i === at ? { ...m, content: m.content + note } : m) : messages;
 }
 
-export function createHandler({ baseUrl, apiKey, model, publicModel, origins, perVisitor = 30, perDay = 1500, extra = {}, translate = null, fetcher = fetch, now = Date.now }) {
+export function createHandler({ baseUrl, apiKey, model, publicModel, origins, perVisitor = 30, perDay = 1500, extra = {}, translate = null, speak = null, fetcher = fetch, now = Date.now }) {
   const visits = new Map();
   let day = "", used = 0;
 
@@ -45,7 +45,11 @@ export function createHandler({ baseUrl, apiKey, model, publicModel, origins, pe
 
     if (request.method === "OPTIONS") return new Response(null, { status: allowed ? 204 : 403, headers: { ...headers, "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "600" } });
     if (!allowed) return fail(403, "This service only answers its own site.");
-    if (request.method === "GET" && path.endsWith("/models")) return new Response(JSON.stringify({ object: "list", ready: !!apiKey, data: [{ id: publicModel, object: "model" }] }), { headers: { ...headers, "Content-Type": "application/json" } });
+    if (request.method === "GET" && path.endsWith("/models")) return new Response(JSON.stringify({ object: "list", ready: !!apiKey, voice: !!speak, data: [{ id: publicModel, object: "model" }] }), { headers: { ...headers, "Content-Type": "application/json" } });
+    if (speak && request.method === "POST" && path.endsWith("/speak")) {
+      const asked = await request.text(); let sound = null; try { sound = asked.length < 8000 ? await speak(JSON.parse(asked)) : null; } catch { /* not valid JSON */ }
+      return sound ? new Response(sound, { headers: { ...headers, "Content-Type": "audio/mpeg" } }) : fail(503, "This text cannot be read aloud here.");
+    }
     if (request.method !== "POST" || !path.endsWith("/chat/completions")) return fail(404, "Not found.");
     // A visitor's key must go straight to their provider. Refuse it so a mistake is noticed.
     if (request.headers.get("authorization")) return fail(400, "Do not send a key here. Add it in AI model settings so it goes to your own provider.");
