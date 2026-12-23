@@ -1,6 +1,6 @@
 # säkring: architecture
 
-Status on 23 December 2026: **built and tested on this computer. The hosting is prepared but not live yet.** This page is the design. [README.md](README.md) lists what exists, and [COVERAGE.md](COVERAGE.md) what is missing. Numbers in brackets, such as [P12], point to [REFERENCES.md](REFERENCES.md).
+Status on 23 December 2026: **built, and live at [sakring.vercel.app](https://sakring.vercel.app).** This page is the design. [README.md](README.md) lists what exists, and [COVERAGE.md](COVERAGE.md) what is missing. Numbers in brackets, such as [P12], point to [REFERENCES.md](REFERENCES.md).
 
 ## 1. The main idea
 
@@ -225,7 +225,7 @@ An earlier score of 67 of 78 was too generous. That test checked only the alphab
 
 ## 8. Build order
 
-**Status on 23 December 2026:** the rules, the case record, the main site and its assistant, the three partner sites, the proxy, and the Chrome extension are built and tested. The hosting settings build cleanly from a fresh copy, but nothing is live yet.
+**Status on 23 December 2026:** the rules, the case record, the main site and its assistant, the three partner sites, the proxy, and the Chrome extension are built and tested. All five parts are hosted on Vercel.
 
 | Step | Result | Done when |
 |---|---|---|

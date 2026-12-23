@@ -4,7 +4,7 @@
 // Writes release/desk, release/insurer, release/transport, release/bank, release/proxy and release/extension.
 // Each of the first five is one project on any host. The keys go in the proxy host's own settings, never in a file.
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
-import { extname, join } from "node:path";
+import { extname, join, posix } from "node:path";
 import { fileURLToPath } from "node:url";
 import { KEEP, RULES } from "./headers.mjs";
 
@@ -27,6 +27,12 @@ for (const s of SITES) {
   const list = [...RULES, KEEP].map(r => ({ source: r.source, headers: Object.entries(r.headers).map(([key, value]) => ({ key, value })) }));
   await writeFile(join(out, s, "vercel.json"), JSON.stringify({ headers: list }, null, 2));
 }
+// The page's own files import each other several steps deep. Naming them all in the page lets a first visit
+// fetch them at once. The runtime is left out: it loads after the page is ready.
+const page = join(out, "desk/index.html"), html = await readFile(page, "utf8"), deep = new Set(), queue = [...html.matchAll(/<script type="module" src="(js\/[^"]+)"/g)].map(m => m[1]);
+while (queue.length) { const f = queue.pop(); if (deep.has(f)) continue; deep.add(f); if (f.startsWith("runtime/")) continue; for (const m of (await readFile(join(out, "desk", f), "utf8")).matchAll(/^\s*(?:import|export)\b[^;"']*["'](\.[^"']+)["']/gm)) queue.push(posix.join(posix.dirname(f), m[1])); }
+await writeFile(page, html.replace(/<link rel="modulepreload"[^>]*>/g, "").replace("</head>", `${[...deep].sort().map(f => `<link rel="modulepreload" href="${f}">`).join("")}\n</head>`));
+
 await cp(join(root, "extension"), join(out, "extension"), { recursive: true }); await swap(join(out, "extension"));
 
 const p = join(out, "proxy"), dev = await readFile(join(root, "proxy/dev.mjs"), "utf8"), ext = dev.match(/chrome-extension:\/\/[a-p]{32}/)[0];

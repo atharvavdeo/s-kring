@@ -1,6 +1,7 @@
 {
   "framework": null,
   "installCommand": "",
+  "outputDirectory": "public",
   "rewrites": [
     {
       "source": "/v1/(.*)",

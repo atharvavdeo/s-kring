@@ -13,4 +13,5 @@ for (const s of SITES) await save(`sites/${s}/vercel.json`, {
 });
 const ext = (await readFile(`${root}proxy/dev.mjs`, "utf8")).match(/chrome-extension:\/\/[a-p]{32}/)[0];
 await save("proxy/origins.json", { origins: [...SITES.map(s => to[s]), ext] });
-await save("proxy/vercel.json", { framework: null, installCommand: "", rewrites: [{ source: "/v1/(.*)", destination: "/api/model" }], functions: { "api/model.mjs": { maxDuration: 120 } } });
+// Only proxy/public is served as files, so the code itself is not.
+await save("proxy/vercel.json", { framework: null, installCommand: "", outputDirectory: "public", rewrites: [{ source: "/v1/(.*)", destination: "/api/model" }], functions: { "api/model.mjs": { maxDuration: 120 } } });
