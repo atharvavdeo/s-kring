@@ -27,7 +27,7 @@ test("Rime gets the text, a voice of that language and the person's own key, and
 });
 test("the guide takes over exactly when the free service says it has no model", async () => {
   const free = { publisherFundedLLM: true, userRouter: { baseUrl: "https://p.example/v1" } }, says = body => async u => { assert.equal(u, "https://p.example/v1/models"); return { json: async () => body }; };
-  assert.equal(await viewOnly(free, says({ ready: false })), true); assert.equal(await viewOnly(free, says({ ready: true })), false); assert.equal(await viewOnly(free, says({})), false);
+  assert.equal(await viewOnly(free, says({ ready: false })), false, "code behind the same address answers, so the agents still run"); assert.equal(await viewOnly(free, says({ ready: true })), false); assert.equal(await viewOnly(free, says({})), true);
   assert.equal(await viewOnly(free, async () => { throw new Error("offline"); }), true); assert.equal(await viewOnly({ ...free, publisherFundedLLM: false }, says({ ready: false })), false);
 });
 test("the examples are whole, real chats, and the chat says that code answers", async () => {

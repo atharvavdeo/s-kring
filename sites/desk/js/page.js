@@ -4,6 +4,7 @@ import { NOTE } from "./now.js";
 import { PAGE_LANGUAGES, PageLanguage, say as inWords } from "./languages.js";
 import { Guide } from "./guide.js";
 import { store } from "./store.js";
+import { Papers } from "./papers.js";
 import { mount as mountVoice, textLang } from "./voice.js";
 import { PACKS } from "../engine/packs/index.js";
 import { show } from "../engine/dates.js";
@@ -44,11 +45,13 @@ const known = {}, words = l => known[l] ? Promise.resolve(known[l]) : fetch(new 
 // The talk without a model: the same one for the chat and for "Answer by voice". It answers in the language it is spoken to in.
 export const guide = new Guide(desk, { number: () => EMERGENCY[desk.country], go: v => open_view(v, false), tr: t => known[guide.lang] && inWords(t, known[guide.lang], guide.lang) || t,
   tune: async (t, chosen) => { const l = chosen && chosen !== "page" ? chosen : textLang(t, guide.lang); if (l === "en" && !chosen) return; if (PAGE_LANGUAGES[l]) try { await words(l); } catch { return; } guide.lang = PAGE_LANGUAGES[l] ? l : "en"; } }); guide.lang = "en";
-const tongue = new PageLanguage({ root: document.body, skip: "#agent-app, #voice-heard, #print, .letter, #language, #to-english, script, style, blockquote", load: words, onChange: l => { guide.lang = l; language.value = l; $("menu-words").textContent = l === "en" ? "" : PAGE_LANGUAGES[l]; $("translated").hidden = l === "en"; } });
+const tongue = new PageLanguage({ root: document.body, skip: "#agent-app, #voice-heard, #print, #letter, .box label, .box input, #form-heading, #language, #to-english, script, style, blockquote", load: words, onChange: l => { guide.lang = l; language.value = l; $("menu-words").textContent = l === "en" ? "" : PAGE_LANGUAGES[l]; $("translated").hidden = l === "en"; } });
 const speak = async l => { try { await tongue.set(l); remember(l); } catch { language.value = tongue.lang; $("start-status").textContent = "That language could not be loaded. Check your connection and try again."; } };
 language.append(make("option", { value: "en", textContent: "English" }), ...Object.entries(PAGE_LANGUAGES).map(([id, name]) => make("option", { value: id, textContent: name, lang: id })));
 language.addEventListener("change", () => speak(language.value));
 $("to-english").addEventListener("click", () => speak("en"));
+// PDF forms, letters and the family copy. Each line of the family copy that has a saved translation is shown in the page's language.
+export const papers = new Papers(desk, { inPageLanguage: t => tongue.lang === "en" ? null : t.split("\n").map(l => { const [, mark, rest] = l.match(/^(\s*-?\s*)(.*)$/); return mark + (rest.split(/(?<=[.:]) /).map(x => inWords(x, tongue.words, tongue.lang) || x).join(" ")); }).join("\n") });
 // ---- one view at a time. The address holds the view, so Back works.
 const VIEWS = { home: "start", now: "now", ask: "ask", results: "money", dates: "dates", papers: "papers", lookup: "lookup", case: "record" };
 let view = "home", begun = false;
@@ -210,6 +213,7 @@ function drawLookup() {
 const list_of = uses => list("ul", uses.map(u => [make("b", { textContent: u.title }), ` ${u.say}`]));
 let jumped = null;
 function draw() {
+  document.body.dataset.country = desk.country; if (!desk.started) $("sample-note").hidden = true; $("try-sample").hidden = desk.started;
   country.value = desk.country; const india = desk.country === "IN", on = live(), g = desk.groups();
   $("danger").querySelector("span").textContent = `Call ${EMERGENCY[desk.country]}`; $("danger").querySelector("b").textContent = EMERGENCY[desk.country]; $("danger").href = `tel:${EMERGENCY[desk.country]}`; $("dock-lookup").hidden = !india; $("rime-form").hidden = india; $("dock-results").hidden = !on; $("dock-case").hidden = !on && !desk.told().length;
   // When the assistant opens something, show it once.
@@ -226,7 +230,7 @@ function draw() {
   if (view === "case") {
     const told = desk.told(); $("told-list").hidden = !told.length; $("told-count").textContent = told.length ? "" : "Nothing here yet."; $("case-print").hidden = $("clear").hidden = !told.length;
     $("told-list").replaceChildren(...told.map(t => make("li", {}, make("button", { type: "button", className: "tile answer", "aria-label": `Change ${t.label}, now ${t.say}`, on: () => change(t.fact) }, make("small", { textContent: t.label }), make("b", { textContent: t.say }), make("i", { textContent: "Change" })))));
-    $("also").replaceChildren(...(desk.started ? [["death", "Someone also died"], ["hospital", "Someone is also in hospital"], ["crash", "There was also a crash"]].filter(([e]) => desk.case.values[e] !== true).map(([e, words]) => button(words, async () => { await desk.also(e); open_view("ask"); }, "quiet")) : []));
+    $("also").replaceChildren(...(desk.started ? [["death", "Someone also died"], ["hospital", "Someone is also in hospital"], ["crash", "There was also a crash"], ["bank_trouble", "A bank also holds my money"]].filter(([e]) => desk.events.includes(e) && desk.case.values[e] !== true).map(([e, words]) => button(words, async () => { await desk.also(e); open_view("ask"); }, "quiet")) : []));
     drawRecord();
   }
   if (desk.shown && desk.shown !== jumped && desk.shown.includes("-")) $(`claim-${desk.shown}`)?.scrollIntoView({ block: "center" });
@@ -245,12 +249,13 @@ $("note-place").addEventListener("click", () => {
   $("note-status").textContent = "Looking for your location…";
   navigator.geolocation.getCurrentPosition(p => { const at = `${p.coords.latitude.toFixed(5)}, ${p.coords.longitude.toFixed(5)}`; desk.setDetails({ place: [desk.details.place, at].filter(Boolean).join(" ") }); $("note-status").textContent = "Added. It stays in this browser."; }, () => { $("note-status").textContent = "No location. Type the place, a landmark or the kilometre stone."; }, { enableHighAccuracy: true, timeout: 10000 });
 });
+$("case-pdf").addEventListener("click", async () => papers.save(await papers.summary()));
 $("case-print").addEventListener("click", () => paper(desk.caseText()));
 
 // ---- letters
 let writing = null, written = "";
 const inputs = Object.fromEntries(PRIVATE.map(p => { const i = make("input", { id: `mine-${p.id}`, autocomplete: p.autocomplete }); $("letter-details").append(make("p", {}, make("label", { htmlFor: `mine-${p.id}`, textContent: p.label }), i)); return [p.id, i]; }));
-const letterState = words => { const ok = desk.approved(writing, $("letter-text").value); for (const b of ["copy", "print", "sent"]) $(`letter-${b}`).disabled = !ok; $("letter-approve").disabled = ok; $("letter-status").textContent = words ?? (ok ? "Approved. Copy or print it, send it, then tell us." : ""); };
+const letterState = words => { const ok = desk.approved(writing, $("letter-text").value); for (const b of ["copy", "print", "pdf", "mail", "sent"]) $(`letter-${b}`).disabled = !ok; $("letter-approve").disabled = ok; $("letter-status").textContent = words ?? (ok ? "Approved. Copy or print it, send it, then tell us." : ""); };
 function openLetter(rule) {
   const l = desk.letter(rule); if (!l.ok) return l;
   writing = rule; written = desk.letters[rule] && desk.approved(rule, desk.letters[rule]) ? desk.letters[rule] : l.text;
@@ -266,6 +271,8 @@ $("letter-text").addEventListener("input", () => letterState());
 $("letter-approve").addEventListener("click", async () => { const r = await desk.approve(writing, $("letter-text").value); letterState(r.ok ? undefined : r.reason); });
 $("letter-copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("letter-text").value); letterState("Copied."); } catch { $("letter-text").select(); letterState("Your browser did not allow copying. The text is selected, so copy it by hand."); } });
 $("letter-print").addEventListener("click", () => { paper($("letter-text").value); });
+const letterPdf = () => papers.letter($("letter-text").value, `Letter to ${desk.case.run.results.find(r => r.rule === writing).payer}`);
+$("letter-pdf").addEventListener("click", async () => papers.save(await letterPdf())); $("letter-mail").addEventListener("click", async () => papers.mail(await letterPdf(), $("letter-status")));
 $("letter-sent").addEventListener("click", async () => { const r = await desk.markSent(writing, $("letter-text").value); if (r.ok) $("letter").close(); else letterState(r.reason); });
 $("letter-close").addEventListener("click", () => $("letter").close());
 
@@ -297,6 +304,13 @@ load("index.json").then(d => { $("policy-note").textContent = `${d.policies.leng
 $("keep").addEventListener("change", async () => { try { await desk.setKeep($("keep").checked); $("record-status").textContent = desk.keep ? "Kept on this device." : "Removed from this device."; } catch { $("keep").checked = false; desk.keep = false; $("record-status").textContent = "This browser does not allow saving."; } });
 $("record-check").addEventListener("click", async () => { const bad = await desk.recordOk(); $("record-status").textContent = bad ? `Entry ${bad.slice(1)} was changed or removed.` : `All ${desk.recorder.events.length} entries are in order and unchanged.`; });
 $("record-save").addEventListener("click", () => save("sakring-record.json", "application/json", JSON.stringify(desk.recorder.events, null, 1)));
+// ---- a sample case, so anyone can see how the offices change a result. "Possible" becomes "likely" once the transport office names the insurer.
+const SAMPLE = { crash_date: "20 December 2026", injury: "grievous", other_vehicle_involved: "yes", other_vehicle_known: "yes", other_insured: "don't know", police_told: "yes", victim_role: "pedestrian" }, ASK_OFFICE = "A car hit my sister. Ask Gaadi Bhaiya who insured PX 01 AB 4821 on 20 December 2026.";
+$("try-sample").addEventListener("click", async () => {
+  if (desk.country !== "IN") desk.setCountry("IN"); await desk.begin(["crash"]); for (const [f, v] of Object.entries(SAMPLE)) await desk.answer(f, v);
+  $("sample-note").hidden = false; open_view("results"); talk(true); const i = document.querySelector("#ns-input"); if (i) { i.value = ASK_OFFICE; i.dispatchEvent(new Event("input", { bubbles: true })); }
+});
+$("sample-off").addEventListener("click", async () => { await desk.clear(); $("sample-note").hidden = true; open_view("home"); });
 $("clear").addEventListener("click", async () => { if (!confirm("Delete your answers, letters and saved case from this browser? This cannot be undone.")) return; editing = null; await desk.clear(); $("record-status").textContent = ""; open_view("home"); });
 
 view = allowed(location.hash.slice(1)); draw();

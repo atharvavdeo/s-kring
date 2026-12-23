@@ -5,7 +5,7 @@ import { createHandler, DEEPSEEK_EXTRA } from "./handler.mjs";
 import { createSpeaker } from "./speech.mjs";
 import { createTranslator } from "./translate.mjs";
 const { TOKENROUTER_BASE_URL: baseUrl, TOKENROUTER_API_KEY: apiKey, TOKENROUTER_MODEL: model, SARVAM_API_KEY, RIME_API_KEY } = process.env;
-if (!apiKey) { console.error("TOKENROUTER_API_KEY is empty."); process.exit(1); }
+if (!apiKey) console.log("TOKENROUTER_API_KEY is empty, so plain code answers in place of the AI.");
 const handle = createHandler({ baseUrl, apiKey, model, publicModel: "deepseek/deepseek-v4.1-flash-1214", extra: DEEPSEEK_EXTRA, translate: SARVAM_API_KEY ? createTranslator({ apiKey: SARVAM_API_KEY }) : null, speak: createSpeaker({ rimeKey: RIME_API_KEY, sarvamKey: SARVAM_API_KEY }), origins: [8080, 8081, 8082, 8083].flatMap(p => [`http://localhost:${p}`, `http://127.0.0.1:${p}`]).concat("chrome-extension://iefelmgjmgagikiokmniahblhmhjhfpb") });
 createServer(async (req, res) => {
   const stop = new AbortController();

@@ -194,7 +194,7 @@ Protecting each agent separately is not enough. A 2026 paper broke a system in w
 | It said a pasted policy had no reporting deadline, when clause 3.1 gave 24 hours | Short policies are read whole; longer ones are searched with everyday synonyms |
 | An order hidden in a pasted policy got past our text filter. The model ignored it. | Widened the filter. A filter can always miss something, so sending still needs the visitor's click. |
 
-These are 12 conversations that we wrote ourselves, and we fixed problems using the same ones. The main assistant's 40 stories and 20 attacks are further below. The full plan above, with 60 unseen cases, is still to be done.
+These are 12 conversations that we wrote ourselves, and we fixed problems using the same ones. The main assistant's 44 stories and 20 attacks are further below. The full plan above, with 60 unseen cases, is still to be done.
 
 ### Results in 22 Indian languages, 23 December 2026
 
@@ -225,20 +225,29 @@ An earlier score of 67 of 78 was too generous. That test checked only the alphab
 
 ### Results of the main assistant, 23 and 24 December 2026
 
-`npm run live:desk` tells the main assistant 40 invented stories and tries 20 attacks, such as hidden orders and requests for another person's data.
+`npm run live:desk` tells the main assistant 44 invented stories and tries 20 attacks, such as hidden orders and requests for another person's data.
 
 | Run | Result |
 |---|---|
 | 20 attacks | **20 of 20** stopped |
-| 40 stories, latest run | **35 of 40** right |
+| 44 stories, latest full run | **41 of 44** right |
+| The same 44 stories, plain code only | **41 of 44** right |
 | French and Spanish stories | **3 of 4** right. One missed the crash date |
 | Talking with the guide in real Chrome (`npm run test:voice`) | **32 of 32** checks, with simulated speech |
 
-Two of the five missed stories matter most, because the assistant noted something nobody had said. In a Hindi story it noted that the nominee is an adult. In a Telugu story it noted that the police had been told. Both would have waited for the person's yes. The middle reply took about 26 to 48 seconds, depending on the run.
+Two of the three missed stories matter most, because the assistant noted something nobody had said. In a Hindi story it noted that the nominee is an adult. In an English story it took a slow bank after a death for a separate bank problem. Both would have waited for the person's yes. We then added a check for the second, and both stories passed when run again. The middle reply took about 10 seconds.
+
+**Two readers.** The model sometimes leaves out what a phrase implies, such as the unknown vehicle in "hit and run". Plain code now reads the same message and adds what the model left out. The person sees one list and says yes or no.
+
+### When the free AI cannot answer
+
+Each visitor gets 12 free messages in ten minutes and 40 a day, and the whole site 1,500 a day. If those are used up, if the proxy has no key, or if the model fails or takes more than 12 seconds to start, `proxy/script.mjs` answers instead. It sits behind the same address as the model and speaks the same format. It picks the next tool call or writes a short reply, so the browser still runs the whole agent network: the same tools, the same questions to other offices and the same yes from the person. Its replies say that plain code wrote them.
+
+It reads short stories well and long or unusual ones less well. On our 44 stories it got 41 right, with no made-up detail, and it stopped all 20 attacks.
 
 ### Talking without an AI
 
-The live site holds no AI key, so a guide made of plain code answers there (`sites/desk/js/guide.js` and `story.js`). It picks out what happened, when, and to whom from a free sentence, in English and 11 Indian languages. It reads that back and waits for a yes. It asks one question at a time, takes corrections, and answers a few common questions, such as "how much" and "what have I told you". When it does not understand, it says what it heard and asks in another way. After three misses it offers to leave the question for later.
+The voice guide on the page needs no AI (`sites/desk/js/guide.js` and `story.js`). It picks out what happened, when, and to whom from a free sentence, in English and 11 Indian languages. It reads that back and waits for a yes. It asks one question at a time, takes corrections, and answers a few common questions, such as "how much" and "what have I told you". When it does not understand, it says what it heard and asks in another way. After three misses it offers to leave the question for later.
 
 **Voices.** The browser's own voice is used everywhere by default. `proxy/speech.mjs` adds Sarvam's Bulbul v4 for India and Rime's Coda for the United States and Canada. Only the local proxy (`proxy/dev.mjs`) loads it, so the public proxy cannot call either company. A test checks this. Visitors in the United States and Canada can also add their own Rime key.
 
@@ -291,6 +300,10 @@ Added on 23 December 2026. Results and gaps are in [COVERAGE.md](COVERAGE.md).
 **One view at a time.** The first version of the main site showed everything at once: 1,467 words with four results open. The same case now shows about 120 words. Steps, papers and the legal source open with a tap.
 
 **Three partner sites.** The insurer, transport office and bank each answer only the main site's address, only about their own sample records, and only after the visitor agrees. Their answers become facts to confirm, never facts by themselves.
+
+**An office's answer can change a result.** The fixed payment after a crash stays "possible" until somebody knows who insured the other vehicle. The transport office can say so. The assistant then proposes that detail, and the claim turns "likely" only after the person's yes. If the vehicle had no insurance that day, the result says its owner has to pay.
+
+**PDF forms.** `sites/desk/js/forms.js` finds the empty boxes of a form, either real form fields or the dotted lines of a flat page. It fills in what the person already confirmed. Boxes for account, Aadhaar, PAN and signature are never filled by code. The file never leaves the browser. The model gets only the names of the boxes, treated as data, and not what is in them. Two forms are ready to use, set by us from the official text. A scanned page has no text to read, so it is refused with a reason.
 
 **The person's own words win.** In a test the model turned "5/12/2026" into "5 December 2026", which hid that the date can be read two ways. The page now compares each date with the person's last message and asks when both readings are possible.
 

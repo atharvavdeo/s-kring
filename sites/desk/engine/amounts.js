@@ -1,7 +1,7 @@
 // The only place where money is worked out.
 import { addDays, daysBetween } from "./dates.js";
 import { rupees } from "./parse.js";
-import { dueDate, test } from "./logic.js";
+import { allowance, dueDate, test } from "./logic.js";
 
 const SIGN = { USD: "$", CAD: "CA$" };
 export const cash = (n, currency = "INR") => currency === "INR" ? rupees(n) : `${SIGN[currency]}${n.toLocaleString("en-US", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 })}`;
@@ -62,9 +62,22 @@ export function workOut(rule, v, today) {
     case "by_choice": return a.values[v[a.fact]] ? { amount: one(a.values[v[a.fact]]), ask: [] } : { amount: null, ask: [a.fact] };
     case "per_day": {
       if (!v[a.from]) return { amount: null, ask: [a.from] };
-      const last = dueDate(v[a.from], { days: a.days }), end = (a.end && v[a.end]) || today;
-      const late = Math.max(0, daysBetween(last, end));
-      return { amount: { ...one(late * a.rate), text: `${rupees(late * a.rate)} so far: ${late} ${late === 1 ? "day" : "days"} late at ${rupees(a.rate)} a day.` }, ask: [], late_from: addDays(last, 1) };
+      const time = allowance(a, v); if (!time) return { amount: null, ask: [a.days.by] };
+      const last = dueDate(v[a.from], time), end = (a.end && v[a.end]) || today;
+      const late = Math.max(0, daysBetween(last, end)), paid = a.paid && v[a.paid] || 0, rest = Math.max(0, late * a.rate - paid);
+      const sum = `${rupees(late * a.rate)} so far: ${late} ${late === 1 ? "day" : "days"} late at ${rupees(a.rate)} a day.`;
+      return { amount: { ...one(rest), text: !paid ? sum : rest ? `${rupees(rest)} still due. ${late} days late at ${rupees(a.rate)} a day is ${rupees(late * a.rate)}, and ${rupees(paid)} was paid.` : `Nothing more so far. ${late} days late at ${rupees(a.rate)} a day is ${rupees(late * a.rate)}, and ${rupees(paid)} was paid.` }, ask: a.paid && v[a.paid] === undefined ? [a.paid] : [], late_from: addDays(last, 1) };
+    }
+    // A share of a loss, up to a top figure.
+    case "share": {
+      if (v[a.fact] === undefined) return { amount: null, ask: [a.fact] };
+      const back = v[a.less] || 0, n = Math.min(a.max, Math.floor(Math.max(0, v[a.fact] - back) * a.share));
+      return { amount: { ...one(n), text: `${rupees(n)}: ${Math.round(a.share * 100)}% of the money still lost, and never more than ${rupees(a.max)}.` }, ask: v[a.less] === undefined ? [a.less] : [] };
+    }
+    case "less_cap": {
+      const ask = [a.fact, a.by].filter(f => v[f] === undefined); if (ask.length) return { amount: null, ask };
+      const cap = a.caps[v[a.by]], n = Math.max(0, v[a.fact] - cap);
+      return { amount: { ...one(n), text: `${rupees(n)}. Your own share is at most ${rupees(Math.min(cap, v[a.fact]))} for this kind of account.` }, ask: [] };
     }
     case "edli2026": {
       const r = edli2026(v);

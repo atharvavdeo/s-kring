@@ -11,7 +11,7 @@ import { LANGUAGES } from "../engine/words.js";
 
 const { TOKENROUTER_BASE_URL: base, TOKENROUTER_API_KEY: apiKey, TOKENROUTER_MODEL: model } = process.env;
 const SCRIPT = { hi: "Devanagari", mr: "Devanagari", bn: "Bengali", te: "Telugu", ta: "Tamil", gu: "Gujarati", ur: "Arabic", kn: "Kannada", or: "Oriya", ml: "Malayalam", pa: "Gurmukhi" };
-const dir = new URL("../sites/desk/languages/", import.meta.url), SIZE = 40, AT_ONCE = 8;
+const dir = new URL("../sites/desk/languages/", import.meta.url), SIZE = 16, AT_ONCE = 32;
 let running = 0; const queue = [];
 const slot = async fn => { if (running >= AT_ONCE) await new Promise(r => queue.push(r)); running++; try { return await fn(); } finally { running--; queue.shift()?.(); } };
 async function ask(system, data) {

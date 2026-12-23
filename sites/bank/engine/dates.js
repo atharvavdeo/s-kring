@@ -27,5 +27,14 @@ export function show(date) {
   return `${d} ${MONTHS[m - 1]} ${y}`;
 }
 
+// Bank working days: not a Sunday, not the second or fourth Saturday, not one of the three national holidays.
+// A state's own bank holidays are not in this list, so a real last day can be a little later, never earlier.
+const NATIONAL = ["01-26", "08-15", "10-02"];
+export function isWorkday(date) {
+  const [y, m, d] = parts(date), day = new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+  return day !== 0 && !(day === 6 && [2, 4].includes(Math.ceil(d / 7))) && !NATIONAL.includes(date.slice(5));
+}
+export function addWorkdays(date, n) { let at = date; while (n > 0) { at = addDays(at, 1); if (isWorkday(at)) n--; } return at; }
+
 // Today in India, whatever clock the browser uses.
 export const todayInIndia = (now = Date.now()) => fromMs(now + 5.5 * 3600000);

@@ -52,3 +52,7 @@ html[data-look="umbrella"]:root body::before { content: ""; position: absolute; 
 }
 @media (prefers-contrast: more) { :root[data-look="umbrella"] { --edge: var(--field-edge); } }
 [data-look="umbrella"] .fuse { display: none; }
+
+/* The fourth choice */
+[data-look="umbrella"] .desk .event.wide { grid-template: "d b" auto "d s" auto / 190px 1fr; align-content: center; gap: 0 22px; padding: 0 28px 0 0; min-height: 132px; overflow: hidden; background: #cfe3c4; } [data-look="umbrella"] .event.wide .pic { grid-area: d; width: 190px; height: 132px; margin: 0; } [data-look="umbrella"] .event.wide span { margin-top: 4px; }
+@media (max-width: 699px) { [data-look="umbrella"] .desk .event.wide { grid-template-columns: 128px 1fr; gap: 0 18px; padding-right: 18px; min-height: 128px; } [data-look="umbrella"] .event.wide .pic { width: 128px; height: 128px; } }

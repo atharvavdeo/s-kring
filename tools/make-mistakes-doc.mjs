@@ -8,7 +8,7 @@ const outcome = m => {
   const extra = m.expect.clash ? " (clash shown)" : m.expect.problem ? { choose: " (picks a reading)", confirm: " (asks to confirm)", bad: " (asks again)" }[m.expect.problem.status] : "";
   return words + extra;
 };
-const groups = { death: "After a death", crash: "After a road crash", hospital: "In hospital", complaint: "When an insurer refuses", any: "After any of these" };
+const groups = { death: "After a death", crash: "After a road crash", hospital: "In hospital", complaint: "When an insurer refuses", bank_trouble: "Money stuck with a bank", any: "After any of these" };
 let out = `# Human mistakes and what we do about them
 
 This file is made by \`npm run docs\` from the rules. Each row is also a test in \`tests/rules.test.mjs\` or \`tests/packs.test.mjs\`, which types the mistake the way a person would and checks the result.

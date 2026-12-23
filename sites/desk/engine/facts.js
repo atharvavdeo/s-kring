@@ -9,6 +9,7 @@ export const FACTS = {
   death: yesno("Someone died", "Has someone died?"),
   crash: yesno("Road crash", "Was there a road crash?"),
   hospital: yesno("Hospital stay", "Is or was someone in hospital?"),
+  bank_trouble: yesno("Money stuck with a bank", "Is a bank holding money or papers that are yours?"),
 
   // Death
   death_date: date("Date of death", "What date is on the death certificate?", "The death certificate, or the hospital's death summary."),
@@ -53,6 +54,76 @@ export const FACTS = {
   locker_papers_date: date("Bank got locker papers", "On what date did the bank have every paper for the locker?", "The bank's acknowledgement."),
   locker_done: yesno("Locker handled", "Has the bank fixed the date to open the locker?"),
   locker_done_date: date("Date locker was handled", "When did the bank fix the date to open the locker?", "The bank's letter or message."),
+
+  // Money or papers stuck with a bank
+  bank_problem: {
+    type: "choice", label: "What went wrong at the bank", ask: "What went wrong?", find: "",
+    options: [
+      { id: "payment", label: "A payment failed, but my money was cut", words: ["payment failed", "failed", "upi", "atm", "cash not"] },
+      { id: "fraud", label: "Money was taken without my permission", words: ["fraud", "scam", "hacked", "stolen", "without my permission", "cheated"] },
+      { id: "loan", label: "My loan is repaid, but my property papers are not back", words: ["property papers", "house papers", "home loan", "sale deed"] },
+      { id: "gold", label: "My loan is repaid, but my gold is not back", words: ["gold", "jewellery", "jewelry", "silver"] },
+      { id: "card", label: "My credit card is not closed", words: ["credit card", "close my card"] },
+      { id: "report", label: "A mistake in my credit report", words: ["credit report", "credit score", "cibil"] },
+    ],
+  },
+  pay_kind: {
+    type: "choice", label: "Kind of payment", ask: "Which kind of payment was it?", find: "The bank's message or your statement names it: UPI, IMPS, ATM or POS.",
+    options: [
+      { id: "atm", label: "Cash from an ATM", words: ["atm", "cash machine", "cash"] },
+      { id: "upi_shop", label: "UPI to a shop or an app", words: ["merchant", "shop", "qr", "upi shop"] },
+      { id: "upi_person", label: "UPI to a person", words: ["upi", "friend", "person"] },
+      { id: "card_shop", label: "Card in a shop or online", words: ["card", "pos", "swipe", "online"] },
+      { id: "imps", label: "IMPS bank transfer", words: ["imps", "transfer"] },
+      { id: "wallet", label: "Wallet or prepaid card", words: ["wallet", "prepaid"] },
+      { id: "auto", label: "An automatic payment I had cancelled", words: ["auto", "autopay", "mandate", "emi", "nach"] },
+      { id: "aadhaar", label: "Aadhaar payment", words: ["aadhaar", "aeps", "thumb"] },
+    ],
+  },
+  pay_date: date("Date of the payment", "What date did the payment fail?", "The bank's message or your statement."),
+  pay_wrong: yesno("Sent to the wrong person", "Did you send it to a wrong number or account by mistake?"),
+  pay_back: yesno("Money came back", "Has the money come back?", "Look for a reversal or refund entry in your statement."),
+  pay_back_date: date("Date the money came back", "When did the money come back?", "The refund entry in your statement."),
+  delay_paid: money("Paid for the delay so far", "How much has the bank already paid you for the delay? Say 0 if nothing.", "A small credit in your statement, often named TAT or compensation.", { smallest: 0 }),
+  loan_closed_date: date("Date the loan was repaid", "On what date was the loan fully repaid?", "The loan closure letter, or the last entry in the loan account."),
+  held_back: yesno("Papers or gold returned", "Has the bank given everything back?"),
+  held_back_date: date("Date they were returned", "When did the bank give everything back?", "The bank's handover receipt."),
+  held_bank_fault: yesno("Delay was the bank's own", "Was the delay the bank's own? Say no if it was waiting for something from you.", "Ask the bank for the reason in writing. It has to give one."),
+  held_lost: yesno("Papers lost or damaged", "Has the bank said that the papers are lost or damaged?"),
+  card_ask_date: date("Date you asked to close the card", "On what date did you ask to close the card?", "The request number, the email or the message from the card company."),
+  card_dues: yesno("Card dues all paid", "Were all dues on the card paid when you asked?", "The last card statement."),
+  card_closed: yesno("Card is closed", "Has the card company confirmed that the card is closed?"),
+  card_closed_date: date("Date the card was closed", "When was the card closed?", "The closing message or email."),
+  report_ask_date: date("Date of the credit report complaint", "On what date did you first complain about the mistake?", "The complaint number from the bank or the credit bureau."),
+  report_fixed: yesno("Credit report corrected", "Has the corrected report been sent to you?"),
+  report_fixed_date: date("Date the report was corrected", "When was the corrected report sent?", "The email or letter with the new report."),
+  report_score: yesno("Only about the score", "Is the complaint only about how the score is worked out?"),
+  fraud_date: date("Date the money was taken", "On what date was the money taken?", "The bank's message or your statement."),
+  fraud_alert_date: date("Date the bank's message came", "On what date did the bank's message about it reach you?", "The SMS or email about the payment. If none came, use the day you saw it in the statement."),
+  fraud_told_date: date("Date you told the bank", "On what date did you tell the bank?", "The complaint number or the message that confirms it. If you have not told the bank, do it now."),
+  fraud_shared: yesno("Shared an OTP, PIN or password", "Did anyone get an OTP, PIN, password or screen access from you?", "Clicking a link and typing the PIN counts too."),
+  fraud_amount: money("Amount taken", "How much was taken?", "Add up the entries in your statement.", { smallest: 1 }),
+  fraud_returned: money("Amount that came back", "How much of it has come back so far? Say 0 if nothing.", "Your statement.", { smallest: 0 }),
+  fraud_police: yesno("Told 1930 or the cybercrime site", "Did you report it to 1930 or cybercrime.gov.in?", "The complaint number from 1930 or the site."),
+  fraud_police_date: date("Date you told 1930", "On what date did you report it to 1930 or cybercrime.gov.in?", "The complaint's own message."),
+  fraud_before: yesno("Paid for a fraud before", "Has any bank paid you under the small fraud scheme before?"),
+  fraud_account: {
+    type: "choice", label: "Kind of account", ask: "Which kind of account was it taken from?", find: "The passbook or the card statement.",
+    options: [
+      { id: "basic", label: "Basic savings account with no minimum balance", words: ["basic", "jan dhan", "zero balance"] },
+      { id: "usual", label: "Savings account, wallet, or credit card up to ₹5 lakh", words: ["savings", "wallet", "credit card"] },
+      { id: "large", label: "Large current account, or credit card above ₹5 lakh", words: ["current", "overdraft"] },
+    ],
+  },
+  bank_complaint_date: date("Date of your complaint to the bank", "On what date did you complain to the bank in writing?", "The complaint number, email or receipt."),
+  bank_reply: {
+    type: "choice", label: "The bank's answer", ask: "What did the bank answer?", find: "",
+    options: [
+      { id: "none", label: "No answer yet", words: ["nothing", "no answer", "no reply"] },
+      { id: "bad", label: "It answered, but I am not happy with it", words: ["rejected", "refused", "not happy", "partly"] },
+      { id: "solved", label: "It solved the problem", words: ["solved", "fixed", "paid"] },
+    ],
+  },
 
   // Life and small government covers
   life_policy: yesno("Life insurance", "Did they have a life insurance policy?", "Look for policy papers, premium debits in the bank statement, and insurer emails."),
@@ -130,6 +201,7 @@ export const FACTS = {
 
   // Road crash
   crash_date: date("Date of the crash", "What date was the crash?", "The police report, or your messages from that day."),
+  other_insured: yesno("Other vehicle was insured that day", "Was the other vehicle insured on that day?", "The police report names the insurer. With the number plate, the transport office can look it up."),
   other_vehicle_known: yesno("Other vehicle is known", "Is the vehicle that caused the crash known, by its number or its driver?", "The police report, CCTV or witnesses."),
   other_vehicle_involved: yesno("Another vehicle hit you", "Did another motor vehicle cause the crash?"),
   victim_role: {

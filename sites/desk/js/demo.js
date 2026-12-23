@@ -1,12 +1,13 @@
-// The chat without a model. When this copy of the site has no key, the chat is a talk with the guide
+// The chat without a network. When the free service cannot be reached, the chat is a talk with the guide
 // (guide.js), which is code: it understands plain answers and short stories, and nothing is sent anywhere.
 // Real recorded chats show what the AI assistant adds. People can bring their own key for that.
 export const NO_KEY = "Säkring Babu is plain code here. Nothing you say is sent to an AI.";
 
-// The free service says whether it can answer. If it cannot be reached at all, the guide answers too, because it needs no network.
+// With no key, the service still answers with code (proxy/script.mjs), so the same agents run. Only when it cannot be
+// reached at all does the guide take over, because it needs no network.
 export async function viewOnly(engine, get = fetch) {
   if (!engine?.publisherFundedLLM) return false;
-  try { return (await (await get(`${engine.userRouter.baseUrl.replace(/\/$/, "")}/models`, { signal: AbortSignal.timeout(6000) })).json()).ready === false; } catch { return true; }
+  try { return (await (await get(`${engine.userRouter.baseUrl.replace(/\/$/, "")}/models`, { signal: AbortSignal.timeout(6000) })).json()).ready === undefined; } catch { return true; }
 }
 // Where natural voices can be had, or nothing. Only a copy on your own computer has them.
 export async function voiceAt(engine, get = fetch) {

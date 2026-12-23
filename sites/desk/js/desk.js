@@ -9,13 +9,15 @@ import { findFault, FAULTS } from "../engine/faults.js";
 import { read, rupees } from "../engine/parse.js";
 import { show, todayInIndia, daysBetween } from "../engine/dates.js";
 import { FIRST_STEPS, HELPER, NOTE, PAPER_KINDS, noteText } from "./now.js";
+import { readStory } from "./story.js";
 import { find, policyCard, insurerRecord } from "../register/lookup.mjs";
 
 const localToday = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
-const EVENTS = ["death", "hospital", "crash"];
+// "bank_trouble" is money or papers stuck with a bank. Only India's rules have it so far.
+const EVENTS = ["death", "hospital", "crash", "bank_trouble"];
 const OPEN = ["likely", "possible"];
 const DEATH_PAPERS = ["Death certificate", "Post-mortem report"];
-const CRASH_ONLY = ["injury", "victim_role", "other_vehicle_known", "other_vehicle_involved"];
+const CRASH_ONLY = ["injury", "other_insured", "victim_role", "other_vehicle_known", "other_vehicle_involved"];
 const HOSPITAL_SIGNS = ["work_accident", "off_work", "cashless_wait", "discharge_wait", "insurer_refused", "pmjay_ok"];
 export const EMERGENCY = { IN: "112", US: "911", CA: "911" };
 
@@ -27,12 +29,12 @@ export const THINGS = {
   },
 };
 // Things to do at a desk or on a website, where a letter would only slow you down.
-const NO_LETTER = new Set(["PMJAY", "RAHAT", "NO-FAULT", "TRIBUNAL", "US-ER", "US-UNCLAIMED", "CA-LIFE-SEARCH"]);
+const NO_LETTER = new Set(["RBI-OMBUDSMAN", "PMJAY", "RAHAT", "NO-FAULT", "TRIBUNAL", "US-ER", "US-UNCLAIMED", "CA-LIFE-SEARCH"]);
 // Rules about being paid late or refused. They matter only once a claim is in, so their questions
 // wait until the person says so, or until one of these details is known.
 export const AFTER_CLAIM = {
   "BANK-LATE": ["bank_papers_date", "bank_paid"], "LOCKER-LATE": ["locker_papers_date", "locker_done"], "LIFE-LATE": ["life_told_date"],
-  "SURVEY-LATE": ["surveyor_date", "survey_done"], "OMBUDSMAN": ["insurer_refused", "complaint_date"], "AWARD-LATE": ["award_date"],
+  "SURVEY-LATE": ["surveyor_date", "survey_done"], "OMBUDSMAN": ["insurer_refused", "complaint_date"], "AWARD-LATE": ["award_date"], "RBI-OMBUDSMAN": ["bank_complaint_date", "bank_reply"],
 };
 export const PRIVATE = [
   { id: "name", label: "Your name", autocomplete: "name" },
@@ -58,6 +60,7 @@ export class Desk {
   get today() { return this.fixedToday || (this.country === "IN" ? todayInIndia() : localToday()); }
   get started() { return EVENTS.some(e => this.case.values[e]); }
   get facts() { return this.pack.facts; }
+  get events() { return EVENTS.filter(e => this.facts[e]); }
 
   #changed() { this.version++; if (this.keep) this.store?.save(this.#copy()).catch(() => {}); this.onChange(); }
   #copy() { return { country: this.country, facts: this.case.facts, filed: this.case.filed, recorder: this.recorder.saved(), skipped: [...this.skipped], off: [...this.off], letters: this.letters, sent: this.sent, stocked: this.stocked, ticks: [...this.ticks], nowOpen: this.nowOpen, chasing: [...this.chasing], details: this.details, policy: this.policy }; }
@@ -82,18 +85,18 @@ export class Desk {
     if (country !== this.country) { this.#fresh(country); this.policy = null; this.onChange(); }
     return { ok: true, country: this.pack.name };
   }
-  // What happened, from the three boxes on the page. A box left empty is a "no".
+  // What happened, from the boxes on the page. A box left empty is a "no".
   // Something else happened too. Nothing already answered is lost.
-  async also(event) { if (!EVENTS.includes(event)) return no("Pick what happened."); await this.#set(event, "yes"); this.#changed(); return { ok: true }; }
+  async also(event) { if (!this.events.includes(event)) return no("Pick what happened."); await this.#set(event, "yes"); this.#changed(); return { ok: true }; }
   async begin(events) {
-    if (!events.some(e => EVENTS.includes(e))) return no("Pick at least one.");
-    for (const e of EVENTS) await this.#set(e, events.includes(e) ? "yes" : "no");
+    if (!events.some(e => this.events.includes(e))) return no("Pick at least one.");
+    for (const e of this.events) await this.#set(e, events.includes(e) ? "yes" : "no");
     this.#changed(); return { ok: true };
   }
   // An injury at work or a refused bill was told without naming the event: the hospital rules cover it.
   // A death in a crash also opens the bank, insurance and pension rules.
   async #follow() {
-    if (!EVENTS.some(e => this.case.values[e]) && HOSPITAL_SIGNS.some(f => this.case.values[f] !== undefined)) { for (const e of EVENTS) await this.#set(e, e === "hospital" ? "yes" : "no"); }
+    if (!EVENTS.some(e => this.case.values[e]) && HOSPITAL_SIGNS.some(f => this.case.values[f] !== undefined)) { for (const e of this.events) await this.#set(e, e === "hospital" ? "yes" : "no"); }
     if (this.case.values.crash && this.case.values.injury === "death" && !this.case.values.death) { await this.#set("death", "yes"); if (!this.case.facts.death_cause) await this.#set("death_cause", "accident"); } }
   async #set(fact, raw) { const r = await this.case.propose(fact, raw, "user"); return ["ok", "confirm", "unknown"].includes(r.status) ? this.case.confirm(fact) : r; }
 
@@ -123,8 +126,18 @@ export class Desk {
   #asTold(def, given) {
     if (def.type !== "date") return given;
     const got = read(def, String(given), { today: this.today }); if (!["ok", "confirm"].includes(got.status)) return given;
-    for (const [raw] of String(this.lastWords()).matchAll(/(?<!\d)\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}(?!\d)/g)) { const own = read(def, raw, { today: this.today }); if (own.status === "choose" && own.options.some(o => o.value === got.value)) return raw; }
+    for (const [raw] of String(this.lastWords()).matchAll(/(?<![\d/.-])\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}(?!\d)|(?<![\d/.-])\d{1,2}\/\d{1,2}(?![\d/])/g)) { const own = read(def, raw, { today: this.today }); if (own.status === "choose" && own.options.some(o => o.value === got.value)) return raw; }
     return given;
+  }
+  // What the assistant noted, and what plain code reads in the same message that the assistant left out, such as
+  // the unknown vehicle in "hit and run". All of it waits for the person's yes.
+  async noteTold(list) {
+    const words = String(this.lastWords?.() || ""), given = new Set((list || []).map(d => d.detail)), is = f => this.case.values[f] === true || (list || []).some(d => d.detail === f && /^yes$/i.test(String(d.said).trim()));
+    const read = known => readStory(words, { has: f => !!this.facts[f], known });
+    // After a death, a slow bank belongs to the death. It is bank trouble only if the person's words say so.
+    if (is("death") && !read({ death: true }).some(d => d.detail === "bank_trouble")) list = (list || []).filter(d => !["bank_trouble", "bank_problem"].includes(d.detail));
+    const more = given.size && words.length < 1200 ? read({ crash: is("crash"), death: is("death"), bank: is("bank_trouble") }).filter(d => !given.has(d.detail) && !this.case.facts[d.detail] && !this.events.includes(d.detail)) : [];
+    return this.note([...(list || []), ...more]);
   }
   async note(list, by = "model") {
     const noted = [], problems = [];
@@ -150,8 +163,8 @@ export class Desk {
     const check = this.checkConfirm(); if (!check.ok) return check;
     const unread = this.unread || []; this.unread = [];
     for (const w of this.waiting()) if (w.status !== "choose") await this.case.confirm(w.fact);
-    // One true event answers the other two, unless the person said otherwise.
-    if (this.started) for (const e of EVENTS) if (!this.case.facts[e]) await this.#set(e, "no");
+    // One true event answers the others, unless the person said otherwise.
+    if (this.started) for (const e of this.events) if (!this.case.facts[e]) await this.#set(e, "no");
     await this.#follow();
     this.#changed();
     return { ok: true, ...(unread.length && { could_not_read: unread }), ask_which_is_right: this.waiting().map(w => ({ about: w.label, options: w.options?.map(o => o.label) })), ...this.brief() };

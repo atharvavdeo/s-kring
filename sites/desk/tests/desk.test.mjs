@@ -191,3 +191,11 @@ test("an injured person is not asked for a death certificate, and a family is", 
   assert.ok(d.papers().length > 2); assert.ok(!d.papers().some(p => /death|post-mortem/i.test(p.name)));
   await d.answer("injury", "The person died"); assert.equal(d.case.values.death, true); assert.ok(d.papers().some(p => p.name === "Death certificate"));
 });
+test("what the assistant left out of a message is added by code, and still waits for a yes", async () => {
+  const d = make(); d.lastWords = () => "My husband died in a hit and run on 20 December 2026. The police know.";
+  await d.noteTold([{ detail: "death", said: "yes" }, { detail: "crash", said: "yes" }, { detail: "crash_date", said: "20 December 2026" }]);
+  const w = Object.fromEntries(d.waiting().map(x => [x.fact, x.say])); assert.equal(w.other_vehicle_known, "No"); assert.equal(w.other_vehicle_involved, "Yes"); assert.equal(d.started, false);
+  await d.confirmWaiting(); assert.ok(open(d).includes("HITRUN-DEATH"), open(d).join());
+  const q = make(); q.lastWords = () => "yes"; await q.noteTold([{ detail: "crash", said: "yes" }]); assert.equal(q.waiting().length, 1);
+  const b = make(); b.lastWords = () => "My mother died on 1 November 2026. I gave the bank all the papers and it has not paid me."; await b.noteTold([{ detail: "death", said: "yes" }, { detail: "bank_trouble", said: "yes" }]); assert.ok(!b.waiting().some(x => x.fact === "bank_trouble"));
+});

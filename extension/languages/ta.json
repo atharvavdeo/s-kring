@@ -12,7 +12,6 @@
  "Check them on the page. Nothing was sent. You press the page's own button.": "பக்கத்தில் அவற்றைச் சரிபார்க்கவும். எதுவும் அனுப்பப்படவில்லை. பக்கத்தின் சொந்த பொத்தானை நீங்கள் அழுத்துகிறீர்கள்.",
  "Checking the other boxes…": "மற்ற பெட்டிகளைச் சரிபார்க்கிறது…",
  "Click the säkring icon in your toolbar once, so it may read this page. Browser pages and the web store cannot be read.": "உங்கள் கருவிப்பட்டியில் säkring ஐகானை ஒருமுறை கிளிக் செய்யவும், அது இந்தப் பக்கத்தைப் படிக்க முடியும். உலாவிப் பக்கங்களையும் இணையக் கடையையும் படிக்க முடியாது.",
- "Content-Type": "உள்ளடக்க வகை",
  "Date of death": "இறந்த தேதி",
  "Date of the crash": "விபத்து நடந்த தேதி",
  "Delete all": "அனைத்தையும் நீக்கு",
@@ -82,6 +81,7 @@
  "Your vehicle's number": "உங்கள் வாகனத்தின் எண்",
  "languages/{0}.json": "மொழிகள்/{0}.json",
  "point said": "சொன்ன புள்ளி",
+ "säkring": "காப்பீடு",
  "{0} box filled": "{0} பெட்டி நிரப்பப்பட்டது",
  "{0} boxes filled": "{0} பெட்டிகள் நிரப்பப்பட்டன",
  "{0} saved": "{0} சேமிக்கப்பட்டது"

@@ -30,6 +30,12 @@ export const CLASHES = [
   { id: "pensioner_not_member", facts: ["pension_ok", "pension_started"], bad: v => v.pension_ok === false && v.pension_started === true,
     say: () => "EPFO was paying a pension, but the case says they were not in the EPFO pension fund." },
   { id: "death_before_work_accident", ...after("work_accident_date", "death_date", (a, b) => `The death (${b}) is before the work accident (${a}).`) },
+  { id: "money_back_before_payment", ...after("pay_date", "pay_back_date", (a, b) => `The money came back (${b}) before the payment (${a}).`) },
+  { id: "returned_before_repaid", ...after("loan_closed_date", "held_back_date", (a, b) => `They were returned (${b}) before the loan was repaid (${a}).`) },
+  { id: "card_closed_before_asked", ...after("card_ask_date", "card_closed_date", (a, b) => `The card was closed (${b}) before you asked (${a}).`) },
+  { id: "report_fixed_before_asked", ...after("report_ask_date", "report_fixed_date", (a, b) => `The report was corrected (${b}) before the complaint (${a}).`) },
+  { id: "bank_told_before_fraud", ...after("fraud_date", "fraud_told_date", (a, b) => `The bank was told (${b}) before the money was taken (${a}).`) },
+  { id: "message_before_fraud", ...after("fraud_date", "fraud_alert_date", (a, b) => `The bank's message (${b}) is before the money was taken (${a}).`) },
   { id: "answer_but_unanswered", facts: ["complaint_answered", "answer_date"], bad: v => v.complaint_answered === false && !!v.answer_date,
     say: () => "There is an answer date, but the complaint is marked as unanswered." },
 ];

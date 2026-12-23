@@ -73,6 +73,7 @@
 
   <nav class="tabs" aria-label="Your case" id="tabs" hidden></nav>
 
+  <p id="sample-note" class="tile" hidden><span><b>Sample case.</b> The people, the car and the offices are invented. The rules are real.</span> <button type="button" class="quiet" id="sample-off">Clear it</button></p>
   <section data-view="home" id="start" aria-labelledby="start-heading">
     <h1 id="start-heading" tabindex="-1">What happened?</h1>
     <p class="lead">See what your family may be owed, and by when.</p>
@@ -80,8 +81,9 @@
       <button type="button" class="event" data-glass="32" data-event="crash"><i class="dots radar"></i><b>A road crash</b><span>Injury, repairs, hit and run</span></button>
       <button type="button" class="event" data-glass="32" data-event="hospital"><i class="dots heartbeat"></i><b>A hospital stay</b><span>Bills, delays, refused claims</span></button>
       <button type="button" class="event" data-glass="32" data-event="death"><i class="dots breathe"></i><b>A death</b><span>Bank, insurance, pension</span></button>
+      <button type="button" class="event wide" data-glass="32" data-event="bank_trouble"><i class="dots breathe"></i><b>Money stuck with a bank</b><span>Failed UPI, fraud, papers after a loan</span></button>
     </div>
-    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell Säkring Babu instead</button> <button type="button" class="quiet by-voice" data-speak><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span>Answer by voice</span></button></p>
+    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell Säkring Babu instead</button> <button type="button" class="quiet" id="try-sample">Try a sample case</button> <button type="button" class="quiet by-voice" data-speak><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span>Answer by voice</span></button></p>
     <p id="start-status" role="status"></p>
   </section>
 
@@ -150,7 +152,7 @@
     <ul id="told-list" class="told tiles two"></ul>
     <div id="also" class="row"></div>
     <div class="tile saved"><label class="check"><span>Keep my case on this device. Anyone who uses this browser could open it.</span><input type="checkbox" class="switch" id="keep"></label>
-      <p class="row"><button type="button" id="case-print">Print my case</button> <button type="button" class="quiet" id="clear">Delete it</button></p>
+      <p class="row"><button type="button" id="case-pdf">Save as PDF</button> <button type="button" class="quiet" id="case-print">Print my case</button> <button type="button" class="quiet" id="clear">Delete it</button></p>
       <p id="record-status" role="status"></p></div>
     <div class="folds"><details><summary>Who did what</summary><div class="tile">
       <p class="row"><button type="button" class="quiet" id="record-check">Check the record</button> <button type="button" class="quiet" id="record-save">Download it</button></p>
@@ -198,7 +200,7 @@
   <label for="letter-text">Letter</label>
   <textarea id="letter-text" rows="18"></textarea>
   <p id="letter-status" role="status"></p>
-  <p class="row"><button type="button" id="letter-approve">Approve this letter</button> <button type="button" id="letter-copy" class="quiet">Copy</button> <button type="button" id="letter-print" class="quiet">Print</button> <button type="button" id="letter-sent" class="quiet">I have sent it</button> <button type="button" id="letter-close" class="quiet">Close</button></p>
+  <p class="row"><button type="button" id="letter-approve">Approve this letter</button> <button type="button" id="letter-copy" class="quiet">Copy</button> <button type="button" id="letter-print" class="quiet">Print</button> <button type="button" id="letter-pdf" class="quiet">Save PDF</button> <button type="button" id="letter-mail" class="quiet">Email it</button> <button type="button" id="letter-sent" class="quiet">I have sent it</button> <button type="button" id="letter-close" class="quiet">Close</button></p>
 </dialog>
 <pre id="print" aria-hidden="true"></pre>
 <noscript><p class="translated">säkring needs JavaScript. In an emergency in India call 112. Free legal aid in India: 15100.</p></noscript>

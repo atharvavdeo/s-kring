@@ -1,7 +1,7 @@
 // Runs every rule over the confirmed facts. Same facts, same day, same answer, always.
 import { FACTS } from "./facts.js";
 import { RULES } from "./rules/index.js";
-import { test, factsIn, dueDate } from "./logic.js";
+import { allowance, test, factsIn, dueDate } from "./logic.js";
 import { workOut } from "./amounts.js";
 import { findClashes } from "./checks.js";
 import { show } from "./dates.js";
@@ -43,14 +43,16 @@ function runRule(rule, v, unknowns, clashing, today, FACTS) {
   // Rules never start from "don't know" plus an unasked question; the question comes first.
   if (ask.length) return done("need_fact", { ask, waiting: ask.filter(f => clashing.has(f)), used: [...used] });
 
-  const doubts = [], extra = new Set();
+  const doubts = [], extra = new Set(), later = new Set();
   for (const f of notKnown) doubts.push(`You don't know: ${FACTS[f].label.toLowerCase()}. ${FACTS[f].find || ""}`.trim());
   for (const doubt of rule.doubts) {
     const r = test(doubt.if, v, today);
     if (r.value === true) { doubts.push(doubt.say); r.why.forEach(f => used.add(f)); }
     if (r.value === null) for (const f of r.missing) {
       if (unknowns.has(f)) doubts.push(`You don't know: ${FACTS[f].label.toLowerCase()}. ${FACTS[f].find || ""}`.trim());
-      else { extra.add(f); }
+      // `open` says what is missing, so the claim can already show as possible while the question is still to come.
+      else if (doubt.open) { later.add(f); if (!doubts.includes(doubt.open)) doubts.push(doubt.open); }
+      else extra.add(f);
     }
   }
   // `close`: every condition is met, and only a possible catch is left to ask about.
@@ -66,15 +68,15 @@ function runRule(rule, v, unknowns, clashing, today, FACTS) {
   if (rule.status === "draft") doubts.push("A program drafted this from the official page. No person has checked it yet.", ...(rule.flags || []));
   const state = rule.status === "verified" && !doubts.length ? "likely" : "possible";
   return done(state, {
-    doubts, used: [...used], amount: money.amount, amount_blocked: blocked, amount_ask: money.ask.filter(f => !unknowns.has(f)),
+    doubts, used: [...used], amount: money.amount, amount_blocked: blocked, amount_ask: [...money.ask.filter(f => !unknowns.has(f)), ...later],
     clocks, papers: rule.papers, steps: rule.steps, tip: rule.tip });
 }
 
 function clock(c, v, today, FACTS) {
-  const from = v[c.from];
+  const from = v[c.from], time = allowance(c, v);
   const base = { who: c.who, say: c.say, soft: !!c.soft, disputed: !!c.disputed };
-  if (!from) return { ...base, date: null, starts: FACTS[c.from].label };
-  const date = dueDate(from, c);
+  if (!from || !time) return { ...base, date: null, starts: FACTS[from ? c.days.by : c.from].label };
+  const date = dueDate(from, time);
   return { ...base, date, show: show(date), passed: today > date };
 }
 

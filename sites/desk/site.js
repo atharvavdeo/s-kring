@@ -1,8 +1,9 @@
 // Mounts the assistant inside the existing page. Load it with:
 //   <script type="module" src="site.js"></script>
 // The page needs the mount markup from assistant-section.html.
-import { desk, guide, voice } from "./js/page.js";
+import { desk, guide, papers, voice } from "./js/page.js";
 import { Demo, NO_KEY, viewOnly, voiceAt } from "./js/demo.js";
+import { Gift } from "./js/gift.js";
 
 /**
  * Boots the browser runtime in the page's assistant section.
@@ -47,6 +48,12 @@ export class AssistantMount {
         sandboxWorkerUrl: new URL("runtime/sandbox-worker.js", siteBase).href,
       });
       AssistantMount.engine = booted.engine;
+      // An office's answer counts as looked up, so its own dates are not called made up.
+      booted.engine.trace.addEventListener("event", ({ detail: e }) => {
+        if (e.kind === "agent_result" && e.origin && e.origin !== location.host) {
+          desk.heard(e.text);
+        }
+      });
       AssistantMount.defaultReview = booted.engine.onActionConfirm;
       booted.engine.onActionConfirm = AssistantMount.review;
       AssistantMount.watchReplies();
@@ -67,6 +74,8 @@ export class AssistantMount {
         : "Assistant connected to this page.";
       if (!needsKey) {
         AssistantMount.greet();
+        AssistantMount.gift = new Gift(booted.engine);
+        AssistantMount.gift.open();
       }
       return booted.engine;
     } catch (error) {
@@ -133,6 +142,7 @@ export class AssistantMount {
             : "This reply sounds more certain than your results. Go by the results on the page.";
           reply.after(note);
         }
+        AssistantMount.gift?.refresh();
       }
     };
     if (voice) {
@@ -177,6 +187,13 @@ export class AssistantMount {
     }
     document.querySelector("#agent-app .ns-inputbar")?.before(starters);
     document.querySelector("#ns-input")?.setAttribute("placeholder", "Say what happened");
+    const clip = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    clip.setAttribute("viewBox", "0 0 24 24");
+    clip.setAttribute("aria-hidden", "true");
+    const line = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    line.setAttribute("d", "m20 11.500-8.300 8.300a5.300 5.300 0 0 1-7.500-7.500l8.600-8.600a3.500 3.500 0 0 1 5 5l-8.500 8.500a1.800 1.800 0 0 1-2.500-2.500l7.700-7.700");
+    clip.append(line);
+    document.querySelector("#ns-input")?.before(...papers.clip(clip));
     if (voice) {
       const mic = document.createElement("button");
       mic.type = "button";
@@ -231,7 +248,7 @@ export class AssistantMount {
     if (own && Object.hasOwn(AssistantMount.DIALOGS, items[0].action)) {
       if (items[0].action === "note_details") {
         // Read the details first, so the dialog and the page show how each one was understood.
-        await desk.note(items[0].arguments?.details);
+        await desk.noteTold(items[0].arguments?.details);
       }
       const content = AssistantMount.dialogContent(items[0]);
       if (content.refusal) {

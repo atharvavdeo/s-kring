@@ -8,7 +8,7 @@ function setup(options = {}) {
   const calls = [];
   const fetcher = options.fetcher || (async (url, init) => { calls.push({ url, init, body: JSON.parse(init.body) }); return new Response("data: hi\n\n", { headers: { "content-type": "text/event-stream", "x-provider": "p" } }); });
   let time = Date.UTC(2026, 11, 23, 6);
-  const handle = createHandler({ baseUrl: "https://provider.example/v1", apiKey: SECRET, model: "real-model", publicModel: "m", origins: [SITE], perVisitor: 3, perDay: 5, now: () => time, ...options, fetcher });
+  const handle = createHandler({ baseUrl: "https://provider.example/v1", apiKey: SECRET, model: "real-model", publicModel: "m", origins: [SITE], perVisitor: 3, perDay: 5, pauses: [1, 1], now: () => time, ...options, fetcher });
   const post = (body = { model: "m", messages: [{ role: "user", content: "hi" }], stream: true }, headers = {}, visitor = "a") =>
     handle(new Request("https://proxy.example/v1/chat/completions", { method: "POST", headers: { origin: SITE, ...headers }, body: typeof body === "string" ? body : JSON.stringify(body) }), visitor);
   return { handle, post, calls, pass: ms => { time += ms; } };
@@ -25,7 +25,7 @@ test("refuses a visitor's key, other sites, other models, bad and huge bodies", 
   assert.equal((await post(undefined, { origin: "https://other.example" })).status, 403);
   assert.equal((await post({ model: "expensive", messages: [{}] })).status, 400);
   assert.equal((await post("{")).status, 400);
-  assert.equal((await post({ model: "m", messages: [{ content: "x".repeat(210000) }] })).status, 413);
+  assert.match(await (await post({ model: "m", messages: [{ content: "x".repeat(210000) }] })).text(), /too long for the/);
   assert.equal(calls.length, 0);
 });
 test("caps output and drops fields we did not choose", async () => {
@@ -38,19 +38,39 @@ test("our own model settings win over the page's", async () => {
   await post({ model: "m", messages: [{}], thinking: { type: "enabled" } });
   assert.deepEqual(calls[0].body.thinking, { type: "disabled" });
 });
-test("limits each visitor and the whole day, then recovers", async () => {
-  const { post, pass } = setup();
-  for (let i = 0; i < 3; i++) assert.equal((await post()).status, 200);
-  assert.equal((await post()).status, 429);
-  pass(601000); assert.equal((await post()).status, 200); assert.equal((await post(undefined, {}, "b")).status, 200);
-  const full = await post(undefined, {}, "c"); assert.equal(full.status, 429); assert.match((await full.json()).error.message, /today/);
-  pass(86400000); assert.equal((await post()).status, 200);
+const byCode = r => r.headers.get("x-answered-by") === "script";
+test("limits each visitor and the whole day, then code answers, then the model is back", async () => {
+  const { post, pass, handle } = setup(), left = async v => (await (await handle(new Request("https://proxy.example/v1/models", { headers: { origin: SITE } }), v)).json()).free;
+  assert.deepEqual(await left("a"), { left: 3, day: 40 });
+  for (let i = 0; i < 3; i++) assert.equal(byCode(await post()), false);
+  assert.equal((await left("a")).left, 0); const spent = await post(); assert.equal(spent.status, 200); assert.ok(byCode(spent)); assert.match(await spent.text(), /data: \[DONE\]/);
+  pass(601000); assert.equal(byCode(await post()), false); assert.equal(byCode(await post(undefined, {}, "b")), false);
+  assert.ok(byCode(await post(undefined, {}, "c")), "the day's total is used up"); pass(86400000); assert.equal(byCode(await post()), false);
 });
-test("provider failures are plain, readable by the page and never leak the key", async () => {
-  for (const fetcher of [async () => { throw new Error(SECRET); }, async () => new Response(`bad key ${SECRET}`, { status: 401 }), async () => new Response("", { status: 429 })]) {
-    const r = await setup({ fetcher }).post(), text = await r.text();
-    assert.ok([429, 502].includes(r.status)); assert.ok(!text.includes(SECRET)); assert.equal(r.headers.get("access-control-allow-origin"), SITE);
+test("one visitor cannot use more than a day's share, however slowly they ask", async () => {
+  const { post, pass } = setup({ perVisitorDay: 4, perDay: 100 }); let used = 0;
+  for (let i = 0; i < 8; i++) { if (!byCode(await post())) used++; pass(700000); } assert.equal(used, 4); assert.equal(byCode(await post(undefined, {}, "b")), false);
+});
+test("the steps of one message count once, and cannot go on for ever", async () => {
+  const { post, calls, handle } = setup(), step = { model: "m", stream: true, messages: [{ role: "user", content: "hi" }, { role: "assistant", tool_calls: [{ id: "1", type: "function", function: { name: "f", arguments: "{}" } }] }, { role: "tool", tool_call_id: "1", content: "{}" }] };
+  await post(); for (let i = 0; i < 9; i++) assert.equal(byCode(await post(step)), false); assert.ok(byCode(await post(step))); assert.equal(calls.length, 10);
+  assert.equal((await (await handle(new Request("https://proxy.example/v1/models", { headers: { origin: SITE } }), "a")).json()).free.left, 2);
+  assert.equal(byCode(await post(step, {}, "new")), false, "another copy of the server saw the first step");
+});
+test("when the provider fails, is slow or sends an error as a reply, code answers and nothing leaks", async () => {
+  const sse = body => new Response(body, { headers: { "content-type": "text/event-stream" } });
+  for (const fetcher of [async () => { throw new Error(SECRET); }, async () => new Response(`bad key ${SECRET}`, { status: 401 }), async () => new Response("", { status: 429 }), async () => sse(`data: {"error":{"message":"${SECRET}"}}\n\n`), async () => sse(""), async () => sse(new ReadableStream({ pull() { return new Promise(() => {}); } }))]) {
+    const r = await setup({ fetcher, firstWords: 40 }).post(), text = await r.text();
+    assert.equal(r.status, 200); assert.ok(byCode(r)); assert.ok(!text.includes(SECRET)); assert.equal(r.headers.get("access-control-allow-origin"), SITE);
   }
+});
+test("a busy model is asked again before code takes over, and the extension gets an honest no", async () => {
+  let n = 0; const busy = setup({ pauses: [1, 1], fetcher: async () => ++n < 3 ? new Response("", { status: 429 }) : new Response("data: {\"choices\":[]}\n\n", { headers: { "content-type": "text/event-stream" } }) }); assert.equal(byCode(await busy.post()), false); assert.equal(n, 3);
+  const r = await setup({ apiKey: "" }).post({ model: "m", messages: [{ role: "user", content: "Explain this page" }], response_format: { type: "json_object" } }); assert.equal(r.status, 503); assert.match((await r.json()).error.message, /resting/);
+});
+test("without a key the service still answers, and says so", async () => {
+  const { post, handle, calls } = setup({ apiKey: "" }); assert.ok(byCode(await post())); assert.equal(calls.length, 0);
+  const about = await (await handle(new Request("https://proxy.example/v1/models", { headers: { origin: SITE } }), "a")).json(); assert.equal(about.ready, false); assert.equal(about.free.left, 0);
 });
 test("answers the browser's preflight", async () => {
   const { handle } = setup(), ask = origin => handle(new Request("https://proxy.example/v1/chat/completions", { method: "OPTIONS", headers: { origin } }));

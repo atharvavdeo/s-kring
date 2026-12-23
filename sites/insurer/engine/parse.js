@@ -122,6 +122,14 @@ export function readDate(raw, { today, past = true, oldestYears = 15 } = {}) {
     if (options.length === 1) return confirm(options[0], `Do you mean ${show(options[0])}?`);
     return choose(options.map(value => ({ value, label: show(value) })), "That date can be read two ways. Which one is it?");
   }
+  // "5/12": a day and a month with no year. The latest such day that has passed is meant, and both readings are offered.
+  m = past && text.match(/^(\d{1,2})[-/](\d{1,2})$/);
+  if (m) {
+    const latest = (mo, d) => [thisYear, thisYear - 1].map(y => isRealDate(y, mo, d) && iso(y, mo, d)).find(v => v && v <= today), [a, b] = [Number(m[1]), Number(m[2])], options = [...new Set([latest(b, a), latest(a, b)])].filter(Boolean);
+    if (!options.length) return bad("There is no such date. Please check the day and month.");
+    if (options.length === 1) return confirm(options[0], `No year was given. Do you mean ${show(options[0])}?`);
+    return choose(options.map(value => ({ value, label: show(value) })), "That date can be read two ways. Which one is it?");
+  }
   // Words: "12 nov 2026", "nov 12 2026", "12-nov-26", "12 november"
   const tokens = text.split(/[\s\-/.]+/).filter(t => t && !/^(on|the|of|ko|को|le|la|el|du|de|del|al|au)$/.test(t));
   const months = tokens.map(monthOf).filter(Boolean);

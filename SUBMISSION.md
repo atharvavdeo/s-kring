@@ -13,16 +13,19 @@ After a death, a hospital stay or a road crash, families miss money because it s
 ### Technological implementation
 
 - An agent network runs in the visitor's browser on the unmodified agentic-web runtime.
-- Code, not the model, decides what may be owed. It holds 78 rules, each with its official source and the date we checked it. The same facts always give the same answer.
+- Code, not the model, decides what may be owed. It holds 88 rules, each with its official source and the date we checked it. The same facts always give the same answer.
 - The model proposes facts. The person confirms them. A date that can be read two ways is always asked about.
 - Säkring Babu, the main agent, works for the family. Bima Didi (insurer), Gaadi Bhaiya (transport office) and Khata Kaka (bank) run on their own sites. He asks them only after the visitor agrees.
-- A visitor's own key never reaches our server. The live site holds no AI key. Without one, Säkring Babu runs on plain code.
+- Every visitor can chat without a key. Our proxy pays for a DeepSeek model, with limits per visitor and per day. When the free messages run out, plain code behind the same address picks each agent's next step, so the network still runs.
+- A visitor's own key never reaches our server. It goes straight to their provider.
+- The assistant reads a PDF form the visitor adds, tells them how to fill each box, fills what they already said and gives the PDF back. The file stays in the browser.
 - A record shows who did what, and can trace a wrong answer to its cause.
 - Sentry reports errors, slow pages and simple counts. A filter removes anything the person said, and visitors can switch it off.
 
 ### Design
 
 - A landing page drawn entirely in code: an umbrella, an auto rickshaw, a peacock with a language on each feather, and bells that ring.
+- "Try a sample case" shows two agents working together: the transport office names the insurer, the visitor says yes, and a claim turns from "possible" to "likely".
 - One question at a time and one line per result. Everything else opens with a tap.
 - "Crash just happened?" gives first steps and an emergency call button.
 - The pages can be read in 11 Indian languages, with English one tap away.
@@ -31,6 +34,7 @@ After a death, a hospital stay or a road crash, families miss money because it s
 ### Potential impact
 
 - India's rules include payments many families do not know about, such as ₹2 lakh covers taken by bank debit and treatment of up to ₹1.5 lakh after a crash.
+- Ten rules cover money stuck with a bank: failed UPI payments, fraud, property papers and gold after a loan, and wrong credit reports.
 - You can search 4,327 Indian policies from 64 insurers, with the policy's own words and the last day to tell the insurer.
 - A scout drafts rules for other countries from official sites. A person must approve each one.
 
@@ -51,15 +55,17 @@ Each institution's agent answers for itself, and one agent works for the family.
 - DeepSeek V4.1 Flash through TokenRouter
 - Scrapy and Trafilatura, for the scout
 - Sentry, for error reports
+- pdf-lib and PDF.js, for reading and filling forms
 
 ## Video: under two minutes, in your own voice
 
 | Time | Show | Say, in your own words |
 |---|---|---|
 | 0:00 | The home page | Why you built it. Families miss money on their worst day. |
-| 0:15 | Tell Säkring Babu: "I was a passenger in a taxi that crashed on 14 December 2026. I broke my wrist. The other car was PX 01 AB 4821. I told the police." | You tell it once, and you confirm each fact. |
-| 0:40 | Results, then one opened | Code decides, not the AI. Every line shows its source and date. |
-| 1:00 | Say "Ask Gaadi Bhaiya who insures the other car", then press Allow | Each institution's agent answers for itself. |
+| 0:12 | Tell Säkring Babu: "A car hit my sister on 20 December 2026. Her leg is broken. We have the car's number and the police know." | You tell it once, and you confirm each fact. |
+| 0:35 | Results, then one opened | Code decides, not the AI. Every line shows its source and date. |
+| 0:50 | Say "Ask Gaadi Bhaiya who insured PX 01 AB 4821 on 20 December 2026", press Allow, then Yes. The claim turns from possible to likely | Each institution's agent answers for itself, and the answer changes the result. |
+| 1:10 | Ask "Give me the hit and run claim form", or drop a PDF on the chat | It fills what you already said and tells you the rest. |
 | 1:20 | The extension on the sample insurer's claim page: explain, then fill | It works on pages that have no agent. It never presses submit. |
 | 1:40 | Switch the page to Hindi | The people who need this most may not read English. |
 

@@ -88,13 +88,20 @@ export function temple(ctx, t = 0) {
   for (const x of [-40, 50]) { ctx.fillStyle = dark; ctx.beginPath(); ctx.moveTo(x - 9, -14); ctx.lineTo(x - 9, -30); ctx.quadraticCurveTo(x - 8, -38, x, -41); ctx.quadraticCurveTo(x + 8, -38, x + 9, -30); ctx.lineTo(x + 9, -14); ctx.fill(); }
   ctx.fillStyle = gold; ctx.beginPath(); ctx.moveTo(-14, -14); ctx.lineTo(-14, -30); ctx.quadraticCurveTo(-12, -41, 5, -44); ctx.quadraticCurveTo(22, -41, 24, -30); ctx.lineTo(24, -14); ctx.fill(); ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(-8, -14); ctx.lineTo(-8, -28); ctx.quadraticCurveTo(-6, -36, 5, -38); ctx.quadraticCurveTo(16, -36, 18, -28); ctx.lineTo(18, -14); ctx.fill(); ball(ctx, 5, -19, 4.6 + Math.sin(t * 6) * .5, SUNNY);
 }
-// One of the three hard days as a small moving picture. It wakes up when a hand is on its card.
+// A bank with a note stuck half way out of its door. `t` tugs at the note.
+export function bank(ctx, t = 0) {
+  const tug = Math.max(0, Math.sin(t * 2.2)) ** 3 * 7;
+  fill(ctx, "M-78-84L0-128L78-84V-74H-78Z", C.teal); ball(ctx, 0, -98, 11, C.sun); fill(ctx, "M-70-74H70V-10H-70Z", CREAM); fill(ctx, "M-84-10H84V3H-84Z", "#135e59");
+  for (const x of [-60, -36, 22, 46]) fill(ctx, `M${x}-70h14v56h-14z`, C.teal); fill(ctx, "M-15-58H15V-10H-15Z", INK);
+  ctx.save(); ctx.translate(0, tug); fill(ctx, "M-12-34H12V8H-12Z", "#7fc08f"); ball(ctx, 0, -10, 6, CREAM); ctx.restore(); fill(ctx, "M-18-60H18V-28H-18Z", INK);
+}
+// One of the hard days as a small moving picture. It wakes up when a hand is on its card.
 export function picture(canvas, kind, card, options) {
   let go = 0, over = 0; for (const [n, v] of [["pointerenter", 1], ["pointerleave", 0], ["focus", 1], ["blur", 0]]) card.addEventListener(n, () => { over = v; });
   return stage(canvas, (ctx, w, h, t, dt) => { go += dt * (1 + over * 2.2); const k = Math.min(w / 270, h / 190) * 1.12; ctx.translate(w / 2, h * .84);
     if (w > 200) { ctx.fillStyle = "#fff4df30"; ctx.beginPath(); ctx.ellipse(0, w * 1.55, w * 1.6, w * 1.6 - 8, 0, 0, 7); ctx.fill(); } ctx.scale(k, k);
     if (kind === "crash") { ctx.fillStyle = "#1d2b2622"; if (w > 200) for (let i = 0; i < 4; i++) { const x = 170 - ((go * 90 + i * 110) % 440); ctx.fillRect(x, 16, 46, 6); } auto(ctx, go * 6, Math.sin(go * 9) * 1.2); }
-    else if (kind === "hospital") { ctx.scale(1.02, 1.02); nurse(ctx, go, Math.max(0, Math.sin(go * 4.4)) ** 8 + .6 * Math.max(0, Math.sin(go * 4.4 - .9)) ** 8); } else { ctx.scale(.86, .86); ctx.translate(-5, 2); temple(ctx, go); } }, options);
+    else if (kind === "hospital") { ctx.scale(1.02, 1.02); nurse(ctx, go, Math.max(0, Math.sin(go * 4.4)) ** 8 + .6 * Math.max(0, Math.sin(go * 4.4 - .9)) ** 8); } else if (kind === "bank_trouble") bank(ctx, go); else { ctx.scale(.86, .86); ctx.translate(-5, 2); temple(ctx, go); } }, options);
 }
 // The word, as one drawing. Its loose dots come as separate shapes, so they can jump.
 export function word(svg, dots = []) {

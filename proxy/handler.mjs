@@ -4,8 +4,12 @@
 import { dayWordIn } from "../engine/parse.js";
 import { detect } from "./language.mjs";
 import { WEAK, finishReply, readReply } from "./translate.mjs";
+import { asReply, nextStep } from "./script.mjs";
+import { wordsFor } from "./words.mjs";
 export const DEEPSEEK_EXTRA = Object.freeze({ thinking: { type: "disabled" } });
 const MAX_REPLY = 400_000, MAX_BODY = 200_000, MAX_TOKENS = 2000;
+// One message can need several calls: read the case, note the details, then answer. This is the most it may use.
+const CALLS_EACH = 10, SHORT = 600_000, FIRST_WORDS = 12_000;
 
 const SCRIPTS = { Tamil: "Tamil", Telugu: "Telugu", Kannada: "Kannada", Malayalam: "Malayalam", Gujarati: "Gujarati", Gurmukhi: "Punjabi", Oriya: "Odia", Ol_Chiki: "Santali", Devanagari: "", Bengali: "", Arabic: "", Meetei_Mayek: "Manipuri" };
 const wordsOf = content => typeof content === "string" ? content : Array.isArray(content) ? content.map(c => c?.text || "").join(" ") : "";
@@ -32,9 +36,33 @@ function withNote(messages, note) {
   return note && at >= 0 ? messages.map((m, i) => i === at ? { ...m, content: m.content + note } : m) : messages;
 }
 
-export function createHandler({ baseUrl, apiKey, model, publicModel, origins, perVisitor = 30, perDay = 1500, extra = {}, translate = null, speak = null, fetcher = fetch, now = Date.now }) {
+// The first piece of a streamed reply, and the whole reply again. A provider can say "200" and then send an error, or nothing.
+async function startOf(reply, wait) {
+  const reader = reply.body.getReader(); let timer;
+  const first = await Promise.race([reader.read(), new Promise((_, no) => { timer = setTimeout(() => no(new Error("slow")), wait); })]).catch(e => { reader.cancel().catch(() => {}); throw e; }).finally(() => clearTimeout(timer));
+  const text = first.value ? new TextDecoder().decode(first.value) : "";
+  if (first.done || (/"error"/.test(text) && !/"choices"/.test(text))) { reader.cancel().catch(() => {}); throw new Error("no reply"); }
+  return new ReadableStream({ start(c) { c.enqueue(first.value); }, async pull(c) { const { done, value } = await reader.read(); if (done) c.close(); else c.enqueue(value); }, cancel: r => reader.cancel(r) });
+}
+
+// perVisitor: messages in ten minutes. perVisitorDay and perDay: messages in a day. A message is what a person sends, not each call it needs.
+// The counts live in memory. A host may run several copies, so the host's own rate limit is set as well (docs in proxy/README.md).
+export function createHandler({ baseUrl, apiKey, model, publicModel, origins, perVisitor = 12, perVisitorDay = 40, perDay = 1500, extra = {}, translate = null, speak = null, fetcher = fetch, now = Date.now, firstWords = FIRST_WORDS, pauses = [900, 2200] }) {
   const visits = new Map();
   let day = "", used = 0;
+  const seen = visitor => {
+    const t = now(), today = new Date(t).toISOString().slice(0, 10);
+    if (today !== day) { day = today; used = 0; visits.clear(); }
+    const v = visits.get(visitor) || { times: [], today: 0, calls: 0 }; v.times = v.times.filter(x => t - x < SHORT); return v;
+  };
+  const left = v => Math.max(0, Math.min(perVisitor - v.times.length, perVisitorDay - v.today, perDay - used));
+  // True when the free model may answer this request. Only a new message uses up the allowance. A later step of a message
+  // that this copy of the server has not seen counts as a new one, so a message is never cut in half.
+  function allow(visitor, fresh) {
+    const v = seen(visitor);
+    if (fresh || !v.today) { if (!left(v)) return false; v.times.push(now()); v.today++; v.calls = 0; used++; } else if (v.calls >= CALLS_EACH) return false;
+    v.calls++; visits.set(visitor, v); return true;
+  }
 
   return async function handle(request, visitor = "unknown") {
     const origin = request.headers.get("origin") || "";
@@ -45,7 +73,7 @@ export function createHandler({ baseUrl, apiKey, model, publicModel, origins, pe
 
     if (request.method === "OPTIONS") return new Response(null, { status: allowed ? 204 : 403, headers: { ...headers, "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "600" } });
     if (!allowed) return fail(403, "This service only answers its own site.");
-    if (request.method === "GET" && path.endsWith("/models")) return new Response(JSON.stringify({ object: "list", ready: !!apiKey, voice: !!speak, data: [{ id: publicModel, object: "model" }] }), { headers: { ...headers, "Content-Type": "application/json" } });
+    if (request.method === "GET" && path.endsWith("/models")) return new Response(JSON.stringify({ object: "list", ready: !!apiKey, voice: !!speak, free: { left: apiKey ? left(seen(visitor)) : 0, day: perVisitorDay }, data: [{ id: publicModel, object: "model" }] }), { headers: { ...headers, "Content-Type": "application/json" } });
     if (speak && request.method === "POST" && path.endsWith("/speak")) {
       const asked = await request.text(); let sound = null; try { sound = asked.length < 8000 ? await speak(JSON.parse(asked)) : null; } catch { /* not valid JSON */ }
       return sound ? new Response(sound, { headers: { ...headers, "Content-Type": "audio/mpeg" } }) : fail(503, "This text cannot be read aloud here.");
@@ -54,36 +82,35 @@ export function createHandler({ baseUrl, apiKey, model, publicModel, origins, pe
     // A visitor's key must go straight to their provider. Refuse it so a mistake is noticed.
     if (request.headers.get("authorization")) return fail(400, "Do not send a key here. Add it in AI model settings so it goes to your own provider.");
 
-    if (!apiKey) return fail(503, "The free model is not switched on yet. Add your own key in AI model settings. The questions and results work without it.");
-
-    const text = await request.text();
-    if (text.length > MAX_BODY) return fail(413, "This conversation is too long for the free model. Start a new chat, or add your own key.");
+    const text = await request.text(), sse = r => new Response(r.body, { status: 200, headers: { ...headers, "Content-Type": r.type, "X-Answered-By": "script" } });
+    if (text.length > MAX_BODY) return sse(asReply({ text: "This conversation is too long for the free AI. Start a new chat. Your answers stay on the page." }, { model: publicModel, stream: true }));
     let body;
     try { body = JSON.parse(text); } catch { return fail(400, "The request was not valid JSON."); }
     if (body.model !== publicModel) return fail(400, "The free service offers one model only. Add your own key to use another.");
     if (!Array.isArray(body.messages) || !body.messages.length) return fail(400, "There are no messages.");
 
-    const t = now(), today = new Date(t).toISOString().slice(0, 10);
-    if (today !== day) { day = today; used = 0; visits.clear(); }
-    const recent = (visits.get(visitor) || []).filter(x => t - x < 600_000);
-    if (used >= perDay) return fail(429, "The free model has reached its limit for today. Please add your own key in AI model settings.");
-    if (recent.length >= perVisitor) return fail(429, "You have used the free model a lot in the last ten minutes. Please wait, or add your own key.");
-    visits.set(visitor, [...recent, t]); used++;
-
     const script = scriptOf(body.messages);
+    // No key, no allowance left, or no answer from the model: code picks the next step, so the agents still run.
+    // A request with no tools, such as the extension asking what a page says, needs a real AI. It gets an honest "no".
+    const standIn = () => !body.tools?.length && body.response_format ? fail(503, "The free AI is resting. Please try again later.") : sse(asReply(nextStep(body, { translate: wordsFor(script.language) }), { model: publicModel, stream: body.stream === true }));
+    if (!apiKey || !allow(visitor, body.messages.at(-1)?.role !== "tool")) return standIn();
+
     const send = { model, messages: withNote(body.messages, scriptNote(script, !!translate)), stream: body.stream === true, max_tokens: Math.min(Number(body.max_tokens) || MAX_TOKENS, MAX_TOKENS) };
     for (const key of ["tools", "tool_choice", "temperature", "stream_options", "response_format", "parallel_tool_calls"]) if (body[key] !== undefined) send[key] = body[key];
     Object.assign(send, extra);
-    let reply;
+    let reply, start;
     try {
-      reply = await fetcher(`${baseUrl}/chat/completions`, { method: "POST", headers: { "Content-Type": "application/json", "Authorization": `Bearer ${apiKey}` }, body: JSON.stringify(send), signal: AbortSignal.any([request.signal, AbortSignal.timeout(80_000)]) });
-    } catch { return fail(502, "The free model did not answer. Please try again, or add your own key."); }
-    if (!reply.ok) { await reply.body?.cancel(); return fail(reply.status === 429 ? 429 : 502, reply.status === 429 ? "The free model is busy. Please wait a moment, or add your own key." : "The free model had a problem. Please try again, or add your own key."); }
+      const late = new AbortController(), timer = setTimeout(() => late.abort(), firstWords);
+      // A free model is sometimes busy for a moment, so it is asked again before code takes over.
+      try { for (let i = 0; ; i++) { reply = await fetcher(`${baseUrl}/chat/completions`, { method: "POST", headers: { "Content-Type": "application/json", "Authorization": `Bearer ${apiKey}` }, body: JSON.stringify(send), signal: AbortSignal.any([request.signal, late.signal, AbortSignal.timeout(80_000)]) }); if (reply.status !== 429 || i >= pauses.length || late.signal.aborted) break; await reply.body?.cancel(); await new Promise(ok => setTimeout(ok, pauses[i])); } } finally { clearTimeout(timer); }
+      if (!reply.ok) { await reply.body?.cancel(); return standIn(); }
+      start = await startOf(reply, firstWords);
+    } catch { return standIn(); }
     const type = reply.headers.get("content-type") || "application/json", answer = b => new Response(b, { status: 200, headers: { ...headers, "Content-Type": type } });
-    if (!script.script || !translate) return answer(reply.body);
+    if (!script.script || !translate) return answer(start);
     // Only replies to Indian scripts wait here until they are complete.
     let raw;
-    try { raw = await reply.text(); } catch { return fail(502, "The free model stopped before it finished. Please try again, or add your own key."); }
+    try { raw = await new Response(start).text(); } catch { return standIn(); }
     const streamed = type.includes("event-stream"), content = raw.length > MAX_REPLY ? null : readReply(raw, streamed);
     if (content === null) return answer(raw);
     const finished = await finishReply(content, { script, translate });

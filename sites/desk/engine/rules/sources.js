@@ -26,5 +26,11 @@ export const SOURCES = Object.freeze({
   pmjay: src("PM-JAY press release, 22 December 2026", "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353019&reg=48&lang=2", "pib-pmjay-2353019.html", "official press release"),
   mvAct: src("Motor Vehicles (Amendment) Act, 2019", "https://egazette.gov.in/WriteReadData/2019/210413.pdf", "motor-vehicles-amendment-act-2019.pdf"),
   accidentRules: src("Central Motor Vehicles (Fifth Amendment) Rules, 2022", "https://taxguru.in/?p=808189", "cmv-fifth-amendment-rules-2022.html", "official text, copy on another site"),
+  failed: src("RBI circular on failed transactions, 20 September 2019", "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11693&Mode=0", "rbi-failed-transactions-2019-09-20.txt"),
+  conduct: src("RBI Responsible Business Conduct Directions for commercial banks, 2025", "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13140&Mode=0", "rbi-responsible-business-conduct-2025.txt"),
+  cards: src("RBI Credit Card and Debit Card Directions, 2025", "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13155&Mode=0", "rbi-credit-cards-2025.txt"),
+  credit: src("RBI Credit Information Reporting Directions, 2025", "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13154&Mode=0", "rbi-credit-information-2025.txt"),
+  fraud27: src("RBI directions on fraudulent electronic transactions, 24 June 2026", "https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543", "rbi-fraudulent-transactions-2026-06-24.txt"),
+  rbiOmb: src("RBI questions and answers on the Ombudsman Scheme, 2026", "https://rbi.org.in/Scripts/FAQView.aspx?Id=153", "rbi-ombudsman-scheme-2026-faq.txt", "official questions and answers"),
   ownerCover: src("No official source found yet", "", "", "only insurer pages and 2018 news in search results"),
 });

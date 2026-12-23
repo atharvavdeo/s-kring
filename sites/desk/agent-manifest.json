@@ -84,6 +84,8 @@
       "open_policy",
       "find_hospital_lists",
       "show_checklist",
+      "open_form",
+      "make_pdf",
       "open_letter"
     ]
   }

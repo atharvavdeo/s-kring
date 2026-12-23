@@ -5,7 +5,7 @@ import { tidy } from "../engine/clean.js";
 import { command, match } from "./voice.js";
 import { numbersIn, pieceFor, plainYesNo, readStory, thingsIn } from "./story.js";
 
-const EVENT = [["crash", "A road crash"], ["hospital", "A hospital stay"], ["death", "A death"]];
+const EVENT = [["crash", "A road crash"], ["hospital", "A hospital stay"], ["death", "A death"], ["bank_trouble", "Money stuck with a bank"]];
 const THANKS = ["Got it.", "Noted.", "Thank you."];
 const ASKS = {
   restart: /^(start (over|again)|restart|begin again|new case|clear everything|forget everything|फिर से शुरू करो)$/,
@@ -103,13 +103,13 @@ export class Guide {
   #noted() { return this.desk.waiting().filter(w => w.by !== "user"); }
   #read(t) {
     const w = Object.fromEntries(this.#noted().map(x => [x.fact, x.say === "Yes"])), v = this.desk.case.values;
-    return readStory(t, { has: f => !!this.desk.facts[f], known: { crash: w.crash || v.crash, death: w.death || v.death } });
+    return readStory(t, { has: f => !!this.desk.facts[f], known: { crash: w.crash || v.crash, death: w.death || v.death, bank: w.bank_trouble || v.bank_trouble } });
   }
   async #story(t) {
     const found = this.#read(t); if (!found.length) return null;
     for (const w of this.desk.waiting()) if (w.by === "user") this.desk.drop(w.fact);
     await this.desk.note(found, "guide"); if (!this.#noted().length) return null;
-    return this.#check([found.some(f => ["death", "crash", "hospital", "work_accident"].includes(f.detail)) ? this.#feel(found.some(f => f.detail === "death")) : ""]);
+    return this.#check([found.some(f => ["death", "crash", "hospital", "work_accident", "bank_trouble"].includes(f.detail)) ? this.#feel(found.some(f => f.detail === "death")) : ""]);
   }
   #check(lines = [], extra = []) {
     const w = this.#noted(); if (!w.length) return this.#carryOn(lines); this.checking = true;

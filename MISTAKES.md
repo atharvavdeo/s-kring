@@ -2,7 +2,7 @@
 
 This file is made by `npm run docs` from the rules. Each row is also a test in `tests/rules.test.mjs` or `tests/packs.test.mjs`, which types the mistake the way a person would and checks the result.
 
-78 rules, 224 mistakes: India 50 rules, United States 17 rules, Canada 11 rules.
+88 rules, 257 mistakes: India 60 rules, United States 17 rules, Canada 11 rules.
 
 ## Mistakes that can happen in any answer
 
@@ -379,6 +379,8 @@ Rule `NO-FAULT`. Source: [Motor Vehicles (Amendment) Act, 2019](https://egazette
 
 | What they did | Why | What it could cost | What stops it | Result |
 | --- | --- | --- | --- | --- |
+| Claimed without knowing who insured the vehicle | The number plate looked like enough. | The claim goes to the wrong office, or to nobody. | It stays 'possible' until the insurer is known. The transport office can look it up. | Possible, not promised |
+| Gave up because the vehicle had no insurance | No insurer seems to mean no money. | The owner has to pay, and is never asked. | The claim stays open and names the owner. | Possible, not promised |
 | Took the fixed sum in the first week | The bills were due and the offer was quick. | The larger tribunal claim ends. | The first step says so, before anything else. | Still likely |
 | Did not claim because it was partly their own fault | They thought fault decides everything. | They lose ₹2.5 lakh. | Says fault does not have to be shown. | Still likely |
 | Claimed it for bruises | They were hurt, after all. | The law pays only for a death or a serious injury. | A minor injury is ruled out here, and the tribunal claim still shows. | Ruled out, with the reason |
@@ -547,6 +549,109 @@ Rule `AWARD-LATE`. Source: [IRDAI policyholder circular, 5 September 2024](https
 | --- | --- | --- | --- | --- |
 | Counted from the date printed on the award | It is the only date they have. | The 30 days run from when the insurer received it. | The question asks for the date the insurer got it. | Ruled out, with the reason |
 | Did not know the insurer had appealed | Nobody told them. | The penalty may not apply. | Shown as possible until they find out. | Possible, not promised |
+
+## India: money stuck with a bank
+
+### ₹100 a day for a failed payment
+
+Rule `PAY-FAILED`. Source: [RBI circular on failed transactions, 20 September 2019](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11693&Mode=0), Annex, items 1 to 8. Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Counted ₹100 from the day of the payment | That is the day the money left. | The claim is too high and the bank turns it down. | Counts only from the day after the bank's time ended. | Still likely |
+| Claimed while the bank still had time | The money is needed today. | The complaint is closed as too early. | The bank's last day is worked out for each kind of payment. | Ruled out, with the reason |
+| Sent money to a wrong number and called it a failed payment | The money is gone either way. | Weeks lost on a claim that cannot work. | Asks whether it went to a wrong person. | Ruled out, with the reason |
+| Forgot that the bank had paid part of it | The credit is small and has an odd name. | The same days are claimed twice. | What was already paid is taken off. | Still likely |
+| Used the five-day limit for a transfer to a friend | Five days is the one most people have heard of. | Four days of money are missed. | A transfer to a person has one day. | Still likely |
+| Kept counting after the refund | Nobody looked at the statement. | The amount is wrong. | The count stops on the day the money came back. | Still likely |
+| Entered a refund date before the payment | Two entries were mixed up. | The delay would be nonsense. | The clash is shown and the result waits. | Stops and asks (clash shown) |
+
+### ₹5,000 a day for late property papers
+
+Rule `LOAN-PAPERS`. Source: [RBI Responsible Business Conduct Directions for commercial banks, 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13140&Mode=0), 354 to 360. Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Counted from the last instalment, though a small charge was still open | The big payment felt like the end. | The bank shows that the loan was not closed. | Asks for the day the loan was fully repaid. | Ruled out, with the reason |
+| Asked for the money though the bank was waiting for a signature | The letter from the bank was not opened. | The claim fails. | Asks whose delay it was. | Ruled out, with the reason |
+| Used 30 days for papers the bank had lost | Only the first line of the rule was read. | The amount is too high by ₹1.5 lakh. | Lost papers get 60 days. | Ruled out, with the reason |
+| Took the papers and dropped the claim | It felt finished. | Money that was due is lost. | Late days still count after the papers are back. | Still likely |
+
+### ₹5,000 a day for late gold or silver
+
+Rule `LOAN-GOLD`. Source: [RBI Responsible Business Conduct Directions for commercial banks, 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13140&Mode=0), 377, 378, 388. Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Counted seven days on the calendar | Seven days sounds like a week. | The claim starts too early. | Sundays, the second and fourth Saturday and national holidays are left out. | Ruled out, with the reason |
+| Never went to collect it | Work was busy. | The delay is not the bank's, so nothing is due. | Asks whose delay it was. | Ruled out, with the reason |
+
+### ₹500 a day for a card that was not closed
+
+Rule `CARD-CLOSE`. Source: [RBI Credit Card and Debit Card Directions, 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13155&Mode=0), 19. Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Asked to close it with ₹40 still due | The last bill was not checked. | The time never starts. | Asks whether all dues were paid. | Ruled out, with the reason |
+| Stopped using the card and thought that closed it | Nobody charges a card that is not used. | Yearly fees keep coming. | Counts from the day you asked, so there must be a request. | Possible, not promised |
+| Counted weekends in the seven days | The word 'working' was missed. | The claim is too early. | Only working days count. | Ruled out, with the reason |
+
+### ₹100 a day for a slow credit report fix
+
+Rule `CREDIT-REPORT`. Source: [RBI Credit Information Reporting Directions, 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13154&Mode=0), 35. Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Counted from the day the mistake was seen | That is the day it began to hurt. | The claim is too early. | Counts from the first complaint. | Ruled out, with the reason |
+| Complained that the score is too low | The score is the number people see. | This rule leaves that out, so the claim fails. | Asks whether it is only about the score. | Ruled out, with the reason |
+
+### All the money back after a fraud
+
+Rule `FRAUD-FULL`. Source: [RBI Responsible Business Conduct Directions for commercial banks, 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13140&Mode=0), 67 to 75. Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Waited for the branch to open on Monday | Banks feel like places, not phone numbers. | The three working days can run out. | The first step is a call today. | Ruled out, with the reason |
+| Did not say that an OTP was shared | It feels like admitting a fault. | The bank finds it in its records and refuses everything. | Asks plainly, and shows what still applies. | Ruled out, with the reason |
+| Entered the day they noticed as the day it happened | They saw it days later. | The dates do not match the statement. | The day of the payment and the day of the message are two questions. | Stops and asks (clash shown) |
+
+### Most of the money back after a fraud
+
+Rule `FRAUD-PART`. Source: [RBI Responsible Business Conduct Directions for commercial banks, 2025](https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13140&Mode=0), 68 to 75. Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Thought that one late day loses everything | The advice online says three days. | Nobody claims the rest. | Shows what is still due up to seven working days. | Still likely |
+| Told the bank weeks later | The statement was never opened. | The bank's own policy decides. | Says so, and what to ask for. | Ruled out, with the reason |
+
+### All the money back after a fraud, new rules
+
+Rule `FRAUD-2027`. Source: [RBI directions on fraudulent electronic transactions, 24 June 2026](https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543), 76K to 76R. Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Used the new rule for money taken in 2026 | The news is about the new rule. | The bank answers under the old one. | The date of the payment picks the rule. | Ruled out, with the reason |
+| Shared an OTP and asked for all of it | The caller sounded like the bank. | The claim is refused. | Points to the small fraud payment instead. | Ruled out, with the reason |
+
+### Up to ₹25,000 back, even if you were tricked
+
+Rule `FRAUD-SMALL`. Source: [RBI directions on fraudulent electronic transactions, 24 June 2026](https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543), 76T, 76U, Annex II(1). Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Told the bank and forgot 1930 | One call feels like enough. | The payment is refused. | Asks about both, with their dates. | Ruled out, with the reason |
+| Asked for it after a loss of ₹60,000 | They hoped for a part. | The scheme leaves out larger losses. | The limit is checked first. | Ruled out, with the reason |
+| Used it for a loss in 2026 | The scheme was already in the news. | It is refused. | The date of the payment is checked. | Ruled out, with the reason |
+
+### A free complaint to the RBI Ombudsman
+
+Rule `RBI-OMBUDSMAN`. Source: [RBI questions and answers on the Ombudsman Scheme, 2026](https://rbi.org.in/Scripts/FAQView.aspx?Id=153), questions on when and how to complain. Status: verified.
+
+| What they did | Why | What it could cost | What stops it | Result |
+| --- | --- | --- | --- | --- |
+| Went to the Ombudsman first | The bank never listens. | The complaint is closed without a look. | Asks for the date of the complaint to the bank. | Ruled out, with the reason |
+| Waited out the 30 days after the bank had said no | Thirty days is the known rule. | Weeks are lost. | A bad answer opens the way at once. | Still likely |
+| Complained only on the phone | The call centre said it was noted. | There is no date to show. | Asks for the date of the written complaint and says where to find it. | Possible, not promised |
 
 ## United States: after a death
 

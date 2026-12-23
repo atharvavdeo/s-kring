@@ -8,7 +8,7 @@ We read the official text for each rule by hand and saved the words it rests on.
 
 | Country | Rules | Covers | Missing |
 |---|---|---|---|
-| India | 50 | Fixed payment without proving fault, copies of police papers, bank, locker, life cover, provident fund and its insurance, family pension, gratuity, ESIC, work accidents, NPS, Atal Pension Yojana, post office savings, shares and funds, National Family Benefit, widow's pension, PM-JAY, crash, hospital, insurer complaints | Family pension of government employees, state schemes, exact pension amounts, damage to other property in a crash |
+| India | 60 | Fixed payment without proving fault, copies of police papers, bank, locker, life cover, provident fund and its insurance, family pension, gratuity, ESIC, work accidents, NPS, Atal Pension Yojana, post office savings, shares and funds, National Family Benefit, widow's pension, PM-JAY, crash, hospital, insurer complaints, failed bank payments, bank fraud, property papers and gold after a loan, card closure, credit reports, the RBI Ombudsman | Family pension of government employees, state schemes, exact pension amounts, damage to other property in a crash |
 | USA | 17 | Social Security, veterans, health cover after a job, surprise and disputed bills, appeals, charity care, family leave, crime victims, New York car cover | Car cover in the other 49 states, workers' compensation, state benefits, Social Security disability |
 | Canada | 11 | CPP death, survivor, children's and disability benefits, EI sickness and caregiving, lost life policies, complaints, British Columbia crashes | Quebec, Ontario car cover, other provinces, unclaimed bank balances |
 
@@ -18,7 +18,7 @@ Some Indian rules say "possible" on purpose. The Social Security Code changed pr
 
 ## The site in other languages
 
-The main site and the extension can show 11 Indian languages: Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Urdu, Kannada, Odia, Malayalam and Punjabi. A machine translated all 1,331 lines, code checked that no number or date moved, and a second reading looked for changed meaning. Lines that failed stay in English, about 1 in 70. No native speaker has read them, and the page says so. Letters stay in English.
+The main site and the extension can show 11 Indian languages: Hindi, Bengali, Marathi, Telugu, Tamil, Gujarati, Urdu, Kannada, Odia, Malayalam and Punjabi. A machine translated 1,955 lines, code checked that no number or date moved, and a second reading looked for changed meaning. Lines that failed stay in English, about 1 in 100. No native speaker has read them, and the page says so. Letters stay in English.
 
 ## The browser extension
 

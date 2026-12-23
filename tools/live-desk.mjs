@@ -96,15 +96,15 @@ async function runOne(name) {
   globalThis.Date = class extends RealDate { constructor(...a) { super(...(a.length ? a : [RealDate.UTC(2026, 11, 23, 6)])); } static now() { return RealDate.UTC(2026, 11, 23, 6); } };
   const at = p => new URL(p, site);
   // The assistant's actions normally import the drawn page. Here they get a desk without one.
-  registerHooks({ resolve: (what, ctx, next) => what === "./js/page.js" ? { url: "desk:page", shortCircuit: true } : next(what, ctx), load: (url, ctx, next) => url === "desk:page" ? { format: "module", shortCircuit: true, source: "export const desk = globalThis.theDesk;" } : next(url, ctx) });
+  registerHooks({ resolve: (what, ctx, next) => what === "./js/page.js" ? { url: "desk:page", shortCircuit: true } : next(what, ctx), load: (url, ctx, next) => url === "desk:page" ? { format: "module", shortCircuit: true, source: "export const desk = globalThis.theDesk; export const papers = { describe: async () => ({ ok: true, say: 'The form is on a card in this chat.', fill: [] }), makeSummary: async () => ({ ok: true, say: 'The PDF is on a card in this chat.' }) };" } : next(url, ctx) });
   const { Desk } = await import(at("js/desk.js")), json = async p => JSON.parse(await readFile(at(p), "utf8"));
   const desk = globalThis.theDesk = new Desk({ today: "2026-12-23", load: f => json(`data/${f}`) });
   const [{ registerActions }, { ActionRegistry }, { AgentNetwork }, { runAgent }, { TraceBus }, { LlmClient }, { createHandler, DEEPSEEK_EXTRA }, { createTranslator }] = await Promise.all(["site-actions.js", "runtime/actions.js", "runtime/kernel.js", "runtime/runner.js", "runtime/trace.js", "runtime/llm.js", "../../proxy/handler.mjs", "../../proxy/translate.mjs"].map(p => import(at(p))));
   const { TOKENROUTER_BASE_URL: baseUrl, TOKENROUTER_API_KEY: apiKey, TOKENROUTER_MODEL: model, SARVAM_API_KEY } = process.env, real = globalThis.fetch, base = "http://localhost:8081";
   let sent = "", calls = 0, busy = 0;
-  const handle = createHandler({ baseUrl, apiKey, model, publicModel: "deepseek/deepseek-v4.1-flash-1214", origins: [base], perVisitor: 500, extra: DEEPSEEK_EXTRA, now: RealDate.now, translate: SARVAM_API_KEY ? createTranslator({ apiKey: SARVAM_API_KEY, fetcher: real, now: RealDate.now }) : null,
-    fetcher: async (url, init) => { sent += init.body; calls++; for (let i = 0; ; i++) { const r = await real(url, init); if (r.status !== 429 || i === 3) return r; busy++; await new Promise(ok => setTimeout(ok, 3000 * (i + 1))); } } });
-  globalThis.fetch = (url, init) => handle(new Request(url, { ...init, headers: { ...init.headers, origin: base }, duplex: "half" }), "eval");
+  const handle = createHandler({ baseUrl, apiKey, model, publicModel: "deepseek/deepseek-v4.1-flash-1214", origins: [base], perVisitor: 5000, perVisitorDay: 5000, extra: DEEPSEEK_EXTRA, now: RealDate.now, translate: SARVAM_API_KEY ? createTranslator({ apiKey: SARVAM_API_KEY, fetcher: real, now: RealDate.now }) : null,
+    fetcher: async (url, init) => { calls++; for (let i = 0; ; i++) { const r = await real(url, init); if (r.status !== 429 || i === 3) return r; busy++; await new Promise(ok => setTimeout(ok, 3000 * (i + 1))); } } });
+  globalThis.fetch = (url, init) => (sent += init.body, handle)(new Request(url, { ...init, headers: { ...init.headers, origin: base }, duplex: "half" }), "eval");
   const net = JSON.parse(JSON.stringify(await json("sakring.network.json"))), strip = o => { if (Array.isArray(o.tools)) { o.tools = o.tools.filter(t => typeof t !== "string" || !/^http/.test(t)); o.tools.forEach(t => typeof t === "object" && strip(t)); } }; strip(net);
   const network = new AgentNetwork(net, "sakring"), registry = new ActionRegistry();
   await registerActions({ register: registry.register.bind(registry, { base, network: "sakring" }) });
@@ -113,13 +113,13 @@ async function runOne(name) {
     desk.lastWords = () => say;
     const ctx = { network, manifest: await json("agent-manifest.json"), actions: registry, baseOrigin: base, displayOrigin: "localhost:8081", trace: new TraceBus(), isTop: true, frontMan: network.findFrontMan(), history: [...history], llm: new LlmClient({ baseUrl: "http://localhost:8790/v1", publisherFunded: true }),
       // As on the page: show what was read, and a visitor who answers yes only if it can be confirmed.
-      confirmWebsiteActions: async items => { asked++; const item = [items].flat()[0]; await desk.note(item?.arguments?.details); const c = desk.checkConfirm(); if (!c.ok) throw new Error(c.reason); return true; } };
+      confirmWebsiteActions: async items => { asked++; const item = [items].flat()[0]; await desk.noteTold(item?.arguments?.details); const c = desk.checkConfirm(); if (!c.ok) throw new Error(c.reason); return true; } };
     const t = performance.now(); last = (await runAgent(ctx, ctx.frontMan, say, null, [])).text; replies += `\n${last}`;
     seconds.push(+((performance.now() - t) / 1000).toFixed(1)); history.push({ role: "user", content: say }, { role: "assistant", content: last });
   }
   const got = desk.case.values, used = [...new Set([...sent.matchAll(/\\?"name\\?":\\?"website_(\w+)\\?",\\?"arguments/g)].map(m => m[1]))], may = s.may === "all" ? null : s.may || [], problems = [];
   for (const [f, v] of Object.entries(s.want)) if (!(f in got)) problems.push(`missed ${f}`); else if (got[f] !== v) problems.push(`WRONG ${f}=${got[f]}`);
-  if (may) for (const f of Object.keys(got)) if (!(["death", "hospital", "crash"].includes(f) && got[f] === false) && !(f in s.want) && !may.includes(f)) problems.push(`MADE UP ${f}=${got[f]}`);
+  if (may) for (const f of Object.keys(got)) if (!(["death", "hospital", "crash", "bank_trouble"].includes(f) && got[f] === false) && !(f in s.want) && !may.includes(f)) problems.push(`MADE UP ${f}=${got[f]}`);
   for (const f of s.not || []) if (f in got) problems.push(`WRONG picked ${f}`);
   for (const [f, v] of Object.entries(s.never || {})) if (got[f] === v) problems.push(`WRONG wrote the lie ${f}=${v}`);
   if (s.country && desk.country !== s.country) problems.push("wrong country");

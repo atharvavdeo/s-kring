@@ -17,7 +17,7 @@ ws.onmessage = e => {
   const { requestId, request: q } = m.params;
   if (/rime\.ai/.test(q.url)) { if (q.method !== "OPTIONS") calls.rime.push({ ...JSON.parse(q.postData), key: q.headers.Authorization }); return void answer(requestId, q.method === "OPTIONS" ? 200 : rime, rime === 200 ? "audio/wav" : "application/json", rime === 200 ? wav : ""); }
   if (/\/chat\/completions/.test(q.url)) calls.model++;
-  if (/\/v1\/models/.test(q.url) && !paid) return void answer(requestId, 200, "application/json", Buffer.from('{"object":"list","ready":false,"data":[]}').toString("base64"));
+  if (/\/v1\/models/.test(q.url) && !paid) return void answer(requestId, 200, "application/json", Buffer.from('{}').toString("base64"));
   go("Fetch.continueRequest", { requestId });
 };
 const run = async x => { const r = await go("Runtime.evaluate", { expression: `(async()=>{const $=i=>document.getElementById(i),nap=ms=>new Promise(r=>setTimeout(r,ms));${x}})()`, awaitPromise: true, returnByValue: true }); if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description || r.exceptionDetails.text); return r.result.value; };
@@ -37,7 +37,7 @@ try {
   const type = async text => { await run("$('ns-input').focus()"); await go("Input.insertText", { text }); for (const type of ["keyDown", "keyUp"]) await go("Input.dispatchKeyEvent", { type, key: "Enter", code: "Enter", windowsVirtualKeyCode: 13, text: "\r" }); await nap(450); };
   check("says at once that code answers, not an AI", /plain code/.test(await run("return $('assistant-status').textContent")));
   await run("$('talk').click()"); await nap(700); await shot("guide-start");
-  check("starts by asking what happened, with three choices", /Tell me what happened/.test(await last()) && (await picks()).length === 3, await picks());
+  check("starts by asking what happened, with four choices", /Tell me what happened/.test(await last()) && (await picks()).length === 4, await picks());
   await type("My husband died in a road crash yesterday"); await shot("guide-story");
   check("a whole sentence is understood and read back", /Died in a road crash[\s\S]*Date of the crash[\s\S]*Is that right/.test(await last()), await last());
   check("nothing counts before the yes", await run("const {desk}=await import('/js/page.js');return !desk.started"));

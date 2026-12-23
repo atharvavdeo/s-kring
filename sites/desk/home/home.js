@@ -18,6 +18,9 @@ const through = (el, a = .9, b = .25) => () => { const r = el.getBoundingClientR
 for (const s of all("svg.word")) word(s, s.dataset.dots === "on" ? [C.sun, C.pink, "#3aa79e"] : []);
 hero($("sky"), $("top")); player($("player"));
 
+// ---- the bill comes out of its envelope as you reach it
+const mail = $("mail"), mailed = through(mail, .62, .4), slide = () => { const v = calm.matches ? 1 : ease(mailed()); mail.style.setProperty("--out", v.toFixed(3)); mail.classList.toggle("out", v > .94); }; addEventListener("scroll", slide, { passive: true }); addEventListener("resize", slide); slide();
+
 // ---- three hard days: the pictures come alive under a hand, and slowly by themselves
 for (const c of all("canvas[data-pic]")) picture(c, c.dataset.pic, c.closest("a"));
 const petals = flower($("flower"), $("rule"), $("rule-land"), through($("flower")));
