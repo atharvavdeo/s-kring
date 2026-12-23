@@ -28,7 +28,7 @@ window.webkitSpeechRecognition=window.SpeechRecognition=class{start(){HEARD.push
 Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>['en-IN','en-US','hi-IN','fr-CA'].map(lang=>({lang,name:lang})),cancel(){},speak(u){SPOKEN.push(u.lang+'|'+u.text);setTimeout(()=>u.onend?.(),20)},addEventListener(){}}});window.SpeechSynthesisUtterance=class{constructor(t){this.text=t}};`;
 await go("Page.enable"); await go("Fetch.enable", { patterns: [{ urlPattern: "*rime.ai*" }, { urlPattern: "*/v1/*" }] }); await go("Page.addScriptToEvaluateOnNewDocument", { source: pretend });
 await go("Emulation.setDeviceMetricsOverride", { width: 1360, height: 850, deviceScaleFactor: 1.5, mobile: false });
-const open = async ready => { paid = ready; await go("Page.navigate", { url: "about:blank" }); await nap(150); await go("Page.navigate", { url: "http://localhost:8081/" }); for (let i = 0; i < 40; i++) { await nap(250); if (await run("return /plain code|connected/.test($('assistant-status')?.textContent||'')").catch(() => 0)) break; } };
+const open = async ready => { paid = ready; await go("Page.navigate", { url: "about:blank" }); await nap(150); await go("Page.navigate", { url: "http://localhost:8081/app" }); for (let i = 0; i < 40; i++) { await nap(250); if (await run("return /plain code|connected/.test($('assistant-status')?.textContent||'')").catch(() => 0)) break; } };
 const until = async (x, ms = 9000) => { const end = Date.now() + ms; while (Date.now() < end) { if (await run(`return !!(${x})`)) return true; await nap(150); } return false; };
 try {
   await open(false);

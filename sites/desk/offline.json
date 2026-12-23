@@ -1,5 +1,5 @@
 [
- "./",
+ "./app",
  "styles.css",
  "app.webmanifest",
  "icons/icon.svg",

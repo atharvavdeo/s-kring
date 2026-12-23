@@ -18,7 +18,7 @@ export async function pageStrings({ only } = {}) {
   if (!panel) {
   walk(PACKS.IN.rules, raw); walk(PACKS.IN.facts, raw); walk(FIRST_STEPS.IN, raw); walk(HELPER.IN, raw); walk(NOTE, raw); PAPER_KINDS.forEach(([n]) => raw.add(n));
   for (const s of [FIRST_STEPS.IN, HELPER.IN]) JSON.stringify(s, (k, v) => { if (k === "source" && v) raw.add(v.name); return v; });
-  const html = (await readFile(new URL("sites/desk/index.html", root), "utf8")).replace(/<(script|style|head)\b[\s\S]*?<\/\1>/g, "").replace(/<!--[\s\S]*?-->/g, "");
+  const html = (await readFile(new URL("sites/desk/app.html", root), "utf8")).replace(/<(script|style|head)\b[\s\S]*?<\/\1>/g, "").replace(/<!--[\s\S]*?-->/g, "");
   for (const t of html.split(/<[^>]+>/)) raw.add(t);
   for (const m of html.matchAll(/(?:placeholder|aria-label)="([^"]+)"/g)) raw.add(m[1]);
   }

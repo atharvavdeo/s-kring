@@ -6,7 +6,7 @@
 import { cp, mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { extname, join, posix } from "node:path";
 import { fileURLToPath } from "node:url";
-import { KEEP, RULES } from "./headers.mjs";
+import { APP, KEEP, RULES } from "./headers.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url)), given = process.argv.slice(2);
 const to = given.length ? Object.fromEntries(given.map(a => [a.slice(0, a.indexOf("=")), a.slice(a.indexOf("=") + 1).replace(/\/+$/, "")])) : JSON.parse(await readFile(join(root, "tools/addresses.json"), "utf8"));
@@ -25,11 +25,11 @@ const swap = async dir => { for (const f of await files(dir)) if (TEXT.has(extna
 for (const s of SITES) {
   await cp(join(root, "sites", s), join(out, s), { recursive: true, filter: f => !/[/\\](tests|\.site|\.vercel|vercel\.json)$/.test(f) }); await swap(join(out, s));
   const list = [...RULES, KEEP].map(r => ({ source: r.source, headers: Object.entries(r.headers).map(([key, value]) => ({ key, value })) }));
-  await writeFile(join(out, s, "vercel.json"), JSON.stringify({ headers: list }, null, 2));
+  await writeFile(join(out, s, "vercel.json"), JSON.stringify({ ...(s === "desk" ? { rewrites: APP } : {}), headers: list }, null, 2));
 }
 // The page's own files import each other several steps deep. Naming them all in the page lets a first visit
 // fetch them at once. The runtime is left out: it loads after the page is ready.
-const page = join(out, "desk/index.html"), html = await readFile(page, "utf8"), deep = new Set(), queue = [...html.matchAll(/<script type="module" src="(js\/[^"]+)"/g)].map(m => m[1]);
+const page = join(out, "desk/app.html"), html = await readFile(page, "utf8"), deep = new Set(), queue = [...html.matchAll(/<script type="module" src="(js\/[^"]+)"/g)].map(m => m[1]);
 while (queue.length) { const f = queue.pop(); if (deep.has(f)) continue; deep.add(f); if (f.startsWith("runtime/")) continue; for (const m of (await readFile(join(out, "desk", f), "utf8")).matchAll(/^\s*(?:import|export)\b[^;"']*["'](\.[^"']+)["']/gm)) queue.push(posix.join(posix.dirname(f), m[1])); }
 await writeFile(page, html.replace(/<link rel="modulepreload"[^>]*>/g, "").replace("</head>", `${[...deep].sort().map(f => `<link rel="modulepreload" href="${f}">`).join("")}\n</head>`));
 

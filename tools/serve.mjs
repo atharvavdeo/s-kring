@@ -4,11 +4,12 @@ import { readFile } from "node:fs/promises";
 import { extname, resolve, sep } from "node:path";
 import { headersFor } from "./headers.mjs";
 const root = resolve(process.argv[2] || "."), port = Number(process.argv[3]) || 8080;
-const types = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".hocon": "text/plain", ".txt": "text/plain", ".md": "text/plain", ".png": "image/png", ".woff2": "font/woff2", ".webmanifest": "application/manifest+json", ".xml": "application/xml" };
+const types = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".hocon": "text/plain", ".txt": "text/plain", ".md": "text/plain", ".png": "image/png", ".woff2": "font/woff2", ".mp3": "audio/mpeg", ".webp": "image/webp", ".webmanifest": "application/manifest+json", ".xml": "application/xml" };
 createServer(async (req, res) => {
   try {
     let path = decodeURIComponent(new URL(req.url, "http://localhost").pathname);
     if (path.endsWith("/")) path += "index.html";
+    if (!extname(path)) path += ".html"; // /app is app.html, as on most hosts
     const file = resolve(root, `.${path}`);
     if (!file.startsWith(root + sep)) throw new Error("outside the site");
     const body = await readFile(file);

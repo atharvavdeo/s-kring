@@ -3,6 +3,12 @@
   "installCommand": "",
   "outputDirectory": ".site",
   "buildCommand": "node ../../tools/release.mjs && rm -rf .site && cp -R ../../release/desk .site && rm -f .site/vercel.json",
+  "rewrites": [
+    {
+      "source": "/app",
+      "destination": "/app.html"
+    }
+  ],
   "headers": [
     {
       "source": "/((?!bridge/|runtime/sandbox-worker\\.js).*)",

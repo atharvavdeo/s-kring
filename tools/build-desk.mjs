@@ -19,5 +19,5 @@ for (const f of readdirSync(at("register/data/policies"))) {
 }
 // What the page needs to work without a connection: its own code, not the assistant or the policy lists.
 const walk = d => readdirSync(at(`sites/desk/${d}`), { withFileTypes: true }).flatMap(f => f.isDirectory() ? walk(`${d}/${f.name}`) : [`${d}/${f.name}`]);
-writeFileSync(at("sites/desk/offline.json"), JSON.stringify(["./", "styles.css", "app.webmanifest", "icons/icon.svg", "runtime/trusted-types.js", ...["js", "engine", "register", "fonts", "dots"].flatMap(walk).filter(f => /\.(js|mjs|woff2|png)$/.test(f))], null, 1));
+writeFileSync(at("sites/desk/offline.json"), JSON.stringify(["./app", "styles.css", "app.webmanifest", "icons/icon.svg", "runtime/trusted-types.js", ...["js", "engine", "register", "fonts", "dots"].flatMap(walk).filter(f => /\.(js|mjs|woff2|png)$/.test(f))], null, 1));
 console.log(`Main site ready: ${n} policies.`);

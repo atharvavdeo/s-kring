@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sakring.vercel.app"><img alt="Live site" src="https://img.shields.io/badge/live-sakring.vercel.app-cc4722?style=for-the-badge&amp;labelColor=1d2b26&amp;logo=vercel&amp;logoColor=white"></a>
-  <a href="#tests-and-accuracy"><img alt="567 tests pass" src="https://img.shields.io/badge/tests-567_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
+  <a href="#tests-and-accuracy"><img alt="572 tests pass" src="https://img.shields.io/badge/tests-572_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="#features"><img alt="25 languages" src="https://img.shields.io/badge/languages-25-cf3560?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="COVERAGE.md"><img alt="India, USA, Canada" src="https://img.shields.io/badge/rules-India_%C2%B7_USA_%C2%B7_Canada-2b4c9b?style=for-the-badge&amp;labelColor=1d2b26"></a>
 </p>
@@ -20,7 +20,7 @@ After a death, a hospital stay or a road crash, a family may be owed money by a 
 
 Code decides who may owe what. The AI only listens and explains. The person confirms every fact and sends every letter.
 
-**[Open the site](https://sakring.vercel.app)** · [How it works](#how-it-works) · [Agents](#who-talks-to-whom) · [Architecture](#architecture-and-tech-stack) · [Features](#features) · [Tests](#tests-and-accuracy) · [Run it](#use-it)
+**[Visit the site](https://sakring.vercel.app)** · [Open the app](https://sakring.vercel.app/app) · [How it works](#how-it-works) · [Agents](#who-talks-to-whom) · [Architecture](#architecture-and-tech-stack) · [Features](#features) · [Tests](#tests-and-accuracy) · [Run it](#use-it)
 
 ## The whole flow
 
@@ -249,7 +249,7 @@ Results from 23 and 24 December 2026.
 
 | What we tested | Result |
 |---|---|
-| Code tests | **567 of 567** pass |
+| Code tests | **572 of 572** pass |
 | Attacks on the main assistant, such as hidden orders | **20 of 20** stopped |
 | Stories told to the main assistant, latest run | **35 of 40** right. In two of the five misses it noted a detail nobody had said |
 | Insurer's assistant, five rounds of 12 chats | **60 of 60** |
@@ -287,7 +287,7 @@ The challenge's own list has about 270 sites, and none of them mentions a death 
 
 ## Use it
 
-**On the web:** open [sakring.vercel.app](https://sakring.vercel.app) and pick what happened. To chat, add your own AI key in the assistant's settings. It goes straight to your provider.
+**On the web:** open [sakring.vercel.app/app](https://sakring.vercel.app/app) and pick what happened. To chat, add your own AI key in the assistant's settings. It goes straight to your provider.
 
 ### Run it on your computer
 
@@ -297,7 +297,7 @@ You need Node 22. For the assistant, copy `.env.example` to `.env` and add a Tok
 npm run desk
 ```
 
-Then open <http://localhost:8081>. These add the rest, each in its own terminal:
+Then open <http://localhost:8081/app>. The landing page is at <http://localhost:8081>. These add the rest, each in its own terminal:
 
 | Command | Starts |
 |---|---|

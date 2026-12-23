@@ -64,6 +64,7 @@ Do not show other companies' logos or play music you do not own. Add English cap
 
 ## Links
 
-- Site: https://sakring.vercel.app
+- Site to judge (the app, where the assistant is): https://sakring.vercel.app/app
+- Landing page: https://sakring.vercel.app
 - Video: YOUTUBE
 - Screenshot: take one of the results page

@@ -12,5 +12,5 @@ Rules are written as code with a link to an official source. An AI model only re
 
 ## For people
 
-- [Find what you may be owed](http://localhost:8081/)
-- [First steps after a road crash](http://localhost:8081/#now): works offline after the first visit
+- [Find what you may be owed](http://localhost:8081/app)
+- [First steps after a road crash](http://localhost:8081/app#now): works offline after the first visit

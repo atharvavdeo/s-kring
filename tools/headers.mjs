@@ -20,3 +20,6 @@ export const RULES = [
 // The files that never change under one name may be kept for a year. Everything else is checked each time.
 export const KEEP = { source: "/(fonts|dots|icons)/(.*)", headers: { "Cache-Control": "public, max-age=604800, stale-while-revalidate=2592000" } };
 export const headersFor = path => RULES.find(r => new RegExp(`^${r.source}$`).test(path)).headers;
+
+// The app lives at /app. The landing page is at the root. Most hosts drop ".html" by themselves; Vercel needs this line.
+export const APP = [{ source: "/app", destination: "/app.html" }];
