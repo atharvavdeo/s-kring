@@ -16,7 +16,7 @@ After a death, a hospital stay or a road crash, families miss money because it s
 - Code, not the model, decides what may be owed. It holds 78 rules, each with its official source and the date we checked it. The same facts always give the same answer.
 - The model proposes facts. The person confirms them. A date that can be read two ways is always asked about.
 - Säkring Babu, the main agent, works for the family. Bima Didi (insurer), Gaadi Bhaiya (transport office) and Khata Kaka (bank) run on their own sites. He asks them only after the visitor agrees.
-- A visitor's own key never reaches our server. Visitors without a key use our proxy, which has limits.
+- A visitor's own key never reaches our server. The live site holds no AI key. Without one, Säkring Babu runs on plain code.
 - A record shows who did what, and can trace a wrong answer to its cause.
 - Sentry reports errors, slow pages and simple counts. A filter removes anything the person said, and visitors can switch it off.
 
