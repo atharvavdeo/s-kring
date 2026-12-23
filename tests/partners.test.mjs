@@ -10,6 +10,9 @@ import * as bank from "../sites/bank/bridge/bridge-actions.js";
 test("the insurer is named for a crash inside the policy, and not outside it", () => {
   const a = checkVehicle({ number: "px-01-ab-4821", date: "20 December 2026" }, "2026-12-23");
   assert.equal(a.insured_that_day, true); assert.equal(a.insurer, "Kestrel Motor");
+  // The model once filled in today for a crash whose date nobody gave.
+  assert.equal(a.check_the_date, undefined);
+  assert.match(checkVehicle({ number: "PX01AB4821", date: "23 December 2026" }, "2026-12-23").check_the_date, /another day/);
   assert.equal(checkVehicle({ number: "PX07TK0093", date: "1 December 2026" }, "2026-12-23").insured_that_day, false);
   assert.equal(checkVehicle({ number: "PX07TK0093", date: "9 November 2026" }, "2026-12-23").insured_that_day, true);
   assert.equal(checkVehicle({ number: "PX 11 BU 0256", date: "yesterday" }, "2026-12-23").insured_that_day, false);

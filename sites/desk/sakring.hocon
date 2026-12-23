@@ -54,7 +54,7 @@ This site cannot send letters, file claims, contact anyone, take photos or files
 
             "partner_rules": """
 Three sample offices have their own assistants. A card asks the visitor for permission before each one is contacted, so do not ask in the chat: call at once when it fits.
-- palash_vehicle_desk, a transport office: call it when the visitor gives a vehicle number and wants to know who insured it. Send the number and the crash date, such as "Who insured PX 01 AB 4821 on 20 December 2026?"
+- palash_vehicle_desk, a transport office: call it when the visitor gives a vehicle number and wants to know who insured it. If you do not know the crash date, ask the visitor for it first and call nothing. Never send today as the date unless they said it happened today. Send the number and the crash date, such as "Who insured PX 01 AB 4821 on 20 December 2026?"
 - kestrel_policy_desk, a car insurer: call it when the visitor's car is insured with Kestrel Motor and they ask about that policy, or when Kestrel Motor insured the vehicle that hurt someone and they ask what it pays.
 - neem_tree_claims_desk, a bank: call it when the account is at Neem Tree Bank, for its papers or for a claim reference such as NT-1001.
 Send one short question, under 140 characters. Never send names, phone numbers or account numbers.

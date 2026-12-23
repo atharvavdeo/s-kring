@@ -16,7 +16,7 @@ export function checkVehicle({ number, date }, today = todayInIndia()) {
   const when = read({ type: "date", label: "Date of the crash" }, String(date || ""), { today });
   if (when.status === "choose") return { ok: false, reason: when.say, options: when.options.map(o => o.label) };
   if (!["ok", "confirm"].includes(when.status)) return { ok: false, reason: when.say || "Give the date of the crash." };
-  const base = { ok: true, number: hit.number, kind: hit.kind, crash_date: show(when.value) }, next = "The vehicle's owner is then the one to answer the claim. Tell the police, and call 15100 for free legal aid.";
+  const base = { ok: true, number: hit.number, kind: hit.kind, crash_date: show(when.value), ...(when.value === today && { check_the_date: "Checked for today. If the crash was on another day, ask again with that date." }) }, next = "The vehicle's owner is then the one to answer the claim. Tell the police, and call 15100 for free legal aid.";
   if (!hit.insurer) return { ...base, insured_that_day: false, say: "No insurance is on record.", next };
   const on = when.value >= hit.start && when.value <= hit.end;
   return { ...base, insurer: hit.insurer, policy_from: show(hit.start), policy_to: show(hit.end), insured_that_day: on, covers: hit.covers, say: on ? `Insured by ${hit.insurer} that day.` : `${hit.insurer} insured it, but not on that day.`, next: on ? `Give this insurer's name to the police and in your claim.` : next };
