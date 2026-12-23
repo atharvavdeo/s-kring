@@ -3,10 +3,10 @@
   "exports": [
     {
       "network": "neem_tree_claims_desk",
-      "front_man": "claims_assistant",
+      "front_man": "khata_kaka",
       "aliases": [
         "neem_tree_claims_desk",
-        "claims_assistant"
+        "khata_kaka"
       ],
       "url": "neem_tree_claims_desk"
     }

@@ -160,3 +160,5 @@ body > dialog button { margin-right: 8px; }
 .ask { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: end; } .ask p { display: grid; gap: 4px; flex: 1 1 200px; } .ask input, .ask select { font: inherit; min-height: 44px; padding: 8px 12px; border: 1px solid #7d8a86; border-radius: 6px; width: 100%; background: #fff; }
 .ask button { font: 600 1rem var(--sans); min-height: 44px; padding: 8px 20px; border: 0; border-radius: 6px; background: var(--main); color: #fff; cursor: pointer; }
 #answer:not(:empty), #paper-answer:not(:empty) { background: var(--page); border-radius: 8px; padding: 16px 18px; display: grid; gap: 6px; } .papers ul { padding-left: 20px; display: grid; gap: 4px; }
+/* Developer panels are for the runtime, not for visitors. */
+#agent-app :is([data-ns-slot="header"], [data-ns-slot="agents"], .ns-action-status, #ns-modal) { display: none !important; }

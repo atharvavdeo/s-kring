@@ -83,7 +83,7 @@ export class Guide {
     if (is("told")) { const told = d.told().filter(x => !x.unknown && x.say !== "No"); return told.length ? this.#carry(["This is what you have told me."], this.#rows(told)) : this.#carry(["Nothing yet."]); }
     if (is("much")) return this.#carry(...this.#money()); if (is("when")) return this.#carry(...this.#dates()); if (is("papers")) return this.#carry(...this.#papers());
     if (is("why") && this.q) return this.#carry([this.q.find || "Each answer opens a claim or rules one out."]);
-    if (is("who")) return this.#carry(["I am a guide made of plain code. I am not an AI and not a person. The answers come from official rules."]);
+    if (is("who")) return this.#carry(["I am Säkring Babu, a guide made of plain code. I am not an AI and not a person. The answers come from official rules."]);
     if (is("next")) { const r = d.groups().open[0]; return this.#carry(r ? ["Start with this one."] : ["First answer a few questions, then I can tell you."], r ? [[r.title, r.steps?.[0] || r.payer]] : []); }
     if (is("thanks")) return this.#carry(["You are welcome."]); if (is("hello")) return this.#carry(["Hello. I am here to help."]);
     return null;

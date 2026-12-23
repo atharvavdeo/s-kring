@@ -6,7 +6,7 @@
 <title>säkring: find what you may be owed after a crash, a hospital stay or a death</title>
 <meta name="description" content="Tell it once. See who may owe you money after a road crash, a hospital stay or a death, the last dates, and the letters to send. Free, in 12 languages. India, US and Canada.">
 <meta name="sakring" content="1">
-<meta name="theme-color" content="#d5e2e8">
+<meta name="theme-color" content="#fff4df">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="http://localhost:8081/app">
 <meta property="og:type" content="website"><meta property="og:site_name" content="säkring"><meta property="og:url" content="http://localhost:8081/app">
@@ -15,22 +15,30 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icons/180.png"><link rel="manifest" href="app.webmanifest">
 <link rel="preload" href="fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script src="js/look.js"></script>
 <script src="js/theme.js"></script>
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="umbrella.css">
+<link rel="modulepreload" href="home/art.js"><link rel="modulepreload" href="home/shapes.js">
 <link rel="modulepreload" href="js/desk.js"><link rel="modulepreload" href="engine/packs/index.js"><link rel="modulepreload" href="js/glass.js">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"säkring","alternateName":"sakring","url":"http://localhost:8081/app","description":"Find what you may be owed after a road crash, a hospital stay or a death: who pays, the last dates, the papers and the letters.","applicationCategory":"FinanceApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":["en","hi","bn","mr","te","ta","gu","ur","kn","or","ml","pa"],"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"featureList":["Claims finder for India, the United States and Canada","First steps after a road crash","Claim dates in your calendar","Claim letters","Policy lookup in plain words"]}</script>
+<script type="module" src="js/watch.js"></script>
 <script type="module" src="js/page.js"></script>
 <script type="module" src="js/feel.js"></script>
 <script type="module" src="site.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Go to the page</a>
-<svg hidden><symbol id="i-fuse" viewBox="0 0 48 24"><rect x="5" y="3" width="38" height="18" rx="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M0 12h9c4 0 4-5 8-5s5 10 9 10 4-5 8-5h14" fill="none" stroke="var(--wire)" stroke-width="2.8" stroke-linecap="round"/></symbol>
+<svg hidden><symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.800 2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><path d="M20.450 20.450h-3.550v-5.570c0-1.330-.03-3.040-1.850-3.040-1.860 0-2.140 1.450-2.140 2.940v5.670H9.350V9h3.420v1.560h.04c.48-.9 1.640-1.850 3.370-1.850 3.600 0 4.270 2.370 4.270 5.460zM5.340 7.430a2.060 2.060 0 1 1 0-4.120 2.060 2.060 0 0 1 0 4.120zM7.120 20.450H3.550V9h3.570z"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18.240 2.250h3.310l-7.230 8.260 8.500 11.240h-6.650l-5.210-6.820-5.970 6.820H1.680l7.730-8.840L1.250 2.250h6.830l4.710 6.230zm-1.160 17.520h1.830L7.080 4.130H5.120z"/></symbol>
+<symbol id="i-fuse" viewBox="0 0 48 24"><rect x="5" y="3" width="38" height="18" rx="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M0 12h9c4 0 4-5 8-5s5 10 9 10 4-5 8-5h14" fill="none" stroke="var(--wire)" stroke-width="2.8" stroke-linecap="round"/></symbol>
 <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></symbol>
 <symbol id="i-crash" viewBox="0 0 24 24"><path d="M12 3.5 21 19a1 1 0 0 1-.9 1.5H3.9A1 1 0 0 1 3 19zM12 10v4.5M12 17.4v.1"/></symbol>
 <symbol id="i-claims" viewBox="0 0 24 24"><path d="M7 4h10M7 8.5h10M7 4c8 0 8 9 0 9l7.500 7.500"/></symbol>
 <symbol id="i-look" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/></symbol>
 <symbol id="i-case" viewBox="0 0 24 24"><path d="M3.500 8a1.500 1.500 0 0 1 1.500-1.500h4l2 2.500h8A1.500 1.500 0 0 1 20.500 10.500v7A1.500 1.500 0 0 1 19 19H5a1.500 1.500 0 0 1-1.500-1.500z"/></symbol>
+<symbol id="p-babu" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#f3a712"/><path d="M11 57q3-14 16-15h10q13 1 16 15a32 32 0 0 1-42 0z" fill="#1b7f79"/><path d="M27 42l5 7 5-7v20a32 32 0 0 1-10 0z" fill="#fff4df"/><path d="M27 36h10v9q-5 4-10 0z" fill="#b87347"/><circle cx="32" cy="27" r="12.500" fill="#b87347"/><circle cx="27.500" cy="28" r="1.500" fill="#1d2b26"/><circle cx="36.500" cy="28" r="1.500" fill="#1d2b26"/><path d="M19.500 26q-1-13 12.500-13t12.500 13q-3-7-7-8-9 2-13 1-3 2-5 7z" fill="#1d2b26"/><g fill="none" stroke="#1d2b26" stroke-width="1.700"><circle cx="27" cy="28" r="4.300"/><circle cx="37" cy="28" r="4.300"/><path d="M31.300 28h1.400"/></g><path d="M25.500 35.500q3.500-3.500 6.500-1 3-2.500 6.500 1-3.500 1.700-6.500.200-3 1.500-6.500-.200z" fill="#1d2b26"/></symbol><symbol id="p-didi" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#f8a3b5"/><circle cx="32" cy="11.500" r="6" fill="#1d2b26"/><circle cx="32" cy="27" r="14" fill="#1d2b26"/><path d="M11 57q3-14 16-15h10q13 1 16 15a32 32 0 0 1-42 0z" fill="#e4572e"/><path d="M14 51q14-1 24-9l5 1q-6 14-24 18.500-4-2-8-4.500z" fill="#2b4c9b"/><path d="M14 51q14-1 24-9" fill="none" stroke="#f3a712" stroke-width="2.200"/><path d="M27 36h10v9q-5 4-10 0z" fill="#a8653a"/><circle cx="32" cy="27" r="12.500" fill="#a8653a"/><circle cx="27.500" cy="28" r="1.500" fill="#1d2b26"/><circle cx="36.500" cy="28" r="1.500" fill="#1d2b26"/><path d="M19 28q-1-15 13-15t13 15q-3-8-13-10-10 2-13 10z" fill="#1d2b26"/><circle cx="32" cy="22" r="1.700" fill="#e4572e"/><circle cx="19.800" cy="32" r="1.800" fill="#f3a712"/><circle cx="44.200" cy="32" r="1.800" fill="#f3a712"/><path d="M28 33.500q4 3.500 8 0" fill="none" stroke="#1d2b26" stroke-width="1.600" stroke-linecap="round"/></symbol><symbol id="p-bhaiya" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#90c6be"/><path d="M11 57q3-14 16-15h10q13 1 16 15a32 32 0 0 1-42 0z" fill="#c98f2c"/><path d="M27 36h10v9q-5 4-10 0z" fill="#8f5531"/><circle cx="32" cy="27" r="12.500" fill="#8f5531"/><circle cx="27.500" cy="28" r="1.500" fill="#1d2b26"/><circle cx="36.500" cy="28" r="1.500" fill="#1d2b26"/><path d="M19 25q0-9 5-11 9-6 18 1 3 3 3 10-3-5-6-6-8 2-14 0-4 1-6 6z" fill="#1d2b26"/><path d="M28 33.500q4 3.500 8 0" fill="none" stroke="#1d2b26" stroke-width="1.600" stroke-linecap="round"/><path d="M22 44q10 8 20 0l1 5q-11 7-22 0z" fill="#e4572e"/></symbol><symbol id="p-kaka" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#2b4c9b"/><path d="M11 57q3-14 16-15h10q13 1 16 15a32 32 0 0 1-42 0z" fill="#fff4df"/><path d="M32 45v17" stroke="#d9c69a" stroke-width="1.800"/><path d="M27 36h10v9q-5 4-10 0z" fill="#b87347"/><circle cx="32" cy="27" r="12.500" fill="#b87347"/><circle cx="27.500" cy="28" r="1.500" fill="#1d2b26"/><circle cx="36.500" cy="28" r="1.500" fill="#1d2b26"/><path d="M19 27q-3-1-1.500-5 1-6 6-7 8-4 17 0 5 1 6 7 1.500 4-1.500 5-1-5-4-7h-18q-3 2-4 7z" fill="#f3ede0"/><path d="M25 35.700q3.500-4 7-1.200 3.500-2.800 7 1.200-3.500 2.300-7 .500-3.500 1.800-7-.500z" fill="#f3ede0"/><path d="M25 25h5M34 25h5" stroke="#f3ede0" stroke-width="1.800" stroke-linecap="round"/></symbol>
 <symbol id="i-ask" viewBox="0 0 24 24"><path d="M4 6.500A2.500 2.500 0 0 1 6.500 4h11A2.500 2.500 0 0 1 20 6.500v7a2.500 2.500 0 0 1-2.500 2.500H11l-5 4v-4.100A2.500 2.500 0 0 1 4 13.500zM8.500 10h.1M12 10h.1M15.500 10h.1"/></symbol>
 <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></symbol>
 <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></symbol>
@@ -47,8 +55,12 @@
   <details class="menu" id="menu"><summary class="round" aria-label="Settings"><svg class="i" aria-hidden="true"><use href="#i-set"/></svg><span id="menu-words"></span></summary><div>
     <p><label for="language">Page language</label><select id="language"></select></p>
     <p><label for="country">Country</label><select id="country"></select></p>
+    <div class="looks" role="group" aria-label="Colours and style"><button type="button" data-look-is="umbrella" aria-pressed="false"><i></i><span>Umbrella</span></button><button type="button" data-look-is="glass" aria-pressed="false"><i></i><span>Glass</span></button></div>
     <label class="check"><input type="checkbox" id="motion" class="switch" checked><span>Moving background</span></label>
+    <label class="check"><input type="checkbox" id="reports" class="switch"><span>Send error reports<small>Reports never contain your answers.</small></span></label>
+    <a class="star" href="https://github.com/atharvavdeo/s-kring" rel="noopener" target="_blank"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg><span>Star on GitHub</span></a>
   </div></details>
+  <aside class="look-note" aria-label="Colours and style"><p><b>Like this look?</b><span>Change it any time in settings.</span></p><div><button type="button" id="look-swap">Switch</button><button type="button" id="look-keep">Keep</button></div></aside>
 </header>
 <p id="offline" class="translated" role="alert" hidden>You are offline. First steps and your answers still work.</p>
 <p id="translated" class="translated" hidden><span>Translated by a machine. If it looks wrong, trust the English.</span> <button type="button" id="to-english" lang="en" dir="ltr">English</button></p>
@@ -69,7 +81,7 @@
       <button type="button" class="event" data-glass="32" data-event="hospital"><i class="dots heartbeat"></i><b>A hospital stay</b><span>Bills, delays, refused claims</span></button>
       <button type="button" class="event" data-glass="32" data-event="death"><i class="dots breathe"></i><b>A death</b><span>Bank, insurance, pension</span></button>
     </div>
-    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell the assistant instead</button> <button type="button" class="quiet by-voice" data-speak><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span>Answer by voice</span></button></p>
+    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell Säkring Babu instead</button> <button type="button" class="quiet by-voice" data-speak><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span>Answer by voice</span></button></p>
     <p id="start-status" role="status"></p>
   </section>
 
@@ -145,7 +157,7 @@
       <ol id="record-list" class="record" reversed></ol>
     </div></details></div>
   </section>
-  <footer>General information from official rules, not legal advice. No lawyer has checked it yet.</footer>
+  <footer><p>General information from official rules, not legal advice. No lawyer has checked it yet.</p><p class="links-out"><a href="./">About this app</a><a href="https://www.linkedin.com/in/atharva-deo-147961331/" rel="me noopener" target="_blank" aria-label="LinkedIn"><svg class="logo-i" aria-hidden="true"><use href="#i-in"/></svg></a><a href="https://x.com/atharvav75" rel="me noopener" target="_blank" aria-label="X"><svg class="logo-i" aria-hidden="true"><use href="#i-x"/></svg></a></p></footer>
 </main>
 
 <nav class="dock" id="dock" data-glass="30" aria-label="Main">
@@ -159,7 +171,7 @@
 </nav>
 <div id="voice" class="voice" role="status" hidden><i class="dots" aria-hidden="true"></i><p><b id="voice-state"></b><span id="voice-heard" dir="auto"></span></p><button type="button" id="voice-stop">Stop</button></div>
 <section id="assistant" data-glass="28" class="assistant" aria-labelledby="assistant-heading">
-  <div class="head"><h2 id="assistant-heading" tabindex="-1">Assistant</h2><button type="button" class="round" id="talk-new" aria-label="New chat"><svg class="i" aria-hidden="true"><use href="#i-new"/></svg></button><button type="button" class="round" id="talk-set" aria-label="Assistant settings" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-set"/></svg></button><button type="button" class="round" id="talk-close" aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+  <div class="head"><svg class="face" aria-hidden="true"><use href="#p-babu"/></svg><h2 id="assistant-heading" tabindex="-1">Säkring Babu</h2><button type="button" class="round" id="talk-new" aria-label="New chat"><svg class="i" aria-hidden="true"><use href="#i-new"/></svg></button><button type="button" class="round" id="talk-set" aria-label="Assistant settings" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-set"/></svg></button><button type="button" class="round" id="talk-close" aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></div>
   <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
   <div id="agent-app">
     <div class="assistant-panels"><div data-ns-slot="chat"></div></div>
@@ -167,6 +179,7 @@
       <div data-ns-slot="header"></div>
       <div data-ns-slot="settings"></div>
       <div data-ns-slot="agents"></div>
+      <div class="helpers"><h3>Who helps you</h3><ul><li><svg class="face" aria-hidden="true"><use href="#p-babu"/></svg><p><b>Säkring Babu</b><span>Listens and does the paperwork with you</span></p></li><li><svg class="face" aria-hidden="true"><use href="#p-didi"/></svg><p><b>Bima Didi</b><span>Insurance, at Kestrel Motor</span></p></li><li><svg class="face" aria-hidden="true"><use href="#p-bhaiya"/></svg><p><b>Gaadi Bhaiya</b><span>Vehicles, at Palash Transport Office</span></p></li><li><svg class="face" aria-hidden="true"><use href="#p-kaka"/></svg><p><b>Khata Kaka</b><span>Accounts, at Neem Tree Bank</span></p></li></ul><p>The last three work at sample offices. They are asked only after you say yes.</p></div>
       <div id="own-key" hidden><h3>You are using your own key</h3><p>It stays in this browser and goes only to the provider you chose.</p><button type="button" id="own-key-off">Remove my key</button></div>
       <div class="voice-set"><h3>Voice</h3>
         <label class="check"><input type="checkbox" id="voice-free" class="switch"><span>Talk hands-free: it sends what you say and reads the reply aloud</span></label>

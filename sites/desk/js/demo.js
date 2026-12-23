@@ -1,7 +1,7 @@
 // The chat without a model. When this copy of the site has no key, the chat is a talk with the guide
 // (guide.js), which is code: it understands plain answers and short stories, and nothing is sent anywhere.
 // Real recorded chats show what the AI assistant adds. People can bring their own key for that.
-export const NO_KEY = "A guide made of plain code answers here. Nothing you say is sent to an AI.";
+export const NO_KEY = "Säkring Babu is plain code here. Nothing you say is sent to an AI.";
 
 // The free service says whether it can answer. If it cannot be reached at all, the guide answers too, because it needs no network.
 export async function viewOnly(engine, get = fetch) {

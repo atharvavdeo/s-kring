@@ -1,9 +1,9 @@
 {
-  "brand": "säkring Assistant",
+  "brand": "Säkring Babu",
   "networks": [
     {
       "name": "sakring",
-      "front_man": "desk_assistant",
+      "front_man": "sakring_babu",
       "hocon": "./sakring.network.json",
       "description": "Say what happened after a death, a hospital stay or a crash. See what may be owed, the last dates, and the letters to send.",
       "tags": [
@@ -38,7 +38,7 @@
   "agent_mcp": {
     "protocol": "sakring-agent-mcp/v1",
     "network": "sakring",
-    "front_man": "desk_assistant",
+    "front_man": "sakring_babu",
     "available": false,
     "reason": "This is a static bundle; a public MCP facade requires an application host."
   },
@@ -50,10 +50,10 @@
     "exports": [
       {
         "network": "sakring",
-        "front_man": "desk_assistant",
+        "front_man": "sakring_babu",
         "aliases": [
           "sakring",
-          "desk_assistant"
+          "sakring_babu"
         ],
         "url": "sakring"
       }

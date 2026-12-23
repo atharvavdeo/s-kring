@@ -1,9 +1,9 @@
 {
-  "brand": "Neem Tree Bank Assistant",
+  "brand": "Khata Kaka, Neem Tree Bank",
   "networks": [
     {
       "name": "neem_tree_claims_desk",
-      "front_man": "claims_assistant",
+      "front_man": "khata_kaka",
       "hocon": "./neem_tree_claims_desk.network.json",
       "description": "See which papers the bank needs after an account holder dies, and where a claim stands.",
       "tags": [
@@ -31,7 +31,7 @@
   "agent_mcp": {
     "protocol": "neemtree-agent-mcp/v1",
     "network": "neem_tree_claims_desk",
-    "front_man": "claims_assistant",
+    "front_man": "khata_kaka",
     "available": false,
     "reason": "This is a static bundle; a public MCP facade requires an application host."
   },
@@ -43,10 +43,10 @@
     "exports": [
       {
         "network": "neem_tree_claims_desk",
-        "front_man": "claims_assistant",
+        "front_man": "khata_kaka",
         "aliases": [
           "neem_tree_claims_desk",
-          "claims_assistant"
+          "khata_kaka"
         ],
         "url": "neem_tree_claims_desk"
       }

@@ -15,7 +15,7 @@ export class AssistantMount {
   /**
    * The first chat message once the visitor has a key: what the assistant can do here.
    */
-  static GREETING = "Tell me what happened, in any language. You check what I note down before it counts.";
+  static GREETING = "I am Säkring Babu. Tell me what happened, in any language. You check what I note down before it counts.";
 
   /**
    * The confirmation dialog's words for each irreversible action. Name each button after

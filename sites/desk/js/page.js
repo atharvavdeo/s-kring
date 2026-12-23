@@ -56,7 +56,7 @@ const live = () => desk.started || Object.keys(desk.case.waiting).length > 0;
 function allowed(v) { return !(v in VIEWS) ? "home" : !live() && ["ask", "results", "dates", "papers"].includes(v) ? "home" : v === "lookup" && desk.country !== "IN" ? "home" : v; }
 function open_view(v, focus = true) {
   view = allowed(v); if (location.hash.slice(1) !== view) history.pushState(null, "", `#${view}`);
-  draw(); scrollTo(0, 0); if (focus) document.querySelector(`#${VIEWS[view]} [tabindex="-1"]`)?.focus({ preventScroll: true });
+  dispatchEvent(new CustomEvent("viewchange", { detail: view })); draw(); scrollTo(0, 0); if (focus) document.querySelector(`#${VIEWS[view]} [tabindex="-1"]`)?.focus({ preventScroll: true });
 }
 addEventListener("popstate", () => open_view(location.hash.slice(1) || "home"));
 document.addEventListener("click", e => { const a = e.target.closest?.('a[href^="#"]'); if (a && a.hash.slice(1) in VIEWS) { e.preventDefault(); open_view(a.hash.slice(1)); } if (a || !e.target.closest?.("#menu")) $("menu").open = false; });
@@ -164,7 +164,7 @@ function drawWaiting() {
   $("waiting-list").replaceChildren(...w.map(x => make("li", {}, make("span", { textContent: x.label }), x.status === "choose" ? make("span", { className: "row small" }, ...x.options.map(o => button(o.label, () => desk.pickWaiting(x.fact, o.value), "pick"))) : make("b", { textContent: x.say }), button("Not right", () => desk.drop(x.fact), "quiet"))));
 }
 const ACTIONS = { fact_proposed: "noted", fact_confirmed: "confirmed", rules_run: "Rules were worked out", approvals_cancelled: "Approvals were cancelled, because a detail changed", approved: "approved a letter", filed: "Marked as sent, matching the approved letter", file_refused: "Stopped: the letter did not match what was approved", explained: "wrote a reply", rule_flagged: "said a rule looks wrong", rule_back_on: "switched a rule back on" };
-const WHO = { user: "You", model: "The assistant", guide: "The guide", engine: "Engine", gatekeeper: "Gatekeeper" };
+const WHO = { user: "You", model: "Säkring Babu, with AI", guide: "Säkring Babu", engine: "Engine", gatekeeper: "Gatekeeper" };
 function drawRecord() {
   const say = e => { const about = desk.facts[e.detail.fact]?.label || desk.pack.rules.find(r => r.id === e.detail.rule)?.title, words = ACTIONS[e.action] || e.action; return [...(/^[a-z]/.test(words) ? [WHO[e.owner] || e.owner, " ", words] : [words]), ...(about ? [": ", about] : []), ...(e.action === "explained" && e.outcome !== "ok" ? [", ", "part of it was marked as unchecked"] : []), "."]; };
   $("record-list").replaceChildren(...desk.recorder.events.filter(e => e.action !== "fact_proposed" || e.owner !== "user").slice(-60).reverse().map(e => make("li", {}, make("span", {}, ...say(e)), ["rules_run", "explained", "file_refused"].includes(e.action) ? button("Find the cause", () => { const f = desk.trace(e.id); $("record-status").textContent = f ? `${f.what} Who: ${f.who.toLowerCase()}. ${f.fix}` : "Nothing went wrong at or before this step."; }, "quiet tiny") : null)));

@@ -3,10 +3,10 @@
   "exports": [
     {
       "network": "palash_vehicle_desk",
-      "front_man": "vehicle_assistant",
+      "front_man": "gaadi_bhaiya",
       "aliases": [
         "palash_vehicle_desk",
-        "vehicle_assistant"
+        "gaadi_bhaiya"
       ],
       "url": "palash_vehicle_desk"
     }

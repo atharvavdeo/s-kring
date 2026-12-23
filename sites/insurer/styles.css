@@ -156,3 +156,5 @@ body > dialog button { margin-right: 8px; }
 
 /* Each block of text follows its own writing direction, so Urdu, Sindhi and Kashmiri read right to left. */
 #agent-app .ns-msg, #agent-app .ns-msg :is(p, li, h1, h2, h3, h4), #agent-app textarea, #agent-app input, .clause p, .clause h4, .grid input, .grid textarea, #own-text, dialog dd { unicode-bidi: plaintext; text-align: start; }
+/* Developer panels are for the runtime, not for visitors. */
+#agent-app :is([data-ns-slot="header"], [data-ns-slot="agents"], .ns-action-status, #ns-modal) { display: none !important; }

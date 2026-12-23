@@ -3,10 +3,10 @@
   "exports": [
     {
       "network": "kestrel_policy_desk",
-      "front_man": "policy_assistant",
+      "front_man": "bima_didi",
       "aliases": [
         "kestrel_policy_desk",
-        "policy_assistant"
+        "bima_didi"
       ],
       "url": "kestrel_policy_desk"
     }

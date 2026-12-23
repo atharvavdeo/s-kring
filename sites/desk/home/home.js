@@ -1,6 +1,6 @@
 // Starts the landing page. Everything here is decoration or a shortcut: the page reads the same without it.
-import { C, auto, calm, clamp, diya, ease, heart, shaft, stage, tip, umbrella, word } from "./art.js";
-import { hero } from "./hero.js"; import { player } from "./story.js"; import { flower } from "./flower.js"; import { voices, wheel } from "./wheel.js"; import { garland } from "./garland.js";
+import { C, calm, clamp, ease, picture, shaft, stage, tip, umbrella, word } from "./art.js";
+import { hero } from "./hero.js"; import { player } from "./story.js"; import { flower } from "./flower.js"; import { voices, wheel } from "./wheel.js"; import { porch } from "./porch.js";
 const $ = id => document.getElementById(id), all = q => [...document.querySelectorAll(q)];
 
 // ---- one scroll reader for the whole page
@@ -19,13 +19,7 @@ for (const s of all("svg.word")) word(s, s.dataset.dots === "on" ? [C.sun, C.pin
 hero($("sky"), $("top")); player($("player"));
 
 // ---- three hard days: the pictures come alive under a hand, and slowly by themselves
-for (const c of all("canvas[data-pic]")) {
-  let go = 0, over = 0; const card = c.closest("a"); for (const [n, v] of [["pointerenter", 1], ["pointerleave", 0], ["focus", 1], ["blur", 0]]) card.addEventListener(n, () => { over = v; });
-  stage(c, (ctx, w, h, t, dt) => { go += dt * (1 + over * 2.2); const k = Math.min(w / 270, h / 190), g = h * .84; ctx.translate(w / 2, g);
-    ctx.fillStyle = "#fff4df30"; ctx.beginPath(); ctx.ellipse(0, w * 1.55, w * 1.6, w * 1.6 - 8, 0, 0, 7); ctx.fill(); ctx.scale(k * 1.12, k * 1.12);
-    if (c.dataset.pic === "auto") { ctx.fillStyle = "#1d2b2622"; for (let i = 0; i < 4; i++) { const x = 170 - ((go * 90 + i * 110) % 440); ctx.fillRect(x, 16, 46, 6); } auto(ctx, go * 6, Math.sin(go * 9) * 1.2); }
-    else if (c.dataset.pic === "heart") heart(ctx, Math.max(0, Math.sin(go * 4.4)) ** 8 + .6 * Math.max(0, Math.sin(go * 4.4 - .9)) ** 8); else diya(ctx, go); });
-}
+for (const c of all("canvas[data-pic]")) picture(c, c.dataset.pic, c.closest("a"));
 const petals = flower($("flower"), $("rule"), $("rule-land"), through($("flower")));
 new IntersectionObserver(async ([e], me) => { if (!e.isIntersecting) return; me.disconnect(); petals.set((await import("../engine/packs/index.js")).PACKS); }, { rootMargin: "900px" }).observe($("flower"));
 
@@ -38,5 +32,5 @@ let ring; const talk = voices(all("#voices button"), t => ring.to(t)); ring = wh
 new IntersectionObserver(([e]) => { if (!e.isIntersecting) talk.stop(); }).observe($("speak"));
 // ---- the closed umbrella that opens over your answers
 { const c = $("shelter"), at = through(c, .85, .45); stage(c, (ctx, w, h, t) => { const u = calm.matches ? 1 : ease(at()), k = Math.min(w / 420, h / 400); ctx.translate(w / 2, h * .60); ctx.scale(k, k); const rx = 24 + 150 * u, ry = 200 - 84 * u; ctx.save(); ctx.translate(0, -4); shaft(ctx, { ry, foot: 120, rim: "", ink: "#1d2b26" }); umbrella(ctx, { rx, ry, turn: t * .12, letters: 0, seam: 3 }); tip(ctx, ry); ctx.restore(); }); }
-garland($("garland"), $("begin"), () => speed);
+porch($("porch"), $("begin"), () => speed);
 new IntersectionObserver(([e]) => $("big-word").classList.toggle("in", e.isIntersecting), { threshold: .4 }).observe($("big-word"));

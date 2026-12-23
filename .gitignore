@@ -13,3 +13,6 @@ release/
 .vercel/
 .DS_Store
 .claude/
+
+# Screenshots kept on our own computer. The best ones are in docs/images.
+gallery/

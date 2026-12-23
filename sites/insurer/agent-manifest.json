@@ -1,9 +1,9 @@
 {
-  "brand": "Kestrel Motor Assistant",
+  "brand": "Bima Didi, Kestrel Motor",
   "networks": [
     {
       "name": "kestrel_policy_desk",
-      "front_man": "policy_assistant",
+      "front_man": "bima_didi",
       "hocon": "./kestrel_policy_desk.network.json",
       "description": "Ask what your car policy covers, or say what happened and get help with the claim form.",
       "tags": [
@@ -34,7 +34,7 @@
   "agent_mcp": {
     "protocol": "kestrel-agent-mcp/v1",
     "network": "kestrel_policy_desk",
-    "front_man": "policy_assistant",
+    "front_man": "bima_didi",
     "available": false,
     "reason": "This is a static bundle; a public MCP facade requires an application host."
   },
@@ -46,10 +46,10 @@
     "exports": [
       {
         "network": "kestrel_policy_desk",
-        "front_man": "policy_assistant",
+        "front_man": "bima_didi",
         "aliases": [
           "kestrel_policy_desk",
-          "policy_assistant"
+          "bima_didi"
         ],
         "url": "kestrel_policy_desk"
       }

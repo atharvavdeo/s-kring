@@ -1,0 +1,54 @@
+/* The umbrella look: cream paper, ink, and the five flat colours of the front page. It only recolours and reshapes styles.css. */
+:root[data-look="umbrella"] {
+  --ink: #1d2b26; --soft: #53625b; --page: #fff4df; --page-2: #fffaf0; --glass: #fffaf0; --glass-2: #f8e8c8; --solid: #fffaf0; --edge: transparent; --line: rgb(29 43 38 / .1); --pale: #f8e8c8; --field: #fff; --field-edge: #857a62;
+  --main: #1d2b26; --on-main: #fff4df; --wire: #e4572e; --mark: #b23f1a; --warm: #f3a712; --on-warm: #1d2b26; --warm-pale: #fbdf9f; --good: #14635e; --bad: #a9300f; --bad-fill: #c23a15; --shadow: 0 0 0 0 transparent; --lift: 0 24px 70px rgb(60 45 15 / .2);
+  --crash: #8fc7bf; --stay: #f7a3b5; --loss: #2b4c9b; --bar: #1d2b26; --on-bar: #fff4df; --bar-on: #fff4df; --on-bar-on: #1d2b26;
+}
+:root[data-look="umbrella"][data-theme="dark"] {
+  --ink: #fff4df; --soft: #c9d1c5; --page: #1d2b26; --page-2: #26372f; --glass: #26372f; --glass-2: #34473e; --solid: #26372f; --line: rgb(255 244 223 / .12); --pale: #34473e; --field: #17231e; --field-edge: #90a095;
+  --main: #fff4df; --on-main: #1d2b26; --wire: #f3a712; --mark: #f3a712; --warm-pale: #57481c; --good: #8fd6c0; --bad: #ffb09c; --lift: 0 24px 70px rgb(0 0 0 / .45); --bar: #34473e;
+}
+[data-look="umbrella"] .water { display: none; } [data-look="umbrella"] [data-glass] { box-shadow: none; }
+/* The hem of the umbrella, along the top of the page. */
+html[data-look="umbrella"]:root body::before { content: ""; position: absolute; inset: 0 0 auto; height: 22px; z-index: 0; animation: none; --a: #0000 22px;
+  background: radial-gradient(circle at 22px 0, #e4572e 21.5px, var(--a)) 0 0 / 220px 22px repeat-x, radial-gradient(circle at 22px 0, #f3a712 21.5px, var(--a)) 44px 0 / 220px 22px repeat-x, radial-gradient(circle at 22px 0, #1b7f79 21.5px, var(--a)) 88px 0 / 220px 22px repeat-x, radial-gradient(circle at 22px 0, #ef476f 21.5px, var(--a)) 132px 0 / 220px 22px repeat-x, radial-gradient(circle at 22px 0, #2b4c9b 21.5px, var(--a)) 176px 0 / 220px 22px repeat-x; }
+[data-look="umbrella"] body { overflow-x: clip; }
+
+/* Top bar */
+[data-look="umbrella"] .top { padding-top: 40px; } [data-look="umbrella"] .brand:has(.word) :is(.fuse, span) { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; } [data-look="umbrella"] .brand .word { display: block; height: 44px; width: 154px; fill: var(--ink); transition: transform .5s var(--spring); } [data-look="umbrella"] .brand:hover .word { transform: rotate(-2deg) scale(1.03); }
+[data-look="umbrella"] .round { border-color: transparent; background: var(--pale); } [data-look="umbrella"] .menu > div, [data-look="umbrella"] .letter { box-shadow: var(--lift); }
+
+/* Words */
+[data-look="umbrella"]:lang(en) :is(h1, h2, h3) { font-weight: 700; letter-spacing: -.045em; line-height: 1; } [data-look="umbrella"]:lang(en) :is(.assistant h3, .assistant h2) { line-height: 1.15; letter-spacing: -.03em; } [data-look="umbrella"]:lang(en) h1 { font-size: clamp(2.5rem, 6vw, 4.1rem); letter-spacing: -.055em; } [data-look="umbrella"]:lang(en) #start h1 { font-size: clamp(3.3rem, 10vw, 7rem); } [data-look="umbrella"]:lang(en) .ask h2 { font-size: clamp(2rem, 5vw, 3.2rem); }
+[data-look="umbrella"]:lang(en) :is(.event b, .top-tile b, .what b, .much b, #policy-card h3) { font-weight: 700; letter-spacing: -.04em; }
+
+/* Buttons: flat pills that change colour */
+[data-look="umbrella"] :is(.desk, .letter) button::before, [data-look="umbrella"] :is(.urgent, .dock a, .dock button)::before { display: none; }
+[data-look="umbrella"] :is(.desk, .letter) :is(button.quiet, button.pick), [data-look="umbrella"] .assistant button.quiet { background: var(--glass-2); border-color: transparent; } [data-look="umbrella"] :is(.tile, .ask, .claim) button.quiet { background: var(--pale); }
+@media (hover: hover) {
+  [data-look="umbrella"] :is(.desk, .letter) button:not(.event, .quiet, .pick, .option, .answer, .chip, [aria-pressed="true"]):hover:not(:disabled) { background: #1b7f79; color: #fff4df; } [data-look="umbrella"] :is(.desk, .letter) :is(button.quiet, button.pick, .chip, .answer):hover, [data-look="umbrella"] .starters button:hover { background: var(--warm); color: var(--on-warm); border-color: transparent; }
+  [data-look="umbrella"] .answer:hover :is(small, i) { color: inherit; } [data-look="umbrella"] .urgent:hover { background: #e58f00; } [data-look="umbrella"] .round:hover { background: var(--warm); color: var(--on-warm); } [data-look="umbrella"] .desk .event:hover { border-radius: 72px; transform: none; }
+}
+
+/* Home: the three pictures */
+[data-look="umbrella"] .desk .event { grid-template-rows: auto auto auto; align-content: end; gap: 0; min-height: 0; padding: 0 28px 30px; border: 0; border-radius: 40px; color: #1d2b26; transition: border-radius .5s var(--ease), transform .35s var(--spring); } [data-look="umbrella"] .event span { color: inherit; margin-top: 6px; } [data-look="umbrella"] .event b { font-size: 1.95rem; line-height: 1.05; }
+[data-look="umbrella"] .event .dots { display: none; } [data-look="umbrella"] .event .pic { display: block; width: calc(100% + 56px); height: 236px; margin: 0 -28px 22px; }
+[data-look="umbrella"] .desk .event[data-event="crash"] { background: var(--crash); } [data-look="umbrella"] .desk .event[data-event="hospital"] { background: var(--stay); } [data-look="umbrella"] .desk .event[data-event="death"] { background: var(--loss); color: #fff4df; }
+
+/* Tiles */
+[data-look="umbrella"] :is(.ask, div.tile, .waiting) { border-radius: 40px; } [data-look="umbrella"] .tile { border-radius: 30px; } [data-look="umbrella"] .tabs { background: var(--pale); } [data-look="umbrella"] .desk .seg button:not([aria-pressed="true"]) { background: var(--pale); }
+[data-look="umbrella"] .top-tile { border-radius: 40px; padding: 28px 32px; } [data-look="umbrella"] .top-tile:not(.warm) { background: var(--crash); color: #1d2b26; } [data-look="umbrella"] .top-tile:not(.warm) :is(small, span) { color: inherit; } [data-look="umbrella"] .top-tile b { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+[data-look="umbrella"] .claim.tile { border-radius: 34px; } [data-look="umbrella"] .claim > summary { padding: 26px 28px; } [data-look="umbrella"] .claim > :not(summary) { margin-inline: 28px; } [data-look="umbrella"] .folds > details > summary { background: var(--pale); } [data-look="umbrella"] .tile .folds > details > summary { background: var(--glass-2); } [data-look="umbrella"] .waiting li { background: var(--glass); }
+
+/* Waiting: a small umbrella from above, turning */
+[data-look="umbrella"] :is(.dots, .busy::before, #agent-app .ns-turn-status-spinner), [data-look="umbrella"] #agent-app .ns-turn-status-spinner { -webkit-mask: none; mask: none; border-radius: 50%; background: conic-gradient(#e4572e 0 20%, #f3a712 0 40%, #1b7f79 0 60%, #ef476f 0 80%, #2b4c9b 0); animation: turn 1.6s linear infinite; } @keyframes turn { to { transform: rotate(1turn); } }
+
+/* The dock, the chat, the voice pill */
+[data-look="umbrella"] .dock { background: var(--bar); } [data-look="umbrella"] .dock :is(a, button) { color: var(--on-bar); } [data-look="umbrella"] .dock #dock-glow { background: var(--bar-on); } [data-look="umbrella"] .dock [aria-current] { color: var(--on-bar-on); } [data-look="umbrella"] #dock #talk { background: var(--warm); color: var(--on-warm); }
+[data-look="umbrella"] .assistant { background: var(--solid); backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: var(--lift); } [data-look="umbrella"] .starters button:hover { color: var(--on-warm); }
+@media (max-width: 720px) {
+  [data-look="umbrella"] .top { padding-top: 34px; } [data-look="umbrella"] .brand .word { height: 36px; width: 126px; } [data-look="umbrella"] .dock { backdrop-filter: none; -webkit-backdrop-filter: none; }
+  [data-look="umbrella"] .desk .event { grid-template: "d b" auto "d s" auto / 128px 1fr; align-content: center; gap: 0 18px; padding: 0 18px 0 0; min-height: 128px; border-radius: 34px; overflow: hidden; } [data-look="umbrella"] .event .pic { grid-area: d; width: 128px; height: 128px; margin: 0; } [data-look="umbrella"] .event b { font-size: 1.5rem; align-self: end; } [data-look="umbrella"] .event span { align-self: start; margin-top: 4px; }
+}
+@media (prefers-contrast: more) { :root[data-look="umbrella"] { --edge: var(--field-edge); } }
+[data-look="umbrella"] .fuse { display: none; }

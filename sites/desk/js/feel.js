@@ -7,7 +7,13 @@ const $ = id => document.getElementById(id), root = document.documentElement, ca
 const kept = k => { try { return localStorage.getItem(k); } catch { return null; } }, keep = (k, v) => { try { localStorage.setItem(k, v); } catch { /* private window */ } };
 const wantsStill = () => kept("sakring-motion") === "off" || (calm.matches && kept("sakring-motion") !== "on");
 
-export const water = new Living($("water"), { light: root.dataset.theme !== "dark", still: wantsStill() });
+// The water belongs to the glass look, so it starts the first time that look is on.
+let glass = null; const water = { setLight: v => glass?.setLight(v), setStill: v => glass?.setStill(v), point: (x, y) => glass?.point(x, y), drop: (x, y) => glass?.drop(x, y) };
+const dress = () => {
+  const cream = root.dataset.look === "umbrella"; for (const b of document.querySelectorAll("[data-look-is]")) b.setAttribute("aria-pressed", String(b.dataset.lookIs === root.dataset.look));
+  if (cream) import("./umbrella.js").catch(() => {}); else glass ??= new Living($("water"), { light: root.dataset.theme !== "dark", still: wantsStill() }); glass?.rest(cream);
+};
+addEventListener("lookchange", dress); dress();
 const showMotion = () => { const s = wantsStill(); root.classList.toggle("still", s); $("motion").checked = !s; water.setStill(s); };
 $("motion").addEventListener("change", () => { keep("sakring-motion", $("motion").checked ? "on" : "off"); showMotion(); }); calm.addEventListener("change", showMotion); showMotion();
 
@@ -15,13 +21,23 @@ $("motion").addEventListener("change", () => { keep("sakring-motion", $("motion"
 const nameTheme = () => { const dark = root.dataset.theme === "dark"; $("theme").setAttribute("aria-pressed", String(dark)); water.setLight(!dark); };
 addEventListener("themechange", nameTheme); nameTheme();
 $("theme").addEventListener("click", () => {
-  const next = root.dataset.theme === "dark" ? "light" : "dark", swap = () => globalThis.setTheme(next), b = $("theme").getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2;
+  const next = root.dataset.theme === "dark" ? "light" : "dark"; reveal($("theme"), () => globalThis.setTheme(next));
+});
+function reveal(from, swap) {
+  const b = from.getBoundingClientRect(), x = b.left + b.width / 2, y = b.top + b.height / 2;
   if (!document.startViewTransition || root.classList.contains("still")) return swap();
   const far = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)); root.classList.add("turning");
   const t = document.startViewTransition(swap);
   t.ready.then(() => root.animate({ clipPath: [`circle(0 at ${x}px ${y}px)`, `circle(${far}px at ${x}px ${y}px)`] }, { duration: 620, easing: "cubic-bezier(.3, 0, .1, 1)", pseudoElement: "::view-transition-new(root)" })).catch(() => {});
   t.finished.finally(() => root.classList.remove("turning"));
-});
+}
+
+// The two looks: in the settings, and in the small note that begins each visit.
+const other = () => root.dataset.look === "umbrella" ? "glass" : "umbrella", told = () => { root.classList.remove("ask-look"); try { sessionStorage.setItem("sakring-look-asked", "1"); } catch { /* private window */ } };
+for (const b of document.querySelectorAll("[data-look-is]")) b.addEventListener("click", () => { if (b.dataset.lookIs !== root.dataset.look) reveal(b, () => globalThis.setLook(b.dataset.lookIs)); });
+$("look-swap").addEventListener("click", () => reveal($("look-swap"), () => globalThis.setLook(other()))); $("look-keep").addEventListener("click", told);
+// The note makes way as soon as someone starts with something.
+document.addEventListener("click", e => { if (e.target.closest?.('[data-event], [data-talk], [data-speak], a[href^="#"], #menu')) told(); }); addEventListener("keydown", e => { if (e.key === "Escape") told(); });
 
 // Light follows the pointer across a button, and every press sends a ripple through the water.
 let seen = false;

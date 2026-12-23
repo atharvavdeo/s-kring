@@ -3,10 +3,10 @@
   "exports": [
     {
       "network": "sakring",
-      "front_man": "desk_assistant",
+      "front_man": "sakring_babu",
       "aliases": [
         "sakring",
-        "desk_assistant"
+        "sakring_babu"
       ],
       "url": "sakring"
     }

@@ -5,21 +5,23 @@ export const calm = matchMedia("(prefers-reduced-motion: reduce)");
 export const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v)), mix = (a, b, t) => a + (b - a) * t, ease = t => 1 - (1 - clamp(t)) ** 3;
 export const back = t => { t = clamp(t); return 1 + 2.2 * (t - 1) ** 3 + 1.2 * (t - 1) ** 2; };
 
+const SUNNY = "#ffd36b";
 const paths = new Map();
 const p2 = d => paths.get(d) || paths.set(d, new Path2D(d)).get(d);
 const THIN = new Set(["ꯃ", "ᱥ"]); // these two fonts have no bold
 export function letter(ctx, ch, size) { const g = GLYPHS[ch]; if (!g) return; const s = size / Math.max(g[1], g[2], 620); ctx.scale(s, s); ctx.fill(p2(g[0])); if (THIN.has(ch)) { ctx.strokeStyle = ctx.fillStyle; ctx.lineWidth = 44; ctx.lineJoin = "round"; ctx.stroke(p2(g[0])); } }
 
 // A canvas that fits its box and is drawn only while it can be seen.
-export function stage(canvas, draw, { fps = 60, once = false } = {}) {
-  const ctx = canvas.getContext("2d"); let w = 0, h = 0, on = false, id = 0, last = 0, t = 0;
+export function stage(canvas, draw, { fps = 60, hush = () => calm.matches } = {}) {
+  const ctx = canvas.getContext("2d"); let w = 0, h = 0, on = false, seen = false, id = 0, last = 0, t = 0;
   const size = () => { const r = canvas.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); w = canvas.clientWidth || r.width; h = canvas.clientHeight || r.height; canvas.width = Math.round(w * d); canvas.height = Math.round(h * d); ctx.setTransform(d, 0, 0, d, 0, 0); paint(0); };
   const paint = dt => { ctx.save(); ctx.clearRect(0, 0, w, h); draw(ctx, w, h, t, dt); ctx.restore(); };
   const tick = now => { if (!on) return; id = requestAnimationFrame(tick); const dt = Math.min(.05, (now - last) / 1000 || 0); if (dt < 1 / fps - .004) return; last = now; t += dt; paint(dt); };
   new ResizeObserver(size).observe(canvas);
-  new IntersectionObserver(([e]) => { const was = on; on = e.isIntersecting && !calm.matches; if (on && !was) { last = performance.now(); id = requestAnimationFrame(tick); } if (!on) cancelAnimationFrame(id); }, { rootMargin: "80px" }).observe(canvas);
+  const check = () => { const was = on; on = seen && !hush(); if (on && !was) { last = performance.now(); id = requestAnimationFrame(tick); } if (!on) cancelAnimationFrame(id); };
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; check(); }, { rootMargin: "80px" }).observe(canvas);
   document.addEventListener("visibilitychange", () => { last = performance.now(); });
-  return { repaint: () => paint(0), get time() { return t; }, get w() { return w; }, get h() { return h; } };
+  return { check, repaint: () => paint(0), get time() { return t; }, get w() { return w; }, get h() { return h; } };
 }
 
 // ---- the umbrella from the side. `turn` spins it, so its panels and letters pass by.
@@ -59,10 +61,40 @@ export function heart(ctx, beat = 0) {
   ctx.save(); ctx.translate(0, -68); ctx.scale(1 + beat * .09, 1 + beat * .09); ctx.translate(0, 68); fill(ctx, "M0-18C-74-66-70-118-34-118C-14-118-4-104 0-94C4-104 14-118 34-118C70-118 74-66 0-18Z", C.pink);
   ctx.strokeStyle = CREAM; ctx.lineWidth = 7; ctx.lineCap = ctx.lineJoin = "round"; ctx.stroke(p2("M-46-72h24l9-20 14 40 10-26 6 6h28")); ctx.restore();
 }
-export function diya(ctx, t = 0, lit = 1) {
-  const f = Math.sin(t * 7) * .04 + Math.sin(t * 11.3) * .03; ctx.save(); ctx.translate(0, -36); ctx.transform(1, 0, f * 1.6, 1, 0, 0); ctx.scale(lit * (1 - f * .5), lit * (1 + f)); ctx.translate(0, 36);
-  fill(ctx, "M0-104c16 20 24 32 24 46a24 24 0 0 1-48 0c0-14 8-26 24-46z", C.sun); fill(ctx, "M0-76c8 10 11 15 11 22a11 11 0 0 1-22 0c0-7 3-12 11-22z", CREAM); ctx.restore();
-  fill(ctx, "M-66-38Q0-14 66-38Q58 0 0 0T-66-38Z", "#b8411c"); fill(ctx, "M-66-38Q0-58 66-38Q0-14-66-38Z", C.red); for (const [x, y] of [[-26, -16], [0, -12], [26, -16]]) ball(ctx, x, y, 4, CREAM);
+// A nurse in a sari, with a heart in her hands.
+export function nurse(ctx, t = 0, beat = 0) {
+  const sway = Math.sin(t * 1.7) * 3, skin = "#a8653a", sari = C.blue, edge = C.sun; ctx.lineCap = ctx.lineJoin = "round";
+  ctx.fillStyle = "#1f3a7c"; ctx.beginPath(); ctx.moveTo(-14, -92); ctx.bezierCurveTo(-34, -76, -36 - sway, -48, -44 - sway * 2, -22); ctx.lineTo(-27 - sway, -17); ctx.bezierCurveTo(-22, -44, -14, -58, -6, -70); ctx.fill(); ctx.strokeStyle = edge; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(-43 - sway * 2, -21); ctx.lineTo(-28 - sway, -17); ctx.stroke();
+  for (const x of [-10, 9]) { ctx.fillStyle = INK; ctx.beginPath(); ctx.ellipse(x + 2, -2, 9, 4, 0, 0, 7); ctx.fill(); }
+  fill(ctx, "M-15-62C-20-40-26-20-27-5Q0 1 27-5C25-22 19-42 15-62Z", sari); ctx.strokeStyle = "#5f7dc6"; ctx.lineWidth = 2; for (const [x, y] of [[-3, -7], [4, 0], [11, 7]]) { ctx.beginPath(); ctx.moveTo(x, -56); ctx.quadraticCurveTo(x + y * .3, -30, x + y, -10); ctx.stroke(); } ctx.strokeStyle = edge; ctx.lineWidth = 5; ctx.stroke(p2("M-26-8Q0-2 26-8"));
+  fill(ctx, "M-14-92Q0-98 14-92L17-60Q0-54-16-60Z", C.sun); fill(ctx, "M-15-62Q-2-70 10-94L16-90Q22-74 16-58Q0-53-15-58Z", sari); ctx.lineWidth = 3; ctx.stroke(p2("M-15-63Q-2-71 9-94"));
+  ctx.strokeStyle = skin; ctx.lineWidth = 8; ctx.stroke(p2("M-14-84Q-21-70-5-66L16-70")); fill(ctx, "M-6-102H6V-90Q0-86-6-90Z", skin);
+  ball(ctx, -11, -106, 8, INK); ball(ctx, 0, -110, 15, INK); ball(ctx, 1, -107, 13, skin); fill(ctx, "M-13-109Q-10-125 2-123Q14-121 14-108Q8-117 1-118Q-6-117-13-109Z", INK); fill(ctx, "M-13-120Q0-131 13-120L10-114Q0-121-11-113Z", CREAM); ball(ctx, 0, -121, 2.4, C.pink); ball(ctx, 1, -112, 1.7, C.red);
+  ctx.strokeStyle = INK; ctx.lineWidth = 1.8; ctx.stroke(p2("M-6-107q2.500 2 5 0M4-107q2.500 2 5 0M-2-100q3.500 3 7 0"));
+  ctx.save(); ctx.translate(30, -72); ctx.scale(.44 + beat * .06, .44 + beat * .06); ctx.translate(0, 68); fill(ctx, "M0-18C-74-66-70-118-34-118C-14-118-4-104 0-94C4-104 14-118 34-118C70-118 74-66 0-18Z", C.pink); ctx.strokeStyle = CREAM; ctx.lineWidth = 9; ctx.stroke(p2("M-42-72h20l9-20 14 40 10-26 6 6h24")); ctx.restore();
+  ctx.strokeStyle = skin; ctx.lineWidth = 8; ctx.stroke(p2("M14-85Q30-68 24-57L16-54"));
+}
+// The Kashi Vishwanath temple in Varanasi, much simplified: gold spires over red sandstone.
+export function temple(ctx, t = 0) {
+  const gold = C.sun, deep = "#d9850a", stone = "#c4502a", dark = "#983414";
+  const spire = (x, y, w, h, c, line) => { ctx.save(); ctx.translate(x, y); ctx.fillStyle = c; const s = () => { ctx.beginPath(); ctx.moveTo(-w, 0); ctx.bezierCurveTo(-w * 1.04, -h * .5, -w * .5, -h * .82, -w * .24, -h); ctx.lineTo(w * .24, -h); ctx.bezierCurveTo(w * .5, -h * .82, w * 1.04, -h * .5, w, 0); ctx.closePath(); }; s(); ctx.fill(); ctx.save(); ctx.clip(); ctx.strokeStyle = line; ctx.lineWidth = w * .1; for (const k of [-.5, 0, .5]) { ctx.beginPath(); ctx.moveTo(w * k * 1.2, 0); ctx.bezierCurveTo(w * k * 1.2, -h * .5, w * k * .6, -h * .8, w * k * .24, -h); ctx.stroke(); } ctx.lineWidth = w * .07; for (let i = 1; i < 6; i++) { ctx.beginPath(); ctx.moveTo(-w, -h * i / 6.5); ctx.quadraticCurveTo(0, -h * i / 6.5 + w * .14, w, -h * i / 6.5); ctx.stroke(); } ctx.restore();
+    ctx.fillStyle = c; ctx.beginPath(); ctx.ellipse(0, -h - w * .06, w * .42, w * .15, 0, 0, 7); ctx.fill(); ball(ctx, 0, -h - w * .3, w * .19, c); ctx.beginPath(); ctx.moveTo(-w * .08, -h - w * .4); ctx.lineTo(0, -h - w * .82); ctx.lineTo(w * .08, -h - w * .4); ctx.fill(); ctx.restore(); };
+  const flag = (x, y, s) => { const f = i => Math.sin(t * 5 - i) * 2.4 * s; ctx.strokeStyle = CREAM; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x, y - 24 * s); ctx.stroke(); ctx.fillStyle = C.red; ctx.beginPath(); ctx.moveTo(x, y - 24 * s); ctx.quadraticCurveTo(x + 11 * s, y - 25 * s + f(0), x + 25 * s, y - 16 * s + f(1.4)); ctx.quadraticCurveTo(x + 11 * s, y - 13 * s + f(.7), x, y - 9 * s); ctx.fill(); };
+  spire(20, -52, 23, 84, gold, deep); flag(20, -150, .9); spire(56, -50, 13, 44, stone, dark);
+  // the gold dome on the left
+  ctx.fillStyle = gold; ctx.beginPath(); ctx.moveTo(-53, -52); ctx.bezierCurveTo(-62, -78, -42, -88, -32, -99); ctx.bezierCurveTo(-22, -88, -2, -78, -11, -52); ctx.fill(); ctx.strokeStyle = deep; ctx.lineWidth = 2.4; for (const k of [-1, 0, 1]) { ctx.beginPath(); ctx.moveTo(-32 + k * 11, -53); ctx.quadraticCurveTo(-32 + k * 15, -78, -32 + k * 2, -95); ctx.stroke(); } ball(ctx, -32, -101, 3.6, gold); flag(-32, -103, .62);
+  spire(1, -50, 9, 32, gold, deep); spire(38, -50, 9, 32, gold, deep);
+  fill(ctx, "M-62-54H72V-46H-62Z", gold); fill(ctx, "M-58-46H68V-12H-58Z", stone); fill(ctx, "M-66-14H76V-6H-66ZM-74-6H84V3H-74Z", dark);
+  for (const x of [-40, 50]) { ctx.fillStyle = dark; ctx.beginPath(); ctx.moveTo(x - 9, -14); ctx.lineTo(x - 9, -30); ctx.quadraticCurveTo(x - 8, -38, x, -41); ctx.quadraticCurveTo(x + 8, -38, x + 9, -30); ctx.lineTo(x + 9, -14); ctx.fill(); }
+  ctx.fillStyle = gold; ctx.beginPath(); ctx.moveTo(-14, -14); ctx.lineTo(-14, -30); ctx.quadraticCurveTo(-12, -41, 5, -44); ctx.quadraticCurveTo(22, -41, 24, -30); ctx.lineTo(24, -14); ctx.fill(); ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(-8, -14); ctx.lineTo(-8, -28); ctx.quadraticCurveTo(-6, -36, 5, -38); ctx.quadraticCurveTo(16, -36, 18, -28); ctx.lineTo(18, -14); ctx.fill(); ball(ctx, 5, -19, 4.6 + Math.sin(t * 6) * .5, SUNNY);
+}
+// One of the three hard days as a small moving picture. It wakes up when a hand is on its card.
+export function picture(canvas, kind, card, options) {
+  let go = 0, over = 0; for (const [n, v] of [["pointerenter", 1], ["pointerleave", 0], ["focus", 1], ["blur", 0]]) card.addEventListener(n, () => { over = v; });
+  return stage(canvas, (ctx, w, h, t, dt) => { go += dt * (1 + over * 2.2); const k = Math.min(w / 270, h / 190) * 1.12; ctx.translate(w / 2, h * .84);
+    if (w > 200) { ctx.fillStyle = "#fff4df30"; ctx.beginPath(); ctx.ellipse(0, w * 1.55, w * 1.6, w * 1.6 - 8, 0, 0, 7); ctx.fill(); } ctx.scale(k, k);
+    if (kind === "crash") { ctx.fillStyle = "#1d2b2622"; if (w > 200) for (let i = 0; i < 4; i++) { const x = 170 - ((go * 90 + i * 110) % 440); ctx.fillRect(x, 16, 46, 6); } auto(ctx, go * 6, Math.sin(go * 9) * 1.2); }
+    else if (kind === "hospital") { ctx.scale(1.02, 1.02); nurse(ctx, go, Math.max(0, Math.sin(go * 4.4)) ** 8 + .6 * Math.max(0, Math.sin(go * 4.4 - .9)) ** 8); } else { ctx.scale(.86, .86); ctx.translate(-5, 2); temple(ctx, go); } }, options);
 }
 // The word, as one drawing. Its loose dots come as separate shapes, so they can jump.
 export function word(svg, dots = []) {

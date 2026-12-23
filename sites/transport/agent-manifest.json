@@ -1,9 +1,9 @@
 {
-  "brand": "Palash Transport Office Assistant",
+  "brand": "Gaadi Bhaiya, Palash Transport Office",
   "networks": [
     {
       "name": "palash_vehicle_desk",
-      "front_man": "vehicle_assistant",
+      "front_man": "gaadi_bhaiya",
       "hocon": "./palash_vehicle_desk.network.json",
       "description": "Find out which insurer covered a vehicle on the day of a crash.",
       "tags": [
@@ -31,7 +31,7 @@
   "agent_mcp": {
     "protocol": "palash-agent-mcp/v1",
     "network": "palash_vehicle_desk",
-    "front_man": "vehicle_assistant",
+    "front_man": "gaadi_bhaiya",
     "available": false,
     "reason": "This is a static bundle; a public MCP facade requires an application host."
   },
@@ -43,10 +43,10 @@
     "exports": [
       {
         "network": "palash_vehicle_desk",
-        "front_man": "vehicle_assistant",
+        "front_man": "gaadi_bhaiya",
         "aliases": [
           "palash_vehicle_desk",
-          "vehicle_assistant"
+          "gaadi_bhaiya"
         ],
         "url": "palash_vehicle_desk"
       }

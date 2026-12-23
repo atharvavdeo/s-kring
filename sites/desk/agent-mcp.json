@@ -1,7 +1,7 @@
 {
   "protocol": "sakring-agent-mcp/v1",
   "network": "sakring",
-  "front_man": "desk_assistant",
+  "front_man": "sakring_babu",
   "available": false,
   "reason": "This is a static bundle; a public MCP facade requires an application host."
 }

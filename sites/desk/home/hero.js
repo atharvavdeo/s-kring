@@ -1,12 +1,12 @@
-// The opening. Rain falls, the umbrella opens, and the day goes on under it. Drag the umbrella to spin it.
-import { C, CREAM, INK, auto, back, calm, clamp, diya, ease, heart, mix, shaft, stage, tip, umbrella } from "./art.js";
+// The opening. Rain falls, the umbrella opens, and an auto, a heart and a temple find room under it. Drag the umbrella to spin it.
+import { C, CREAM, INK, auto, back, calm, clamp, ease, heart, mix, shaft, stage, temple, tip, umbrella } from "./art.js";
 const RX = 356, RY = 262, GLOBE = 548, DOWN = 698; // the banner's own measures
 const LAND = [[-1.9, .95, .30, 5], [-.75, .72, .36, 4], [.5, .98, .27, 6], [1.55, .74, .38, 5], [2.75, .9, .33, 4]];
 
 export function hero(canvas, box) {
   const acts = box.querySelector(".acts"); let top = 74, turn = .02, spin = 0, held = null, tilt = 0, lean = 0, wind = 0, blow = 0, sx = 0, sy = 0, k = 1, wide = true, drops = [], bits = [], begun = calm.matches ? 9 : 0;
   const place = (w, h) => {
-    wide = w >= 900; k = wide ? Math.min(w * .248 / RX, h * .40 / RY) : Math.min(w * .40 / RX, h * .44 / RY);
+    wide = w >= 900; k = wide ? Math.min(w * .248 / RX, h * .40 / RY) : Math.min(w * .40 / RX, h * .44 / RY, Math.max(.26, (h * .87 - acts.offsetTop - acts.offsetHeight - 16) / 461));
     sx = wide ? w * .73 : w / 2; sy = h - 165 * k - (wide ? h * .165 : h * .13);
     top = wide ? 74 : acts.offsetTop + acts.offsetHeight + 6;
     const n = Math.round(clamp(w / 26, 20, 58)); while (drops.length < n) drops.push(fresh(w, h, true)); drops.length = n;
@@ -51,8 +51,8 @@ export function hero(canvas, box) {
     ctx.save(); ctx.translate(sx, hem); ctx.scale(k, k); globe(ctx, t);
     const pop = d => calm.matches ? 1 : back((b - d) / .7), beat = Math.max(0, Math.sin(t * 5.2)) ** 8 + .6 * Math.max(0, Math.sin(t * 5.2 - .9)) ** 8;
     if (b > 1) { const go = ease((b - 1) / 1.8); on(ctx, mix(-470, -205, go), 3, 1, () => auto(ctx, go * 14 + t * 2.4, Math.sin(t * 9) * .9)); }
-    if (b > 1.35) on(ctx, 96, 6, Math.max(0, pop(1.35)), () => heart(ctx, beat));
-    if (b > 1.55) on(ctx, 240, 4, Math.max(0, pop(1.55)), () => diya(ctx, t, ease((b - 1.9) / .6)));
+    if (b > 1.35) on(ctx, 90, 6, Math.max(0, pop(1.35)), () => heart(ctx, beat));
+    if (b > 1.55) on(ctx, 226, 6, Math.max(0, pop(1.55)) * .96, () => temple(ctx, t));
     // ---- the umbrella leans around the hand that holds it
     ctx.translate(0, foot); ctx.rotate(lean); ctx.translate(0, -foot - Math.sin(t * 1.1) * 3);
     shaft(ctx, { ry, foot }); umbrella(ctx, { rx, ry, turn, letters: clamp((full - .8) * 5) * (b > 9 ? 1 : ease((b - 1.1) / .6)) }); tip(ctx, ry); ctx.restore();

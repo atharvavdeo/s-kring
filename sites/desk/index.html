@@ -16,14 +16,18 @@
 <link rel="preload" href="fonts/familjen-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script src="home/forward.js"></script>
 <link rel="stylesheet" href="home/home.css">
+<script type="module" src="js/watch.js"></script>
 <script type="module" src="home/home.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Go to the page</a>
+<svg hidden><symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.800 2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></symbol>
+<symbol id="i-in" viewBox="0 0 24 24"><path d="M20.450 20.450h-3.550v-5.570c0-1.330-.03-3.040-1.850-3.040-1.860 0-2.140 1.450-2.140 2.940v5.670H9.350V9h3.420v1.560h.04c.48-.9 1.640-1.850 3.370-1.850 3.600 0 4.270 2.370 4.270 5.460zM5.340 7.430a2.060 2.060 0 1 1 0-4.120 2.060 2.060 0 0 1 0 4.120zM7.120 20.450H3.550V9h3.570z"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18.240 2.250h3.310l-7.230 8.260 8.500 11.240h-6.650l-5.210-6.820-5.970 6.820H1.680l7.730-8.840L1.250 2.250h6.830l4.710 6.230zm-1.160 17.520h1.830L7.080 4.130H5.120z"/></symbol></svg>
 <header id="bar">
   <a class="logo" href="#top" aria-label="säkring, top of the page"><svg class="word" aria-hidden="true"></svg></a>
   <nav aria-label="Main"><a href="#how">How it works</a><a href="#rules">Rules</a><a href="#speak">Languages</a><a href="#questions">Questions</a></nav>
-  <a class="btn dark" href="app">Open säkring</a>
+  <div class="right-side"><a class="btn star" href="https://github.com/atharvavdeo/s-kring" rel="noopener" target="_blank" aria-label="Star on GitHub"><svg aria-hidden="true"><use href="#i-star"/></svg><span>Star on GitHub</span></a><a class="btn dark" href="app">Open säkring</a></div>
 </header>
 <div class="page">
 <main id="main">
@@ -61,9 +65,9 @@
   <section class="wrap three">
     <h2 class="mid" data-in="0">For three hard days</h2>
     <div class="cards">
-      <a class="card auto" href="app" data-in="-1"><canvas data-pic="auto" aria-hidden="true"></canvas><h3>A road crash</h3><p>Treatment, injury and repairs</p></a>
-      <a class="card pink" href="app" data-in="0"><canvas data-pic="heart" aria-hidden="true"></canvas><h3>A hospital stay</h3><p>Bills, delays and refused claims</p></a>
-      <a class="card night-blue" href="app" data-in="1"><canvas data-pic="diya" aria-hidden="true"></canvas><h3>A death</h3><p>Bank, insurance and pension</p></a>
+      <a class="card auto" href="app" data-in="-1"><canvas data-pic="crash" aria-hidden="true"></canvas><h3>A road crash</h3><p>Treatment, injury and repairs</p></a>
+      <a class="card pink" href="app" data-in="0"><canvas data-pic="hospital" aria-hidden="true"></canvas><h3>A hospital stay</h3><p>Bills, delays and refused claims</p></a>
+      <a class="card night-blue" href="app" data-in="1"><canvas data-pic="death" aria-hidden="true"></canvas><h3>A death</h3><p>Bank, insurance and pension</p></a>
     </div>
   </section>
 
@@ -94,7 +98,7 @@
       <div class="tabs" id="voices" role="group" aria-label="Hear a recorded voice">
         <button type="button" value="en-IN" data-tongue="English" aria-pressed="false">English, India</button><button type="button" value="hi" data-tongue="Hindi" aria-pressed="false" lang="hi">हिन्दी</button><button type="button" value="en-US" data-tongue="English" aria-pressed="false">English, US</button><button type="button" value="fr" data-tongue="French" aria-pressed="false" lang="fr">Français</button><button type="button" value="es" data-tongue="Spanish" aria-pressed="false" lang="es">Español</button>
       </div>
-      <canvas id="wheel" role="img" aria-label="An umbrella seen from above, with one panel for each of 25 languages"></canvas>
+      <canvas id="wheel" role="img" aria-label="A peacock with one feather for each of 25 languages"></canvas>
     </div>
     <p class="fine below">25 languages with the AI assistant, 12 without it. Voices recorded with Sarvam and Rime.</p>
   </section>
@@ -104,14 +108,14 @@
     <div class="faq">
       <details><summary>Does an AI decide what I get?</summary><p>No. Plain code applies the rules. AI only reads, explains and suggests, and you confirm each detail.</p></details>
       <details><summary>Is this legal advice?</summary><p>No. It is general information from official rules. No lawyer has checked it yet.</p></details>
-      <details><summary>Who can see my answers?</summary><p>They stay in your browser. They leave it only if you use an AI with a key, or let an office's assistant answer. If you speak, your browser's maker may process the sound.</p></details>
+      <details><summary>Who can see my answers?</summary><p>They stay in your browser. They leave it only if you use an AI with a key, or let an office's assistant answer. If you speak, your browser's maker may process the sound. We count visits and get a report when a page breaks, without your answers. You can turn that off in the app's settings.</p></details>
       <details><summary>Which countries does it cover?</summary><p>India has the most, with 50 rules. The United States has 17 and Canada has 11.</p></details>
       <details><summary>What does it cost?</summary><p>Nothing. It is free, and the code is open.</p></details>
     </div>
   </section>
 
   <section class="begin" id="begin">
-    <canvas id="garland" aria-hidden="true"></canvas>
+    <canvas id="porch" aria-hidden="true"></canvas>
     <h2>Start with what&nbsp;happened.</h2>
     <div class="acts"><a class="btn dark big" href="app">Start</a><a class="btn soft big" href="app#now">Crash just happened?</a></div>
   </section>
@@ -124,7 +128,7 @@
     <nav aria-label="Footer"><a href="app">Open säkring</a><a href="app#now">First steps after a crash</a><a href="https://github.com/atharvavdeo/s-kring">Code on GitHub</a></nav>
   </div>
   <svg class="word" id="big-word" data-dots="on" role="img" aria-label="säkring"></svg>
-  <p class="end">General information, not legal advice.</p>
+  <div class="end"><p>General information, not legal advice.</p><p class="me"><a href="https://www.linkedin.com/in/atharva-deo-147961331/" rel="me noopener" target="_blank" aria-label="LinkedIn"><svg class="logo-i" aria-hidden="true"><use href="#i-in"/></svg></a><a href="https://x.com/atharvav75" rel="me noopener" target="_blank" aria-label="X"><svg class="logo-i" aria-hidden="true"><use href="#i-x"/></svg></a></p></div>
 </footer>
 </body>
 </html>

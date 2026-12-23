@@ -76,8 +76,10 @@ export class Living {
   point(x, y) { this.mouse = [x / innerWidth, y / innerHeight]; }
   // Too slow even at the lowest detail: hand over to the plain background for good.
   stop() { cancelAnimationFrame(this.frame); this.gl = null; document.documentElement.classList.remove("living"); }
+  // Another look is on: draw nothing until this one is back.
+  rest(on) { this.resting = on; document.documentElement.classList.toggle("living", !on && !!this.gl); this.wake(); this.loop(); }
   loop() {
-    cancelAnimationFrame(this.frame); if (!this.gl || document.hidden) return; this.last = performance.now();
+    cancelAnimationFrame(this.frame); if (!this.gl || this.resting || document.hidden) return; this.last = performance.now();
     const tick = now => {
       const busy = now < this.until; if (this.still && !busy) return void (this.last = 0);
       this.frame = requestAnimationFrame(tick);

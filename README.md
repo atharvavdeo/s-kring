@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sakring.vercel.app"><img alt="Live site" src="https://img.shields.io/badge/live-sakring.vercel.app-cc4722?style=for-the-badge&amp;labelColor=1d2b26&amp;logo=vercel&amp;logoColor=white"></a>
-  <a href="#tests-and-accuracy"><img alt="572 tests pass" src="https://img.shields.io/badge/tests-572_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
+  <a href="#tests-and-accuracy"><img alt="576 tests pass" src="https://img.shields.io/badge/tests-576_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="#features"><img alt="25 languages" src="https://img.shields.io/badge/languages-25-cf3560?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="COVERAGE.md"><img alt="India, USA, Canada" src="https://img.shields.io/badge/rules-India_%C2%B7_USA_%C2%B7_Canada-2b4c9b?style=for-the-badge&amp;labelColor=1d2b26"></a>
 </p>
@@ -34,15 +34,15 @@ flowchart TB
 
   subgraph S1["<b>1 · WAYS IN</b>"]
     direction LR
-    web["<b>Extension</b><br/>any website"]:::in ~~~ search["<b>Search</b><br/>policy, insurer"]:::in ~~~ tap["<b>Questions</b><br/>tap or type"]:::in ~~~ voice["<b>Voice</b><br/>browser listens"]:::in ~~~ chat["<b>Chat</b><br/>any language"]:::in
+    web["<b>Extension</b><br/>any website"]:::in ~~~ search["<b>Search</b><br/>policy, insurer"]:::in ~~~ tap["<b>Questions</b><br/>tap or type"]:::in ~~~ voice["<b>Voice</b><br/>browser, Sarvam<br/>or Rime"]:::in ~~~ chat["<b>Chat</b><br/>any language"]:::in
   end
 
-  subgraph S2["<b>4 · ASSISTANT READS, PROPOSES</b>"]
+  subgraph S2["<b>4 · SÄKRING BABU READS, PROPOSES</b>"]
     direction TB
     key{{"Whose AI key?"}}:::ask
     key -- "visitor's" --> own["<b>Own provider</b><br/>sent directly"]:::ai
     key -- "the site's" --> proxy["<b>Proxy, DeepSeek</b><br/>limits, language"]:::ai
-    key -- "none" --> demo["<b>Guide, no AI</b><br/>plain code talks"]:::code
+    key -- "none" --> demo["<b>Babu, no AI</b><br/>plain code talks"]:::code
     own & proxy --> tools["<b>Page tools</b><br/>nine, run by code"]:::code
   end
 
@@ -53,7 +53,7 @@ flowchart TB
 
   subgraph S4["<b>5 · OFFICES WITH THEIR OWN AI</b>"]
     direction LR
-    allow{{"Visitor<br/>allows?"}}:::ask -- "yes" --> offices["<b>Insurer, bank,<br/>transport office</b>"]:::ai
+    allow{{"Visitor<br/>allows?"}}:::ask -- "yes" --> offices["<b>Bima Didi</b>, insurer<br/><b>Gaadi Bhaiya</b>, transport<br/><b>Khata Kaka</b>, bank"]:::ai
   end
 
   subgraph S8["<b>2 · OTHER WEBSITES</b>"]
@@ -114,8 +114,8 @@ flowchart TB
 1. **Ways in.** The questions, voice answers and policy search need no AI and no key.
 2. **Other websites.** The extension reads one tab, after a click. Code drops any point whose quote is not on the page.
 3. **Policy search.** A full name or product number opens the policy. Anything else gives the closest names to pick from. The assistant can search here too.
-4. **The assistant.** It can only propose. It acts through nine tools that the page checks. The live site holds no AI key. There a guide made of plain code holds the conversation, unless you add your own key.
-5. **Offices.** An insurer, a bank and a transport office answer through their own agents, after you allow each one.
+4. **Säkring Babu, the assistant.** He can only propose. He acts through nine tools that the page checks. The live site holds no AI key. There he runs on plain code, unless you add your own key.
+5. **Offices.** Bima Didi at the insurer, Gaadi Bhaiya at the transport office and Khata Kaka at the bank answer through their own agents, after you allow each one.
 6. **Facts.** Every answer passes the same reader. What the AI noted waits for your yes. What you typed yourself counts at once if it has one clear meaning.
 7. **Rules.** The same facts always give the same result. "Don't know" is never treated as "no".
 8. **Results.** A letter is ready when you approve its exact words. If a detail changes, you approve it again.
@@ -179,10 +179,10 @@ Meera is invented, but the results are what the app gave for her story.
 
 ## Who talks to whom
 
-![Eight messages between Meera, the säkring assistant, the page and the offices.](docs/images/agents.png)
+![Eight messages between Meera, Säkring Babu, the page and the three offices.](docs/images/agents.png)
 
-- **One coordinator.** The säkring assistant is the only agent that talks to the family. Its network is in [`sakring.hocon`](sites/desk/sakring.hocon).
-- **Three offices.** Kestrel Motor, Palash Transport Office and Neem Tree Bank each run their own agent at their own address. All three are samples with invented records.
+- **One coordinator.** Säkring Babu is the only agent that talks to the family. A babu is the office clerk who knows the paperwork. Its network is in [`sakring.hocon`](sites/desk/sakring.hocon).
+- **Three offices.** Bima Didi (Kestrel Motor), Gaadi Bhaiya (Palash Transport Office) and Khata Kaka (Neem Tree Bank) are separate agents, each at its own address. All three are samples with invented records.
 - **Little is shared.** One short question goes out, and the assistant is told never to send names, phone numbers or account numbers.
 - **Nothing is trusted.** An office's answer cannot change the case or add a claim. If an order is hidden inside it, the assistant is told to ignore it, and code still needs your yes.
 
@@ -199,6 +199,7 @@ Meera is invented, but the results are what the app gave for her story.
 | Translation | Sarvam | For languages the model writes badly |
 | Voice | The browser's own speech. With a key, [Sarvam](https://docs.sarvam.ai) for India and [Rime](https://docs.rime.ai/docs/voices) Coda for the United States and Canada | Works with no key. The live site uses the browser's voice |
 | Storage | Memory, or IndexedDB locked with AES-256 if you ask to keep the case | We hold no database of people |
+| Monitoring | [Sentry](https://sentry.io), errors, page speed and simple counts | Tells us when a page breaks. No screen recordings, and never what a person wrote, picked or was owed. It can be switched off in settings |
 | Proxy | Node on Vercel | 30 calls in 10 minutes per visitor, 1,500 a day, no message text logged |
 | Data | GitHub Actions, Scrapy, Trafilatura, SQLite | Set to check policies and rule pages daily |
 
@@ -226,15 +227,16 @@ The scout has run for eight countries. It is a good finder and a weak judge, so 
 | Hands-free chat | Speak to the assistant and hear it answer | Yes |
 | Other offices | Asks an insurer, a transport office or a bank, after you agree | Yes |
 | Chrome extension | Explains any insurance, bank or hospital page and fills its form, after you check | Yes |
+| Two looks | A bright umbrella look and a glass look, each light or dark. The page asks once per visit which one you like | No |
 | "Why?" and the record | Shows the facts, rule and source behind a result, and who did what | No |
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/images/chat.webp" alt="The guide reads back a sentence about a road crash and asks if it understood."></td>
+    <td width="50%"><img src="docs/images/chat.webp" alt="Säkring Babu reads back a sentence about a road crash and asks if he understood."></td>
     <td width="50%"><img src="docs/images/phones.webp" alt="Three phones: first steps after a crash in English, results in Hindi, dates in Tamil."></td>
   </tr>
   <tr>
-    <td>With no AI key, the guide reads back what it understood. Nothing counts until you say yes.</td>
+    <td>With no AI key, Säkring Babu runs on plain code and reads back what he understood. Nothing counts until you say yes.</td>
     <td>First steps in English, results in Hindi, dates in Tamil.</td>
   </tr>
 </table>
@@ -243,13 +245,32 @@ The scout has run for eight countries. It is a good finder and a weak judge, so 
 
 The extension explains a claim page, then asks you to check each detail before it fills the form. It never submits.
 
+### What it looks like
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/landing.webp" alt="Landing page: an umbrella over a globe with an auto rickshaw, a heart and a temple."></td>
+    <td width="50%"><img src="docs/images/three-days.webp" alt="Three cards: a road crash with an auto rickshaw, a hospital stay with a nurse in a sari, a death with a temple in Varanasi."></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/peacock.webp" alt="A peacock with a letter from a different language on each feather."></td>
+    <td width="50%"><img src="docs/images/porch.webp" alt="A house front with a tiled roof, parrots, marigolds and brass bells, and the words Start with what happened."></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/helpers.webp" alt="The four helpers with drawn faces: Säkring Babu, Bima Didi, Gaadi Bhaiya and Khata Kaka."></td>
+    <td width="50%"><img src="docs/images/glass.webp" alt="The second look of the app: dark glass."></td>
+  </tr>
+</table>
+
+Every drawing is code, with no image files. The bells ring, the parrots fly off, the garlands can be pulled and the tail turns.
+
 ## Tests and accuracy
 
 Results from 23 and 24 December 2026.
 
 | What we tested | Result |
 |---|---|
-| Code tests | **572 of 572** pass |
+| Code tests | **576 of 576** pass |
 | Attacks on the main assistant, such as hidden orders | **20 of 20** stopped |
 | Stories told to the main assistant, latest run | **35 of 40** right. In two of the five misses it noted a detail nobody had said |
 | Insurer's assistant, five rounds of 12 chats | **60 of 60** |

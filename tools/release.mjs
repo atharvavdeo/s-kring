@@ -27,6 +27,8 @@ for (const s of SITES) {
   const list = [...RULES, KEEP].map(r => ({ source: r.source, headers: Object.entries(r.headers).map(([key, value]) => ({ key, value })) }));
   await writeFile(join(out, s, "vercel.json"), JSON.stringify({ ...(s === "desk" ? { rewrites: APP } : {}), headers: list }, null, 2));
 }
+// Error reports name the version they came from.
+const watch = join(out, "desk/js/watch.js"), sha = (process.env.VERCEL_GIT_COMMIT_SHA || "").replace(/[^0-9a-f]/g, "").slice(0, 12); if (sha) await writeFile(watch, (await readFile(watch, "utf8")).replace('RELEASE = "dev"', `RELEASE = "${sha}"`));
 // The page's own files import each other several steps deep. Naming them all in the page lets a first visit
 // fetch them at once. The runtime is left out: it loads after the page is ready.
 const page = join(out, "desk/app.html"), html = await readFile(page, "utf8"), deep = new Set(), queue = [...html.matchAll(/<script type="module" src="(js\/[^"]+)"/g)].map(m => m[1]);

@@ -15,12 +15,14 @@ After a death, a hospital stay or a road crash, families miss money because it s
 - An agent network runs in the visitor's browser on the unmodified agentic-web runtime.
 - Code, not the model, decides what may be owed. It holds 78 rules, each with its official source and the date we checked it. The same facts always give the same answer.
 - The model proposes facts. The person confirms them. A date that can be read two ways is always asked about.
-- Three partner sites, an insurer, a transport office and a bank, have their own agents. The main agent asks them only after the visitor agrees.
+- Säkring Babu, the main agent, works for the family. Bima Didi (insurer), Gaadi Bhaiya (transport office) and Khata Kaka (bank) run on their own sites. He asks them only after the visitor agrees.
 - A visitor's own key never reaches our server. Visitors without a key use our proxy, which has limits.
 - A record shows who did what, and can trace a wrong answer to its cause.
+- Sentry reports errors, slow pages and simple counts. A filter removes anything the person said, and visitors can switch it off.
 
 ### Design
 
+- A landing page drawn entirely in code: an umbrella, an auto rickshaw, a peacock with a language on each feather, and bells that ring.
 - One question at a time and one line per result. Everything else opens with a tap.
 - "Crash just happened?" gives first steps and an emergency call button.
 - The pages can be read in 11 Indian languages, with English one tap away.
@@ -48,15 +50,16 @@ Each institution's agent answers for itself, and one agent works for the family.
 - Otari, as a choice for visitors who bring their own key
 - DeepSeek V4.1 Flash through TokenRouter
 - Scrapy and Trafilatura, for the scout
+- Sentry, for error reports
 
 ## Video: under two minutes, in your own voice
 
 | Time | Show | Say, in your own words |
 |---|---|---|
 | 0:00 | The home page | Why you built it. Families miss money on their worst day. |
-| 0:15 | Tell the assistant: "I was a passenger in a taxi that crashed on 14 December 2026. I broke my wrist. The other car was PX 01 AB 4821. I told the police." | You tell it once, and you confirm each fact. |
+| 0:15 | Tell Säkring Babu: "I was a passenger in a taxi that crashed on 14 December 2026. I broke my wrist. The other car was PX 01 AB 4821. I told the police." | You tell it once, and you confirm each fact. |
 | 0:40 | Results, then one opened | Code decides, not the AI. Every line shows its source and date. |
-| 1:00 | Say "Ask the transport office who insures the other car", then press Allow | Each institution's agent answers for itself. |
+| 1:00 | Say "Ask Gaadi Bhaiya who insures the other car", then press Allow | Each institution's agent answers for itself. |
 | 1:20 | The extension on the sample insurer's claim page: explain, then fill | It works on pages that have no agent. It never presses submit. |
 | 1:40 | Switch the page to Hindi | The people who need this most may not read English. |
 
