@@ -27,9 +27,9 @@ Code decides who may owe what. The AI only listens and explains. The person conf
 Everything that happens to a question, a search or a web page, from the first tap to the letter.
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontSize": "17px", "lineColor": "#7d8f88", "edgeLabelBackground": "#fff4df", "titleColor": "#1d2b26"}, "flowchart": {"curve": "basis", "nodeSpacing": 22, "rankSpacing": 36, "padding": 12, "subGraphTitleMargin": {"top": 8, "bottom": 14}}}}%%
+%%{init: {"look": "classic", "theme": "base", "themeVariables": {"fontSize": "17px", "lineColor": "#7d8f88", "edgeLabelBackground": "#fff4df", "titleColor": "#1d2b26"}, "flowchart": {"curve": "basis", "nodeSpacing": 22, "rankSpacing": 36, "padding": 12, "wrappingWidth": 320, "subGraphTitleMargin": {"top": 8, "bottom": 14}}}}%%
 flowchart TB
-  person(["<b>A person</b>, after a crash, a hospital stay or a death"]):::person
+  person(["<b>A person</b>, after a crash,<br/>a hospital stay or a death"]):::person
   person --> S1
 
   subgraph S1["<b>1 · WAYS IN</b>"]
@@ -48,10 +48,7 @@ flowchart TB
 
   subgraph S3["<b>3 · POLICY SEARCH</b>"]
     direction TB
-    register[("<b>Register</b><br/>4,327 policies,<br/>updated daily")]:::store --> match{{"Exact match?"}}:::ask
-    match -- "no" --> pick["<b>Closest names</b><br/>person picks"]:::out
-    match -- "yes" --> card["<b>Policy card</b><br/>its own words,<br/>last day to tell<br/>the insurer"]:::out
-    pick --> card
+    register[("<b>Register</b><br/>4,327 policies,<br/>updated daily")]:::store --> match["<b>Match</b><br/>full name or<br/>product number"]:::code --> pick["<b>Closest names</b><br/>if not exact,<br/>the person picks"]:::out --> card["<b>Policy card</b><br/>its own words,<br/>last day to tell<br/>the insurer"]:::out
   end
 
   subgraph S4["<b>5 · OFFICES WITH THEIR OWN AI</b>"]
