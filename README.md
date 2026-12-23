@@ -90,7 +90,7 @@ After changing a `.hocon` file or a manifest, rebuild that site's network with t
 
 ## Host it
 
-The site runs as five Vercel projects that all read this repository. Each has its own root folder: `sites/desk`, `sites/insurer`, `sites/transport`, `sites/bank` and `proxy`. A push to `main` rebuilds them.
+The site is set up to run as five Vercel projects that all read this repository. Each has its own root folder: `sites/desk`, `sites/insurer`, `sites/transport`, `sites/bank` and `proxy`. Once they are connected, a push to `main` rebuilds them.
 
 The addresses are in [tools/addresses.json](tools/addresses.json). After changing one, run `npm run sync` and push.
 
