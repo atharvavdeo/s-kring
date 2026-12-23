@@ -1,0 +1,2850 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "IRDAN545RP0011V01202021",
+   "name": "United Bharat Griha Raksha",
+   "insurer": "united-india-insurance",
+   "category": "home",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/united-bharat-griha-raksha-irdan545rp0011v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0012V01202021",
+   "name": "United Bharat Laghu Udyam Suraksha",
+   "insurer": "united-india-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/united-bharat-laghu-udyam-suraksha-irdan545rp0012v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0012V02201819",
+   "name": "PRIVATE CAR-1 YEAR OWN DAMAGE COVER BUNDLED WITH 3 YEARS LIABILITY COVER",
+   "insurer": "united-india-insurance",
+   "category": "motor-car",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/private-car-1-year-own-damage-cover-bundled-with-3-years-liability-cover-irdan545rp0012v02201819",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year own damage, 3 years third party liability",
+     "quote": "PRIVATECAR 1YEAROWNDAMAGECOVERBUNDLEDWITH3 - YEARSLIABILITYCOVER ... Section II: Liability to Third Parties (3 Years)",
+     "clause": "Row 1, p. 1"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, on the date of accident",
+     "quote": "Claim should be notified immediately on the date of accident through online intimation mode through , , email to the address mentioned in policy ... In case of Theft of vehicle Insured to give , immediate notice to insurance company along-with FIR . Immediate notice should be given to RTO about the ...",
+     "clause": "Section III, p. 2; 6, p. 6",
+     "note": "For theft, immediate notice to the insurer along with FIR, and to the RTO. The wording also requires written notice ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Motor claim form, copy of RC and vehicle documents, driving licence copy, FIR for third party injury, death or theft, NOC for theft",
+     "quote": "Motor Claim Form –claim form may be downloaded from uiic.co.in website KYC documents if there is any change in ownership Copy of RC and vehicle documents of the Insured vehicle. Copy of Driving License of person driving at the time of accident FIR in case of TP Injury/Death Case/Theft claim NOC in ...",
+     "clause": "p. 6"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Outside the geographical area, contractual liability, use outside the limitations as to use, unauthorised driver, wear and tear and breakdown, drunk driving, nuclear risks, war",
+     "quote": "any accidental loss or damage and/or liability caused sustained or incurred outside the geographical area; 2. any claim arising out of any contractual liability; ... being used otherwise than in accordance with the „Limitations as to Use‟ or ... being driven by or is for the purpose of being driven ...",
+     "clause": "p. 6; 4, p. 1; 4, p. 6; 5, p. 6; 6, p. 6",
+     "note": "When tyres and tubes are damaged along with the vehicle, the company pays 50% of the cost of replacement."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "UIIC toll free 1800 425 333 33, customercare@uiic.co.in, branch grievance cell or UGMS portal",
+     "quote": "In case of any grievance you may contact UIIC , through: a Website: www uiic co in . . . . b Toll Free Number: 1800 425 333 33 . c .E -Mail: customercare@uiic .co .in d You may also approach the grievance cell at any . of our branches with details of the grievance e You may lodge a complaint in our ...",
+     "clause": "p. 6"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Own damage from fire, theft, riot, earthquake, flood and storms, accident, malicious act, terrorism, transit, landslide; 3 years third party liability; owner cum driver personal accident",
+     "quote": "i) by fire explosion self ignition or lightning ; ii) by burglary housebreaking or theft ; iii) by riot and strike; iv) by earthquake (fire and shock damage); v) by flood typhoon hurricane storm tempest inundation cyclone hailstorm frost; vi) by accidental external means; vii) by malicious act; ...",
+     "clause": "Section I, p. 1; Row 1, p. 1",
+     "note": "Towing to the nearest repairer is paid up to Rs. 1500 per accident (wording)."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Bundled: 1 year own damage plus 3 years third party",
+     "quote": "Section I : Own Damage - Indemnity based Section II: Liability to Third Parties (3 Years) Section III : Personal Accident Cover for Owner cum driver– Benefit based",
+     "clause": "Row 1, p. 1"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death, bodily injury and property damage to third parties for 3 years, subject to the limits in the schedule",
+     "quote": "Subject to the limits of liability as laid down in the Schedule hereto the Company will ... death of or bodily injury to any person including occupants carried in the vehicle (provided such occupants are not carried for hire or reward) ... damage to property other than property belonging to the ...",
+     "clause": "1, p. 3; 1(i), p. 3; 1(ii), p. 3; Section III, p. 2",
+     "note": "No figure for the property damage limit is printed. Employees injured in the course of employment are covered only as ..."
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "Listed selling price less 5% to 50% by age; over 5 years by agreement",
+     "quote": "The IDV of the vehicle (and any fitted accessories) is based on the manufacturer's listed selling price of the brand and model at the start of insurance or renewal adjusted for depreciation ... NotExceeding6 months | 5% ... Exceeding 4years but not exceeding 5 years | 50% ... IDV of vehicles beyond ...",
+     "clause": "Row 1, p. 1; p. 2",
+     "note": "Other steps: 15% (6 months to 1 year), 20% (1 to 2 years), 30% (2 to 3 years), 40% (3 to 4 years). The car is a ..."
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Rubber/plastic parts 50%, fibre glass 30%, glass nil, other parts nil to 50% by age",
+     "quote": "For all rubber/ nylon / plastic parts, tyres and tubes, batteries and air bags - 50% ... 2. For fibre glass components | - 30% 3. For all parts made of glass | - Nil ... Not exceeding 6 months ............................................................. Nil ... Exceeding 10 years. ...",
+     "clause": "1, p. 1; 4, p. 1",
+     "note": "Other parts by age: 5% (6 months to 1 year), 10% (1 to 2 years), 15% (2 to 3 years), 25% (3 to 4 years), 35% (4 to 5 ..."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Up to 15 Lakhs (death and permanent total disablement)",
+     "quote": "Section III Personal Accident Cover For Owner ... cum Driver: ... Benefit payment up to 15 Lakhs basis",
+     "clause": "Section III, p. 2",
+     "note": "An older IRDAI copy of the wording attached under this UIN caps the owner-driver cover at Rs. 2 lakhs (100% for death, ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Nil depreciation, engine and gear box protection, return to invoice, consumables, loss of key, tyre and rim, RSA, NCB protect, EV protect and others",
+     "quote": "NilDepreciation withoutexcess • • Engine andGear BoxProtection –Standard& Platinum • Return to Invoice MedicalExpense • • CourtesyCars PersonalEffects • Consumables • • Loss of Key PlatinumPA • • Tyreand Rim Protector • Pet Care • RSA • EMI protect • RTR • NCB Protect ...",
+     "clause": "Section III, p. 2",
+     "note": "Only add-ons opted and shown in the policy apply."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Use outside the limitations as to use, unauthorised driver, drunk driving, wear and tear and breakdown, outside the geographical area, contractual liability",
+     "quote": "being used otherwise than in accordance with the „Limitations as to Use‟ or ... being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause. ... any person driving the vehicle with the knowledge and consent of the ...",
+     "clause": "p. 6; 4, p. 1"
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV (insured's declared value)",
+     "quote": "will be deemed to be the „SUM INSURED‟ for the purpose of this policy which is fixed at the commencement of each policy period for the insured vehicle. ... for total loss / constructive total loss of the vehicle - the Insured's Declared Value (IDV) of the vehicle (including accessories thereon) as ...",
+     "clause": "p. 2; 6(a), p. 7",
+     "note": "Partial losses are paid at actual and reasonable repair cost less depreciation."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-1-year-own-damage-cover-bundled-with-3-years-liability-cover-irdan545rp0012v02201819/document/17315"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-1-year-own-damage-cover-bundled-with-3-years-liability-cover-irdan545rp0012v02201819/document/17326"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-1-year-own-damage-cover-bundled-with-3-years-liability-cover-irdan545rp0012v02201819/document/26425"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-1-year-own-damage-cover-bundled-with-3-years-liability-cover-irdan545rp0012v02201819/document/17301"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2018-08-30",
+   "summary": "A United India private car policy that bundles 1 year of own damage cover with 3 years of third party liability cover, plus compulsory personal accident cover for the owner cum driver with benefits up to 15 Lakhs. The IDV is the manufacturer's listed selling price less age-wise depreciation of 5% to 50%, and the car is a constructive total loss when repair costs exceed 75% of the IDV.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0013V01202021",
+   "name": "United Bharat Sookshma Udyam Suraksha",
+   "insurer": "united-india-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/united-bharat-sookshma-udyam-suraksha-irdan545rp0013v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0043V02199900",
+   "name": "Private Car Liability only policy",
+   "insurer": "united-india-insurance",
+   "category": "motor-car",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/private-car-liability-only-policy-irdan545rp0043v02199900",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, on the date of accident",
+     "quote": "Claim should be notified immediately on the date of accident through online intimation email to the , address mentioned in policy or through any other means",
+     "clause": "5(c), p. 3",
+     "note": "Notice must also be given in writing immediately on any accident, and every claim letter, writ or summons forwarded on ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Motor claim form, copy of vehicle documents, copy of driving licence, other documents for the claim",
+     "quote": "Basic Documents at the time of claim: Motor Claim Form –claim form may be downloaded from uiic co in website . . Copyof Vehicular documents ofthe Insured vehicle Copy of Driving Lic enseofper son dri ving att hetime ... Any other specific documents related to the claim",
+     "clause": "5(c), p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Use outside the limitations as to use, unauthorised driver, contractual liability, employee injury beyond the Motor Vehicles Act, self injury or intoxication (personal accident)",
+     "quote": "being used otherwise than in . accordancewiththe'Limitations as to Use' or b being driven by or is for the purpose . of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause . The Company shall not be liable in • respect of any claim arising out of ...",
+     "clause": "5(c), p. 3; p. 2",
+     "note": "The sheet says the detailed list of exclusions is as per the policy schedule."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "UIIC toll free 1800425 333 33, customercare@uiic.co.in or branch grievance cell",
+     "quote": "In case of anygrievance you may contact UIIC , through: • a Website: www uiic co in . . . . b TollFree Number: 1800425 333 33 • . • c .E -Mail: customercare@uiic .co .in • d You may also approach the grievance cell at . any of our branches with details of the grievance • Alternatively you may lodge ...",
+     "clause": "5(c), p. 3"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third party death, injury and property damage; owner-driver personal accident if opted",
+     "quote": "Section I:Motor Third PartyLiability–CoversLiability towards Third Party Death/Injury and Third Party Property Damage Section II : Motor Personal Accident driver (applicableonlyifoptedbytheInsuredinthepolicy) – covers for accidental death and Permanent total disabili ty o f the Owne r-driv er of ...",
+     "clause": "Row 1, p. 1",
+     "note": "Damage to the insured car is not covered: the policy is liability only."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India",
+     "quote": "in the event of accident caused by or arising out of the use of the Motor Vehicle anywhere in India",
+     "clause": "p. 2"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Third-party liability only",
+     "quote": "PrivateCar Liability only policy",
+     "clause": "Row 1, p. 1",
+     "note": "Owner-driver personal accident cover can be added if opted."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death or injury: as required by the Motor Vehicles Act; property damage: up to the limit in the schedule",
+     "quote": "death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ii) damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured up to the limit specified in the schedule.",
+     "clause": "p. 2",
+     "note": "The property damage limit is not printed in the customer information sheet. Any driver driving with the insured's ..."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "If opted: up to 15 Lakhs (death and permanent total disablement)",
+     "quote": "Personal Accident Cover For Owner - cum Driver (if Opted and shown in the Policy Schedule): Benefit payment up to 15 Lakhs basis ... (i) Death 100% | (iii) Loss of 50% ... one limb or sight of one eye ... two limbs 100% | Permanent 100%",
+     "clause": "Row 1, p. 1; p. 2",
+     "note": "Only if opted and shown in the schedule. The owner-driver must be the registered owner, the named insured and hold an ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Roadside assistance (RSA)",
+     "quote": "Add -onCovers available | RSA • *Addons which are Opted by the Insured and which are mentioned in the policy are only applicable",
+     "clause": "5(c), p. 3",
+     "note": "Only add-ons opted and shown in the policy apply."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Use outside the limitations as to use, unauthorised driver, contractual liability, employee injury beyond the Motor Vehicles Act",
+     "quote": "being used otherwise than in . accordancewiththe'Limitations as to Use' or b being driven by or is for the purpose . of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause . The Company shall not be liable in • respect of any claim arising out of ...",
+     "clause": "5(c), p. 3",
+     "note": "The sheet says the detailed list of exclusions is as per the policy schedule."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "Liability to third parties; personal accident benefit based, up to 15 Lakhs",
+     "quote": "Section I:Liability to Third Parties Section II : Personal Accident Cover for Owner-driver (applicable only if opted by the Insured in the policy) Benefit based – ... Benefit payment up to 15 Lakhs basis",
+     "clause": "Row 1, p. 1",
+     "note": "No IDV: the car itself is not insured."
+    }
+   },
+   "documents": [
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-liability-only-policy-irdan545rp0043v02199900/document/17293"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-liability-only-policy-irdan545rp0043v02199900/document/40104"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "A United India private car policy that covers only legal liability to third parties for death, bodily injury and property damage from accidents anywhere in India, with no cover for the car itself. Personal accident cover for the owner-driver, with benefits up to 15 Lakhs, applies only if opted, and roadside assistance is the add-on listed.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0044V02199900",
+   "name": "Goods Carrying Vehicle Liability only policy",
+   "insurer": "united-india-insurance",
+   "category": "motor-commercial",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-liability-only-policy-irdan545rp0044v02199900",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, on the date of the accident",
+     "quote": "Claim should be notified immediately on the date of accident ... Notice shall be given in writing to the Company . immediately upon the occurrence of any accident",
+     "clause": "5(c), p. 3",
+     "note": "Every letter, claim, writ, summons or process must also be forwarded to the insurer immediately on receipt."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, RC and vehicle documents, driver's licence, other documents as needed",
+     "quote": "Basic Documents at the time of claim: Motor Claim Form –claim form may be downloaded from uiic co in website . . Copy of RC and Vehicle Documents of the Insured vehicle Copy of Dr iving License of person dri ving at the time of loss Any other specific documents related to the claim",
+     "clause": "5(c), p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Use outside the Limitations as to Use, unauthorised driver, contractual liability, employee injury beyond the Motor Vehicles Act, PA self injury or intoxication",
+     "quote": "being used otherwise than in accordance with the 'Limitations as to Use' or b.being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause. ... The Company shall not be liable in respect of any claim arising out of ...",
+     "clause": "5(c), p. 3; p. 3",
+     "note": "From the CIS, which says the detailed list of exclusions is as per the policy schedule. No policy wording is attached."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Policy issuing office or UIIC: toll-free 1800 425 333 33, customercare@uiic.co.in, any branch grievance cell or the UGMS portal",
+     "quote": "Please contact your Policy issuing office details of which are mentioned , in your Policy Schedule • In case of any grievance you may contact UIIC , through: • a Website: www uiic co in . . . . • b Toll Free Number: 1800 425 333 33 . • c .E -Mail: customercare@uiic .co .in • d You may also approach ...",
+     "clause": "5(d), p. 6"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third-party death, injury and property damage; owner-driver death and permanent total disablement",
+     "quote": "Section I :Motor Third Party Liability Covers Liability – towardsThirdPartyDeath/InjuryandThirdPartyProperty Damage Section II : Motor Personal Accident driver for Owner cum Driver – Covers DeathandPermanent TotalDisablement of the Owner cum driver of the Insured vehicle",
+     "clause": "Row 1, p. 1"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India",
+     "quote": "of the Motor Vehicle anywhere in India",
+     "clause": "p. 2"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Liability only",
+     "quote": "Goods Carrying Vehicle Liability only policy ... Section I : Liability to Third Parties Section II : Personal Accident Cover for Owner cum driver",
+     "clause": "Row 1, p. 1",
+     "note": "No own damage section."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death or injury: as the Motor Vehicles Act requires; property damage: up to the schedule limit",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ... ii) damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured up to the limit specified in the schedule. ...",
+     "clause": "p. 2; 2, p. 2",
+     "note": "The property damage limit is not printed in the CIS."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Up to Rs 15 lakh (death 100%, one limb or one eye 50%)",
+     "quote": "Personal Accident Cover For Owner cum Driver: Benefit payment up to 15 Lakhs basis ... (i) Death | 100% | (iii) Loss of one limb or sight of one eye | 50% ... (ii) Loss of two limbs or sight of two eyes or one limb and sight of one eye | 100% | (iv) Permanent total disableme ntfrom injuries other ...",
+     "clause": "Row 1, p. 1; p. 3; 5(a), p. 3; 5(b), p. 3; 5(c), p. 3",
+     "note": "Only if the owner-driver is the registered owner, the named insured and holds an effective driving licence. The ..."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Use outside the Limitations as to Use, unauthorised driver, contractual liability, PA claims under the influence of liquor or drugs",
+     "quote": "being used otherwise than in accordance with the 'Limitations as to Use' or b.being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause. ... The Company shall not be liable in respect of any claim arising out of ...",
+     "clause": "5(c), p. 3; p. 3",
+     "note": "The CIS says the detailed list of exclusions is as per the policy schedule."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "Liability limits; owner-driver PA benefit based, up to Rs 15 lakh",
+     "quote": "Section I : Liability to Third Parties Section II : Personal Accident Cover for Owner cum driver Benefit based ... Benefit payment up to 15 Lakhs basis ... to the Limit of liability as laid down in the schedule",
+     "clause": "Row 1, p. 1; p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-liability-only-policy-irdan545rp0044v02199900/document/17286"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-liability-only-policy-irdan545rp0044v02199900/document/17295"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-liability-only-policy-irdan545rp0044v02199900/document/40096"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-liability-only-policy-irdan545rp0044v02199900/document/40101"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "UIIC's Goods Carrying Vehicle Liability only policy covers the insured's legal liability for third-party death, injury and property damage caused by the vehicle anywhere in India, with personal accident cover for the owner cum driver. The owner-driver benefit is up to 15 lakhs, and on cancellation premium for the unexpired period is refunded if no claim was made, with a minimum premium of Rs.100 kept.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0045V02199900",
+   "name": "Miscellaneous and Special type of Vehicle Liability only Policy",
+   "insurer": "united-india-insurance",
+   "category": "motor-commercial",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/miscellaneous-and-special-type-of-vehicle-liability-only-policy-irdan545rp0045v02199900",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, on the date of accident",
+     "quote": "Claim should be notified immediately on the date of accident through online intimation email to the , address mentioned in policy or through any other means",
+     "clause": "5(c), p. 3",
+     "note": "Notice must also be given in writing immediately on any accident, and every claim letter, writ or summons forwarded on ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Motor claim form, copy of RC and vehicle documents, copy of driving licence, other documents for the claim",
+     "quote": "Basic Documents at the time of claim: Motor Claim Form –claim form may be downloaded from uiic co in website . . Copy of RC and Vehicle documents of the Insured vehicle Copyof Driving Licenseofpersondriving atthetime ... Any other specific documents related to the claim",
+     "clause": "5(c), p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Use outside the limitations as to use, unlicensed or unauthorised driver, contractual liability, employee injury beyond the Motor Vehicles Act, self injury or intoxication (personal accident)",
+     "quote": "being used otherwise than in . accordance with the 'Limitations as to Use' or b being driven by or is for the purpose . of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause . The Company shall not be liable in • respect of any claim arising out ...",
+     "clause": "5(c), p. 3; p. 2",
+     "note": "The sheet says the detailed list of exclusions is as per the policy schedule."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "UIIC toll free 1800 425 333 33, customercare@uiic.co.in, branch grievance cell or UGMS portal",
+     "quote": "In case of any grievance you may contact UIIC , through: • a Website: www uiic co in . . . . • b Toll Free Number: 1800 425 333 33 . • c .E -Mail: customercare@uiic .co .in • d You may also approach the grievance cell at . any of our branches with details of the grievance • e You may lodge a ...",
+     "clause": "5(c), p. 3"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third party death, injury and property damage; owner cum driver personal accident",
+     "quote": "Section I:Motor Third PartyLiability Covers Liability – towards Third Party Death/Injury and Third Party Property Damage Section II : Motor Personal Accident driver for Owner cum Driver – Covers DeathandPermanent TotalDisablement of the Owner cum driver of the Insured vehicle",
+     "clause": "Row 1, p. 1",
+     "note": "Damage to the insured's own vehicle is not covered: the policy is liability only."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India",
+     "quote": "in the event of accident caused by or arising out of the use of the Motor Vehicle anywhere in India",
+     "clause": "p. 2"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Liability only: third party liability plus owner cum driver personal accident",
+     "quote": "Miscellaneous and Special type of Vehicle Liability only Policy ... Section I : Liability to Third Parties Section II : Personal Accident Cover for Owner cum driver",
+     "clause": "Row 1, p. 1",
+     "note": "There is no own damage section: the policy is liability only."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death and injury as the Motor Vehicles Act requires; property damage up to the schedule limit",
+     "quote": "the Company will indemnify the Section insured in the event of accident caused by or arising out of the use of the Motor Vehicle anywhere in India ... i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ... ii) damage to property ...",
+     "clause": "p. 2",
+     "note": "The property damage limit is not printed in the customer information sheet; it is in the schedule. Claimant's costs and ..."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Up to 15 Lakhs for death or permanent total disablement",
+     "quote": "Section Personal Accident Cover For Owner - cum Driver: Benefit payment up to 15 Lakhs basis ... Section II - Compulsory Personal Accident (CPA) Accident for Owner cum Driver: ... (i) Death | 100% | (iii) Loss of one limb or sight of one eye | 50% ... (ii) Loss of two limbs or sight of two eyes or ...",
+     "clause": "Row 1, p. 1; p. 2",
+     "note": "Only one item is paid per occurrence, within the schedule sum for the period. Not payable for intentional self injury, ..."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Use outside the limitations as to use, unauthorised driver, contractual liability, employee injury beyond the Motor Vehicles Act, self injury and intoxication (PA)",
+     "quote": "being used otherwise than in . accordance with the 'Limitations as to Use' ... in the charge of any person other than a Driver as stated in the Driver's Clause ... respect of any claim arising out of any contractual liability ... Except so far as is necessary to meet the requirements of the Motor ...",
+     "clause": "5(c), p. 3; p. 2",
+     "note": "The sheet says the detailed list of exclusions is as per the policy schedule."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "Third party legal liability; owner-driver PA benefit based, up to 15 Lakhs",
+     "quote": "Structure Basis of Sum Insured (IDV) | Section I : Liability to Third Parties Section II : Personal Accident Cover for Owner cum driver Benefit based ... Section: Liability to Third Party For Third Party Death / bodily injury/Third Party Property Damage Section Personal Accident Cover For Owner - ...",
+     "clause": "Row 1, p. 1; p. 2",
+     "note": "No insured declared value applies: there is no own damage section."
+    }
+   },
+   "documents": [
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/miscellaneous-and-special-type-of-vehicle-liability-only-policy-irdan545rp0045v02199900/document/17288"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/miscellaneous-and-special-type-of-vehicle-liability-only-policy-irdan545rp0045v02199900/document/17289"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/miscellaneous-and-special-type-of-vehicle-liability-only-policy-irdan545rp0045v02199900/document/40099"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "A United India motor third party liability only policy for miscellaneous and special type vehicles, covering legal liability for third party death, bodily injury and property damage from accidents anywhere in India. It includes compulsory personal accident cover for the owner cum driver with benefits up to 15 lakhs for death and permanent total disablement.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0046V02199900",
+   "name": "Two Wheeler Liability only policy",
+   "insurer": "united-india-insurance",
+   "category": "motor-two-wheeler",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/two-wheeler-liability-only-policy-irdan545rp0046v02199900",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, on the date of the accident",
+     "quote": "Claim should be notified immediately on the date of accident ... Notice shall be given in writing to the Company . immediately upon the occurrence of any accident",
+     "clause": "5(c), p. 3",
+     "note": "Every letter, claim, writ, summons or process must also be forwarded to the insurer immediately on receipt."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, RC and vehicle documents, driver's licence, other documents as needed",
+     "quote": "Basic Documents at the time of claim: Motor Claim Form –claim form may be downloaded from uiic co in website . . Copy of RC and vehicle documents of the Insured vehicle Copyof Driving Licenseofpersondriving atthetime Any other specific documents related to the claim",
+     "clause": "5(c), p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Use outside the Limitations as to Use, unauthorised driver, contractual liability, employee injury beyond the Motor Vehicles Act, PA self injury or intoxication",
+     "quote": "being used otherwise than in . accordance with the 'Limitations as to Use' or b being driven by or is for the purpose . of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause ... respect of any claim arising out of any contractual liability ... ...",
+     "clause": "5(c), p. 3; 5, p. 2",
+     "note": "From the CIS, which says the detailed list of exclusions is as per the policy schedule. No policy wording is attached."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Policy issuing office or UIIC: toll-free 1800 425 333 33, customercare@uiic.co.in, any branch grievance cell",
+     "quote": "Please contact your Policy issuing office details of which are , mentioned in your Policy Schedule • In case of any grievance you may contact UIIC , through: • a Website: www uiic co in . . . . • b Toll Free Number: 1800 425 333 33 . • c .E -Mail: customercare@uiic .co .in • d You may also approach ...",
+     "clause": "5(c), p. 3"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third-party death, injury and property damage; owner-driver death and permanent total disability if opted",
+     "quote": "Section I:Motor Third PartyLiability Covers Liability – towards Third Party Death/Injury and Third Party Property Damage Section II : Motor Personal Accident driver for Owner cum Driver: (applicableonly ifoptedby the Insured inthe policy) – covers for accidental death and Permanent total disability ...",
+     "clause": "Row 1, p. 1"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India",
+     "quote": "of the Motor Vehicle anywhere in India",
+     "clause": "p. 2"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Liability only",
+     "quote": "Two Wheeler Liability only policy ... Section I : Liability to Third Parties Section II : Personal Accident Cover for Owner cum driver (applicable only if opted by the Insured in the policy)",
+     "clause": "Row 1, p. 1",
+     "note": "No own damage section."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death or injury: as the Motor Vehicles Act requires; property damage: up to the schedule limit",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ... ii) damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured up to the limit specified in the schedule. ...",
+     "clause": "p. 2; 2, p. 2",
+     "note": "The property damage limit is not printed in the CIS."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Up to Rs 15 lakh, if opted (death 100%, one limb or one eye 50%)",
+     "quote": "Personal Accident Cover For Owner - cum Driver (if Opted and shown in the Policy Schedule): Benefit payment up to 15 Lakhs basis ... (i) Death | 100% | (iii) Loss of one limb or sight of one eye | 50% ... (ii) Loss of two limbs or sight of two eyes or one limb and sight of one eye | 100% | (iv) ...",
+     "clause": "Row 1, p. 1; 5, p. 2; 5(a), p. 3; 5(b), p. 3; 5(c), p. 3",
+     "note": "Only if the owner-driver is the registered owner, the named insured and holds an effective driving licence."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Use outside the Limitations as to Use, unauthorised driver, contractual liability, PA claims under the influence of liquor or drugs",
+     "quote": "being used otherwise than in . accordance with the 'Limitations as to Use' or b being driven by or is for the purpose . of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause ... respect of any claim arising out of any contractual liability ... ...",
+     "clause": "5(c), p. 3; 5, p. 2",
+     "note": "The CIS says the detailed list of exclusions is as per the policy schedule."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "Liability limits; owner-driver PA benefit based, up to Rs 15 lakh",
+     "quote": "Section I : Liability to Third Parties Section II : Personal Accident Cover for Owner cum driver (applicable only if opted by the Insured in the policy) Benefit based ... Benefit payment up to 15 Lakhs basis",
+     "clause": "Row 1, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/two-wheeler-liability-only-policy-irdan545rp0046v02199900/document/17304"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/two-wheeler-liability-only-policy-irdan545rp0046v02199900/document/40106"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "UIIC's Two Wheeler Liability only policy covers the insured's legal liability for third-party death, injury and property damage caused by the two wheeler anywhere in India. Owner-driver personal accident cover of up to 15 lakhs applies only if opted and shown in the schedule, and on cancellation premium for the unexpired period is refunded if no claim was made, with a minimum premium of Rs.100 kept.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0047V02199900",
+   "name": "Private Car Package policy",
+   "insurer": "united-india-insurance",
+   "category": "motor-car",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/private-car-package-policy-irdan545rp0047v02199900",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately in writing; police at once for theft",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental loss or damage in the event of any claim ... In case of theft or criminal act which may be the subject of a claim under this Policy the insured shall give immediate notice to the police",
+     "clause": "p. 4",
+     "note": "The CIS says a claim should be notified immediately on the date of accident, and for theft immediate notice with FIR."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Motor claim form, driving licence copy, FIR for third party injury, death or theft, NOC for theft, KYC and RC if ownership changed",
+     "quote": "Motor Claim Form –claim form may be downloaded from uiic co in website . . KYC documents if there is any change in ownership Copy of Registration Certificate of the Insured vehicle if there is change in ownership Copy of Driving License of person driving at the ... FIR in case of TP Injury/Death ...",
+     "clause": "Section III, p. 2"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Outside the geographical area, contractual liability, use outside the limitations as to use, unauthorised driver, wear and tear and breakdown, drunk driving, nuclear risks, war",
+     "quote": "any accidental loss or damage and/or liability caused sustained or incurred outside the geographical area; 2. any claim arising out of any contractual liability; ... being used otherwise than in accordance with the ‘Limitations as to Use’ or ... being driven by or is for the purpose of being driven ...",
+     "clause": "p. 3; 2, p. 1; 4, p. 3; 5, p. 3",
+     "note": "When tyres and tubes are damaged along with the vehicle, the company pays 50% of the cost of replacement."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "UIIC toll free 1800425 333 33, customercare@uiic.co.in, branch grievance cell or UGMS portal",
+     "quote": "In case of any grievance you may contact UIIC , through: a Website: www uiic co in . . . . b TollFree Number: 1800425 333 33 . c .E -Mail: customercare@uiic .co .in d You may also approach the grievance cell at any of . our branches with details of the grievance e You may lodge a complaint in our ...",
+     "clause": "Section III, p. 2"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Own damage from fire, theft, riot, earthquake, flood and storms, accident, malicious act, terrorism, transit, landslide; third party liability; owner-driver personal accident",
+     "quote": "i) by fire explosion self ignition or lightning ; ii) by burglary housebreaking or theft ; iii) by riot and strike; iv) by earthquake (fire and shock damage); v) by flood typhoon hurricane storm tempest inundation cyclone hailstorm frost; vi) by accidental external means; vii) by malicious act; ...",
+     "clause": "1, p. 1; Section II, p. 2; Section III, p. 3",
+     "note": "Owner-driver personal accident applies only if opted, per the CIS. Towing to the nearest repairer is paid up to Rs. ..."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Package (own damage plus third party liability)",
+     "quote": "Section I : Own Damage - Indemnity based Section II : Liability to Third Parties Section III : Personal Accident Cover for Ownerdriver (applicableonly if opted by theInsured in the policy) Benefit based",
+     "clause": "Row 1, p. 1",
+     "note": "Owner-driver personal accident applies only if opted."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death, bodily injury and property damage to third parties, subject to the limits in the schedule",
+     "quote": "Subject to the limits of liability as laid down in the Schedule hereto the Company will indemnify the insured in the event of an accident caused by or arising out of the use of the vehicle against all sums which the insured shall become legally liable to pay in respect of :- 1. death of or bodily ...",
+     "clause": "1, p. 2",
+     "note": "No figure for the property damage limit is printed. Employees injured in the course of employment are covered only as ..."
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "Listed selling price less 5% to 50% by age; over 5 years by agreement",
+     "quote": "The IDV of the vehicle (and accessories if any fitted to the vehicle) is to be fixed on the basis of the manufacturer’s listed selling price of the brand and model as the vehicle insured at the commencement of insurance/renewal and adjusted for depreciation ... Not exceeding 6 months | 5% ... ...",
+     "clause": "p. 2; p. 2",
+     "note": "Other steps: 15% (6 months to 1 year), 20% (1 to 2 years), 30% (2 to 3 years), 40% (3 to 4 years). The car is a ..."
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Rubber/plastic parts 50%, fibre glass 30%, glass nil, other parts nil to 50% by age",
+     "quote": "(1) For all rubber/ nylon / plastic parts, tyres and tubes, batteries and air bags | - | 50% (2) For fibre glass components | - | 30% (3) For all parts made of glass | - | Nil ... Not exceeding 6 months. | Nil ... Exceeding 10 years. | 50%",
+     "clause": "1, p. 1",
+     "note": "Other parts by age: 5% (6 months to 1 year), 10% (1 to 2 years), 15% (2 to 3 years), 25% (3 to 4 years), 35% (4 to 5 ..."
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "20%, 25%, 35%, 45%, 50% for 1 to 5 claim-free years",
+     "quote": "The insured is entitled for a No Claim Bonus (NCB) on the Own Damage section of the policy, if no claim is made or pending during the preceding year (s), as per the following table: ... The preceding year | 20 % Preceding Two consecutive years | 25 % Preceding Three consecutive years | 35 % ...",
+     "clause": "p. 5",
+     "note": "An NCB protect add-on is offered."
+    },
+    "compulsory_deductible": {
+     "label": "Compulsory deductible",
+     "say": "Rs. 1000 (up to 1500cc), Rs. 2000 (over 1500cc)",
+     "quote": "Compulsory Excess: Not exceeding 1500cc Rs .1000 – Exceeding 1500cc –Rs .2000",
+     "clause": "Section III, p. 2",
+     "note": "Applies to each own damage claim."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Up to 15 Lakhs, if opted and shown in the policy schedule",
+     "quote": "Owner-Driver (if Opted and shown in the Policy ... Benefit payment up to 15 Lakhs basis ... Section III Compulsory Personal Accident (CPA) Cover for Owner-Driver resulting from accident (applicable only if optedby the Insured in the policy)",
+     "clause": "Section III, p. 2",
+     "note": "An older print of the policy wording (no UIN printed) caps the owner-driver cover at Rs. 2 lakhs in aggregate during ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Nil depreciation, engine and gear box protection, return to invoice, consumables, loss of key, tyre and rim, RSA, NCB protect, EV protect and others",
+     "quote": "Nil Depreciation without excess • Engine andGearBox Protection –Standard & Platinum • Return to Invoice MedicalExpense • • CourtesyCars PersonalEffects • Consumables • • Loss of Key PlatinumPA • • Tyre and Rim Protector • Pet Care • RSA • EMI protect • RTR • NCB Protect ...",
+     "clause": "Section III, p. 2",
+     "note": "Only add-ons opted and shown in the policy apply."
+    },
+    "cashless_garages": {
+     "label": "Cashless garages",
+     "say": "Yes, cashless or reimbursement",
+     "quote": "Repair basis -Indemnity with deduction for depreciation /excess applicable—cashless or reimbursement to Insured",
+     "clause": "Section III, p. 2",
+     "note": "No garage network is named."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Use outside the limitations as to use, unauthorised driver, drunk driving, wear and tear and breakdown, outside the geographical area, contractual liability",
+     "quote": "being used otherwise than in accordance with the ‘Limitations as to Use’ or ... being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause. ... any person driving the vehicle with the knowledge and consent of the ...",
+     "clause": "p. 3; 2, p. 1"
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV (insured's declared value)",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the insured vehicle. ... for total loss / constructive total loss of the vehicle - the Insured's Declared Value (IDV) ...",
+     "clause": "p. 2; 5(a), p. 4",
+     "note": "Partial losses are paid at actual and reasonable repair cost less depreciation."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-package-policy-irdan545rp0047v02199900/document/17316"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-package-policy-irdan545rp0047v02199900/document/17321"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-package-policy-irdan545rp0047v02199900/document/35122"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/private-car-package-policy-irdan545rp0047v02199900/document/17294"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "A United India private car package policy covering loss of or damage to the car from listed perils such as fire, theft, flood and accident, legal liability to third parties, and personal accident cover for the owner-driver. The IDV is the manufacturer's listed selling price less age-wise depreciation of 5% to 50%, and the no-claim bonus rises from 20% to 50% on the own damage premium.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0048V02199900",
+   "name": "Goods Carrying Vehicle Package Policy",
+   "insurer": "united-india-insurance",
+   "category": "motor-commercial",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-package-policy-irdan545rp0048v02199900",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, on the date of the accident; theft with FIR",
+     "quote": "Claim should be notified immediately on the date of accident ... In case of Theft of vehicle Insured to give , immediate notice to insurance company along-with FIR . Immediate Notice should be given to RTO about the theft of vehicle",
+     "clause": "Section IV, p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, RC and vehicle documents, driver's licence, FIR for TP injury or death or theft, NOC for theft",
+     "quote": "Motor Claim Form –claim form may be downloaded from uiic.co.in website KYC documents if there is any change in ownership Copy of RC and Vehicle documents of the Insured vehicle Copy of Driving License of person driving at the time of accident FIR in case of TP Injury/Death Case/Theft claim NOC in ...",
+     "clause": "p. 6"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Outside the Geographical Area, use outside the Limitations as to Use, unauthorised driver",
+     "quote": "any accidental loss damage and/or liability caused sustained or incurred outside the Geographical Area . • any accidental loss damage and/or liability caused sustained or incurred whilst the vehicle insured herein is • being used otherwise than in accordance with the 'Limitations as to Use' or • ...",
+     "clause": "Section IV, p. 2",
+     "note": "From the CIS, which lists only these major exclusions and says the detailed list is as per the policy schedule. No ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Policy issuing office or UIIC: toll-free 1800 425 333 33, customercare@uiic.co.in, any branch grievance cell or the UGMS portal",
+     "quote": "Please contact your Policy issuing office details of which are , mentioned in your Policy Schedule • In case of any grievance you may contact UIIC , through: a Website: www uiic co in . . . . b Toll Free Number: 1800 425 333 33 . c .E -Mail: customercare@uiic .co .in d You may also approach the ...",
+     "clause": "p. 6"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Own damage, third-party death, injury and property damage, towing a disabled vehicle, owner-driver PA",
+     "quote": "Section I: Motor Own Damage Covers damages to – vehicle due to perils listed in the policy Section II : Motor Third Party Liability – Covers LiabilitytowardsThirdPartyDeath/InjuryandThird Party Property Damage Section III: Towing Disabled Vehicles Section IV : Personal Accident cover for Owner cum ...",
+     "clause": "Row 1, p. 1; Section IV, p. 2",
+     "note": "The CIS says the list of own damage perils is as per the policy schedule. The towing section applies while the vehicle ..."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Package (own damage and third party)",
+     "quote": "Goods Carrying Vehicle Package policy ... Section I : Own Damage - Indemnity based Section II : Liability to Third Parties Section III: TowingDisabled Vehicles- Indemnity based Section IV : Personal Accident Cover for Owner cum driver Benefit based",
+     "clause": "Row 1, p. 1"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Legal liability for third-party injury, death and property damage",
+     "quote": "Section II Legal Liability to Third parties (TP) for personal injury Death and property damage resulting , from accident",
+     "clause": "Section IV, p. 2",
+     "note": "The CIS gives no limits for this section."
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "Listed selling price less 5% to 50% by age; agreed value over 5 years; CTL above 75% of IDV",
+     "quote": "The IDV of the vehicle (and any fitted accessories) is based on the manufacturer's listed selling price of the brand and model at the start of insurance or renewal adjusted for depreciation For vehicles , . over 5 years old and obsolete models the IDV is , determined by agreement between the ...",
+     "clause": "Row 1, p. 1",
+     "note": "Age scale: up to 6 months 5%, 6 months to 1 year 15%, 1 to 2 years 20%, 2 to 3 years 30%, 3 to 4 years 40%, 4 to 5 ..."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Up to Rs 15 lakh",
+     "quote": "Benefit payment up to 15 Lakhs. ... Section IV Compulsory Personal Accident (CPA) Cover for Owner cum Driver resulting from accident",
+     "clause": "Section IV, p. 2"
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Nil Depreciation, Return to Invoice, Consumables, RSA, EMI protect, EV Protect",
+     "quote": "NilDepreciation withoutexcess • Return to Invoice • Consumables • RSA • EMI protect • EV Protect • *Addons which are Opted by the Insured andwhicharementioned in thepolicy are only applicable",
+     "clause": "Section IV, p. 2",
+     "note": "Only add-ons opted and shown in the policy apply. The Passenger Carrying Vehicle Package CIS under the same UIN also ..."
+    },
+    "cashless_garages": {
+     "label": "Cashless garages",
+     "say": "Cashless or reimbursement on repair claims",
+     "quote": "Repair basis -Indemnity with deduction ... depreciation /excess applicable—cashless reimbursement to Insured",
+     "clause": "Section IV, p. 2",
+     "note": "From the Passenger Carrying Vehicle Package CIS filed under the same UIN; in the Goods CIS the same line is cut short. ..."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Outside the Geographical Area, use outside the Limitations as to Use, unauthorised driver",
+     "quote": "any accidental loss damage and/or liability caused sustained or incurred outside the Geographical Area . • any accidental loss damage and/or liability caused sustained or incurred whilst the vehicle insured herein is • being used otherwise than in accordance with the 'Limitations as to Use' or • ...",
+     "clause": "Section IV, p. 2",
+     "note": "The CIS says the detailed list of exclusions is as per the policy schedule."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV (own damage); benefit based (owner-driver PA)",
+     "quote": "Section I : Own Damage - Indemnity based ... Section IV : Personal Accident Cover for Owner cum driver Benefit based ... The IDV of the vehicle (and any fitted accessories) is based on the manufacturer's listed selling price of the brand and model at the start of insurance or renewal adjusted for ...",
+     "clause": "Row 1, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-package-policy-irdan545rp0048v02199900/document/17308"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-package-policy-irdan545rp0048v02199900/document/17282"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-package-policy-irdan545rp0048v02199900/document/17291"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/goods-carrying-vehicle-package-policy-irdan545rp0048v02199900/document/40095"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "UIIC's Goods Carrying Vehicle Package policy covers own damage to the vehicle up to its IDV, third-party liability, liability while towing one disabled vehicle, and personal accident cover for the owner cum driver of up to 15 lakhs. The vehicle is a constructive total loss when retrieval and repair cost exceeds 75% of the IDV, and add-ons such as Nil Depreciation, Return to Invoice and RSA are offered.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0052V02199900",
+   "name": "Two Wheeler Package policy",
+   "insurer": "united-india-insurance",
+   "category": "motor-two-wheeler",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/two-wheeler-package-policy-irdan545rp0052v02199900",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, in writing; theft also to the police immediately",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental loss or damage in the event of any claim ... In case of theft or criminal act which may be the subject of a claim under this Policy the insured shall give immediate notice to the police ... Claim ...",
+     "clause": "p. 4; p. 2",
+     "note": "The CIS adds that for theft, immediate notice goes to the insurer with the FIR, and the RTO is told."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, driver's licence, FIR for TP injury or death or theft, NOC for theft, KYC and RC on change of owner",
+     "quote": "Motor Claim Form –claim form may be downloaded from uiic.co.in website KYC documents if there is any change in ownership Copy of Registration Certificate of the Insured vehicle if there is change in ownership Copy of Driving License of person driving at the time of accident FIR in case of TP ...",
+     "clause": "p. 6",
+     "note": "From the CIS."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Wear and tear and breakdown, tyres alone, accessories theft alone, drink or drugs, outside the area, contractual liability, misuse, unauthorised driver, nuclear, war",
+     "quote": "a) consequential loss, depreciation, wear and tear, mechanical or electrical breakdown, failures or breakages; ... b) damage to tyres and tubes unless the vehicle insured is damaged at the same time in which case the liability of the company shall be limited to 50% of the cost of replacement. ... ...",
+     "clause": "4(a), p. 1; 4(b), p. 1; 4(c), p. 1; 4(d), p. 1; p. 3; 4, p. ",
+     "note": "From the attached policy wording, an older tariff-style print that carries no UIN; the CIS lists the outside-area, ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Policy issuing office or UIIC: toll-free 1800 425 333 33, customercare@uiic.co.in, any branch grievance cell or the UGMS portal",
+     "quote": "Please contact your Policy issuing office details of which are , mentioned in your Policy Schedule • In case of any grievance you may contact UIIC , through: a Website: www uiic co in . . . . b Toll Free Number: 1800 425 333 33 . ... c.E-Mail: customercare@uiic.co.in ... d. You may also approach ...",
+     "clause": "p. 6"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Fire, theft, riot, earthquake, flood and storm, accident, malicious act, terrorism, transit, landslide; third-party liability; owner-driver PA if opted",
+     "quote": "The Company will indemnify the insured against loss or damage to the vehicle insured hereunder and / or its accessories whilst thereon ... a) by fire explosion self ignition or lightning ; ... b) by burglary housebreaking or theft ; ... c) by riot and strike; ... d) by earthquake (fire and shock ...",
+     "clause": "Section I, p. 1; Row 1, p. 1"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Package (own damage and third party)",
+     "quote": "Two Wheeler Package policy ... Section I : Own Damage - Indemnity based Section II : Liability to Third Parties Section III : Personal Accident Cover for Owner-driver (applicable only if opted by the Insured in the policy) – Benefit based",
+     "clause": "Row 1, p. 1"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death, injury and property damage to others, within the schedule limits",
+     "quote": "Subject to the limits of liability as laid down in the Schedule hereto the Company will indemnify the insured in the event of an accident caused by or arising out of the use of the insured vehicle against all sums which the insured shall become legally liable to pay in respect of ... i) death of or ...",
+     "clause": "1, p. 2; 1(i), p. 2; 1(ii), p. 2",
+     "note": "The limits themselves are not printed. Employees' death or injury in the course of employment is covered only as far as ..."
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "Listed selling price less 5% to 50% by age; agreed value over 5 years; CTL above 75% of IDV",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the insured vehicle. ... The IDV of the vehicle (and sidecar/ accessories if any fitted to the vehicle) is to be fixed ...",
+     "clause": "p. 2; p. 2",
+     "note": "Age scale: up to 6 months 5%, 6 months to 1 year 15%, 1 to 2 years 20%, 2 to 3 years 30%, 3 to 4 years 40%, 4 to 5 ..."
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Rubber, plastic, tyres, batteries 50%; fibre glass 30%; glass nil; other parts nil to 50% by age",
+     "quote": "1. For all rubber/ nylon / plastic parts, tyres and tubes, batteries | - 50% ... 2. For fibre glass components - | 30% ... 3. For all parts made of glass - | Nil ... Not exceeding 6 months Nil | Nil | Exceeding 3 years but not exceeding 4 years | 25% ... Exceeding 6 months but not exceeding 1 year ...",
+     "clause": "Section I, p. 1; 4, p. 1",
+     "note": "From the attached policy wording (an older tariff-style print with no UIN); the CIS does not print parts depreciation. ..."
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "20% to 50% of the own damage premium",
+     "quote": "The insured is entitled for a No Claim Bonus (NCB) on the Own Damage section of the policy, if no claim is made or pending during the preceding year (s), as per the following table: ... The preceding year | 20 % ... Preceding Two consecutive years | 25 % ... Preceding Three consecutive years | 35 % ...",
+     "clause": "p. 5",
+     "note": "From the attached policy wording; the CIS does not print the NCB scale."
+    },
+    "compulsory_deductible": {
+     "label": "Compulsory deductible",
+     "say": "Rs.100 per claim",
+     "quote": "The Company shall not be liable for each and every claim under Section - I (loss of or damage to the vehicle insured) of this Policy in respect of the deductible stated in the schedule . CompulsoryExcess: Deductible for Two wheeler : Rs .100/ -",
+     "clause": "p. 2"
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Up to Rs 15 lakh, if opted (death 100%, one limb or one eye 50%)",
+     "quote": "(if Opted and shown in the Policy Schedule) ... Benefit payment up to 15 Lakhs basis ... i) Death | 100% | iii) Loss of one limb or sight of one eye | 50% ... ii) Loss of two limbs or sight of two eyes or one limb and sight of one eye | 100% | iv) Permanent Total Disablement from injuries other ...",
+     "clause": "p. 2; Section III, p. 3; p. 3",
+     "note": "Amount from the CIS; scale from the attached policy wording. That wording (an older tariff-style print with no UIN) ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Nil Depreciation, Engine and Gear Box Protection, Return to Invoice, Consumables, Loss of Key, RSA, EMI protect, RTR, Tyre and Rim Protect, EV Protect, Medical Expenses Cover",
+     "quote": "• Nil Depreciation without excess EngineandGearBox Protection–Standard & • Platinum • Returnto Invoice Consumables • • Loss of Key RSA • • EMI protect RTR • Tyre and Rim Protect • EV Protect • Medical Expenses Cover • *Addons which are Opted by the Insured andwhichare mentionedinthe policyare only ...",
+     "clause": "p. 2",
+     "note": "From the CIS. Only add-ons opted and shown in the policy apply. 'RTR' is not explained."
+    },
+    "cashless_garages": {
+     "label": "Cashless garages",
+     "say": "Cashless or reimbursement on repair claims",
+     "quote": "Repair basis -Indemnity with deduction for . depreciation /excess applicable—cashless or reimbursement to Insured",
+     "clause": "p. 2",
+     "note": "No garage network is named."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Drink or drugs, misuse, unauthorised driver, wear and tear and breakdown, outside the area",
+     "quote": "d) any accidental loss or damage suffered whilst the insured or any person driving the vehicle with the knowledge and consent of the insured is under the influence of intoxicating liquor or drugs. ... a) being used otherwise than in accordance with the ‘Limitations as to Use’ or ... b) being driven ...",
+     "clause": "4(d), p. 1; p. 3; 4(a), p. 1",
+     "note": "From the attached policy wording; the CIS lists the outside-area, Limitations as to Use and Driver's clause exclusions."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV (own damage); benefit based (owner-driver PA)",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy ... Section I : Own Damage - Indemnity based ... – Benefit based",
+     "clause": "p. 2; Row 1, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/two-wheeler-package-policy-irdan545rp0052v02199900/document/17312"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/two-wheeler-package-policy-irdan545rp0052v02199900/document/35121"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/two-wheeler-package-policy-irdan545rp0052v02199900/document/17299"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/two-wheeler-package-policy-irdan545rp0052v02199900/document/17305"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "UIIC's Two Wheeler Package policy covers loss of or damage to the two wheeler up to its IDV from fire, theft, flood, accident and other listed perils, third-party liability, and, if opted, owner-driver personal accident cover of up to 15 lakhs. The CIS sets a compulsory deductible of Rs.100 for two wheelers, and the no-claim bonus runs from 20% to 50% on the own damage premium.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN545RP0272V01200708",
+   "name": "Burglary Standard Policy",
+   "insurer": "united-india-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/burglary-standard-policy-irdan545rp0272v01200708",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "UIIHLIP24090V052324",
+   "name": "Revised Family Medicare Policy (New policies issued after 1st April 2024)",
+   "insurer": "united-india-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/revised-family-medicare-policy-new-policies-issued-after-1st-april-2024-uiihlip24090v052324",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "One Year. Renewable annually.",
+     "quote": "One Year. Renewable annually.",
+     "clause": "5, p. 2"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
+     "quote": "Within 24 hours from the date of emergency hospitalisation ...",
+     "clause": "16(a), p. 18; 16(b), p. 18"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, medical practitioner/surgeon certificate, medical history, bills and receipts, discharge summary, diagnostic/hospital/chemist cash memos, doctors/surgeons/anesthetists receipts, implant bills/receipts/stickers, and any other document required by company/TPA",
+     "quote": "Duly completed claim form ... Attending medical ...",
+     "clause": "16(a), p. 19; 16(b), p. 19; 16(c), p. 19; 16(d), p. 19; 16(e"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "30 days from last necessary document; 45 days if investigation is needed",
+     "quote": "The Company shall settle or reject a claim, as the case may ...",
+     "clause": "2(i), p. 15; 2(iii), p. 15",
+     "note": "Delay attracts interest at a rate 2% above the bank rate ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED, specified disease/procedure waiting, 30-day waiting, investigation and evaluation, rest cure, change of gender, cosmetic/plastic surgery, hazardous sports, alcoholism/drug abuse, domiciliary hospitalisation, OPD, self-inflicted injury or attempted suicide",
+     "quote": "Pre-Existing Diseases (Code – Excl01) ... Specified ...",
+     "clause": "1, p. 11; 2, p. 11; 2(vi), p. 11; 4, p. 12; 5, p. 12; 7, p. "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "UIIC website/toll-free/e-mail/courier or branch grievance cell, then grievance officer at customercare@uiic.co.in",
+     "quote": "In case of any grievance, the Insured Person may contact ...",
+     "clause": "14, p. 17"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 ...",
+     "clause": "2(vi), p. 11",
+     "note": "Does not apply to accident claims, and does not apply if ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "48 months",
+     "quote": "Expenses related to the treatment of a pre-existing disease ...",
+     "clause": "1, p. 11",
+     "note": "If sum insured is enhanced, the exclusion applies afresh to ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months and 48 months",
+     "quote": "Expenses related to the treatment of the listed Conditions, ...",
+     "clause": "2(i), p. 11",
+     "note": "Table A has a two years waiting period and Table B has a ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Table A two-year conditions and Table B four-year conditions as listed in the policy",
+     "quote": "Table A. Two years waiting period Non infective Arthritis | ...",
+     "clause": "2(vi), p. 11"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "eight continuous years",
+     "quote": "After completion of eight continuous years under the policy ...",
+     "clause": "9, p. 16",
+     "note": "For enhanced sums insured, eight continuous years applies ..."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Porting allowed; apply at least 45 days before and not earlier than 60 days from renewal date",
+     "quote": "The Insured Person will have the option to port the policy ...",
+     "clause": "12, p. 16"
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Yes, ordinarily life-long renewable",
+     "quote": "The policy is ordinarily life-long renewable, except on ...",
+     "clause": "p. 1",
+     "note": "The policy wording says the policy is ordinarily renewable ..."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience",
+     "quote": "No loading shall apply on renewals based on individual ...",
+     "clause": "15, p. 17"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Excl04 to Excl18 plus specific permanent exclusions including domiciliary hospitalisation, OPD and intentional self-inflicted injury or attempted suicide",
+     "quote": "Investigation & Evaluation (Code – Excl04) ... Rest Cure, ...",
+     "clause": "4, p. 12; 5, p. 12; 6, p. 12; 7, p. 13; 8, p. 13; 9, p. 13; "
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "The geographical scope of this Policy applies to events ...",
+     "clause": "16(b)(vi), p. 20"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "15 days",
+     "quote": "The Insured Person shall be allowed free look period of 15 ...",
+     "clause": "7, p. 16",
+     "note": "Applies to new Family Medicare policies, not renewals or ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "At the end of the policy period, the policy shall terminate ...",
+     "clause": "15, p. 17",
+     "note": "Coverage is not available during the grace period."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Adults: 18 years to 65 years; Dependent Children: 91 days to 17 years",
+     "quote": "Adults: 18 years and 65 years. ... Dependent Children: 91 ...",
+     "clause": "4(i), p. 1; 4(ii), p. 1; 4(iii), p. 1",
+     "note": "Beyond 65 years, only renewals are allowed."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Maternity Expenses and New Born Baby Cover; Daily Cash Allowance on Hospitalisation",
+     "quote": "B. Optional Covers: 1. Maternity Expenses and New Born Baby ...",
+     "clause": "8, p. 10; 8(b), p. 11"
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Coverage is not available during the grace period",
+     "quote": "Coverage is not available during the grace period.",
+     "clause": "15, p. 17"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "Rs. 5 Lacs: 1% of Sum Insured per day; Rs. 5 Lacs and above: 1% of Sum Insured or Single Occupancy Standard AC Room Charges, whichever is higher",
+     "quote": "Sum Insured | Limit (Rs.) per day Rs. 5 Lacs | 1% of Sum ...",
+     "clause": "1(i), p. 7"
+    },
+    "room_category": {
+     "label": "Room category allowed",
+     "say": "Rs. 5 Lacs and above: Single Occupancy Standard AC Room Charges, if higher than 1% of Sum Insured",
+     "quote": "Rs. 5 Lacs and Above | whichever is higher ... Single ...",
+     "clause": "1(i), p. 7; 44(iii), p. 6",
+     "note": "For sum insured below Rs. 5 Lacs, the policy states a ..."
+    },
+    "icu_limit": {
+     "label": "ICU limit",
+     "say": "Rs. 5 Lacs: 2% of Sum Insured per day; Rs. 5 Lacs and above: Actuals",
+     "quote": "Sum Insured | Limit (Rs.) per day Rs. 5 Lacs | 2% of Sum ...",
+     "clause": "1(ii), p. 8"
+    },
+    "proportionate_deduction": {
+     "label": "Proportionate deduction",
+     "say": "Yes, associated medical expenses are reduced in the same proportion if room rate exceeds the limit",
+     "quote": "In case of admission to a room at rates exceeding the ...",
+     "clause": "1.1(i), p. 8"
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "10% co-payment for persons with age of entry above 60 years",
+     "quote": "For persons with age of entry above 60 years in Family ...",
+     "clause": "16(b), p. 20"
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "Optional Daily Cash Allowance: deductible equal to first 24 hours Daily Cash Allowance on each hospitalisation",
+     "quote": "Daily Cash Allowance will not be payable for Day Care ...",
+     "clause": "8(b), p. 11",
+     "note": "This is part of an optional cover; the policy wording does ..."
+    },
+    "disease_sublimits": {
+     "label": "Disease or procedure sub-limits",
+     "say": "Cataract: 10% of Sum Insured up to Rs. 50,000 per eye; named mental illnesses: 25% of Sum Insured up to Rs. 3,00,000 per policy period",
+     "quote": "Expenses in respect of the Cataract surgeries will be ...",
+     "clause": "1.2, p. 8",
+     "note": "Named mental illnesses listed are Schizophrenia, Bipolar ..."
+    },
+    "pre_hospitalisation": {
+     "label": "Pre-hospitalisation cover",
+     "say": "30 days",
+     "quote": "Pre-hospitalisation Medical Expenses incurred due to an ...",
+     "clause": "2, p. 8",
+     "note": "Pre- and post-hospitalisation together are subject to a ..."
+    },
+    "post_hospitalisation": {
+     "label": "Post-hospitalisation cover",
+     "say": "60 days",
+     "quote": "Post- hospitalisation Medical Expenses incurred due to an ...",
+     "clause": "2, p. 8",
+     "note": "Pre- and post-hospitalisation together are subject to a ..."
+    },
+    "day_care": {
+     "label": "Day-care treatments",
+     "say": "All Day Care treatments covered",
+     "quote": "All Day Care treatments as per definition of Clause II.A.10 ...",
+     "clause": "1.1(iii), p. 8; 10, p. 2",
+     "note": "Treatment normally taken on an out-patient basis is not ..."
+    },
+    "domiciliary": {
+     "label": "Treatment at home",
+     "say": "Not covered",
+     "quote": "Any expenses incurred on Domiciliary Hospitalization.",
+     "clause": "18, p. 13"
+    },
+    "ayush": {
+     "label": "AYUSH treatment",
+     "say": "CIS: Ayurvedic/Homeopathic/Unani in registered AYUSH Hospital up to Rs. 10,000 / Rs. 15,000 / Rs. 25,000 by sum insured",
+     "quote": "Ayurvedic/Homeopathic/Unani treatment Covers expenses ...",
+     "clause": "p. 1",
+     "note": "Quoted from the Family Medicare CIS; the current policy ..."
+    },
+    "modern_treatments": {
+     "label": "Modern treatments",
+     "say": "Covered; listed modern treatments include robotic surgeries, oral chemotherapy, immunotherapy, deep brain stimulation and others",
+     "quote": "expenses incurred on the following procedures (wherever ...",
+     "clause": "5, p. 9",
+     "note": "Oral chemotherapy and immunotherapy-monoclonal antibody ..."
+    },
+    "organ_donor": {
+     "label": "Organ donor expenses",
+     "say": "Covered for donor in-patient hospitalisation expenses for harvesting the donated organ",
+     "quote": "We will cover the In-patient Hospitalization Medical ...",
+     "clause": "3, p. 8",
+     "note": "There is also a separate lump sum Organ Donor Benefit when ..."
+    },
+    "ambulance": {
+     "label": "Ambulance cover",
+     "say": "Road ambulance: 0.5% of Sum Insured up to Rs. 2,500 per event and 1% up to Rs. 5,000 per policy period",
+     "quote": "0.5% of the Sum Insured subject to a maximum of Rs. 2,500 ...",
+     "clause": "6(i), p. 9; 6(ii), p. 9",
+     "note": "The ambulance necessity must be certified by the treating ..."
+    },
+    "restoration": {
+     "label": "Restoration of sum insured",
+     "say": "100% restoration, once per policy period, for unrelated illness; available for SI from Rs. 3 lakhs and above",
+     "quote": "If the Sum Insured is exhausted completely or partially due ...",
+     "clause": "4, p. 9",
+     "note": "The maximum liability for a claim in a policy year cannot ..."
+    },
+    "consumables": {
+     "label": "Consumables and non-medical items",
+     "say": "Non-medical items are not payable unless specifically covered; sterilized gloves payable, unsterilized gloves not payable",
+     "quote": "Any item(s) or treatment specified in ‘List of Non-Medical ...",
+     "clause": "18, p. 13; p. 27; p. 26",
+     "note": "Annexure 1 contains a longer item-by-item ..."
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Optional: after 24 months, 10% of SI up to Rs. 40,000 normal / Rs. 60,000 caesarean, SI above Rs. 3 Lacs",
+     "quote": "Maternity Expenses We shall pay the Medical Expenses ...",
+     "clause": "8(a), p. 10",
+     "note": "This is not a base cover; it applies only if the optional ..."
+    },
+    "newborn": {
+     "label": "Newborn baby cover",
+     "say": "Optional: newborn covered from day one up to 90 days, inpatient only, up to 10% of SI",
+     "quote": "New born Baby shall be covered from day one up to the age ...",
+     "clause": "8(b), p. 10",
+     "note": "This applies only if the Maternity Expenses and New Born ..."
+    },
+    "mental_illness": {
+     "label": "Mental illness",
+     "say": "Covered for listed mental illnesses up to 25% of SI, maximum Rs. 3,00,000 per policy period",
+     "quote": "In case of following mental illnesses, the actual ...",
+     "clause": "1.2, p. 8",
+     "note": "Named mental illnesses also appear in Table B of the ..."
+    },
+    "health_checkup": {
+     "label": "Health check-up",
+     "say": "Every three claim-free years: up to 1% of average SI, max Rs. 5,000 per person / Rs. 10,000 per floater policy period",
+     "quote": "Expenses incurred towards cost of health check-up up to 1% ...",
+     "clause": "7, p. 10",
+     "note": "Health check-up must be done at hospitals/diagnostic centre ..."
+    },
+    "opd": {
+     "label": "Out-patient (OPD) cover",
+     "say": "OPD treatment excluded",
+     "quote": "Any expenses incurred on Out-patient treatment (OPD ...",
+     "clause": "18, p. 13"
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Available in network hospitals, subject to TPA pre-authorisation",
+     "quote": "Cashless facility for treatment in network hospitals only ...",
+     "clause": "16(a), p. 18; 16(b), p. 18"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "TPA for preauthorisation/processing if opted; settlement/rejection not by TPA",
+     "quote": "the Insured Person/Insured Person’s representative shall ...",
+     "clause": "16(iv), p. 18; 16(e), p. 20; 16(a), p. 20"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, Family Floater basis available",
+     "quote": "The Policy provides cover on an Individual or Family ...",
+     "clause": "I, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/revised-family-medicare-policy-new-policies-issued-after-1st-april-2024-uiihlip24090v052324/document/17190"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/revised-family-medicare-policy-new-policies-issued-after-1st-april-2024-uiihlip24090v052324/document/17193"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/revised-family-medicare-policy-new-policies-issued-after-1st-april-2024-uiihlip24090v052324/document/17192"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/revised-family-medicare-policy-new-policies-issued-after-1st-april-2024-uiihlip24090v052324/document/17188"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Family Medicare Policy is an indemnity health insurance policy available on an Individual or Family Floater basis for a one year term. It covers hospitalisation, all day care treatments, 30 days pre-hospitalisation, 60 days post-hospitalisation, restoration of 100% of sum insured once, and optional maternity with newborn cover and daily cash allowance.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "UIIHLIP26045V032526",
+   "name": "Arogya Sanjeevani Policy",
+   "insurer": "united-india-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/arogya-sanjeevani-policy-uiihlip26045v032526",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "One Year. Renewable annually.",
+     "quote": "Policy period means period of one policy year as mentioned ...",
+     "clause": "17, p. 7; 7(b), p. 1"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours prior to admission.",
+     "quote": "within the prescribed time limit as under: ... a) Within 24 ...",
+     "clause": "p. 14; Excl18(a), p. 15; Excl18(b), p. 15"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, medical certificate, medical history and bills, discharge summary, diagnostic/hospital/chemist cash memos, doctor/surgeon/anaesthetist receipts, implant bills/receipts/stickers, and any other document required by company/TPA.",
+     "quote": "a) Duly completed claim form ... b) Attending medical ...",
+     "clause": "Excl18(a), p. 15; Excl18(b), p. 15; Excl18(c), p. 15; Excl18"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; if investigation is needed, investigation within 30 days and settlement within 45 days.",
+     "quote": "i) The Company shall settle or reject a claim, as the case ...",
+     "clause": "Excl18(b)(i), p. 17; Excl18(b)(iii), p. 17; Excl18(b)(iv), p"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Waiting-period exclusions for PED, first 30 days and specified conditions, plus exclusions such as investigation and evaluation, rest cure, obesity surgery outside conditions, change of gender, cosmetic surgery, professional adventure sports, breach of law, domiciliary/OPD treatment and treatment outside India.",
+     "quote": "Excl01 Pre-Existing Diseases (Code-Excl01) ... Excl03 First ...",
+     "clause": "Excl01, p. 10; Excl03, p. 11; Excl02, p. 11; Excl04, p. 12; "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Policy issuing office or Uni-Customer Care Department at Regional Office first; then Uni-Customer Care Department, Head Office at customercare@uiic.co.in.",
+     "quote": "Grievance – In case of any grievance relating to servicing ...",
+     "clause": "p. 21"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "i) Expenses related to the treatment of any illness within ...",
+     "clause": "Excl03, p. 11",
+     "note": "Does not apply to accident claims if they are otherwise ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "i) Expenses related to the treatment of a disclosed ...",
+     "clause": "Excl01, p. 10",
+     "note": "Coverage after 36 months is subject to declaration at ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24/36 months",
+     "quote": "i) Expenses related to the treatment of the following ...",
+     "clause": "Excl02, p. 11; p. 11; p. 12",
+     "note": "24 months applies to the listed Table A conditions; 36 ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Benign ENT disorders, tonsillectomy, adenoidectomy, mastoidectomy, tympanoplasty, hysterectomy, benign tumours/cysts/polyps, BPH, cataract and age-related eye ailments, gastric/duodenal ulcer, gout/rheumatism, hernia, hydrocele, non-infective arthritis, piles/fissure/fistula, pilonidal sinus/sinusitis, spinal diseases, urinary/gall bladder/bile duct calculi, varicose veins/ulcers, joint replacement and age-related osteoarthritis/osteoporosis.",
+     "quote": "• Benign ENT disorders • Tonsillectomy • Adenoidectomy • ...",
+     "clause": "p. 11; p. 12; p. 5",
+     "note": "The policy wording list is shown in the value. The ..."
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "sixty continuous months",
+     "quote": "After completion of sixty continuous months of coverage ...",
+     "clause": "p. 14",
+     "note": "For enhanced sums insured, sixty continuous months applies ..."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Option to port to other insurers with accrued continuity benefits in waiting periods.",
+     "quote": "The Insured Person will have the option to port the Policy ...",
+     "clause": "p. 19",
+     "note": "Portability benefit applies to the extent of previous sum ..."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience.",
+     "quote": "ii. Renewal shall not be denied on the ground that the ...",
+     "clause": "p. 20; Excl18(b)(vi), p. 20"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Excl04 to Excl18 plus war, nuclear/chemical/biological attack, domiciliary hospitalisation and OPD, treatment outside India, and specified ICD code exclusions for disclosed existing diseases.",
+     "quote": "Excl04 Investigation & Evaluation (Code-Excl04) ... Excl05 ...",
+     "clause": "Excl04, p. 12; Excl05, p. 12; Excl06, p. 12; Excl07, p. 12; "
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only.",
+     "quote": "All medical treatment for the purpose of this insurance ...",
+     "clause": "p. 18"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Insured Person shall be allowed free look period of 30 ...",
+     "clause": "p. 20",
+     "note": "Applies to new Arogya Sanjeevani policies, not renewals or ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days for monthly premium mode.",
+     "quote": "The grace period for payment of the premium for all types ...",
+     "clause": "17, p. 3",
+     "note": "For installment premium, the policy also states 15 days for ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 60 years; dependent children 3 months to 25 years.",
+     "quote": "a) Any person aged between 18 years and 60 years can take ...",
+     "clause": "7(a), p. 1; 7(b), p. 1",
+     "note": "Entry-age details are from the prospectus."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Not available during grace period except for installment premium; available during installment grace period.",
+     "quote": "Coverage is not available during the grace period except in ...",
+     "clause": "p. 20; p. 20"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "Up to 2% of the sum insured, maximum Rs. 5000/- per day.",
+     "quote": "i) Room Rent, Boarding, Nursing Expenses as provided by the ...",
+     "clause": "28(i), p. 9"
+    },
+    "icu_limit": {
+     "label": "ICU limit",
+     "say": "Up to 5% of the sum insured, maximum Rs. 10,000/- per day.",
+     "quote": "ii) Intensive Care Unit (ICU) / Intensive Cardiac Care Unit ...",
+     "clause": "28(ii), p. 9"
+    },
+    "proportionate_deduction": {
+     "label": "Proportionate deduction",
+     "say": "Yes, proportionate deduction applies if room/ICU/ICCU rates exceed limits; medicines, implants and diagnostics are excepted.",
+     "quote": "2. In case of admission to a room/ICU/ICCU at rates ...",
+     "clause": "28(v), p. 9"
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "5% on each and every admissible claim.",
+     "quote": "Each and every claim under the Policy shall be subject to a ...",
+     "clause": "Excl18(b), p. 16"
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "NA",
+     "quote": "Sub-Limits Co-pay Deductible Any Other Limit | Home up to ...",
+     "clause": "p. 2",
+     "note": "The policy wording does not otherwise state a deductible; ..."
+    },
+    "disease_sublimits": {
+     "label": "Disease or procedure sub-limits",
+     "say": "Cataract: 25% of Sum Insured or Rs. 40,000/- per eye, whichever is lower; modern treatment methods: up to 50% of Sum Insured.",
+     "quote": "The company shall indemnify medical expenses incurred for ...",
+     "clause": "p. 9; p. 9"
+    },
+    "pre_hospitalisation": {
+     "label": "Pre-hospitalisation cover",
+     "say": "30 days prior to the date of admissible hospitalisation.",
+     "quote": "The company shall indemnify pre-hospitalisation medical ...",
+     "clause": "p. 9"
+    },
+    "post_hospitalisation": {
+     "label": "Post-hospitalisation cover",
+     "say": "60 days from the date of discharge from the hospital.",
+     "quote": "The company shall indemnify post hospitalisation medical ...",
+     "clause": "p. 9"
+    },
+    "day_care": {
+     "label": "Day-care treatments",
+     "say": "All the day care treatments.",
+     "quote": "iv. All the day care treatments ... Day Care Treatment ...",
+     "clause": "p. 9; 13, p. 3",
+     "note": "Treatment normally taken on an out-patient basis is not ..."
+    },
+    "domiciliary": {
+     "label": "Treatment at home",
+     "say": "Domiciliary hospitalisation excluded; epidemic/pandemic home care covered up to 10% of SI or Rs. 30,000 per person per policy period.",
+     "quote": "5.18 Any expenses incurred on Domiciliary Hospitalisation ...",
+     "clause": "Excl18(iii), p. 14; p. 10",
+     "note": "Home Care Treatment is only for epidemic/pandemic and is ..."
+    },
+    "ayush": {
+     "label": "AYUSH treatment",
+     "say": "AYUSH inpatient care up to the sum insured in any AYUSH Hospital.",
+     "quote": "The company shall indemnify medical expenses incurred for ...",
+     "clause": "p. 2",
+     "note": "Quoted from the prospectus; the provided policy wording ..."
+    },
+    "modern_treatments": {
+     "label": "Modern treatments",
+     "say": "Covered up to 50% of Sum Insured for listed procedures including robotic surgeries, oral chemotherapy, immunotherapy and stem cell therapy.",
+     "quote": "The following procedures will be covered (wherever ...",
+     "clause": "p. 9; 28(I), p. 10"
+    },
+    "ambulance": {
+     "label": "Ambulance cover",
+     "say": "Road ambulance up to Rs. 2000/- per hospitalisation.",
+     "quote": "v) Expenses incurred on road Ambulance subject to a maximum ...",
+     "clause": "28(v), p. 9",
+     "note": "No air ambulance cover is stated."
+    },
+    "consumables": {
+     "label": "Consumables and non-medical items",
+     "say": "List I items not covered; gloves and masks are listed as non-covered items.",
+     "quote": "List I – Items for which coverage is not available in the ...",
+     "clause": "p. 22; 28(I), p. 10"
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Excluded, except ectopic pregnancy and miscarriage due to accident.",
+     "quote": "Excl18 Maternity Expenses (Code-Excl18) ... i) Medical ...",
+     "clause": "Excl18, p. 14; Excl18(i), p. 14; Excl18(ii), p. 14"
+    },
+    "mental_illness": {
+     "label": "Mental illness",
+     "say": "Covered for hospitalisation following advice of a Mental Health Professional.",
+     "quote": "If during the Policy Period, the Insured Person(s) is ...",
+     "clause": "1, p. 1"
+    },
+    "opd": {
+     "label": "Out-patient (OPD) cover",
+     "say": "OPD Treatment excluded.",
+     "quote": "5.18 Any expenses incurred on Domiciliary Hospitalisation ...",
+     "clause": "Excl18(iii), p. 14"
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Available at network provider/PPN hospitals, subject to TPA pre-authorization.",
+     "quote": "Cashless Facility means a facility extended by the insurer ...",
+     "clause": "7, p. 2; Excl18(a), p. 15; Excl18(b), p. 15"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "TPA/company for processing; settlement and rejection by the company, not TPA.",
+     "quote": "the Insured Person/Insured Person’s representative shall ...",
+     "clause": "p. 14; Excl18(e), p. 16; Excl18(a), p. 16"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, Family Floater Sum Insured basis.",
+     "quote": "The Policy provides cover on an Individual Sum Insured ...",
+     "clause": "1, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/arogya-sanjeevani-policy-uiihlip26045v032526/document/17214"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/arogya-sanjeevani-policy-uiihlip26045v032526/document/17215"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/arogya-sanjeevani-policy-uiihlip26045v032526/document/17212"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/arogya-sanjeevani-policy-uiihlip26045v032526/document/17198"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Arogya Sanjeevani Policy is an indemnity health policy available on individual sum insured or family floater basis for a one year policy period. It has 30 days initial waiting, 36 months PED waiting, 5% co-pay on every claim, and room rent capped at 2% of sum insured subject to Rs. 5000/- per day.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "UIIHLIP26046V072526",
+   "name": "Family Medicare Policy",
+   "insurer": "united-india-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/family-medicare-policy-uiihlip26046v072526",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year, renewable annually",
+     "quote": "One Year. Renewable annually.",
+     "clause": "6, p. 2",
+     "note": "From the prospectus."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
+     "quote": "a) Within 24 hours from the date of emergency ...",
+     "clause": "16(a), p. 25; 16(b), p. 25",
+     "note": "Reimbursement documents are due within 15 days of discharge ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, doctor's certificate, bills with break-up and receipts, discharge summary, cash memos, doctors' receipts, implant bills and stickers, any other document asked for",
+     "quote": "a) Duly completed claim form ... b) Attending medical ...",
+     "clause": "16(a), p. 26; 16(b), p. 26; 16(c), p. 26; 16(d), p. 26; 16(e",
+     "note": "Original documents, within 15 days of discharge for ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from the last necessary document (45 days if investigated)",
+     "quote": "i) The Company shall settle or reject a claim, as the case ...",
+     "clause": "2(i), p. 21; 2(iii), p. 21",
+     "note": "Interest at 2% above the bank rate for delay. CIS: cashless ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED 36 months, listed conditions 24/36 months, illness in the first 30 days, diagnostic-only admissions, rest cure, obesity surgery outside the conditions, gender change, cosmetic surgery, professional hazardous sports, substance abuse, infertility, maternity, domiciliary hospitalisation, OPD, sleep disorders, external congenital defects, self-inflicted injury",
+     "quote": "Expenses related to the treatment of a pre-existing disease ...",
+     "clause": "1, p. 16; 2(i), p. 16; 2(vi), p. 16; 4, p. 17; 5, p. 18; 6, ",
+     "note": "The 30-day exclusion does not apply after more than twelve ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "UIIC customer care (1800 425 333 33, customercare@uiic.co.in) or branch grievance cell, then the grievance officer, then the Insurance Ombudsman",
+     "quote": "• Website : www.uiic.co.in • Toll free : 1800 425 333 33 • ...",
+     "clause": "14, p. 23",
+     "note": "Grievance may also be lodged at ..."
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "i. Expenses related to the treatment of any illness within ...",
+     "clause": "2(vi), p. 16",
+     "note": "Accidents excepted; not applied after more than twelve ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing disease ...",
+     "clause": "1, p. 16"
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months (36 months for Table B conditions)",
+     "quote": "Expenses related to the treatment of the listed Conditions, ...",
+     "clause": "2(i), p. 16",
+     "note": "Table B (36 months): joint replacement due to degenerative ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Table A, 24 months: arthritis, piles and fistula, ENT disorders, disc disorders, prostate, skin disorders, cataract, calculus, acid peptic diseases, uterine conditions, gout, varicose veins, hernia, PCOD, hydrocele, internal congenital anomaly, benign tumours; Table B, 36 months: joint replacement, osteoarthritis and osteoporosis, ARMD, named mental illnesses, neurodegenerative disorders",
+     "quote": "Table A. 24 months waiting period Non infective Arthritis | ...",
+     "clause": "2(vi), p. 16",
+     "note": "The internal congenital anomaly waiting period does not ..."
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "60 months",
+     "quote": "After completion of sixty continuous months of coverage ...",
+     "clause": "9, p. 22",
+     "note": "For an enhanced sum insured, the sixty months count from ..."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Yes, with accrued continuity benefits in waiting periods",
+     "quote": "The Insured Person will be provided facility to port the ...",
+     "clause": "12, p. 23",
+     "note": "Prospectus: apply at least 30 days but not earlier than 60 ..."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No claim-based loading at renewal",
+     "quote": "ii) Renewal shall not be denied on the ground that the ...",
+     "clause": "15, p. 24",
+     "note": "A risk loading for declared health conditions (up to 200% ..."
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Standard exclusions Excl04 to Excl18 plus war, nuclear/chemical/biological attack, domiciliary hospitalisation, OPD, non-medical items, sleep disorders, life support in a vegetative state, external congenital defects, hearing aids, dental, self-inflicted injury, spectacles, stem cell and growth hormone therapy, RFQMR/EECP and similar, vaccinations",
+     "quote": "4 Investigation & Evaluation (Code – Excl04) ... 5 Rest ...",
+     "clause": "4, p. 17; 5, p. 18; 6, p. 18; 7, p. 18; 8, p. 18; 9, p. 18; ",
+     "note": "Maternity (Excl18) is covered only under the optional ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "11. Territorial Limit The geographical scope of this Policy ...",
+     "clause": "16(b)(vi), p. 27"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Insured Person shall be allowed free look period of 30 ...",
+     "clause": "7, p. 22",
+     "note": "New policies only, not renewals or ports. Refund less ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days (15 days for monthly payment)",
+     "quote": "The grace period for payment of the premium for all types ...",
+     "clause": "18, p. 4; 15, p. 24"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Adults 18 to 60 years; children 91 days to 17 years",
+     "quote": "i) Adults: 18 years and 60 years. ... ii) Dependent ...",
+     "clause": "5(i), p. 1; 5(ii), p. 1",
+     "note": "From the prospectus. Children under 91 days only with the ..."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Maternity Expenses and New Born Baby Cover; Daily Cash Allowance on Hospitalisation",
+     "quote": "Optional Covers Maternity Expenses and New Born Baby Cover ...",
+     "clause": "p. 1",
+     "note": "Maternity option only for sums insured above Rs. 3 Lakhs."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Not covered during the grace period, except for instalment payers",
+     "quote": "Coverage is not available during the grace period except ...",
+     "clause": "15, p. 24"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "1% of Sum Insured per day (SI Rs. 5 Lakhs and above: 1% or single AC room, whichever is higher)",
+     "quote": "Rs. 5 Lakhs | 1% of Sum Insured Rs. 5 Lakhs and Above | ...",
+     "clause": "1(i), p. 11",
+     "note": "Room, boarding and nursing, all inclusive. Proportionate ..."
+    },
+    "room_category": {
+     "label": "Room category allowed",
+     "say": "Single occupancy standard AC room (SI Rs. 5 Lakhs and above); rupee limit below that",
+     "quote": "Rs. 5 Lakhs and Above | 1% of Sum Insured or Single ...",
+     "clause": "1(i), p. 11",
+     "note": "Single Occupancy Standard Air-Conditioned Room is defined ..."
+    },
+    "icu_limit": {
+     "label": "ICU limit",
+     "say": "2% of Sum Insured per day (actuals for SI Rs. 5 Lakhs and above)",
+     "quote": "Rs. 5 Lakhs | 2% of Sum Insured Rs. 5 Lakhs and Above | ...",
+     "clause": "1(ii), p. 11"
+    },
+    "proportionate_deduction": {
+     "label": "Proportionate deduction",
+     "say": "Yes, associated medical expenses reduced in proportion",
+     "quote": "In case of admission to a room at rates exceeding the ...",
+     "clause": "1.1(i), p. 11",
+     "note": "Associated medical expenses exclude pharmacy and ..."
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "None",
+     "quote": "ii. No co-pay",
+     "clause": "35, p. 4",
+     "note": "From the CIS; the wording prints no co-payment."
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "Only on the optional Daily Cash Allowance (first 24 hours' allowance)",
+     "quote": "Deductible equivalent to Daily Cash Allowance for the first ...",
+     "clause": "9(b), p. 15"
+    },
+    "disease_sublimits": {
+     "label": "Disease or procedure sub-limits",
+     "say": "Cataract 10% of SI up to Rs. 50,000 per eye; named mental illnesses 25% of SI up to Rs. 3,00,000; pre and post hospitalisation 10% of SI combined",
+     "quote": "Expenses in respect of the Cataract surgeries will be ...",
+     "clause": "1.2, p. 11; 2, p. 12; p. 20",
+     "note": "Home Care Treatment for epidemics is capped at 10% of SI or ..."
+    },
+    "pre_hospitalisation": {
+     "label": "Pre-hospitalisation cover",
+     "say": "30 days",
+     "quote": "i) Pre-hospitalisation Medical Expenses incurred due to an ...",
+     "clause": "2, p. 12",
+     "note": "Pre and post combined capped at 10% of Sum Insured; ..."
+    },
+    "post_hospitalisation": {
+     "label": "Post-hospitalisation cover",
+     "say": "60 days",
+     "quote": "ii) Post- hospitalisation Medical Expenses incurred due to ...",
+     "clause": "2, p. 12",
+     "note": "Pre and post combined capped at 10% of Sum Insured; ..."
+    },
+    "day_care": {
+     "label": "Day-care treatments",
+     "say": "All day care treatments covered",
+     "quote": "vi) All Day Care treatments as per definition of Clause ...",
+     "clause": "1(vi), p. 11"
+    },
+    "domiciliary": {
+     "label": "Treatment at home",
+     "say": "Excluded; home care for epidemics/pandemics up to 10% of SI or Rs. 30,000",
+     "quote": "3. Any expenses incurred on Domiciliary Hospitalisation. ...",
+     "clause": "18, p. 19; 7, p. 14",
+     "note": "Home care needs medical advice, daily monitoring and a ..."
+    },
+    "modern_treatments": {
+     "label": "Modern treatments",
+     "say": "Covered (listed procedures, no separate cap printed)",
+     "quote": "In case of an admissible claim under Clause III.A.1, ...",
+     "clause": "5, p. 13"
+    },
+    "organ_donor": {
+     "label": "Organ donor expenses",
+     "say": "Yes, donor's harvesting hospitalisation; plus 10% of SI lump sum if the insured donates",
+     "quote": "We will cover the In-patient Hospitalisation Medical ...",
+     "clause": "3, p. 12; 9, p. 14",
+     "note": "Not covered for the donor: pre and post hospitalisation, ..."
+    },
+    "ambulance": {
+     "label": "Ambulance cover",
+     "say": "Road: 0.5% of SI up to Rs. 2,500 per event; 1% of SI up to Rs. 5,000 per policy period",
+     "quote": "i) 0.5% of the Sum Insured subject to a maximum of Rs. ...",
+     "clause": "6(i), p. 13; 6(ii), p. 13",
+     "note": "Includes medically required transfers to another hospital ..."
+    },
+    "restoration": {
+     "label": "Restoration of sum insured",
+     "say": "100% of Sum Insured, once a year, unrelated illness only",
+     "quote": "a Restored Sum Insured equal to 100% of the Sum Insured ...",
+     "clause": "4, p. 12",
+     "note": "Works on partial exhaustion too; used only after the Sum ..."
+    },
+    "consumables": {
+     "label": "Consumables and non-medical items",
+     "say": "Not covered (non-medical items list), unless specifically covered",
+     "quote": "5. Any item(s) or treatment specified in ‘List of ...",
+     "clause": "18, p. 19; p. 31",
+     "note": "No optional consumables cover is offered."
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Optional: after 24 months, 10% of SI up to Rs. 40,000 (normal) / Rs. 60,000 (caesarean)",
+     "quote": "limited to two deliveries or terminations or either during ...",
+     "clause": "9(a), p. 15",
+     "note": "Not for those with two or more living children; insured or ..."
+    },
+    "newborn": {
+     "label": "Newborn baby cover",
+     "say": "Optional: day one to 90 days, up to 10% of SI",
+     "quote": "New born Baby shall be covered from day one up to the age ...",
+     "clause": "9(b), p. 15",
+     "note": "Beyond 90 days only on payment of premium; a baby of 91 to ..."
+    },
+    "mental_illness": {
+     "label": "Mental illness",
+     "say": "Covered; named illnesses up to 25% of SI, max Rs. 3,00,000, after 36 months",
+     "quote": "In case of following mental illnesses, the actual ...",
+     "clause": "1.2, p. 11; 2(vi), p. 16; p. 20",
+     "note": "Treatment must be on the advice of a Medical Practitioner ..."
+    },
+    "health_checkup": {
+     "label": "Health check-up",
+     "say": "Every 3 claim-free years: 1% of average SI, max Rs. 5,000 per person / Rs. 10,000 floater",
+     "quote": "Expenses incurred towards cost of health check-up up to 1% ...",
+     "clause": "8, p. 14",
+     "note": "At hospitals or centres authorised by the insurer; does not ..."
+    },
+    "opd": {
+     "label": "Out-patient (OPD) cover",
+     "say": "Not covered",
+     "quote": "4. Any expenses incurred on Out-patient treatment (OPD ...",
+     "clause": "18, p. 19"
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Yes, at network/PPN hospitals via the TPA",
+     "quote": "a) Cashless facility for treatment taken in a hospital is ...",
+     "clause": "16(a), p. 25; 16(b), p. 25",
+     "note": "Non-network hospitals: pay up-front and claim ..."
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "TPA processes claims; insurer settles or rejects",
+     "quote": "Servicing of claims i.e., claim admissions and assessments, ...",
+     "clause": "16(e), p. 27; 16(a), p. 27"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes",
+     "quote": "The Policy provides cover on an Individual or Family ...",
+     "clause": "I, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/family-medicare-policy-uiihlip26046v072526/document/17218"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/family-medicare-policy-uiihlip26046v072526/document/17221"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/family-medicare-policy-uiihlip26046v072526/document/17222"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/family-medicare-policy-uiihlip26046v072526/document/28223"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2014-03-28",
+   "summary": "A one-year family health indemnity policy from United India Insurance Company on an individual or family floater sum insured basis, with sum insured options from Rs. 3 lakhs to 25 lakhs and room rent of 1% of Sum Insured per day. It includes a once-a-year 100% restoration of sum insured, a no claim reward taken as a premium discount up to 50% or a cumulative bonus up to 200%, and optional maternity and daily cash covers.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "UIIHLIP26047V072526",
+   "name": "Individual Health Insurance Policy",
+   "insurer": "united-india-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/individual-health-insurance-policy-uiihlip26047v072526",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Platinum and Gold",
+     "quote": "ALL the plans i.e., Platinum and Gold",
+     "clause": "III, p. 10"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "One Year. Renewable annually.",
+     "quote": "One Year. Renewable annually.",
+     "clause": "5, p. 2",
+     "note": "From the prospectus."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission.",
+     "quote": "Within 24 hours from the date of emergency hospitalisation ...",
+     "clause": "16(a), p. 23; 16(b), p. 23"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, medical certificate, medical history, bills and receipts, discharge summary, diagnostic/chemist cash-memos, doctors’ receipts, implant bills/stickers and any other document required by company/TPA.",
+     "quote": "Duly completed claim form ... Attending medical ...",
+     "clause": "16(a), p. 24; 16(b), p. 24; 16(c), p. 24; 16(d), p. 24; 16(e"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; investigation cases: 45 days from last necessary document.",
+     "quote": "The Company shall settle or reject a claim, as the case may ...",
+     "clause": "2(i), p. 18; 2(iii), p. 18",
+     "note": "For delay, interest is payable at a rate 2% above the bank ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "30-day illness waiting period, PED waiting period, specified disease/procedure waiting periods, and major permanent exclusions including diagnostics-only admission, rest care, hazardous sports, substance abuse, unproven treatment, maternity, OPD, self-inflicted injury and congenital external defects.",
+     "quote": "Expenses related to the treatment of any illness within 30 ...",
+     "clause": "2(vi), p. 14; 1, p. 14; 2(i), p. 14; 4, p. 15; 5, p. 15; 9, ",
+     "note": "Waiting periods are stated as applicable only for Gold Plan."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Contact UIIC by website, toll-free, e-mail, courier or branch grievance cell; then grievance officer at customercare@uiic.co.in.",
+     "quote": "In case of any grievance, the Insured Person may contact ...",
+     "clause": "14, p. 21"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Waiting Periods (Only Applicable for Gold Plan) ... ...",
+     "clause": "IV, p. 14; 2(vi), p. 14",
+     "note": "Only applicable for Gold Plan. It does not apply to ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Waiting Periods (Only Applicable for Gold Plan) ... ...",
+     "clause": "IV, p. 14; 1, p. 14",
+     "note": "Only applicable for Gold Plan. If there is portability ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months and 36 months",
+     "quote": "Waiting Periods (Only Applicable for Gold Plan) ... ...",
+     "clause": "IV, p. 14; 2(i), p. 14",
+     "note": "Only applicable for Gold Plan. Table A has 24 months and ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Cataract; piles, fissures and fistula-in-ano; BPH; sinusitis; menorrhagia/fibromyoma/myoma/prolapse of uterus; gout and rheumatism; hernia; calculus diseases; hydrocele; congenital internal diseases; joint replacement due to degenerative condition; age-related osteoarthritis and osteoporosis; ARMD; neurodegenerative disorders.",
+     "quote": "Table A. 24 Months’ waiting period Cataract | Piles, ...",
+     "clause": "Excl02(vi), p. 6",
+     "note": "From the prospectus because the policy wording table text ..."
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "sixty continuous months",
+     "quote": "After completion of sixty continuous months of coverage ...",
+     "clause": "9, p. 20",
+     "note": "For enhanced sum insured, sixty continuous months applies ..."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Porting to other insurers allowed with accrued waiting-period continuity benefits.",
+     "quote": "The Insured Person will be provided facility to port the ...",
+     "clause": "12, p. 20"
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Renewable beyond 60 years; premium tables show renewal ages 61 years and above.",
+     "quote": "Beyond 60 years, only renewals are allowed. ... Premium for ...",
+     "clause": "4, p. 1; p. 21",
+     "note": "The policy wording also says the policy shall ordinarily be ..."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience.",
+     "quote": "No loading shall apply on renewals based on individual ...",
+     "clause": "15, p. 21"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Standard exclusions Excl04 to Excl18 and the listed specific permanent exclusions apply.",
+     "quote": "Standard Permanent Exclusions (Applicable for ALL Plans) ...",
+     "clause": "2(vi), p. 14; 4, p. 15; 5, p. 15; 6, p. 15; 7, p. 15; 8, p. "
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only.",
+     "quote": "The geographical scope of this Policy applies to events ...",
+     "clause": "16(b)(vi), p. 25"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Insured Person shall be allowed free look period of 30 ...",
+     "clause": "7, p. 19",
+     "note": "Applicable on new individual health insurance policies, not ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "At the end of the policy period, the policy shall terminate ...",
+     "clause": "15, p. 21",
+     "note": "The definition says the grace period is fifteen days where ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Adults: 18 years to 60 years; children: 91 days to 17 years. Platinum: adult 18 years to 35 years; Gold: 36 years to 60 years.",
+     "quote": "Any person residing in India and aged between 18 years and ...",
+     "clause": "4, p. 1",
+     "note": "From the prospectus. Beyond 60 years, only renewals are ..."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Daily Cash Allowance on Hospitalisation",
+     "quote": "Optional Cover is available only upon payment of additional ...",
+     "clause": "III, p. 10; 7, p. 13",
+     "note": "Options shown are Rs. 500, Rs. 1,000 or Rs. 2,000 per day ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Not available during grace period except when premium is paid in instalments.",
+     "quote": "Coverage is not available during the grace period except ...",
+     "clause": "15, p. 21"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "1% of Sum Insured per day or actual expenses, whichever is less.",
+     "quote": "Room, Boarding and Nursing expenses (all inclusive) ...",
+     "clause": "1, p. 10"
+    },
+    "icu_limit": {
+     "label": "ICU limit",
+     "say": "2% of Sum Insured per day or actual expenses, whichever is less.",
+     "quote": "Charges for accommodation in Intensive Care Unit (ICU)/ ...",
+     "clause": "1, p. 10"
+    },
+    "proportionate_deduction": {
+     "label": "Proportionate deduction",
+     "say": "Applies if room rent exceeds the limit; associated medical expenses are reduced proportionately.",
+     "quote": "In case of admission to a room at rates exceeding the ...",
+     "clause": "1.1(i), p. 11"
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "No co-payment.",
+     "quote": "ii. No co-payment",
+     "clause": "26, p. 4",
+     "note": "The prospectus also states co-payment is not applicable."
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "Optional Daily Cash: deductible equivalent to first 48 hours; no base deductible stated.",
+     "quote": "Deductible equivalent to Daily Cash Allowance for the first ...",
+     "clause": "p. 13",
+     "note": "This deductible is for the optional Daily Cash Allowance ..."
+    },
+    "disease_sublimits": {
+     "label": "Disease or procedure sub-limits",
+     "say": "Gold plan only: Cataract up to 25% of SI or Rs. 40,000 per eye; Hernia & Hysterectomy up to 25% of SI or Rs. 1,00,000.",
+     "quote": "(Applicable only for Gold plan) Surgery / Illness / Disease ...",
+     "clause": "1.2, p. 11",
+     "note": "Applicable only for Gold plan."
+    },
+    "pre_hospitalisation": {
+     "label": "Pre-hospitalisation cover",
+     "say": "30 days",
+     "quote": "Pre-hospitalisation Medical Expenses incurred due to an ...",
+     "clause": "2, p. 11",
+     "note": "For Gold, pre- and post-hospitalisation combined are ..."
+    },
+    "post_hospitalisation": {
+     "label": "Post-hospitalisation cover",
+     "say": "60 days",
+     "quote": "Post- hospitalisation Medical Expenses incurred due to an ...",
+     "clause": "2, p. 11",
+     "note": "For Gold, pre- and post-hospitalisation combined are ..."
+    },
+    "day_care": {
+     "label": "Day-care treatments",
+     "say": "All day care treatments covered.",
+     "quote": "All day care treatments as per definition in Clause II.A.12 ...",
+     "clause": "1, p. 10"
+    },
+    "domiciliary": {
+     "label": "Treatment at home",
+     "say": "Covered, but first three days not payable; subject to Annexure 3 limits and listed disease exclusions.",
+     "quote": "We will cover, on a reimbursement basis, expenses for ...",
+     "clause": "3, p. 11",
+     "note": "Annexure 3 gives annual limits by sum insured, for example ..."
+    },
+    "ayush": {
+     "label": "AYUSH treatment",
+     "say": "Covered.",
+     "quote": "AYUSH Treatment | Covered | Covered",
+     "clause": "26, p. 15",
+     "note": "From the prospectus table of benefits. The policy wording ..."
+    },
+    "modern_treatments": {
+     "label": "Modern treatments",
+     "say": "Covered for listed modern treatments, including robotic surgeries, oral chemotherapy, immunotherapy and stem cell therapy for specified hematological conditions.",
+     "quote": "In case of an admissible claim under Clause III.A.1, ...",
+     "clause": "5, p. 12"
+    },
+    "organ_donor": {
+     "label": "Organ donor expenses",
+     "say": "Covered for donor hospitalisation expenses, excluding cost of organ.",
+     "quote": "All hospitalisation expenses (excluding cost of organ) ...",
+     "clause": "1, p. 10"
+    },
+    "ambulance": {
+     "label": "Ambulance cover",
+     "say": "Road ambulance up to Rs. 2500 per person per policy period.",
+     "quote": "We will cover the costs incurred up to Rs. 2500 per person ...",
+     "clause": "4, p. 12",
+     "note": "No air ambulance cover is stated."
+    },
+    "consumables": {
+     "label": "Consumables and non-medical items",
+     "say": "Non-medical expenses not payable unless specifically covered; sterilized gloves payable, unsterilized gloves not payable.",
+     "quote": "Any item(s) or treatment specified in ‘List of Non-Medical ...",
+     "clause": "18, p. 17; p. 28",
+     "note": "Annexure 1 contains item-wise payable and non-payable ..."
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Excluded except ectopic pregnancy; miscarriage excluded unless due to accident.",
+     "quote": "Medical treatment expenses traceable to childbirth ...",
+     "clause": "18, p. 17"
+    },
+    "newborn": {
+     "label": "Newborn baby cover",
+     "say": "Not covered from birth; midterm inclusion from 91 days to 180 days if born to insured mother.",
+     "quote": "Midterm inclusion of family members is allowed at pro-rata ...",
+     "clause": "4, p. 1",
+     "note": "From the prospectus."
+    },
+    "mental_illness": {
+     "label": "Mental illness",
+     "say": "Covered under base cover when medically necessary and advised by a Mental Health Professional; domiciliary psychiatric/psychosomatic disorders excluded.",
+     "quote": "The Policy provides base coverage as described below in ...",
+     "clause": "III, p. 10; 3, p. 11"
+    },
+    "health_checkup": {
+     "label": "Health check-up",
+     "say": "Every three claim-free years: up to 1% of average SI of preceding 3 policy years, max Rs. 5,000 per person per policy period.",
+     "quote": "We will cover expenses incurred towards the cost of health ...",
+     "clause": "6, p. 12"
+    },
+    "opd": {
+     "label": "Out-patient (OPD) cover",
+     "say": "OPD excluded.",
+     "quote": "Any expenses incurred on Out-patient treatment (OPD ...",
+     "clause": "18, p. 17"
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Cashless facility in network provider/PPN hospitals, subject to TPA pre-authorization.",
+     "quote": "Cashless facility for treatment taken in a hospital is ...",
+     "clause": "16(a), p. 23; 16(b), p. 23"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "TPA services pre-authorisation and processing; claim settlement/rejection is not by the TPA.",
+     "quote": "Services offered by TPA Servicing of claims i.e., claim ...",
+     "clause": "16(e), p. 24; 16(a), p. 25"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "No; individual sum insured basis only.",
+     "quote": "The Policy provides cover on an Individual Sum Insured ...",
+     "clause": "2, p. 1",
+     "note": "From the prospectus."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/individual-health-insurance-policy-uiihlip26047v072526/document/17222"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/individual-health-insurance-policy-uiihlip26047v072526/document/17228"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/individual-health-insurance-policy-uiihlip26047v072526/document/17213"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/individual-health-insurance-policy-uiihlip26047v072526/document/17203"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "This is an indemnity health policy with Platinum and Gold plans on an individual sum insured basis. It covers inpatient hospitalisation, all day care treatments, 30 days pre-hospitalisation, 60 days post-hospitalisation, road ambulance up to Rs. 2500 and optional daily cash.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "UIIHLIP26049V042526",
+   "name": "Super Top-up Medicare Policy",
+   "insurer": "united-india-insurance",
+   "category": "health-topup",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/super-top-up-medicare-policy-uiihlip26049v042526",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Individual Sum Insured basis; Family Floater Sum Insured basis",
+     "quote": "The Policy provides cover on an Individual or Family Floater Sum Insured basis. A separate Sum Insured for each Insured Person, as specified in the Policy Schedule is provided under Individual Sum Insured basis while under Family Floater Sum Insured basis, the Sum Insured limit is shared by the ...",
+     "clause": "3, p. 9",
+     "note": "These are cover bases, not named plan names."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "One Year. Renewable annually.",
+     "quote": "One Year. Renewable annually.",
+     "clause": "4, p. 2"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge; planned: at least 48 hours prior to admission",
+     "quote": "Upon the happening of any event which may give rise to a claim under this Policy, the Insured Person/Insured Person’s representative shall notify the TPA/company in writing providing all relevant information relating to claim including plan of treatment, policy number etc. within the prescribed ...",
+     "clause": "5.22(a), p. 20"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, photo ID, medical certificates/OT notes, hospital bills and receipts, discharge summary, diagnostic/chemist bills, doctors’ receipts, implant bills/stickers, MLR/FIR if applicable, NEFT/cancelled cheque, KYC above Rs. 1 Lakh, and any other document required",
+     "quote": "The claim is to be supported with the following original documents and submitted within the prescribed time limit. i) Duly completed claim form ii) Photo Identity proof of the patient iii) Attending medical practitioner’s / surgeon’s certificate regarding diagnosis/ nature of operation performed or ...",
+     "clause": "5.22(d), p. 20"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; investigation cases within 45 days",
+     "quote": "The Company shall settle or reject a claim, as the case may be, within 15 days from the date of receipt of last necessary document. ... where the circumstances of a claim warrant an investigation in the opinion of the Company, it shall initiate and complete such investigation at the earliest, in ...",
+     "clause": "5.9(i), p. 17; 5.9(iii), p. 17",
+     "note": "Delay attracts interest at 2% above the bank rate as stated in the policy."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED waiting period plus main permanent exclusions including investigation/evaluation, rest cure, obesity, change of gender, cosmetic surgery, hazardous sports, breach of law, alcohol/drug abuse, maternity, OPD, and vaccinations except specified cases",
+     "quote": "Expenses related to the treatment of disclosed pre-existing disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with us. ... Investigation & Evaluation (Code-Excl04) ... Rest Cure, ...",
+     "clause": "4.1, p. 13; 4.2, p. 14; 4.3, p. 14; 4.4, p. 14; 4.5, p. 14; "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Company website/toll-free/e-mail/courier/branch grievance cell first; then grievance officer; then Ombudsman or IRDAI IGMS",
+     "quote": "In case of any grievance the Insured Person may contact the company through: ... Website: www.uiic.co.in Toll free: 1800 425 333 33 ... E-mail: customercare@uiic.co.in Courier: Customer Care Department, Head Office, United India Insurance Co. Ltd., 24, Whites Road, Chennai, Tamil Nadu- 600014 ...",
+     "clause": "5.16, p. 18; p. 18; p. 19"
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of disclosed pre-existing disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with us.",
+     "clause": "4.1, p. 13",
+     "note": "Applies afresh to sum insured enhancement to the extent of the increase; reduced by prior coverage under portability ..."
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "sixty continuous months",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud. This period of sixty continuous ...",
+     "clause": "5.12, p. 18",
+     "note": "For enhanced sums insured, sixty continuous months applies from the date of enhancement only on the enhanced limits."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Portability allowed with accrued waiting-period continuity benefits, subject to IRDAI guidelines",
+     "quote": "The Insured Person will be provided facility to port the policy to other Insurers by applying to such Insurer to port the entire policy along with all the members of the family, if any, as per IRDAI guidelines related to portability. If such person is presently covered and has been continuously ...",
+     "clause": "5.15, p. 18"
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience",
+     "quote": "No loading shall apply on renewals based on individual claims experience.",
+     "clause": "5.10, p. 17"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Standard permanent exclusions Excl04 to Excl18, plus specific permanent exclusions including war, nuclear/radiation, certain stem-cell/growth hormone therapy, congenital external defects, routine eye/hearing aids, self-inflicted injury, RFQMR/ECP/EECP, dental unless specified, life support in vegetative state, non-medical expenses, OPD and vaccinations except specified cases",
+     "quote": "Investigation & Evaluation (Code-Excl04) ... Rest Cure, Rehabilitation and Respite Care (Code-Excl05) ... Obesity/ Weight Control (Code-Excl06) ... Change-of-Gender treatments (Code-Excl07) ... Cosmetic or Plastic Surgery (Code-Excl08) ... Hazardous or Adventure sports (Code- Excl09) ... Breach of ...",
+     "clause": "4.2, p. 14; 4.3, p. 14; 4.4, p. 14; 4.5, p. 14; 4.6, p. 14; ",
+     "note": "Excl12 appears as a separate printed code immediately after the alcoholism/drug/substance abuse exclusion."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only; claims payable in Indian Rupees",
+     "quote": "a) This Policy covers only medical/surgical treatment taken in India. b) Admissible claims shall be payable only in Indian Rupees.",
+     "clause": "5.21, p. 19"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The free look period shall be applicable on new Super Top-up Medicare policies and not on renewals or at the time of porting/migrating the policy. The Insured shall be allowed a free look period of 30 days from the date of receipt of the policy, whether received electronically or otherwise, to ...",
+     "clause": "5.6, p. 17",
+     "note": "Applies to new policies, not renewals or porting/migration."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly mode; 30 days in all other cases",
+     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where premium payment mode is monthly and thirty days in all other cases.",
+     "clause": "13, p. 5",
+     "note": "The renewal clause also states the policy can be renewed within the Grace Period of 30 days at the end of the policy ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Adults: 18 to 65 years; dependent children: 91 days to 18 years with parent covered",
+     "quote": "Any person aged between 18 years and 65 years can take this insurance for himself/herself and his/her family ... Dependent children between the age of 91 days and 18 years shall be covered provided either or both parents are covered concurrently. Children above 18 years will continue to be covered ...",
+     "clause": "3(a), p. 1; 3(b), p. 1",
+     "note": "The upper age limit will not apply to mentally challenged children."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Daily Cash Allowance on Hospitalisation",
+     "quote": "C. Optional Cover: ... Daily Cash Allowance on Hospitalisation",
+     "clause": "3.6, p. 12; 3.7, p. 13",
+     "note": "Limits depend on threshold: Rs. 500, Rs. 1000 or Rs. 2000 per day, with per policy period caps."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Coverage is not available during the grace period",
+     "quote": "At the end of the policy period, the policy shall terminate and can be renewed within the Grace Period of 30 days to maintain continuity of benefits without break in policy. Coverage is not available during the grace period.",
+     "clause": "5.10, p. 17"
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "Threshold/deductible options: Rs. 2 Lacs, 3 Lacs, 5 Lacs, 10 Lacs, 15 Lacs, 20 Lacs, 25 Lacs; 2 and 3 lacs not for fresh",
+     "quote": "Threshold means deductible which is a cost sharing requirement under the Policy that provides that the Insurer will not be liable for a specified rupee amount which will apply before any benefits are payable by the Insurer. It does not reduce the sum insured. ... THRESHOLD LIMIT | SUM INSURED 2 ...",
+     "clause": "B, p. 8; 5, p. 2",
+     "note": "The threshold is applicable in aggregate during the policy period."
+    },
+    "deductible_basis": {
+     "label": "Per claim or aggregate",
+     "say": "aggregate",
+     "quote": "The deductible is applicable in aggregate towards hospitalisation expenses incurred during the policy period by Insured (individual policy) or Insured family (in case of floater policy).",
+     "clause": "10, p. 5"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "Room, Boarding and Nursing expenses (all inclusive) as provided by the Hospital/Nursing Home",
+     "quote": "Room, Boarding and Nursing expenses (all inclusive) incurred as provided by the Hospital/Nursing Home including nursing care, RMO charges, Patient’s Diet Charges, IV Fluids/Blood transfusion/injection administration charges and similar expenses.",
+     "clause": "3.1, p. 9",
+     "note": "No separate daily rupee room-rent cap is printed in this clause."
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "No co-payment",
+     "quote": "No co-payment",
+     "clause": "27, p. 4",
+     "note": "The policy has a deductible/threshold and sub-limits; this answer is only about co-payment."
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Available in network provider/PPN hospitals, subject to TPA pre-authorisation",
+     "quote": "For the first claim under the Policy (i.e., the claim in which cumulative medical expenses exceeds the threshold) cashless facility shall be available provided all evidences and documents are produced prior to cashless authorization, to substantiate that the Cumulative Medical Expenses exceeds the ...",
+     "clause": "5.22(b)(i), p. 20; 5.22(b)(ii), p. 20; 5.22(b)(iii), p. 20"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "TPA services claims processing/pre-authorisation; settlement and rejection are not TPA services",
+     "quote": "Services Offered by TPA Servicing of claims i.e. claim admissions and assessments, under this Policy by way of pre-authorization of cashless treatment or processing of claims, as per the terms and conditions of the policy. The services offered by a TPA shall not include i ii | . Claim settlement ...",
+     "clause": "5.22(b), p. 22"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, Family Floater Sum Insured basis",
+     "quote": "The Policy provides cover on an Individual or Family Floater Sum Insured basis. A separate Sum Insured for each Insured Person, as specified in the Policy Schedule is provided under Individual Sum Insured basis while under Family Floater Sum Insured basis, the Sum Insured limit is shared by the ...",
+     "clause": "3, p. 9"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/super-top-up-medicare-policy-uiihlip26049v042526/document/17264"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/super-top-up-medicare-policy-uiihlip26049v042526/document/28210"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/super-top-up-medicare-policy-uiihlip26049v042526/document/17231"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/super-top-up-medicare-policy-uiihlip26049v042526/document/17232"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2013-09-13",
+   "summary": "Super Top-Up Medicare Policy is an annual health indemnity policy with individual or family floater sum insured basis and an aggregate threshold deductible. It covers medical or surgical treatment taken in India, with pre-existing diseases covered after 36 months of continuous coverage.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "UIIHLIP26050V032526",
+   "name": "Yuvaan Health Insurance Policy",
+   "insurer": "united-india-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/yuvaan-health-insurance-policy-uiihlip26050v032526",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
+     "quote": "a) Within 24 hours from the date of emergency ...",
+     "clause": "16(a), p. 22; 16(b), p. 22"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, medical certificate, medical history and bills, discharge summary, cash memos, payment receipts, implant bills/receipts/stickers, and any other document required by company/TPA",
+     "quote": "a) Duly completed claim form ... b) Attending medical ...",
+     "clause": "16(a), p. 23; 16(b), p. 23; 16(c), p. 23; 16(d), p. 23; 16(e"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; 45 days if investigation is required",
+     "quote": "i) The Company shall settle or reject a claim, as the case ...",
+     "clause": "2(i), p. 17; 2(iii), p. 18",
+     "note": "For delay in payment, the wording provides interest at a ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Waiting periods for PED, specified diseases and 30-day illness waiting period; major permanent exclusions include investigation/evaluation, rest cure, obesity surgery outside conditions, change of gender, cosmetic surgery, professional hazardous sports, breach of law, domiciliary hospitalisation and OPD",
+     "quote": "i) Expenses related to the treatment of a disclosed ...",
+     "clause": "1, p. 13; 2, p. 13; 4, p. 14; 5, p. 14; 6, p. 15; 7, p. 15; "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Contact UIIC website, toll free 1800 425 333 33, customercare@uiic.co.in, courier to Customer Care Department, or branch grievance cell; then grievance officer",
+     "quote": "In case of any grievance, the Insured Person may contact ...",
+     "clause": "14, p. 20"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "3. 30-Day Waiting Period (Code – Excl03) i) Expenses ...",
+     "clause": "2, p. 13",
+     "note": "Not applicable to accident claims, provided the claim is ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "12 months",
+     "quote": "i) Expenses related to the treatment of a disclosed ...",
+     "clause": "1, p. 13",
+     "note": "Applies to disclosed PEDs accepted by the insurer; on sum ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "12 months",
+     "quote": "i) Expenses related to the treatment of the listed ...",
+     "clause": "2, p. 13",
+     "note": "Not applicable for claims arising due to an accident; on ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Benign ENT/acid peptic/benign skin/cataract, gall bladder stones, hernia/hydrocele, urinary stones, fissure/fistula/hemorrhoids/pilonidal sinus/varicose veins, gout/rheumatism/non-infective arthritis, spinal diseases, PCOD/menorrhagia/fibromyoma/hysterectomy, internal congenital anomaly, benign tumors/cysts/polyps, and specified mental illnesses",
+     "quote": "v) List of specific diseases/procedures: a) Benign ENT ...",
+     "clause": "2, p. 13"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "sixty continuous months",
+     "quote": "After completion of sixty continuous months of coverage ...",
+     "clause": "9, p. 19",
+     "note": "For enhanced sum insured, sixty continuous months applies ..."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Porting to other insurers allowed with accrued continuity benefits in waiting periods",
+     "quote": "The Insured Person will be provided facility to port the ...",
+     "clause": "12, p. 20"
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No claim-based renewal loading",
+     "quote": "vi) No loading shall apply on renewals based on individual ...",
+     "clause": "15, p. 20"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Standard permanent exclusions Excl04 to Excl18 plus specific permanent exclusions including war, radiation/nuclear risks, domiciliary hospitalisation, OPD, non-medical expenses, sleep disorder, artificial life maintenance, excluded change of medicine system, circumcision, external congenital anomalies, hearing aids, preventive check-ups, dental treatment, specified existing diseases, self-inflicted injury, routine eye costs, stem cell exclusions, listed advanced/unproven treatments, durable equi",
+     "quote": "4 Investigation & Evaluation (Code – Excl04) ... 5 Rest ...",
+     "clause": "4, p. 14; 5, p. 14; 6, p. 15; 7, p. 15; 8, p. 15; 9, p. 15; "
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "11. Territorial Limit The geographical scope of this Policy ...",
+     "clause": "16(b)(vi), p. 25"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Insured Person shall be allowed free look period of 30 ...",
+     "clause": "7, p. 19",
+     "note": "Applies to new Yuvaan Health Insurance policies and not to ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly mode; 30 days in all other cases",
+     "quote": "The grace period for payment of the premium for all types ...",
+     "clause": "15, p. 3; 15, p. 20",
+     "note": "The renewal clause also states renewal within the Grace ..."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Waiver of Co-payment; Daily Cash Allowance on Hospitalisation",
+     "quote": "B. Optional Cover 1. Waiver of Co-payment If this cover is ...",
+     "clause": "6, p. 12",
+     "note": "Daily Cash Allowance options shown are Rs. 500 per day up ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "No coverage during renewal grace period; coverage during instalment grace period if instalment premiums are paid during the policy period",
+     "quote": "Coverage need not be available during the period for which ...",
+     "clause": "15, p. 3; 15, p. 20"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "Up to Rs. 10 Lakhs: Rs. 3000 per day or Shared Accommodation, whichever is higher; above Rs. 10 Lakhs: Rs. 5000 per day or Shared Accommodation, whichever is higher",
+     "quote": "Sum Insured | Limit (Rs.) per day Up to Rs. 10 Lakhs | Rs. ...",
+     "clause": "1, p. 10"
+    },
+    "room_category": {
+     "label": "Room category allowed",
+     "say": "Shared Accommodation, meaning twin-sharing room; multi-bed ward including general ward is included",
+     "quote": "22. Shared Accommodation means a twin-sharing room. This ...",
+     "clause": "42(iii), p. 7; 1, p. 10"
+    },
+    "proportionate_deduction": {
+     "label": "Proportionate deduction",
+     "say": "Yes, associated medical expenses are reduced in the same proportion",
+     "quote": "i) PROPORTIONATE PAYMENT CLAUSE: In case of admission to a ...",
+     "clause": "1.1(i), p. 10",
+     "note": "Proportionate deductions are not applied where differential ..."
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "Zone C premium: 15% co-pay for Zone A treatment; Zone B premium: 10% co-pay for Zone A treatment",
+     "quote": "i If the insured has paid the premium for Zone C, a ...",
+     "clause": "p. 24",
+     "note": "The optional Waiver of Co-payment can waive the applicable ..."
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "No Deductible",
+     "quote": "a) No Deductible",
+     "clause": "17(a), p. 5",
+     "note": "The optional Daily Cash Allowance cover has a deductible ..."
+    },
+    "pre_hospitalisation": {
+     "label": "Pre-hospitalisation cover",
+     "say": "60 days",
+     "quote": "i) Pre-hospitalisation Medical Expenses incurred due to an ...",
+     "clause": "2, p. 11",
+     "note": "Expenses must be related to the same illness or injury."
+    },
+    "post_hospitalisation": {
+     "label": "Post-hospitalisation cover",
+     "say": "90 days",
+     "quote": "ii) Post- hospitalisation Medical Expenses incurred due to ...",
+     "clause": "2, p. 11",
+     "note": "Expenses must be related to the same illness or injury."
+    },
+    "day_care": {
+     "label": "Day-care treatments",
+     "say": "All Day Care treatments covered",
+     "quote": "vi) All Day Care treatments as per the definition of Clause ...",
+     "clause": "1, p. 10"
+    },
+    "domiciliary": {
+     "label": "Treatment at home",
+     "say": "Domiciliary hospitalisation excluded; epidemic/pandemic Home Care Treatment up to 10% of sum insured or Rs. 30,000, max 14 days per incident",
+     "quote": "3. Any expenses incurred on Domiciliary Hospitalisation. ...",
+     "clause": "18, p. 16; 6, p. 12"
+    },
+    "modern_treatments": {
+     "label": "Modern treatments",
+     "say": "Covered: robotic surgeries, oral chemotherapy, deep brain stimulation, immunotherapy, stem cell therapy for bone marrow transplant for hematological conditions and listed modern treatments",
+     "quote": "In case of an admissible claim under Clause III.A.1, ...",
+     "clause": "4, p. 11"
+    },
+    "organ_donor": {
+     "label": "Organ donor expenses",
+     "say": "Organ donor in-patient hospitalisation expenses for harvesting covered",
+     "quote": "We will cover the In-patient Hospitalisation Medical ...",
+     "clause": "3, p. 11",
+     "note": "Excludes donor pre/post-hospitalisation, screening, organ ..."
+    },
+    "ambulance": {
+     "label": "Ambulance cover",
+     "say": "Road ambulance covered for emergency transport and specified medically required transfers",
+     "quote": "We will cover the costs incurred on transportation of the ...",
+     "clause": "5, p. 12",
+     "note": "No monetary limit is printed in the ambulance cover clause."
+    },
+    "consumables": {
+     "label": "Consumables and non-medical items",
+     "say": "Annexure 1 non-medical expenses excluded unless covered; sterilized gloves payable, unsterilized gloves not payable",
+     "quote": "5. Any item(s) or treatment specified in ‘List of ...",
+     "clause": "18, p. 16; p. 29"
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Maternity excluded except ectopic pregnancy; miscarriage excluded unless due to accident",
+     "quote": "18 Maternity (Code- Excl18) ... i Medical treatment ...",
+     "clause": "18, p. 16"
+    },
+    "mental_illness": {
+     "label": "Mental illness",
+     "say": "Covered for hospitalisation; 12-month waiting period for specified mental illnesses",
+     "quote": "If during the Policy Period, the Insured Person(s) is ...",
+     "clause": "I, p. 1; III, p. 10; 2, p. 13"
+    },
+    "health_checkup": {
+     "label": "Health check-up",
+     "say": "Preventive health check-up excluded",
+     "quote": "12. Cost of routine medical examination and preventive ...",
+     "clause": "18, p. 16"
+    },
+    "opd": {
+     "label": "Out-patient (OPD) cover",
+     "say": "OPD excluded",
+     "quote": "4. Any expenses incurred on Out-patient treatment (OPD ...",
+     "clause": "18, p. 16"
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Cashless at network provider/PPN hospitals, subject to TPA pre-authorisation",
+     "quote": "a) Cashless facility for treatment taken in a hospital is ...",
+     "clause": "16(a), p. 22; 16(b), p. 22"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "TPA services preauthorisation and claim processing; settlement/rejection not by TPA",
+     "quote": "vi. Services offered by TPA Servicing of claims i.e., claim ...",
+     "clause": "16(e), p. 23; 16(a), p. 24"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, Family Floater sum insured basis available",
+     "quote": "The Policy provides cover on an Individual sum insured ...",
+     "clause": "I, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/yuvaan-health-insurance-policy-uiihlip26050v032526/document/17275"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/yuvaan-health-insurance-policy-uiihlip26050v032526/document/17280"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/yuvaan-health-insurance-policy-uiihlip26050v032526/document/17235"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/yuvaan-health-insurance-policy-uiihlip26050v032526/document/17237"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Yuvaan Health Insurance Policy is an indemnity health policy that provides cover on an Individual sum insured basis or Family Floater sum insured basis. It covers in-patient hospitalisation, all day care treatments, 60 days of pre-hospitalisation expenses and 90 days of post-hospitalisation expenses, with a 30-day initial waiting period for illness claims.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "UIIPAGP26052V012526",
+   "name": "Janata Personal Accident Insurance (Group)",
+   "insurer": "united-india-insurance",
+   "category": "personal-accident",
+   "page": "https://indiainsurances.com/policy/united-india-insurance/janata-personal-accident-insurance-group-uiipagp26052v012526",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year only",
+     "quote": "The Policy can be purchased for 1 year only.",
+     "clause": "4, p. 5"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within thirty (30) days of the insured event",
+     "quote": "shall immediately notify the Company of any accident or incident that may give rise to a claim under this Policy within thirty (30) days of the occurrence of the insured event. Failure to furnish such intimation within the required time shall not invalidate or reduce the claim, if he/she can ...",
+     "clause": "1, p. 7"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, FIR/MLC/Panchnama where applicable, medical records, death or disability documents, ID/address proof, NEFT mandate, and any other relevant document",
+     "quote": "The documents mentioned below are an indicative list. Additional documents may be asked, if required, for Specific claims. All documents must be duly attested by the Claimant. ... Duly filled and signed claim form ... Copy of First Information Repot (FIR) / Medico Legal Certificate (MLC) / ...",
+     "clause": "4, p. 7"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Same injury paid under more than one benefit, hazardous or adventure sports, self-injury or suicide, alcohol or drugs, motor racing, aviation or ballooning except permitted passenger travel, insanity, illegal acts, war, and nuclear/radioactive risks",
+     "quote": "Compensation under more than one of the Clauses (1), 2 (a), 2 (b) or 2 (c) in respect of same injury or disablement. ... Death, bodily injury or disability resulting directly or indirectly from participation in hazardous or adventure sports, including but not limited to para-jumping, rock climbing, ...",
+     "clause": "1, p. 3; 2, p. 3; 3, p. 3; 4, p. 3; 5, p. 3"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "UIIC website/toll free/e-mail/courier/branch grievance cell, then grievance officer, then Insurance Ombudsman",
+     "quote": "In case of any grievance, the insured may contact UIIC through: • Website: www.uiic.co.in • Toll free: 1800 425 333 33 • E-mail: customercare@uiic.co.in • Courier: Customer Care Department, Head Office, United India Insurance Co. Ltd., 24, Whites Road, Chennai, Tamil Nadu- 600014 Insured/Insured ...",
+     "clause": "VII, p. 8"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "Nil",
+     "quote": "7 | Waiting period | Nil",
+     "clause": "p. 2"
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Lifelong renewal is available for all eligible group members",
+     "quote": "Renewal Lifelong renewal is available for all eligible group members.",
+     "clause": "1(c)(ii), p. 3"
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "Renewal premium adjusted based on claims experience of the expiring policy",
+     "quote": "The premium for renewals will be adjusted based on the claims experience of the expiring policy.",
+     "clause": "10, p. 5"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Permanent exclusions include same injury under more than one benefit, hazardous or adventure sports, self-injury or suicide, alcohol or drugs, motor racing, aviation or ballooning except permitted passenger travel, insanity, illegal acts, war, and nuclear/radioactive risks",
+     "quote": "Compensation under more than one of the Clauses (1), 2 (a), 2 (b) or 2 (c) in respect of same injury or disablement. ... Death, bodily injury or disability resulting directly or indirectly from participation in hazardous or adventure sports, including but not limited to para-jumping, rock climbing, ...",
+     "clause": "1, p. 3; 2, p. 3; 3, p. 3; 4, p. 3; 5, p. 3",
+     "note": "The policy wording does not use IRDAI exclusion codes Excl04 to Excl18."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Policyholder shall be allowed a period of at least 30 days from the date of receipt of the policy to review its terms and conditions.",
+     "clause": "8, p. 5",
+     "note": "Free look cancellation is available if no claims have been made during this period; it is not applicable at renewal."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days from the premium due date",
+     "quote": "A grace period of 30 days from the premium due date is allowed where the Insured can still pay the premium and continue the policy.",
+     "clause": "10, p. 5"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "10 years to 70 years",
+     "quote": "Minimum Entry Age for each insured person: 10 years • Maximum Entry Age for each insured person: 70 years",
+     "clause": "1, p. 3"
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Claims during the grace period are not covered",
+     "quote": "Any claim/loss during the Grace period will not be covered. (i.e., Coverage would not be available for the period for which no premium has been received).",
+     "clause": "10, p. 5"
+    },
+    "accidental_death": {
+     "label": "Accidental death",
+     "say": "Capital Sum Insured stated in the Schedule",
+     "quote": "In the event the Insured Person sustains bodily injury during the Period of Insurance, solely and directly resulting from an accident caused by external, violent, and visible means, the Company shall pay ... Death | If such injury within twelve calendar months of its occurrence is the sole and ...",
+     "clause": "II, p. 2"
+    },
+    "permanent_total_disability": {
+     "label": "Permanent total disability",
+     "say": "Capital Sum Insured for specified severe PTD or any-occupation disablement; Fifty percent (50%) for loss of one limb or one eye",
+     "quote": "(2) Permanent Total Disability (PTD): | (a) If such injury within twelve calendar months of its occurrence is the sole and direct cause of the total and irrecoverable loss of sight of both eyes, loss of two limbs (both hands, both feet, or one hand and one foot), loss of a Limb and an eye, or loss ...",
+     "clause": "II, p. 2"
+    },
+    "permanent_partial_disability": {
+     "label": "Permanent partial disability",
+     "say": "50% of Capital Sum Insured for loss of one limb or sight of one eye; listed larger losses pay Capital Sum Insured under PTD",
+     "quote": "Permanent Total Disability (PTD): | (a) If such injury within twelve calendar months of its occurrence is the sole and direct cause of the total and irrecoverable loss of sight of both eyes, loss of two limbs (both hands, both feet, or one hand and one foot), loss of a Limb and an eye, or loss of ...",
+     "clause": "II, p. 2",
+     "note": "The wording places these benefits under Permanent Total Disability (PTD) and does not use the heading permanent partial ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/janata-personal-accident-insurance-group-uiipagp26052v012526/document/17381"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/janata-personal-accident-insurance-group-uiipagp26052v012526/document/28403"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/janata-personal-accident-insurance-group-uiipagp26052v012526/document/17279"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/united-india-insurance/janata-personal-accident-insurance-group-uiipagp26052v012526/document/17364"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2016-01-11",
+   "summary": "Janata Personal Accident Insurance (Group) is a group benefit personal accident policy that pays fixed benefits for accidental death and permanent total disability. The policy can be purchased for 1 year only, and claim intimation is required within thirty (30) days of the insured event.",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "protocol": "palash-link/v1",
+  "exports": [
+    {
+      "network": "palash_vehicle_desk",
+      "front_man": "vehicle_assistant",
+      "aliases": [
+        "palash_vehicle_desk",
+        "vehicle_assistant"
+      ],
+      "url": "palash_vehicle_desk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palash Transport Office: who insured that vehicle?</title>
+<meta name="description" content="Find out which insurer covered a vehicle on the day of a crash. A sample site made for a demo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%237a2e12'/%3E%3Ccircle cx='10' cy='21' r='4' fill='%23ffd9a0'/%3E%3Ccircle cx='23' cy='21' r='4' fill='%23ffd9a0'/%3E%3Cpath d='M4 18l4-9h14l6 9z' fill='%23ffd9a0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/page.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#assistant">Go to the assistant</a>
+<header class="top"><p class="brand">Palash Transport Office</p><p class="sample">Sample office made for a demo. Everything here is invented.</p></header>
+<main class="desk">
+  <div class="papers"><section>
+      <h1>Who insured that vehicle?</h1>
+      <p class="lead">Enter a number plate and the date of the crash. You see the insurer and whether the policy was running that day. We never show the owner.</p>
+      <form id="check" class="ask"><p><label for="number">Vehicle number</label><input id="number" autocomplete="off" placeholder="PX 01 AB 4821"></p><p><label for="date">Date of the crash</label><input id="date" autocomplete="off" placeholder="20 December 2026"></p><button type="submit">Check</button></form>
+      <div id="answer" role="status"></div>
+      <h2>Sample vehicles</h2><p class="note">PX is not a real state code, so none of these can match a real vehicle.</p><ul id="samples"></ul>
+  </section></div>
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask the assistant</h2>
+    <p class="assistant-note">Your messages go to the AI provider in the settings below. If you write in an Indian script and use the free model, some replies also go to Sarvam to be translated.</p>
+    <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels"><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div></div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

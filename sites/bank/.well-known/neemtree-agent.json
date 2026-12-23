@@ -1,0 +1,7 @@
+{
+  "protocol": "neemtree-agent-mcp/v1",
+  "network": "neem_tree_claims_desk",
+  "front_man": "claims_assistant",
+  "available": false,
+  "reason": "This is a static bundle; a public MCP facade requires an application host."
+}

@@ -1,0 +1,19 @@
+/* Copied from sites/desk/styles.css by npm run sync. Change it there. */
+@font-face { font-family: "Familjen Grotesk"; font-weight: 400 700; font-display: swap; src: url(fonts/familjen-grotesk-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Familjen Grotesk"; font-weight: 400 700; font-display: swap; src: url(fonts/familjen-grotesk-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+2113; }
+:root {
+  color-scheme: light; --ink: #10161f; --soft: #46525f; --page: #d5e2e8; --page-2: #eef3f5; --glass: rgb(255 255 255 / .58); --glass-2: rgb(255 255 255 / .62); --solid: #f4f8f9; --edge: rgb(255 255 255 / .95); --line: rgb(16 22 31 / .09); --pale: rgb(16 22 31 / .06); --field: rgb(255 255 255 / .75); --field-edge: #74828e;
+  --main: #10161f; --on-main: #f7fafb; --wire: #d9611c; --mark: #a8430c; --warm: #ffe06a; --on-warm: #1b1a0b; --warm-pale: rgb(255 226 120 / .55); --good: #0d5c50; --bad: #a32414; --bad-fill: #a32414; --shadow: 0 24px 60px rgb(40 66 82 / .16), 0 2px 6px rgb(40 66 82 / .07);
+  --sans: "Familjen Grotesk", "Avenir Next", "Segoe UI", "Noto Sans", system-ui, sans-serif; --up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 19V5M6 11l6-6 6 6'/%3E%3C/svg%3E"); --spring: cubic-bezier(.2, 1.3, .4, 1); --ease: cubic-bezier(.2, .7, .1, 1);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark; --ink: #eff4ec; --soft: #b4c1b6; --page: #0d1510; --page-2: #1c2a20; --glass: rgb(38 52 44 / .64); --glass-2: rgb(48 63 54 / .72); --solid: #1a251e; --edge: rgb(233 245 232 / .2); --line: rgb(233 245 232 / .09); --pale: rgb(233 245 232 / .09); --field: rgb(9 15 11 / .5); --field-edge: #84948a;
+  --main: #e9f0e8; --on-main: #111a14; --wire: #ffe15a; --mark: #ffe15a; --warm: #ffe15a; --on-warm: #1b1a0b; --warm-pale: rgb(255 225 90 / .16); --good: #9be7b6; --bad: #ffab97; --bad-fill: #b9371f; --shadow: 0 30px 70px rgb(0 0 0 / .38), 0 2px 6px rgb(0 0 0 / .2);
+}
+/* Loaders. Patterns from dotsengine.dev, saved as strips of 24 pictures and coloured by the page. */
+.dots, .busy::before { --size: 26px; display: inline-block; flex: none; width: var(--size); height: var(--size); background: var(--mark); -webkit-mask: url(dots/orbit.png) 0 0 / calc(var(--size) * 24) var(--size) no-repeat; mask: url(dots/orbit.png) 0 0 / calc(var(--size) * 24) var(--size) no-repeat; animation: dots 1.4s steps(24) infinite; }
+@keyframes dots { to { -webkit-mask-position: calc(var(--size) * -24) 0; mask-position: calc(var(--size) * -24) 0; } }
+.dots.radar { -webkit-mask-image: url(dots/radar.png); mask-image: url(dots/radar.png); animation-duration: 2s; } .dots.heartbeat { -webkit-mask-image: url(dots/heartbeat.png); mask-image: url(dots/heartbeat.png); animation-duration: 1.8s; } .dots.breathe { -webkit-mask-image: url(dots/breathe.png); mask-image: url(dots/breathe.png); animation-duration: 4.8s; }
+.dots.typing { -webkit-mask-image: url(dots/typing.png); mask-image: url(dots/typing.png); }
+.busy { display: flex; align-items: center; gap: 12px; } .busy::before { content: ""; }
+

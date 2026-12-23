@@ -1,0 +1,53 @@
+# Runs once a day after this project is on GitHub. It needs no key and uses no AI model.
+# It updates the insurer register and reads the pages behind our rules again.
+# It never changes a rule. When a page has changed it opens an issue for a person.
+name: Daily update
+on:
+  schedule:
+    - cron: "40 20 * * *"   # 02:10 in India
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: daily-update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: npm run scout:install
+      - name: Update the insurer register
+        id: register
+        continue-on-error: true
+        run: npm run register
+      - name: Check the insurers' hospital lists
+        id: hospitals
+        continue-on-error: true
+        run: npm run hospitals
+      - name: Read the rules' sources again
+        id: sources
+        continue-on-error: true
+        run: npm run sources
+      - name: Test everything with the new data
+        run: npm test
+      - name: Save the new data
+        run: |
+          git config user.name "daily-update"
+          git config user.email "daily-update@users.noreply.github.com"
+          git add register/data sites/desk/data sites/desk/engine sites/desk/register
+          git diff --cached --quiet || (git commit -m "Daily register update" && git push)
+      - name: Tell a person when a rule's page has changed
+        if: hashFiles('register/data/to-check.md') != ''
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          [ -s register/data/to-check.md ] || exit 0
+          open=$(gh issue list --state open --search "in:title Rule pages to read again" --json number --jq '.[0].number')
+          if [ -n "$open" ]; then gh issue edit "$open" --body-file register/data/to-check.md
+          else gh issue create --title "Rule pages to read again" --body-file register/data/to-check.md; fi
+      - name: Fail loudly if a step did not work
+        if: steps.register.outcome == 'failure' || steps.hospitals.outcome == 'failure' || steps.sources.outcome == 'failure'
+        run: exit 1

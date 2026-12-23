@@ -1,0 +1,2165 @@
+{
+ "country": "Kenya",
+ "cc": "KE",
+ "language": "en",
+ "made": "2026-12-23",
+ "rules": [
+  {
+   "id": "KE-db1684fe",
+   "version": 1,
+   "event": "death",
+   "payer": "the Scheme",
+   "title": "Benefits paid to nominated beneficiaries",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-db1684fe_1",
+      "is": true
+     },
+     "no": "The official page says: \"all members nominate their beneficiaries in the prescribed form\"",
+     "quotes": [
+      "all members nominate their beneficiaries in the prescribed form"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-db1684fe_2",
+      "is": true
+     },
+     "no": "The official page says: \"ensure that the document is submitted to the Scheme\"",
+     "quotes": [
+      "ensure that the document is submitted to the Scheme"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "nominate their beneficiaries in the prescribed form"
+   ],
+   "steps": [
+    "nominate their beneficiaries in the prescribed form",
+    "ensure that the document is submitted to the Scheme"
+   ],
+   "source": {
+    "name": "Members Education | PSSF",
+    "url": "https://www.psss.go.ke/members-education",
+    "para": "In the event of death of a member, benefits are paid to nominated beneficiaries.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.psss.go.ke/members-education",
+      "hash": "2e35d514b874dc19"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "2e35d514b874dc19"
+   }
+  },
+  {
+   "id": "KE-95240913",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind labour.go.ke",
+   "title": "Child's dependant's pension",
+   "status": "draft",
+   "flags": [
+    "An amount could not be confirmed on the page.",
+    "The second reader also found these amounts: 0.125.",
+    "The second reader did not find: Did the officer's death result from injuries received in the actual discharge of his duty?",
+    "The second reader did not find: Was the death without the officer's own default?",
+    "The second reader did not find: Was the death on account of circumstances specifically attributable to the nature of his duty?",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-95240913_1",
+      "is": true
+     },
+     "no": "The official page says: \"The pension payable to each child is at the rate of 1/8th of their mother’s pension\"",
+     "quotes": [
+      "The pension payable to each child is at the rate of 1/8th of their mother’s pension"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-95240913_2",
+      "is": true
+     },
+     "no": "The official page says: \"subject to a maximum of 6 children\"",
+     "quotes": [
+      "subject to a maximum of 6 children"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "KE-95240913_3",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"as a result of injuries received in the actual discharge of his duty\"",
+     "quotes": [
+      "as a result of injuries received in the actual discharge of his duty"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "KE-95240913_4",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"without his own default\"",
+     "quotes": [
+      "without his own default"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "KE-95240913_5",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"on account of circumstances specifically attributable to the nature of his duty\"",
+     "quotes": [
+      "on account of circumstances specifically attributable to the nature of his duty"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "para": "The pension payable to each child is at the rate of 1/8th of their mother’s pension, subject to a maximum of 6 children.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+      "hash": "9aac78ea9cf7b544"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "9aac78ea9cf7b544"
+   }
+  },
+  {
+   "id": "KE-25ababb0",
+   "version": 1,
+   "event": "death",
+   "payer": "Director of Occupational Health and Safety Services",
+   "title": "Compensation for work-related death",
+   "status": "draft",
+   "flags": [
+    "A deadline could not be confirmed on the page.",
+    "A deadline starts from something other than the event.",
+    "The two readers disagree on deadlines: 7 days from other against none.",
+    "A time limit applies: \"thereafter through DOSHS 1 within seven days.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-25ababb0_1",
+      "is": true
+     },
+     "no": "The official page says: \"If an employee dies as a result of an injury caused by an accident, compensation should be paid to the dependants of the employee.\"",
+     "quotes": [
+      "If an employee dies as a result of an injury caused by an accident, compensation should be paid to the dependants of the employee."
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-25ababb0_2",
+      "is": true
+     },
+     "no": "The official page says: \"An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation\"",
+     "quotes": [
+      "An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-25ababb0_3",
+      "is": true
+     },
+     "no": "The official page says: \"compensation should be paid to the dependants of the employee.\"",
+     "quotes": [
+      "compensation should be paid to the dependants of the employee."
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-25ababb0_4",
+      "is": false
+     },
+     "no": "The official page says: \"This act applies to all employees, including employees employed by the government, but not members of the armed forces.\"",
+     "quotes": [
+      "This act applies to all employees, including employees employed by the government, but not members of the armed forces."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "on the prescribed form (DOSHS 1)"
+   ],
+   "steps": [
+    "Every employer should report an occupational accident to the Director of Occupational Health and Safety Services on the prescribed form (DOSHS 1) within seven days after having received notice of an accident or having learnt that an employee has been injured in an accident.",
+    "In case of fatal accidents, the accident should be reported within twenty four hours after occurrence by fastest means possible and thereafter through DOSHS 1 within seven days."
+   ],
+   "source": {
+    "name": "FAQs | Labour and Skills Development",
+    "url": "https://www.labour.go.ke/faqs",
+    "para": "If an employee dies as a result of an injury caused by an accident, compensation should be paid to the dependants of the employee.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.labour.go.ke/faqs",
+      "hash": "918d58a2ae550054"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "918d58a2ae550054"
+   }
+  },
+  {
+   "id": "KE-03d7f9f1",
+   "version": 1,
+   "event": "death",
+   "payer": "Social Health Authority (SHA)",
+   "title": "End of Life Services – mortuary preparation and storage",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-03d7f9f1_1",
+      "is": true
+     },
+     "no": "The official page says: \"Hospital morgues\"",
+     "quotes": [
+      "Hospital morgues"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-03d7f9f1_2",
+      "is": true
+     },
+     "no": "The official page says: \"This package will be rolled out subject to budgetary allocation.\"",
+     "quotes": [
+      "This package will be rolled out subject to budgetary allocation."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "embalming: KES 3,000; storage, for 5 days: KES 500 a day",
+    "parts": [
+     {
+      "value": 3000,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "embalming",
+      "quote": "Embalming – KES. 3,000"
+     },
+     {
+      "value": 500,
+      "currency": "KES",
+      "kind": "per_day",
+      "for": "storage, for 5 days",
+      "quote": "Storage – KES. 500 per day for 5 days"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Benefit Tariffs – Social Health Authority",
+    "url": "https://www.sha.go.ke/benefit-tariffs/",
+    "para": "Preparation and storage of the body in a mortuary",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.sha.go.ke/benefit-tariffs/",
+      "hash": "75587ad7b6528df8"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "75587ad7b6528df8"
+   }
+  },
+  {
+   "id": "KE-52979a76",
+   "version": 1,
+   "event": "death",
+   "payer": "NSSF",
+   "title": "Survivors Benefit",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"The dependant relatives qualify for this benefit in the following order:\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "KE-52979a76_1",
+        "is": true
+       },
+       {
+        "fact": "KE-52979a76_2",
+        "is": true
+       },
+       {
+        "fact": "KE-52979a76_3",
+        "is": true
+       },
+       {
+        "fact": "KE-52979a76_4",
+        "is": true
+       },
+       {
+        "fact": "KE-52979a76_5",
+        "is": true
+       },
+       {
+        "fact": "KE-52979a76_6",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"The husband/wife of the deceased member.\" or \"All children irrespective of age or gender (if the husband/wife of the deceased member is also deceased, or if the deceased member was a single parent).\" or \"The parents of the deceased (if the deceased member was not married and had no children)\" or \"Sisters/brothers of the deceased (if the deceased was single, had no children, and both parents are deceased)\" or \"The guardian to the children of the deceased member (where both the parents are deceased and all the deceased members’ children are minors)\" or \"An applicant who has letters of administration (where all dependants are exhausted)\"",
+     "quotes": [
+      "The husband/wife of the deceased member.",
+      "All children irrespective of age or gender (if the husband/wife of the deceased member is also deceased, or if the deceased member was a single parent).",
+      "The parents of the deceased (if the deceased member was not married and had no children)",
+      "Sisters/brothers of the deceased (if the deceased was single, had no children, and both parents are deceased)",
+      "The guardian to the children of the deceased member (where both the parents are deceased and all the deceased members’ children are minors)",
+      "An applicant who has letters of administration (where all dependants are exhausted)"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "Original death certificate of the member.",
+    "Photocopy of the deceased member Identity Card (if available).",
+    "Claimants National ID Card/Passport/ Alien ID.",
+    "Letter from County Administration confirming dependants.",
+    "NSSF member number of the deceased."
+   ],
+   "steps": [
+    "Visit your nearest NSSF office with the following documents:",
+    "You will be issued with the appropriate application forms and advised on the steps to take in order to complete the benefits application."
+   ],
+   "source": {
+    "name": "NSSF Benefits & Grants – NSSF Kenya",
+    "url": "https://www.nssf.or.ke/benefits",
+    "para": "This benefit is paid to: Dependant(s) / relative(s) of a deceased member.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.nssf.or.ke/benefits",
+      "hash": "1f3e5c4affd085a4"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "1f3e5c4affd085a4"
+   }
+  },
+  {
+   "id": "KE-9dceb9c6",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind labour.go.ke",
+   "title": "Widow's pension",
+   "status": "draft",
+   "flags": [
+    "An amount could not be confirmed on the page.",
+    "The second reader also found these amounts: 10.",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-9dceb9c6_1",
+      "is": true
+     },
+     "no": "The official page says: \"The widow’s pension is payable to her while she remains unmarried and of good character\"",
+     "quotes": [
+      "The widow’s pension is payable to her while she remains unmarried and of good character"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-9dceb9c6_2",
+      "is": true
+     },
+     "no": "The official page says: \"while she remains unmarried and of good character\"",
+     "quotes": [
+      "while she remains unmarried and of good character"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-9dceb9c6_3",
+      "is": true
+     },
+     "no": "The official page says: \"while she remains unmarried and of good character\"",
+     "quotes": [
+      "while she remains unmarried and of good character"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-9dceb9c6_4",
+      "is": true
+     },
+     "no": "The official page says: \"as a result of injuries received in the actual discharge of his duty\"",
+     "quotes": [
+      "as a result of injuries received in the actual discharge of his duty"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-9dceb9c6_5",
+      "is": true
+     },
+     "no": "The official page says: \"without his own default\"",
+     "quotes": [
+      "without his own default"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-9dceb9c6_6",
+      "is": true
+     },
+     "no": "The official page says: \"on account of circumstances specifically attributable to the nature of his duty\"",
+     "quotes": [
+      "on account of circumstances specifically attributable to the nature of his duty"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "para": "The widow’s pension is payable to her while she remains unmarried and of good character at the rate of 10/60ths of the officer’s pensionable emoluments at the date of his injury or death.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+      "hash": "9aac78ea9cf7b544"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "9aac78ea9cf7b544"
+   }
+  },
+  {
+   "id": "KE-955ba13a",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Director of Occupational Health and Safety Services",
+   "title": "Compensation for work-related injury or occupational disease",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on deadlines: 7 days from accident against none.",
+    "A time limit applies: \"Every employer should report an occupational accident to the Director of Occupational Health and Safety Services on the prescribed form (DOSHS 1) within seven days after having received notice of an accident or having learnt that an employee has been injured in an accident.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-955ba13a_1",
+      "is": true
+     },
+     "no": "The official page says: \"An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation\"",
+     "quotes": [
+      "An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-955ba13a_2",
+      "is": true
+     },
+     "no": "The official page says: \"An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation\"",
+     "quotes": [
+      "An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-955ba13a_3",
+      "is": false
+     },
+     "no": "The official page says: \"This act applies to all employees, including employees employed by the government, but not members of the armed forces.\"",
+     "quotes": [
+      "This act applies to all employees, including employees employed by the government, but not members of the armed forces."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "on the prescribed form (DOSHS 1)"
+   ],
+   "steps": [
+    "Every employer should report an occupational accident to the Director of Occupational Health and Safety Services on the prescribed form (DOSHS 1) within seven days after having received notice of an accident or having learnt that an employee has been injured in an accident."
+   ],
+   "source": {
+    "name": "FAQs | Labour and Skills Development",
+    "url": "https://www.labour.go.ke/faqs",
+    "para": "An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.labour.go.ke/faqs",
+      "hash": "918d58a2ae550054"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "918d58a2ae550054"
+   }
+  },
+  {
+   "id": "KE-61938f4f",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind psss.go.ke",
+   "title": "Early access to retirement benefits for ill health",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-61938f4f_1",
+      "is": true
+     },
+     "no": "The official page says: \"Members of the scheme may access retirement benefits earlier than the prescribed Retirement Age\"",
+     "quotes": [
+      "Members of the scheme may access retirement benefits earlier than the prescribed Retirement Age"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-61938f4f_2",
+      "is": true
+     },
+     "no": "The official page says: \"by reason of dismissal, resignation, ill health, mortgage finance, advancement for the purchase of a residential house, immigration, death or any other circumstance as may be prescribed in the Act\"",
+     "quotes": [
+      "by reason of dismissal, resignation, ill health, mortgage finance, advancement for the purchase of a residential house, immigration, death or any other circumstance as may be prescribed in the Act"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "PSS Scheme | PSSF",
+    "url": "https://psss.go.ke/pss-scheme",
+    "para": "Members of the scheme may access retirement benefits earlier than the prescribed Retirement Age by reason of dismissal, resignation, ill health, mortgage finance, advancement for the purchase of a residential house, immigration, death or any other circumstance as may be prescribed in the Act.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://psss.go.ke/pss-scheme",
+      "hash": "1c807e68f9febb34"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "1c807e68f9febb34"
+   }
+  },
+  {
+   "id": "KE-b082c628",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind labour.go.ke",
+   "title": "Injury pension",
+   "status": "draft",
+   "flags": [
+    "An amount could not be confirmed on the page.",
+    "The second reader also found these amounts: 5, 10, 15, 20.",
+    "The two readers disagree on deadlines: none against 1 days from other.",
+    "The second reader did not find: Was the injury reported immediately to the Director of Pensions?",
+    "The second reader did not find: Did the officer appear in person before a medical Board of 3 persons?",
+    "This may also matter: \"Non-pensionable officers earning more than £4000 p.a. are paid under Workmen’s Compensation immediately on confirmation of Injury\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-b082c628_1",
+      "is": true
+     },
+     "no": "The official page says: \"An officer who is permanently injured in the same circumstances referred to in para. 7 above\"",
+     "quotes": [
+      "An officer who is permanently injured in the same circumstances referred to in para. 7 above"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-b082c628_2",
+      "is": true
+     },
+     "no": "The official page says: \"as a result of injuries received in the actual discharge of his duty\"",
+     "quotes": [
+      "as a result of injuries received in the actual discharge of his duty"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-b082c628_3",
+      "is": true
+     },
+     "no": "The official page says: \"without his own default\"",
+     "quotes": [
+      "without his own default"
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-b082c628_4",
+      "is": true
+     },
+     "no": "The official page says: \"on account of circumstances specifically attributable to the nature of his duty\"",
+     "quotes": [
+      "on account of circumstances specifically attributable to the nature of his duty"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "KE-b082c628_5",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Reported immediately to the Director of Pensions (except Workmen’s Compensation)\"",
+     "quotes": [
+      "Reported immediately to the Director of Pensions (except Workmen’s Compensation)"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "KE-b082c628_6",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Appear in person before a medical Board of 3 persons\"",
+     "quotes": [
+      "Appear in person before a medical Board of 3 persons"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "MD 304 Form signed by the Director of Medical Services",
+    "LD 104 Form with salary details"
+   ],
+   "steps": [
+    "Reported immediately to the Director of Pensions (except Workmen’s Compensation)",
+    "Appear in person before a medical Board of 3 persons",
+    "As soon as possible after the injury"
+   ],
+   "source": {
+    "name": "LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "para": "will in addition to any gratuity or pension awarded to him under regulation 4 and 5 of the pensions Regulations also receive an additional injury pension proportionate to his pensionable emoluments at the date of his injury",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+      "hash": "9aac78ea9cf7b544"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "9aac78ea9cf7b544"
+   }
+  },
+  {
+   "id": "KE-c241087a",
+   "version": 1,
+   "event": "hospital",
+   "payer": "NSSF",
+   "title": "Invalidity Benefit",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "KE-c241087a_1",
+        "is": true
+       },
+       {
+        "fact": "KE-c241087a_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"Members who are certified to be permanently incapable of working because of physical or mental disability.\" or \"Members who are at least 50 years of age and suffer from a partial incapacity of a permanent nature that prevents them from undertaking employment.\"",
+     "quotes": [
+      "Members who are certified to be permanently incapable of working because of physical or mental disability.",
+      "Members who are at least 50 years of age and suffer from a partial incapacity of a permanent nature that prevents them from undertaking employment."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "NSSF Membership Card",
+    "National Identity Card/ Passport/ Alien ID.",
+    "A certified copy of your retirement letter OR termination letter on medical grounds.",
+    "Medical/treatment report from the hospital you attend(ed).",
+    "Bank details for EFT."
+   ],
+   "steps": [
+    "Visit your nearest NSSF office with the following documents:",
+    "You will be examined for confirmation of your invalidity by the Fund’s appointed doctor after completion and submission of the form."
+   ],
+   "source": {
+    "name": "NSSF Benefits & Grants – NSSF Kenya",
+    "url": "https://www.nssf.or.ke/benefits",
+    "para": "This benefit is paid to: Members who are certified to be permanently incapable of working because of physical or mental disability.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.nssf.or.ke/benefits",
+      "hash": "1f3e5c4affd085a4"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "1f3e5c4affd085a4"
+   }
+  },
+  {
+   "id": "KE-4af6127a",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Social Health Authority (SHA)",
+   "title": "Primary Healthcare Fund – cancer screening and pre-cancerous lesion treatment",
+   "status": "draft",
+   "flags": [
+    "The second reader did not find: Has the budget for cancer-specific screening been allocated?",
+    "This may also matter: \"Screening for common health conditions will be financed under outpatient services.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-4af6127a_1",
+      "is": true
+     },
+     "no": "The official page says: \"Level 2-6 with capacity to offer the service\"",
+     "quotes": [
+      "Level 2-6 with capacity to offer the service"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "KE-4af6127a_2",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Cancer-specific screening will be rolled out subject to budgetary allocation.\"",
+     "quotes": [
+      "Cancer-specific screening will be rolled out subject to budgetary allocation."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "Human Papillomavirus (HPV) screening: KES 3,600; Prostate Specific Antigen (PSA) screening: KES 1,500; stool for occult blood screening: KES 400; cryotherapy: KES 3,000; thermal ablation: KES 3,000; Loop Electrosurgical Excision Procedure (LEEP): KES 2,800",
+    "parts": [
+     {
+      "value": 3600,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "Human Papillomavirus (HPV) screening",
+      "quote": "Human Papillomavirus (HPV) – KES. 3,600"
+     },
+     {
+      "value": 1500,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "Prostate Specific Antigen (PSA) screening",
+      "quote": "Prostate Specific Antigen (PSA) – KES. 1,500"
+     },
+     {
+      "value": 400,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "stool for occult blood screening",
+      "quote": "Stool for occult blood – KES. 400"
+     },
+     {
+      "value": 3000,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "cryotherapy",
+      "quote": "Cryotherapy – KES. 3,000"
+     },
+     {
+      "value": 3000,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "thermal ablation",
+      "quote": "Thermal Ablation – KES. 3,000"
+     },
+     {
+      "value": 2800,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "Loop Electrosurgical Excision Procedure (LEEP)",
+      "quote": "Loop Electrosurgical Excision Procedure (LEEP) – KES. 2,800"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Benefit Tariffs – Social Health Authority",
+    "url": "https://www.sha.go.ke/benefit-tariffs/",
+    "para": "Screening services shall include: Screening for common health conditions. Targeted screening for cancers and management of pre-cancerous lesions.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.sha.go.ke/benefit-tariffs/",
+      "hash": "75587ad7b6528df8"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "75587ad7b6528df8"
+   }
+  },
+  {
+   "id": "KE-39a5736e",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Social Health Authority (SHA)",
+   "title": "Primary Healthcare Fund – delivery and newborn care",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-39a5736e_1",
+      "is": true
+     },
+     "no": "The official page says: \"All registered beneficiaries shall access free delivery services.\"",
+     "quotes": [
+      "All registered beneficiaries shall access free delivery services."
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-39a5736e_2",
+      "is": true
+     },
+     "no": "The official page says: \"Level 2 and 3 Primary healthcare facilities.\"",
+     "quotes": [
+      "Level 2 and 3 Primary healthcare facilities."
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-39a5736e_3",
+      "is": true
+     },
+     "no": "The official page says: \"Services at these levels are financed through the available budgetary allocation.\"",
+     "quotes": [
+      "Services at these levels are financed through the available budgetary allocation."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "normal delivery and essential newborn care: KES 10,000; caesarean section and essential newborn care: KES 30,000",
+    "parts": [
+     {
+      "value": 10000,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "normal delivery and essential newborn care",
+      "quote": "Normal delivery and essential newborn care- KES 10,000."
+     },
+     {
+      "value": 30000,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "caesarean section and essential newborn care",
+      "quote": "Caesarean section and essential newborn care- KES 30,000."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Benefit Tariffs – Social Health Authority",
+    "url": "https://www.sha.go.ke/benefit-tariffs/",
+    "para": "Delivery by ways of normal delivery, assisted delivery and caesarean section as necessitated. Aftercare for the mother together with the newborn.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.sha.go.ke/benefit-tariffs/",
+      "hash": "75587ad7b6528df8"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "75587ad7b6528df8"
+   }
+  },
+  {
+   "id": "KE-52f20ea2",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Social Health Authority (SHA)",
+   "title": "Primary Healthcare Fund – optical health services and eyeglasses",
+   "status": "draft",
+   "flags": [
+    "The page also has this figure, but the readers do not agree that it is paid to you: \"Limit: KES. 1,000 per household per annum.\"",
+    "This may also matter: \"Limit: KES. 1,000 per household per annum.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-52f20ea2_1",
+      "is": true
+     },
+     "no": "The official page says: \"Level 2, 3 and select Level 4 primary healthcare referral facilities as empanelled and contracted by the authority to offer primary healthcare services.\"",
+     "quotes": [
+      "Level 2, 3 and select Level 4 primary healthcare referral facilities as empanelled and contracted by the authority to offer primary healthcare services."
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-52f20ea2_2",
+      "is": true
+     },
+     "no": "The official page says: \"Treatment for refractive errors is limited to beneficiaries below eighteen (18) years in year one of implementation, and the scope will be increased based on utilization and financing indicators.\"",
+     "quotes": [
+      "Treatment for refractive errors is limited to beneficiaries below eighteen (18) years in year one of implementation, and the scope will be increased based on utilization and financing indicators."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "dispensing eyeglasses: KES 950",
+    "parts": [
+     {
+      "value": 950,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "dispensing eyeglasses",
+      "quote": "KES. 950 for dispensing eyeglasses."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Benefit Tariffs – Social Health Authority",
+    "url": "https://www.sha.go.ke/benefit-tariffs/",
+    "para": "Services covered include consultation and diagnosis, preventive and treatment services as necessary: Eye health education and counselling. Eye tests include fundoscopy, visual acuity testing, and visual field analysis. Treatment of refractive errors through eyeglasses.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.sha.go.ke/benefit-tariffs/",
+      "hash": "75587ad7b6528df8"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "75587ad7b6528df8"
+   }
+  },
+  {
+   "id": "KE-867b221a",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Social Health Authority (SHA)",
+   "title": "Social Health Insurance Fund – essential diagnostic laboratory investigations",
+   "status": "draft",
+   "flags": [
+    "A condition could not be confirmed on the page.",
+    "The two readers disagree on deadlines: none against 1 years from other.",
+    "The second reader did not find: Is this the first such investigation for you this year?",
+    "This may also matter: \"SHIF will cover expenses up to the specified tariff.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "KE-867b221a_1",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Limit: Once per year per person.\"",
+     "quotes": [
+      "Limit: Once per year per person."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "diabetes investigations: KES 4,300; cardiovascular disease investigations: KES 2,850; sickle cell investigations: KES 6,800; COPD/asthma investigations: KES 700",
+    "parts": [
+     {
+      "value": 4300,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "diabetes investigations",
+      "quote": "Diabetes – KES. 4,300"
+     },
+     {
+      "value": 2850,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "cardiovascular disease investigations",
+      "quote": "Cardiovascular diseases – KES. 2,850"
+     },
+     {
+      "value": 6800,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "sickle cell investigations",
+      "quote": "Sickle cell – KES. 6,800"
+     },
+     {
+      "value": 700,
+      "currency": "KES",
+      "kind": "fixed",
+      "for": "COPD/asthma investigations",
+      "quote": "Chronic Obstructive Pulmonary Disease (COPD)/Asthma – KES. 700"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Benefit Tariffs – Social Health Authority",
+    "url": "https://www.sha.go.ke/benefit-tariffs/",
+    "para": "Essential diagnostic laboratory investigations for Diabetes, Cardiovascular diseases, Sickle-cell & Chronic Obstructive Pulmonary Disease (COPD)/Asthma",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.sha.go.ke/benefit-tariffs/",
+      "hash": "75587ad7b6528df8"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "75587ad7b6528df8"
+   }
+  },
+  {
+   "id": "KE-6cc90291",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind labour.go.ke",
+   "title": "WIBA compensation",
+   "status": "draft",
+   "flags": [
+    "A deadline could not be confirmed on the page.",
+    "The two readers disagree on deadlines: 7 days from accident against 24 days from accident; 7 days from accident.",
+    "The second reader did not find: Has the employer taken up WIBA insurance cover?"
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "KE-6cc90291_1",
+      "is": true
+     },
+     "no": "The official page says: \"When an accident occurs, and an employee is injured, the employer must report to DOSHS County offices within 24 hours if the accident is fatal, and within 7 days for non-fatal accidents.\"",
+     "quotes": [
+      "When an accident occurs, and an employee is injured, the employer must report to DOSHS County offices within 24 hours if the accident is fatal, and within 7 days for non-fatal accidents."
+     ]
+    },
+    {
+     "if": {
+      "fact": "KE-6cc90291_2",
+      "is": true
+     },
+     "no": "The official page says: \"the employer must report to DOSHS County offices within 24 hours if the accident is fatal, and within 7 days for non-fatal accidents.\"",
+     "quotes": [
+      "the employer must report to DOSHS County offices within 24 hours if the accident is fatal, and within 7 days for non-fatal accidents."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "KE-6cc90291_3",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"The employer is held responsible if they have not taken up WIBA. Insurance cover.\"",
+     "quotes": [
+      "The employer is held responsible if they have not taken up WIBA. Insurance cover."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "employer reports a non-fatal accident to DOSHS County offices",
+     "from": "accident_date",
+     "days": 7,
+     "quote": "within 7 days for non-fatal accidents"
+    }
+   ],
+   "papers": [
+    "Using DOSHS1 form.",
+    "A payment certificate (WIBA 7) is issued once a claim is paid."
+   ],
+   "steps": [
+    "the employer must report to DOSHS County offices within 24 hours if the accident is fatal, and within 7 days for non-fatal accidents.",
+    "A county DOSHS officer visits the workplace where the accident happened.",
+    "The form is used as the basis to seek compensation through WIBA (Work Injury Benefit Act)."
+   ],
+   "source": {
+    "name": "Occupational Safety and Health Services | Labour and Skills Development",
+    "url": "https://www.labour.go.ke/occupational-safety-and-health-services",
+    "para": "The form is used as the basis to seek compensation through WIBA (Work Injury Benefit Act).",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.labour.go.ke/occupational-safety-and-health-services",
+      "hash": "564d31228833549e"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "564d31228833549e"
+   }
+  }
+ ],
+ "facts": {
+  "death": {
+   "type": "yesno",
+   "label": "death",
+   "ask": "Has someone died?"
+  },
+  "KE-db1684fe_1": {
+   "type": "yesno",
+   "label": "Has the deceased member nominated beneficiaries in the prescribed form",
+   "ask": "Has the deceased member nominated beneficiaries in the prescribed form?",
+   "find": "The official page says: \"all members nominate their beneficiaries in the prescribed form\""
+  },
+  "KE-db1684fe_2": {
+   "type": "yesno",
+   "label": "Has the beneficiary nomination document been submitted to the Scheme",
+   "ask": "Has the beneficiary nomination document been submitted to the Scheme?",
+   "find": "The official page says: \"ensure that the document is submitted to the Scheme\""
+  },
+  "KE-95240913_1": {
+   "type": "yesno",
+   "label": "Is the claimant a child of the deceased officer",
+   "ask": "Is the claimant a child of the deceased officer?",
+   "find": "The official page says: \"The pension payable to each child is at the rate of 1/8th of their mother’s pension\""
+  },
+  "KE-95240913_2": {
+   "type": "yesno",
+   "label": "Is the child among the first six children",
+   "ask": "Is the child among the first six children?",
+   "find": "The official page says: \"subject to a maximum of 6 children\""
+  },
+  "KE-95240913_3": {
+   "type": "yesno",
+   "label": "Did the officer's death result from injuries received in the actual discharge of his duty",
+   "ask": "Did the officer's death result from injuries received in the actual discharge of his duty?",
+   "find": "The official page says: \"as a result of injuries received in the actual discharge of his duty\""
+  },
+  "KE-95240913_4": {
+   "type": "yesno",
+   "label": "Was the death without the officer's own default",
+   "ask": "Was the death without the officer's own default?",
+   "find": "The official page says: \"without his own default\""
+  },
+  "KE-95240913_5": {
+   "type": "yesno",
+   "label": "Was the death on account of circumstances specifically attributable to the nature of his duty",
+   "ask": "Was the death on account of circumstances specifically attributable to the nature of his duty?",
+   "find": "The official page says: \"on account of circumstances specifically attributable to the nature of his duty\""
+  },
+  "KE-25ababb0_1": {
+   "type": "yesno",
+   "label": "Did the employee die as a result of an injury caused by an accident",
+   "ask": "Did the employee die as a result of an injury caused by an accident?",
+   "find": "The official page says: \"If an employee dies as a result of an injury caused by an accident, compensation should be paid to the dependants of the employee.\""
+  },
+  "KE-25ababb0_2": {
+   "type": "yesno",
+   "label": "Was the death related to the employee's employment",
+   "ask": "Was the death related to the employee's employment?",
+   "find": "The official page says: \"An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation\""
+  },
+  "KE-25ababb0_3": {
+   "type": "yesno",
+   "label": "Is the person claiming a dependant of the employee",
+   "ask": "Is the person claiming a dependant of the employee?",
+   "find": "The official page says: \"compensation should be paid to the dependants of the employee.\""
+  },
+  "KE-25ababb0_4": {
+   "type": "yesno",
+   "label": "Is the employee a member of the armed forces",
+   "ask": "Is the employee a member of the armed forces?",
+   "find": "The official page says: \"This act applies to all employees, including employees employed by the government, but not members of the armed forces.\""
+  },
+  "KE-03d7f9f1_1": {
+   "type": "yesno",
+   "label": "Is the body being kept in a hospital morgue",
+   "ask": "Is the body being kept in a hospital morgue?",
+   "find": "The official page says: \"Hospital morgues\""
+  },
+  "KE-03d7f9f1_2": {
+   "type": "yesno",
+   "label": "Has the budget for this package been allocated",
+   "ask": "Has the budget for this package been allocated?",
+   "find": "The official page says: \"This package will be rolled out subject to budgetary allocation.\""
+  },
+  "KE-52979a76_1": {
+   "type": "yesno",
+   "label": "Is the claimant the husband or wife of the deceased member",
+   "ask": "Is the claimant the husband or wife of the deceased member?",
+   "find": "The official page says: \"The husband/wife of the deceased member.\""
+  },
+  "KE-52979a76_2": {
+   "type": "yesno",
+   "label": "Is the claimant a child of the deceased member",
+   "ask": "Is the claimant a child of the deceased member?",
+   "find": "The official page says: \"All children irrespective of age or gender (if the husband/wife of the deceased member is also deceased, or if the deceased member was a single parent).\""
+  },
+  "KE-52979a76_3": {
+   "type": "yesno",
+   "label": "Is the claimant a parent of the deceased member",
+   "ask": "Is the claimant a parent of the deceased member?",
+   "find": "The official page says: \"The parents of the deceased (if the deceased member was not married and had no children)\""
+  },
+  "KE-52979a76_4": {
+   "type": "yesno",
+   "label": "Is the claimant a sister or brother of the deceased member",
+   "ask": "Is the claimant a sister or brother of the deceased member?",
+   "find": "The official page says: \"Sisters/brothers of the deceased (if the deceased was single, had no children, and both parents are deceased)\""
+  },
+  "KE-52979a76_5": {
+   "type": "yesno",
+   "label": "Is the claimant the guardian of the deceased member's children",
+   "ask": "Is the claimant the guardian of the deceased member's children?",
+   "find": "The official page says: \"The guardian to the children of the deceased member (where both the parents are deceased and all the deceased members’ children are minors)\""
+  },
+  "KE-52979a76_6": {
+   "type": "yesno",
+   "label": "Does the claimant have letters of administration",
+   "ask": "Does the claimant have letters of administration?",
+   "find": "The official page says: \"An applicant who has letters of administration (where all dependants are exhausted)\""
+  },
+  "KE-9dceb9c6_1": {
+   "type": "yesno",
+   "label": "Is the claimant the widow of the officer",
+   "ask": "Is the claimant the widow of the officer?",
+   "find": "The official page says: \"The widow’s pension is payable to her while she remains unmarried and of good character\""
+  },
+  "KE-9dceb9c6_2": {
+   "type": "yesno",
+   "label": "Does the widow remain unmarried",
+   "ask": "Does the widow remain unmarried?",
+   "find": "The official page says: \"while she remains unmarried and of good character\""
+  },
+  "KE-9dceb9c6_3": {
+   "type": "yesno",
+   "label": "Is the widow of good character",
+   "ask": "Is the widow of good character?",
+   "find": "The official page says: \"while she remains unmarried and of good character\""
+  },
+  "KE-9dceb9c6_4": {
+   "type": "yesno",
+   "label": "Did the officer's death result from injuries received in the actual discharge of his duty",
+   "ask": "Did the officer's death result from injuries received in the actual discharge of his duty?",
+   "find": "The official page says: \"as a result of injuries received in the actual discharge of his duty\""
+  },
+  "KE-9dceb9c6_5": {
+   "type": "yesno",
+   "label": "Was the death without the officer's own default",
+   "ask": "Was the death without the officer's own default?",
+   "find": "The official page says: \"without his own default\""
+  },
+  "KE-9dceb9c6_6": {
+   "type": "yesno",
+   "label": "Was the death on account of circumstances specifically attributable to the nature of his duty",
+   "ask": "Was the death on account of circumstances specifically attributable to the nature of his duty?",
+   "find": "The official page says: \"on account of circumstances specifically attributable to the nature of his duty\""
+  },
+  "hospital": {
+   "type": "yesno",
+   "label": "hospital",
+   "ask": "Is or was someone ill, hurt or in hospital?"
+  },
+  "KE-955ba13a_1": {
+   "type": "yesno",
+   "label": "Was the employee involved in an accident or disease resulting in serious disablement",
+   "ask": "Was the employee involved in an accident or disease resulting in serious disablement?",
+   "find": "The official page says: \"An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation\""
+  },
+  "KE-955ba13a_2": {
+   "type": "yesno",
+   "label": "Was the accident or disease related to the employee's employment",
+   "ask": "Was the accident or disease related to the employee's employment?",
+   "find": "The official page says: \"An employee who is involved in an accident or disease resulting in serious disablement or death related to his employment is entitled to compensation\""
+  },
+  "KE-955ba13a_3": {
+   "type": "yesno",
+   "label": "Is the employee a member of the armed forces",
+   "ask": "Is the employee a member of the armed forces?",
+   "find": "The official page says: \"This act applies to all employees, including employees employed by the government, but not members of the armed forces.\""
+  },
+  "KE-61938f4f_1": {
+   "type": "yesno",
+   "label": "Is the person claiming a member of the scheme",
+   "ask": "Is the person claiming a member of the scheme?",
+   "find": "The official page says: \"Members of the scheme may access retirement benefits earlier than the prescribed Retirement Age\""
+  },
+  "KE-61938f4f_2": {
+   "type": "yesno",
+   "label": "Is the claim being made because of ill health",
+   "ask": "Is the claim being made because of ill health?",
+   "find": "The official page says: \"by reason of dismissal, resignation, ill health, mortgage finance, advancement for the purchase of a residential house, immigration, death or any other circumstance as may be prescribed in the Act\""
+  },
+  "KE-b082c628_1": {
+   "type": "yesno",
+   "label": "Was the officer permanently injured",
+   "ask": "Was the officer permanently injured?",
+   "find": "The official page says: \"An officer who is permanently injured in the same circumstances referred to in para. 7 above\""
+  },
+  "KE-b082c628_2": {
+   "type": "yesno",
+   "label": "Were the injuries received in the actual discharge of his duty",
+   "ask": "Were the injuries received in the actual discharge of his duty?",
+   "find": "The official page says: \"as a result of injuries received in the actual discharge of his duty\""
+  },
+  "KE-b082c628_3": {
+   "type": "yesno",
+   "label": "Was the injury without his own default",
+   "ask": "Was the injury without his own default?",
+   "find": "The official page says: \"without his own default\""
+  },
+  "KE-b082c628_4": {
+   "type": "yesno",
+   "label": "Was the injury on account of circumstances specifically attributable to the nature of his duty",
+   "ask": "Was the injury on account of circumstances specifically attributable to the nature of his duty?",
+   "find": "The official page says: \"on account of circumstances specifically attributable to the nature of his duty\""
+  },
+  "KE-b082c628_5": {
+   "type": "yesno",
+   "label": "Was the injury reported immediately to the Director of Pensions",
+   "ask": "Was the injury reported immediately to the Director of Pensions?",
+   "find": "The official page says: \"Reported immediately to the Director of Pensions (except Workmen’s Compensation)\""
+  },
+  "KE-b082c628_6": {
+   "type": "yesno",
+   "label": "Did the officer appear in person before a medical Board of 3 persons",
+   "ask": "Did the officer appear in person before a medical Board of 3 persons?",
+   "find": "The official page says: \"Appear in person before a medical Board of 3 persons\""
+  },
+  "KE-c241087a_1": {
+   "type": "yesno",
+   "label": "Has the member been certified as permanently incapable of working because of physical or mental disability",
+   "ask": "Has the member been certified as permanently incapable of working because of physical or mental disability?",
+   "find": "The official page says: \"Members who are certified to be permanently incapable of working because of physical or mental disability.\""
+  },
+  "KE-c241087a_2": {
+   "type": "yesno",
+   "label": "Is the member at least 50 years of age and suffering from a partial incapacity of a permanent nature that prevents them from undertaking employment",
+   "ask": "Is the member at least 50 years of age and suffering from a partial incapacity of a permanent nature that prevents them from undertaking employment?",
+   "find": "The official page says: \"Members who are at least 50 years of age and suffer from a partial incapacity of a permanent nature that prevents them from undertaking employment.\""
+  },
+  "KE-4af6127a_1": {
+   "type": "yesno",
+   "label": "Is the service being provided at a Level 2-6 facility with capacity to offer it",
+   "ask": "Is the service being provided at a Level 2-6 facility with capacity to offer it?",
+   "find": "The official page says: \"Level 2-6 with capacity to offer the service\""
+  },
+  "KE-4af6127a_2": {
+   "type": "yesno",
+   "label": "Has the budget for cancer-specific screening been allocated",
+   "ask": "Has the budget for cancer-specific screening been allocated?",
+   "find": "The official page says: \"Cancer-specific screening will be rolled out subject to budgetary allocation.\""
+  },
+  "KE-39a5736e_1": {
+   "type": "yesno",
+   "label": "Are you a registered beneficiary",
+   "ask": "Are you a registered beneficiary?",
+   "find": "The official page says: \"All registered beneficiaries shall access free delivery services.\""
+  },
+  "KE-39a5736e_2": {
+   "type": "yesno",
+   "label": "Is the delivery taking place at a Level 2 or 3 primary healthcare facility",
+   "ask": "Is the delivery taking place at a Level 2 or 3 primary healthcare facility?",
+   "find": "The official page says: \"Level 2 and 3 Primary healthcare facilities.\""
+  },
+  "KE-39a5736e_3": {
+   "type": "yesno",
+   "label": "Has the budget for these services been allocated",
+   "ask": "Has the budget for these services been allocated?",
+   "find": "The official page says: \"Services at these levels are financed through the available budgetary allocation.\""
+  },
+  "KE-52f20ea2_1": {
+   "type": "yesno",
+   "label": "Are you being seen at a Level 2, 3 or select Level 4 primary healthcare referral facility empanelled and contracted by the authority",
+   "ask": "Are you being seen at a Level 2, 3 or select Level 4 primary healthcare referral facility empanelled and contracted by the authority?",
+   "find": "The official page says: \"Level 2, 3 and select Level 4 primary healthcare referral facilities as empanelled and contracted by the authority to offer primary healthcare services.\""
+  },
+  "KE-52f20ea2_2": {
+   "type": "yesno",
+   "label": "Are you under eighteen years old (in year one of implementation)",
+   "ask": "Are you under eighteen years old (in year one of implementation)?",
+   "find": "The official page says: \"Treatment for refractive errors is limited to beneficiaries below eighteen (18) years in year one of implementation, and the scope will be increased based on utilization and financing indicators.\""
+  },
+  "KE-867b221a_1": {
+   "type": "yesno",
+   "label": "Is this the first such investigation for you this year",
+   "ask": "Is this the first such investigation for you this year?",
+   "find": "The official page says: \"Limit: Once per year per person.\""
+  },
+  "KE-6cc90291_1": {
+   "type": "yesno",
+   "label": "Was the person injured in an accident at work",
+   "ask": "Was the person injured in an accident at work?",
+   "find": "The official page says: \"When an accident occurs, and an employee is injured, the employer must report to DOSHS County offices within 24 hours if the accident is fatal, and within 7 days for non-fatal accidents.\""
+  },
+  "KE-6cc90291_2": {
+   "type": "yesno",
+   "label": "Did the employer report the accident to DOSHS County offices",
+   "ask": "Did the employer report the accident to DOSHS County offices?",
+   "find": "The official page says: \"the employer must report to DOSHS County offices within 24 hours if the accident is fatal, and within 7 days for non-fatal accidents.\""
+  },
+  "KE-6cc90291_3": {
+   "type": "yesno",
+   "label": "Has the employer taken up WIBA insurance cover",
+   "ask": "Has the employer taken up WIBA insurance cover?",
+   "find": "The official page says: \"The employer is held responsible if they have not taken up WIBA. Insurance cover.\""
+  },
+  "accident_date": {
+   "type": "date",
+   "label": "Date of the accident",
+   "ask": "What date did the accident happen?"
+  }
+ },
+ "listed": [
+  "nssf.or.ke"
+ ],
+ "basis": {
+  "nssf.or.ke": "Wikidata Q18379605"
+ },
+ "leads": [
+  {
+   "title": "Pension benefits on permanent disability or critical illness",
+   "event": "hospital",
+   "url": "https://www.psss.go.ke/faqs",
+   "quote": "Permanent disability or critical illness - Where a member is certified by the Medical Practitioners Board as permanently unfit to serve."
+  },
+  {
+   "title": "Outpatient Services",
+   "event": "hospital",
+   "url": "https://www.sha.go.ke/social-health-insurance-fund/",
+   "quote": "Covers doctor consultations, diagnoses, lab tests, imaging, prescriptions, drug administration, and minor surgical procedures for effective treatment."
+  },
+  {
+   "title": "Pension benefits on death while in service",
+   "event": "death",
+   "url": "https://www.psss.go.ke/faqs",
+   "quote": "Death while in service - The member's full pension benefits are payable to their nominated beneficiaries or lawful dependants."
+  },
+  {
+   "title": "Renal Care Package",
+   "event": "hospital",
+   "url": "https://www.sha.go.ke/social-health-insurance-fund/",
+   "quote": "Provides dialysis, medications, catheterization, laboratory tests, counseling, and ongoing care for kidney disease patients."
+  },
+  {
+   "title": "Medical Inpatient Services",
+   "event": "hospital",
+   "url": "https://www.sha.go.ke/social-health-insurance-fund/",
+   "quote": "Includes pre-admission evaluation, accommodation, bedside care, blood transfusions, and post-discharge medication for admitted patients."
+  },
+  {
+   "title": "Mental Health Services",
+   "event": "hospital",
+   "url": "https://www.sha.go.ke/social-health-insurance-fund/",
+   "quote": "Supports counseling, screening, treatment for behavioral and psychoactive disorders, and rehabilitation for substance abuse."
+  },
+  {
+   "title": "Surgical Services",
+   "event": "hospital",
+   "url": "https://www.sha.go.ke/social-health-insurance-fund/",
+   "quote": "Covers minor, major, and specialized surgeries, including organ transplants, postoperative care, and surgical complication management."
+  },
+  {
+   "title": "Cancer Treatment (Oncology Services)",
+   "event": "hospital",
+   "url": "https://www.sha.go.ke/social-health-insurance-fund/",
+   "quote": "Includes chemotherapy, radiotherapy, brachytherapy, radiosurgery, and surgical interventions for cancer patients."
+  },
+  {
+   "title": "Life Insurance and Disability Cover",
+   "event": "death",
+   "url": "https://psss.go.ke/pss-scheme",
+   "quote": "The Act provides for a Life Insurance Policy that has disability benefits in favour of every member of the scheme, for a minimum of five times of the members annual pensionable emoluments."
+  },
+  {
+   "title": "Allowance for constant assistance",
+   "event": "hospital",
+   "url": "https://www.labour.go.ke/sites/default/files/law/THE_WORK_INJURY_BENEFITS_ACT_2007.pdf",
+   "quote": "the Director shall grant an allowance in addition to any other benefit provided for under this Act, towards the cost of such help as may be required for a specified period"
+  },
+  {
+   "title": "Primary Healthcare Fund – outpatient care services",
+   "event": "hospital",
+   "url": "https://www.sha.go.ke/benefit-tariffs/",
+   "quote": "This fund takes care of everyday health needs. It’s focused on services you get at your local clinic or health centre — especially Levels 2, 3, and some Level 4 facilities."
+  }
+ ],
+ "report": {
+  "country": "Kenya",
+  "cc": "KE",
+  "started": "2026-12-23T13:00:21.181Z",
+  "sites": [],
+  "refused": [
+   {
+    "url": "https://www.police.go.ke/",
+    "why": "the address does not exist"
+   },
+   {
+    "url": "https://www.rba.go.ke/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://ufaa.go.ke/",
+    "why": "DownloadFailedError"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/entities-registry/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://econtracting.sha.go.ke/cdn-cgi/l/email-protection",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/insurance-policies/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/claims-statistics/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://ntsa.go.ke/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.cak.go.ke/buyer-power-overview",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.cak.go.ke/mergers-acquisitions-overview",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/insurance-policies/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.cak.go.ke/consumer-protection-overview",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/insurance-policies/claims-statistics/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/insurance-policies/entities-registry/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/terms-of-use/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/consumer-protection-presentations/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/grievance-faqs/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/tcf/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/lodge-a-complaint/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/about-consumer-protection/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/returns-templates/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/application-forms/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/licensing-service-providers/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/licensing-brokers/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/licensing-agents/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/insurers-reinsurers/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/downloads/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/entities-registry/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/legal-notices/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/entities-registry/explore/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.sha.go.ke/wp-content/uploads/2026/09/ANNEXURE-B2-A-Social-Health-Insurance-Fund-Tarrifs-Benefits-Schedules.pdf",
+    "why": "DownloadCancelledError"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/terms-of-use/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/consumer-protection-presentations/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/grievance-faqs/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/tcf/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/lodge-a-complaint/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/about-consumer-protection/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/returns-templates/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/application-forms/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/licensing-service-providers/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/licensing-brokers/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/licensing-agents/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/insurers-reinsurers/?_t=1600",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ira.go.ke/1203/ira-corporate-prayer-day-fifteen-years-of-Gods-faithfulness/claims-statistics/downloads/?_t=1600",
+    "why": "Ignoring non-200 response"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://www.nssf.or.ke/benefits",
+    "title": "NSSF Benefits & Grants – NSSF Kenya",
+    "kind": "listed",
+    "dated": null,
+    "hash": "1f3e5c4affd085a4",
+    "cut": false,
+    "sent": 6179,
+    "of": 6179,
+    "schemes": 2
+   },
+   {
+    "url": "https://labour.go.ke/sites/default/files/2024-08/Draft%20SDL%26SD%20Strategic%20Plan%202023-2027.pdf",
+    "title": "Draft%20SDL%26SD%20Strategic%20Plan%202023-2027.pdf",
+    "kind": "government",
+    "dated": "2024-08-01",
+    "hash": "d01e014fbda94b39",
+    "cut": true,
+    "sent": 8779,
+    "of": 125981,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.sha.go.ke/benefit-tariffs/",
+    "title": "Benefit Tariffs – Social Health Authority",
+    "kind": "government",
+    "dated": null,
+    "hash": "75587ad7b6528df8",
+    "cut": true,
+    "sent": 8858,
+    "of": 75196,
+    "schemes": 5
+   },
+   {
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "title": "LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "9aac78ea9cf7b544",
+    "cut": true,
+    "sent": 6645,
+    "of": 23323,
+    "schemes": 3
+   },
+   {
+    "url": "https://www.sha.go.ke/social-health-insurance-fund/",
+    "title": "Social Health Insurance Fund – Social Health Authority",
+    "kind": "government",
+    "dated": null,
+    "hash": "ce07258db8cc3cea",
+    "cut": false,
+    "sent": 2482,
+    "of": 2482,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.psss.go.ke/faqs",
+    "title": "FAQs | PSSF",
+    "kind": "government",
+    "dated": null,
+    "hash": "e124c393b6c4f5c0",
+    "cut": false,
+    "sent": 6385,
+    "of": 6385,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.labour.go.ke/index.php/",
+    "title": "Homepage | Labour and Skills Development",
+    "kind": "government",
+    "dated": null,
+    "hash": "8057f1a1c96764b6",
+    "cut": true,
+    "sent": 4634,
+    "of": 30803,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.labour.go.ke/faqs",
+    "title": "FAQs | Labour and Skills Development",
+    "kind": "government",
+    "dated": null,
+    "hash": "918d58a2ae550054",
+    "cut": false,
+    "sent": 3727,
+    "of": 3727,
+    "schemes": 2
+   },
+   {
+    "url": "https://www.sha.go.ke/",
+    "title": "Social Health Authority",
+    "kind": "government",
+    "dated": null,
+    "hash": "573f20919a0e99d0",
+    "cut": false,
+    "sent": 4821,
+    "of": 4821,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.labour.go.ke/sites/default/files/law/THE_WORK_INJURY_BENEFITS_ACT_2007.pdf",
+    "title": "THE_WORK_INJURY_BENEFITS_ACT_2007.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "392f399da3024dfa",
+    "cut": true,
+    "sent": 8837,
+    "of": 66628,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.treasury.go.ke/index.php/pensions",
+    "title": "Pensions | The National Treasury",
+    "kind": "government",
+    "dated": null,
+    "hash": "47fed460fc80337c",
+    "cut": false,
+    "sent": 2843,
+    "of": 2843,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.treasury.go.ke/index.php/group-personal-accident",
+    "title": "Group Personal Accident | The National Treasury",
+    "kind": "government",
+    "dated": null,
+    "hash": "de6ac674ab22094f",
+    "cut": false,
+    "sent": 507,
+    "of": 507,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.labour.go.ke/occupational-safety-and-health-services",
+    "title": "Occupational Safety and Health Services | Labour and Skills Development",
+    "kind": "government",
+    "dated": null,
+    "hash": "564d31228833549e",
+    "cut": false,
+    "sent": 7549,
+    "of": 7549,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.sha.go.ke/page/2/?s=funeral+benefit",
+    "title": "Search Results for “funeral benefit” – Page 2 – Social Health Authority",
+    "kind": "government",
+    "dated": null,
+    "hash": "1a4691f914453e93",
+    "cut": false,
+    "sent": 487,
+    "of": 487,
+    "schemes": 0
+   },
+   {
+    "url": "https://psss.go.ke/pss-scheme",
+    "title": "PSS Scheme | PSSF",
+    "kind": "government",
+    "dated": null,
+    "hash": "1c807e68f9febb34",
+    "cut": false,
+    "sent": 2406,
+    "of": 2406,
+    "schemes": 1
+   },
+   {
+    "url": "https://psss.go.ke/vision-mission-mandate",
+    "title": "Vision, Mission & Mandate | PSSF",
+    "kind": "government",
+    "dated": null,
+    "hash": "04be597a7bc577e3",
+    "cut": false,
+    "sent": 477,
+    "of": 477,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.labour.go.ke/sites/default/files/2022-10/DOSH-1-Accident-Notification-form-2018.pdf",
+    "title": "DOSH-1-Accident-Notification-form-2018.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "b502ddd5b1aa0720",
+    "cut": false,
+    "sent": 7833,
+    "of": 7833,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.psss.go.ke/members-education",
+    "title": "Members Education | PSSF",
+    "kind": "government",
+    "dated": null,
+    "hash": "2e35d514b874dc19",
+    "cut": false,
+    "sent": 500,
+    "of": 500,
+    "schemes": 1
+   }
+  ],
+  "dropped": [
+   {
+    "url": "https://www.labour.go.ke/occupational-safety-and-health-services",
+    "title": "WIBA compensation",
+    "why": "the unit is not in the quote",
+    "what": "deadline",
+    "quote": "within 24 hours if the accident is fatal"
+   },
+   {
+    "url": "https://psss.go.ke/pss-scheme",
+    "title": "Life Insurance and Disability Cover",
+    "why": "the number is not in the quote",
+    "what": "amount",
+    "quote": "for a minimum of five times of the members annual pensionable emoluments"
+   },
+   {
+    "url": "https://www.labour.go.ke/faqs",
+    "title": "Compensation for work-related death",
+    "why": "the number is not in the quote",
+    "what": "deadline",
+    "quote": "In case of fatal accidents, the accident should be reported within twenty four hours after occurrence by fastest means possible"
+   },
+   {
+    "url": "https://www.sha.go.ke/benefit-tariffs/",
+    "title": "Social Health Insurance Fund – essential diagnostic laboratory investigations",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Level 4-6"
+   },
+   {
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "title": "Widow's pension",
+    "why": "not a percentage in the quote",
+    "what": "amount",
+    "quote": "at the rate of 10/60ths of the officer’s pensionable emoluments at the date of his injury or death"
+   },
+   {
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "title": "Child's dependant's pension",
+    "why": "the number is not in the quote",
+    "what": "amount",
+    "quote": "The pension payable to each child is at the rate of 1/8th of their mother’s pension"
+   },
+   {
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "title": "Injury pension",
+    "why": "not a percentage in the quote",
+    "what": "amount",
+    "quote": "Slightly impaired ………………………….. 5/60ths"
+   },
+   {
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "title": "Injury pension",
+    "why": "not a percentage in the quote",
+    "what": "amount",
+    "quote": "Impaired ………………………………….. 10/60ths"
+   },
+   {
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "title": "Injury pension",
+    "why": "not a percentage in the quote",
+    "what": "amount",
+    "quote": "Materially impaired ……………………… 15/60ths"
+   },
+   {
+    "url": "https://www.labour.go.ke/sites/default/files/law/LEGAL_PROVISIONS_OF_THE_PENSIONS_ACT.pdf",
+    "title": "Injury pension",
+    "why": "not a percentage in the quote",
+    "what": "amount",
+    "quote": "Totally destroyed ………………………… 20/60ths"
+   }
+  ],
+  "notes": [],
+  "forum": [],
+  "crawl": {
+   "by_curl": [
+    "labour.go.ke",
+    "ntsa.go.ke",
+    "www.labour.go.ke",
+    "www.ntsa.go.ke"
+   ],
+   "pages": 294,
+   "characters": 1527814,
+   "sites": 16,
+   "seconds": 60,
+   "whole_page_used": 46,
+   "ended": "closespider_pagecount"
+  },
+  "seconds": 115,
+  "model": {
+   "calls": 45,
+   "in": 76095,
+   "out": 10213,
+   "failed": 0
+  }
+ }
+}

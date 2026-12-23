@@ -1,0 +1,3869 @@
+{
+ "country": "France",
+ "cc": "FR",
+ "language": "fr",
+ "made": "2026-12-23",
+ "rules": [
+  {
+   "id": "FR-3adff1b2",
+   "version": 1,
+   "event": "crash",
+   "payer": "Fonds de Garantie des Victimes (FGAO)",
+   "title": "Compensation for material damage when the driver who caused the accident is not identified",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on deadlines: 3 years from accident against none.",
+    "A time limit applies: \"Si l’auteur de l’accident n’a pas été identifié, vous disposez d'un délai de 3 ans maximum à compter de la date de l’accident pour déposer votre dossier auprès du Fonds de Garantie des Victimes.\""
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-3adff1b2_1",
+      "is": true
+     },
+     "no": "The official page says: \"le responsable de l'accident est inconnu (par exemple, en cas de délit de fuite)\"",
+     "quotes": [
+      "le responsable de l'accident est inconnu (par exemple, en cas de délit de fuite)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-3adff1b2_2",
+      "is": true
+     },
+     "no": "The official page says: \"Le véhicule qui est à l’origine de votre accident n’est pas assuré et doit être immatriculé en France\"",
+     "quotes": [
+      "Le véhicule qui est à l’origine de votre accident n’est pas assuré et doit être immatriculé en France"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-3adff1b2_3",
+      "is": true
+     },
+     "no": "The official page says: \"le responsable de l'accident n'est pas assuré\"",
+     "quotes": [
+      "le responsable de l'accident n'est pas assuré"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-3adff1b2_4",
+      "is": true
+     },
+     "no": "The official page says: \"L’accident dont vous êtes victime doit être survenu, soit en France métropolitaine, soit en Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie française, Réunion, Saint-Pierre-et-Miquelon\"",
+     "quotes": [
+      "L’accident dont vous êtes victime doit être survenu, soit en France métropolitaine, soit en Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie française, Réunion, Saint-Pierre-et-Miquelon"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-3adff1b2_5",
+      "is": false
+     },
+     "no": "The official page says: \"Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause\"",
+     "quotes": [
+      "Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-3adff1b2_6",
+      "is": false
+     },
+     "no": "The official page says: \"Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause\"",
+     "quotes": [
+      "Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause"
+     ]
+    },
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "FR-3adff1b2_7",
+        "is": true
+       },
+       {
+        "fact": "FR-3adff1b2_8",
+        "is": true
+       },
+       {
+        "fact": "FR-3adff1b2_9",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"Vous devez, soit être de nationalité française ou avoir votre résidence principale sur le territoire français\" or \"soit être de nationalité marocaine, tunisienne ou suisse\" or \"soit être ressortissant ou résident d’un État de l’Espace Économique Européen ou du Saint-Siège.\"",
+     "quotes": [
+      "Vous devez, soit être de nationalité française ou avoir votre résidence principale sur le territoire français",
+      "soit être de nationalité marocaine, tunisienne ou suisse",
+      "soit être ressortissant ou résident d’un État de l’Espace Économique Européen ou du Saint-Siège."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-3adff1b2_10",
+      "is": true
+     },
+     "no": "The official page says: \"vous ou une autre personne avez subi une hospitalisation de plus de 7 jours suivie d’une incapacité temporaire totale égale ou supérieure à un mois ou d’un déficit fonctionnel permanent d’au moins 10 %, ou, si une personne est décédée.\"",
+     "quotes": [
+      "vous ou une autre personne avez subi une hospitalisation de plus de 7 jours suivie d’une incapacité temporaire totale égale ou supérieure à un mois ou d’un déficit fonctionnel permanent d’au moins 10 %, ou, si une personne est décédée."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "Une photocopie de ma carte d’identité, du passeport ou de la carte de séjour",
+    "Une photocopie du rapport de police ou du procès-verbal de gendarmerie",
+    "Tout document présentant une évaluation du montant de mes dommages matériels : rapport d’expertise ou facture acquittée",
+    "Mon contrat d’assurance du bien endommagé, précisant la nature des garanties souscrites et l’absence de garantie dommages (assurance tous risques, par exemple)."
+   ],
+   "steps": [
+    "Constituer mon dossier d'indemnisation",
+    "Envoyer mon dossier complété"
+   ],
+   "source": {
+    "name": "Victime d'un accident de la circulation en France causé par un véhicule motorisé | Fonds de garantie des victimes",
+    "url": "https://www.fondsdegarantie.fr/index.php/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+    "para": "le Fonds ne pourra pas intervenir pour l’indemnisation de votre préjudice matériel sauf si, dans l’accident, vous ou une autre personne avez subi une hospitalisation de plus de 7 jours suivie d’une incapacité temporaire totale égale ou supérieure à un mois ou d’un déficit fonctionnel permanent d’au moins 10 %, ou, si une personne est décédée.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/index.php/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+      "hash": "f242f59222437d6e"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "f242f59222437d6e"
+   }
+  },
+  {
+   "id": "FR-ffe255fc",
+   "version": 1,
+   "event": "crash",
+   "payer": "Fonds de Garantie des Victimes (FGAO)",
+   "title": "Compensation for victims of a road accident caused by an uninsured or unidentified motor vehicle",
+   "status": "draft",
+   "flags": [
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "A deadline starts from something other than the event.",
+    "This may also matter: \"le Fonds ne pourra pas intervenir pour l’indemnisation de votre préjudice matériel sauf si, dans l’accident, vous ou une autre personne avez subi une hospitalisation de plus de 7 jours\"",
+    "This may also matter: \"En cas d'accident survenu en France causé par un véhicule étranger, il appartient en principe à l’assureur de ce véhicule d’indemniser vos préjudices.\"",
+    "A time limit applies: \"vous aurez un an à partir, soit de la négociation avec l’auteur, soit de la décision de justice définitive pour déposer votre demande d’indemnisation auprès du Fonds de Garantie des Victimes.\"",
+    "A time limit applies: \"Sachez que dans cette hypothèse vous disposez d’un délai de 5 ans maximum pour effectuer cette démarche directe auprès de l’auteur.\""
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-ffe255fc_1",
+      "is": true
+     },
+     "no": "The official page says: \"Le véhicule qui est à l’origine de votre accident n’est pas assuré et doit être immatriculé en France\"",
+     "quotes": [
+      "Le véhicule qui est à l’origine de votre accident n’est pas assuré et doit être immatriculé en France"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ffe255fc_2",
+      "is": true
+     },
+     "no": "The official page says: \"le responsable de l'accident n'est pas assuré\"",
+     "quotes": [
+      "le responsable de l'accident n'est pas assuré"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ffe255fc_3",
+      "is": true
+     },
+     "no": "The official page says: \"L’accident dont vous êtes victime doit être survenu, soit en France métropolitaine, soit en Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie française, Réunion, Saint-Pierre-et-Miquelon\"",
+     "quotes": [
+      "L’accident dont vous êtes victime doit être survenu, soit en France métropolitaine, soit en Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie française, Réunion, Saint-Pierre-et-Miquelon"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ffe255fc_4",
+      "is": false
+     },
+     "no": "The official page says: \"Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause\"",
+     "quotes": [
+      "Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ffe255fc_5",
+      "is": false
+     },
+     "no": "The official page says: \"Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause\"",
+     "quotes": [
+      "Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause"
+     ]
+    },
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "FR-ffe255fc_6",
+        "is": true
+       },
+       {
+        "fact": "FR-ffe255fc_7",
+        "is": true
+       },
+       {
+        "fact": "FR-ffe255fc_8",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"Vous devez, soit être de nationalité française ou avoir votre résidence principale sur le territoire français\" or \"soit être de nationalité marocaine, tunisienne ou suisse\" or \"soit être ressortissant ou résident d’un État de l’Espace Économique Européen ou du Saint-Siège.\"",
+     "quotes": [
+      "Vous devez, soit être de nationalité française ou avoir votre résidence principale sur le territoire français",
+      "soit être de nationalité marocaine, tunisienne ou suisse",
+      "soit être ressortissant ou résident d’un État de l’Espace Économique Européen ou du Saint-Siège."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "Send the claim file to the Fonds de Garantie des Victimes when the person who caused the accident has not been identified",
+     "from": "accident_date",
+     "months": 36,
+     "quote": "Si l’auteur de l’accident n’a pas été identifié, vous disposez d'un délai de 3 ans maximum à compter de la date de l’accident pour déposer votre dossier auprès du Fonds de Garantie des Victimes."
+    }
+   ],
+   "papers": [
+    "Une photocopie de ma carte d’identité, du passeport ou de la carte de séjour",
+    "Une photocopie du rapport de police ou du procès-verbal de gendarmerie",
+    "Un certificat médical initial décrivant mes blessures",
+    "Les justificatifs de pertes de mes revenus",
+    "Tout document présentant une évaluation du montant de mes dommages matériels : rapport d’expertise ou facture acquittée"
+   ],
+   "steps": [
+    "Constituer mon dossier d'indemnisation",
+    "Envoyer mon dossier complété"
+   ],
+   "source": {
+    "name": "Victime d'un accident de la circulation en France causé par un véhicule motorisé | Fonds de garantie des victimes",
+    "url": "https://www.fondsdegarantie.fr/index.php/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+    "para": "Nous sommes à vos côtés pour vous accompagner tout au long de votre parcours d’indemnisation.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/index.php/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+      "hash": "f242f59222437d6e"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "f242f59222437d6e"
+   }
+  },
+  {
+   "id": "FR-b18a5bd3",
+   "version": 1,
+   "event": "crash",
+   "payer": "Fonds de Garantie des Assurances Obligatoires de dommages (FGAO)",
+   "title": "Compensation for victims of a road accident caused by something other than a vehicle (FGAO)",
+   "status": "draft",
+   "flags": [
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "A deadline starts from something other than the event.",
+    "A condition could not be used.",
+    "The second reader also found these amounts: 7, 1, 10.",
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "The second reader did not find: Was the accident caused by an identified person or an animal with an identified owner, with no insurer able to act?",
+    "The second reader did not find: Was the accident caused by an unidentified person?",
+    "The second reader did not find: Was the accident caused by an animal (domestic or wild)?",
+    "The second reader did not find: If the accident was caused by an animal, was it a domestic animal whose owner is identified?",
+    "This may also matter: \"vous ne pouvez pas obtenir l’indemnisation de vos dommages matériels sauf si dans l’accident, vous ou une autre personne avez subi une hospitalisation de plus de 7 jours\"",
+    "A time limit applies: \"vous aurez un an à partir, soit de la négociation avec l’auteur, soit de la décision de justice définitive pour déposer votre demande d’indemnisation auprès du Fonds de Garantie des Victimes.\"",
+    "A time limit applies: \"Sachez que dans cette hypothèse vous disposez d’un délai de 5 ans maximum pour effectuer cette démarche directe auprès de l’auteur.\""
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-b18a5bd3_1",
+      "is": true
+     },
+     "no": "The official page says: \"L’accident dont vous êtes victime doit s’être produit dans un lieu ouvert à la circulation publique, sur le territoire français (métropole et départements d'outremer)\"",
+     "quotes": [
+      "L’accident dont vous êtes victime doit s’être produit dans un lieu ouvert à la circulation publique, sur le territoire français (métropole et départements d'outremer)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-b18a5bd3_2",
+      "is": true
+     },
+     "no": "The official page says: \"Vous ne devez être ni l’auteur de l’accident, ni le propriétaire de l’animal, de la chose ou la personne qui en a la garde ou celle dont la responsabilité peut être engagée, ni le conjoint, l'ascendant ou le descendant de toutes ces personnes.\"",
+     "quotes": [
+      "Vous ne devez être ni l’auteur de l’accident, ni le propriétaire de l’animal, de la chose ou la personne qui en a la garde ou celle dont la responsabilité peut être engagée, ni le conjoint, l'ascendant ou le descendant de toutes ces personnes."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-b18a5bd3_3",
+      "is": true
+     },
+     "no": "The official page says: \"Vous devez être de nationalité française ou avoir votre résidence principale sur le territoire français.\"",
+     "quotes": [
+      "Vous devez être de nationalité française ou avoir votre résidence principale sur le territoire français."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "FR-b18a5bd3_4",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Si l’accident a été provoqué par une personne identifiée ou un animal dont le propriétaire est identifié sans qu’il y ait possibilité d’intervention d’un assureur, vous obtenez l’indemnisation de vos dommages corporels et matériels.\"",
+     "quotes": [
+      "Si l’accident a été provoqué par une personne identifiée ou un animal dont le propriétaire est identifié sans qu’il y ait possibilité d’intervention d’un assureur, vous obtenez l’indemnisation de vos dommages corporels et matériels."
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "FR-b18a5bd3_5",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Si l’accident a été provoqué par une personne non identifiée vous pouvez obtenir l’indemnisation de vos dommages corporels mais vous ne pouvez pas obtenir l’indemnisation de vos dommages matériels\"",
+     "quotes": [
+      "Si l’accident a été provoqué par une personne non identifiée vous pouvez obtenir l’indemnisation de vos dommages corporels mais vous ne pouvez pas obtenir l’indemnisation de vos dommages matériels"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "FR-b18a5bd3_6",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Si l'accident a été causé par un animal qu’il soit domestique ou sauvage, vous obtenez l’indemnisation de vos dommages corporels\"",
+     "quotes": [
+      "Si l'accident a été causé par un animal qu’il soit domestique ou sauvage, vous obtenez l’indemnisation de vos dommages corporels"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "FR-b18a5bd3_7",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"le dommage matériel ne sera indemnisé que si l’accident a été causé par un animal domestique dont le propriétaire est identifié.\"",
+     "quotes": [
+      "le dommage matériel ne sera indemnisé que si l’accident a été causé par un animal domestique dont le propriétaire est identifié."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "Send the claim file to the Fonds de Garantie des Victimes when the person responsible has not been identified",
+     "from": "accident_date",
+     "months": 36,
+     "quote": "Si l’auteur de l’accident n’a pas été identifié vous disposez d'un délai de 3 ans maximum à compter de la date de l’accident pour déposer votre dossier auprès du Fonds de Garantie des Victimes."
+    }
+   ],
+   "papers": [
+    "Une photocopie de ma carte d’identité, du passeport ou de la carte de séjour",
+    "Un photocopie du rapport de police ou du procès-verbal de gendarmerie (si cette pièce n’est pas en votre possession, indiquez les coordonnées de l’autorité qui l’a établie), à défaut la photocopie du constat amiable signé par les deux parties ou une déclaration d'accident accompagnée d'un ou plusieurs témoignages",
+    "Un certificat médical initial décrivant mes blessures (premier certificat établi en principe le jour de l’accident par l’hôpital ou le médecin traitant),",
+    "Éventuellement le certificat de guérison ou le certificat de consolidation,",
+    "Les justificatifs de pertes de mes revenus (se reporter au formulaire),"
+   ],
+   "steps": [
+    "Formulaire de demande d'indemnisation pour les victimes d'accident de la circulation causé par un conducteur en défaut d'assurance ou inconnu.",
+    "Envoyer mon dossier complété",
+    "De façon générale il est dans votre intérêt d’adresser sans délai votre dossier au FGAO (la plupart du temps, c’est votre assureur qui s’en chargera)."
+   ],
+   "source": {
+    "name": "Victime d'un accident de la circulation en France sans véhicule impliqué | Fonds de garantie des victimes",
+    "url": "https://www.fondsdegarantie.fr/victime-circu-fr-non-vtm",
+    "para": "Le Fonds de Garantie des Assurances Obligatoires de dommages indemnise les victimes d'accident de la circulation causé par autre chose qu'un véhicule.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/victime-circu-fr-non-vtm",
+      "hash": "3087ad36a4ed1980"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "3087ad36a4ed1980"
+   }
+  },
+  {
+   "id": "FR-14fde028",
+   "version": 1,
+   "event": "crash",
+   "payer": "FGAO (Fonds de Garantie des Victimes)",
+   "title": "FGAO compensation for a road accident abroad",
+   "status": "draft",
+   "flags": [
+    "A deadline starts from something other than the event.",
+    "The second reader did not find: Does the responsible vehicle come from a member state of the European Economic Area?",
+    "The second reader did not find: Did the responsible party's insurer give you no reasoned reply within 3 months of your request?",
+    "The second reader did not find: Did the responsible party's insurer fail to appoint a representative in your country of residence?",
+    "The second reader did not find: Is the responsible vehicle unidentifiable or its insurer unknown, with the accident having occurred in an EEA state?",
+    "This may also matter: \"Formulaire de demande d’indemnisation pour les victimes d’accident de la circulation causé par un conducteur en défaut d'assurance ou inconnu.\"",
+    "A time limit applies: \"vous aurez un an à partir, soit de la négociation avec l’auteur, soit de la décision de justice définitive pour déposer votre demande d’indemnisation auprès du Fonds de Garantie des Victimes.\"",
+    "A time limit applies: \"vous disposez d’un délai de 5 ans maximum pour effectuer cette démarche directe auprès de l’auteur.\""
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-14fde028_1",
+      "is": true
+     },
+     "no": "The official page says: \"Pour pouvoir saisir le FGAO, vous devez avoir votre résidence habituelle en France.\"",
+     "quotes": [
+      "Pour pouvoir saisir le FGAO, vous devez avoir votre résidence habituelle en France."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-14fde028_2",
+      "is": true
+     },
+     "no": "The official page says: \"Vous devez être victime d'un accident de la circulation survenu sur le territoire de l'un des 48 pays adhérents au système dit de la carte verte.\"",
+     "quotes": [
+      "Vous devez être victime d'un accident de la circulation survenu sur le territoire de l'un des 48 pays adhérents au système dit de la carte verte."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "FR-14fde028_3",
+         "is": true
+        },
+        {
+         "fact": "FR-14fde028_4",
+         "is": true
+        },
+        {
+         "fact": "FR-14fde028_5",
+         "is": true
+        },
+        {
+         "fact": "FR-14fde028_6",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"Le véhicule du responsable vient d'un État membre de l'Espace Économique Européen (EEE)\" or \"L'assureur du responsable ne vous a présenté aucune réponse motivée dans un délai de 3 mois suivant votre demande\" or \"L’assureur du responsable n’a pas désigné de représentant dans votre pays de résidence\" or \"Le véhicule du responsable ne peut être identifié ou l'assureur de celui-ci demeure inconnu (uniquement pour les accident survenue dans un État de l'EEE)\"",
+     "quotes": [
+      "Le véhicule du responsable vient d'un État membre de l'Espace Économique Européen (EEE)",
+      "L'assureur du responsable ne vous a présenté aucune réponse motivée dans un délai de 3 mois suivant votre demande",
+      "L’assureur du responsable n’a pas désigné de représentant dans votre pays de résidence",
+      "Le véhicule du responsable ne peut être identifié ou l'assureur de celui-ci demeure inconnu (uniquement pour les accident survenue dans un État de l'EEE)"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "Send your claim file to the Fonds de Garantie des Victimes when the person responsible has not been identified",
+     "from": "accident_date",
+     "months": 36,
+     "quote": "Si l’auteur de l’accident n’a pas été identifié vous disposez d'un délai de 3 ans maximum à compter de la date de l’accident pour déposer votre dossier auprès du Fonds de Garantie des Victimes."
+    }
+   ],
+   "papers": [
+    "Une photocopie de ma carte d’identité, du passeport ou de la carte de séjour",
+    "Une photocopie du rapport de police ou du procès-verbal de gendarmerie (si cette pièce n’est pas en votre possession, indiquez les coordonnées de l’autorité qui l’a établie), à défaut la photocopie du constat amiable signé par les deux parties ou une déclaration d'accident accompagnée d'un ou plusieurs témoignages",
+    "Un certificat médical initial décrivant mes blessures (premier certificat établi en principe le jour de l’accident par l’hôpital ou le médecin traitant),",
+    "Éventuellement le certificat de guérison ou le certificat de consolidation,",
+    "Les justificatifs de pertes de mes revenus (se reporter au formulaire),"
+   ],
+   "steps": [
+    "Constituer mon dossier d'indemnisation",
+    "Envoyer mon dossier complété"
+   ],
+   "source": {
+    "name": "Victime d'un accident de la circulation à l'étranger | Fonds de garantie des victimes",
+    "url": "https://www.fondsdegarantie.fr/victime-circulation-etranger",
+    "para": "En cas d'accident de la circulation survenu à l’étranger, le FGAO intervient sous certaines conditions, afin d'indemniser vos préjudices matériels et/ou corporels ou ceux d'un proche.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/victime-circulation-etranger",
+      "hash": "ceb9b4ffa32242d2"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "ceb9b4ffa32242d2"
+   }
+  },
+  {
+   "id": "FR-0c48e070",
+   "version": 1,
+   "event": "crash",
+   "payer": "Fonds de Garantie des Victimes",
+   "title": "Indemnisation des dommages aux biens (accident de la circulation)",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "This may also matter: \"Pour les personnes et les animaux, l’accident doit se produire dans un lieu ouvert à la circulation publique (cela exclut les lieux privés).\"",
+    "This may also matter: \"Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre titre.\"",
+    "This may also matter: \"Si la victime peut être indemnisée partiellement à un autre titre (par le régime de la sécurité sociale, les mutuelles, l’employeur, une assurance bris de glace…), le Fonds de Garantie des Victimes ne prend en charge que le complément.\"",
+    "This may also matter: \"il n’a pas à intervenir si la victime peut être indemnisée totalement à un autre titre (par l’assureur d’un co-responsable, d’un co-impliqué, par une assurance dommages aux biens…).\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions.",
+    "The page seems to be from 2020. Look for a newer one."
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-0c48e070_2",
+      "is": true
+     },
+     "no": "The official page says: \"dans le cas d’un accident de la circulation causé par un véhicule terrestre à moteur,\n• dans le cas d’un accident de la circulation causé par une personne (piéton, cycliste...) ou un\nanimal.\"",
+     "quotes": [
+      "dans le cas d’un accident de la circulation causé par un véhicule terrestre à moteur,\n• dans le cas d’un accident de la circulation causé par une personne (piéton, cycliste...) ou un\nanimal."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "FR-0c48e070_1",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Le Fonds de Garantie des Victimes intervient, à condition que le responsable soit identifié :\"",
+     "quotes": [
+      "Le Fonds de Garantie des Victimes intervient, à condition que le responsable soit identifié :"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "FR-0c48e070_3",
+         "is": true
+        },
+        {
+         "fact": "FR-0c48e070_4",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"soit être décédé,\" or \"soit être hospitalisé au moins 7 jours, puis avoir été en incapacité temporaire totale égale ou\nsupérieure à 1 mois ou conserver un déficit fonctionnel d’au moins 10 %.\"",
+     "quotes": [
+      "soit être décédé,",
+      "soit être hospitalisé au moins 7 jours, puis avoir été en incapacité temporaire totale égale ou\nsupérieure à 1 mois ou conserver un déficit fonctionnel d’au moins 10 %."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "send the claim to the Fonds for property damage only",
+     "from": "accident_date",
+     "months": 12,
+     "quote": "La victime qui n’a subi que des dommages aux biens doit saisir le Fonds de Garantie des Victimes\nau plus tard dans le délai d’un an à compter de l’accident."
+    }
+   ],
+   "papers": [
+    "dès\nréception des pièces justificatives."
+   ],
+   "steps": [
+    "En cas de contestation, le montant de l’indemnité peut également être fixé judiciairement."
+   ],
+   "source": {
+    "name": "Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "url": "https://www.fondsdegarantie.fr/sites/default/files/documents/2025-03/Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "para": "Pour les dommages aux biens, le Fonds de Garantie des Victimes règle dans la majorité des cas dès\nréception des pièces justificatives.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/sites/default/files/documents/2025-03/Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+      "hash": "4eab2c1ee9f32eac"
+     }
+    ],
+    "page_date": "2020-06-09",
+    "read_on": "2026-12-23",
+    "page_hash": "4eab2c1ee9f32eac"
+   }
+  },
+  {
+   "id": "FR-7f9f24f8",
+   "version": 1,
+   "event": "crash",
+   "payer": "Fonds de Garantie des Victimes",
+   "title": "Indemnisation des victimes d'accidents de la circulation",
+   "status": "draft",
+   "flags": [
+    "A deadline starts from something other than the event.",
+    "This may also matter: \"Les dommages subis par la victime doivent résulter d’un accident de la circulation sur le sol\"",
+    "This may also matter: \"Le Fonds de Garantie des Victimes intervient, à condition que le responsable soit identifié :\"",
+    "This may also matter: \"soit être hospitalisé au moins 7 jours, puis avoir été en incapacité temporaire totale égale ou supérieure à 1 mois ou conserver un déficit fonctionnel d’au moins 10 %.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions.",
+    "The page seems to be from 2020. Look for a newer one.",
+    "A time limit applies: \"la demande d’indemnité doit être adressée au\nFonds de Garantie des Victimes dans le délai d’un an, à compter, soit :\n• de la date de transaction,\n• de la date de la décision judiciaire passée en force de la chose jugée.\""
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-7f9f24f8_1",
+      "is": true
+     },
+     "no": "The official page says: \"un véhicule terrestre à moteur en circulation,\n• ou une personne ou un animal.\"",
+     "quotes": [
+      "un véhicule terrestre à moteur en circulation,\n• ou une personne ou un animal."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-7f9f24f8_2",
+      "is": true
+     },
+     "no": "The official page says: \"en France métropolitaine,\n• en Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie fran-\nçaise, Réunion, Saint-Pierre-et-Miquelon.\"",
+     "quotes": [
+      "en France métropolitaine,\n• en Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie fran-\nçaise, Réunion, Saint-Pierre-et-Miquelon."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-7f9f24f8_3",
+      "is": true
+     },
+     "no": "The official page says: \"l’accident doit se produire dans un lieu ouvert à la circulation\npublique (cela exclut les lieux privés).\"",
+     "quotes": [
+      "l’accident doit se produire dans un lieu ouvert à la circulation\npublique (cela exclut les lieux privés)."
+     ]
+    },
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "FR-7f9f24f8_4",
+        "is": true
+       },
+       {
+        "fact": "FR-7f9f24f8_5",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"soit que le responsable de l’accident n’a pu être identifié,\" or \"soit qu’il n’est pas assuré ou que son assureur est insolvable.\"",
+     "quotes": [
+      "soit que le responsable de l’accident n’a pu être identifié,",
+      "soit qu’il n’est pas assuré ou que son assureur est insolvable."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-7f9f24f8_6",
+      "is": true
+     },
+     "no": "The official page says: \"Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre\ntitre.\"",
+     "quotes": [
+      "Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre\ntitre."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "conclude an agreement or bring a court action",
+     "from": "accident_date",
+     "months": 60,
+     "quote": "dans le délai de 5 ans à compter de l’accident,\navoir conclu un accord ou avoir intenté une action en justice"
+    },
+    {
+     "who": "you",
+     "say": "send the claim to the Fonds for property damage only",
+     "from": "accident_date",
+     "months": 12,
+     "quote": "La victime qui n’a subi que des dommages aux biens doit saisir le Fonds de Garantie des Victimes\nau plus tard dans le délai d’un an à compter de l’accident."
+    }
+   ],
+   "papers": [
+    "des certificats mé-\ndicaux transmis, des justificatifs des frais restés à charge et des pertes de revenus",
+    "formulaire à compléter par la victime,",
+    "formulaire à compléter par l’ayant droit en cas de décès."
+   ],
+   "steps": [
+    "Après avoir été complété, le formulaire concerné sera retourné au Fonds de Garantie des Victimes\naccompagné des pièces justificatives nécessaires à l’indemnisation du préjudice.",
+    "Le Fonds de Garantie des Victimes demande à son médecin-conseil d’examiner la victime qui\npeut se faire assister par le médecin de son choix",
+    "l’accepter,\n• la discuter,\n• la refuser : le montant de l’indemnité est alors déterminé judiciairement."
+   ],
+   "source": {
+    "name": "Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "url": "https://www.fondsdegarantie.fr/sites/default/files/documents/2025-03/Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "para": "Le Fonds de Garantie des Victimes indemnise les personnes victimes d’accidents de la circulation et de chasse quand aucune assurance ne peut intervenir.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/sites/default/files/documents/2025-03/Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+      "hash": "4eab2c1ee9f32eac"
+     }
+    ],
+    "page_date": "2020-06-09",
+    "read_on": "2026-12-23",
+    "page_hash": "4eab2c1ee9f32eac"
+   }
+  },
+  {
+   "id": "FR-84062559",
+   "version": 1,
+   "event": "crash",
+   "payer": "FGAO",
+   "title": "Indemnisation des victimes françaises d'un accident survenu dans un pays de l'EEE",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-84062559_1",
+      "is": true
+     },
+     "no": "The official page says: \"Les victimes françaises\"",
+     "quotes": [
+      "Les victimes françaises"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-84062559_2",
+      "is": true
+     },
+     "no": "The official page says: \"dans un pays de l’EEE\"",
+     "quotes": [
+      "dans un pays de l’EEE"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Nos missions | Fonds de garantie des victimes",
+    "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+    "para": "Les victimes françaises d’accidents survenus, dans ces mêmes conditions, dans un pays de l’EEE.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+      "hash": "7e246b23bf5cc03f"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "7e246b23bf5cc03f"
+   }
+  },
+  {
+   "id": "FR-cf65c361",
+   "version": 1,
+   "event": "crash",
+   "payer": "FGAO",
+   "title": "Indemnisation des victimes transfrontalières d'un accident causé en France par un véhicule non assuré",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-cf65c361_1",
+      "is": true
+     },
+     "no": "The official page says: \"ressortissantes de pays membres de l’Espace Économique Européen\"",
+     "quotes": [
+      "ressortissantes de pays membres de l’Espace Économique Européen"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-cf65c361_2",
+      "is": true
+     },
+     "no": "The official page says: \"dans un accident causé en France par un véhicule non assuré\"",
+     "quotes": [
+      "dans un accident causé en France par un véhicule non assuré"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Nos missions | Fonds de garantie des victimes",
+    "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+    "para": "Les victimes transfrontalières (ressortissantes de pays membres de l’Espace Économique Européen) blessées ou qui ont subi des dégâts matériels dans un accident causé en France par un véhicule non assuré",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+      "hash": "7e246b23bf5cc03f"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "7e246b23bf5cc03f"
+   }
+  },
+  {
+   "id": "FR-5b1198d6",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind lassuranceretraite.fr",
+   "title": "Aide au conjoint survivant",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"Cette aide exceptionnelle pourra être accordée après un examen détaillé de la situation, soumis à l’avis de la commission régionale, en prenant en considération votre situation sociale et les éléments de carrière de votre conjoint décédé.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-5b1198d6_1",
+      "is": true
+     },
+     "no": "The official page says: \"était retraité\"",
+     "quotes": [
+      "était retraité"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-5b1198d6_2",
+      "is": true
+     },
+     "no": "The official page says: \"avait cotisé principalement pendant sa carrière en qualité de travailleur indépendant (artisan ou commerçant)\"",
+     "quotes": [
+      "avait cotisé principalement pendant sa carrière en qualité de travailleur indépendant (artisan ou commerçant)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-5b1198d6_3",
+      "is": true
+     },
+     "no": "The official page says: \"être retraité\"",
+     "quotes": [
+      "être retraité"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-5b1198d6_4",
+      "is": true
+     },
+     "no": "The official page says: \"ne pas être en couple\"",
+     "quotes": [
+      "ne pas être en couple"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-5b1198d6_5",
+      "is": false
+     },
+     "no": "The official page says: \"L’aide au conjoint survivant n’est pas cumulable avec le capital décès.\"",
+     "quotes": [
+      "L’aide au conjoint survivant n’est pas cumulable avec le capital décès."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "the aid: up to EUR 2,000",
+    "parts": [
+     {
+      "value": 2000,
+      "currency": "EUR",
+      "kind": "upto",
+      "for": "the aid",
+      "quote": "Le montant de l’aide peut aller jusqu’à 2 000 euros."
+     }
+    ]
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "request the aid au conjoint survivant",
+     "from": "refusal_date",
+     "months": 12,
+     "quote": "L’aide au conjoint survivant doit être demandée dans un délai maximum d’un an à compter de la date de notification de rejet de la demande de capital décès."
+    }
+   ],
+   "papers": [
+    "télécharger l’imprimé de Demande d’aide aux retraités en situation de rupture (ASIR)",
+    "accompagner des documents justificatifs"
+   ],
+   "steps": [
+    "vous devez télécharger l’imprimé de Demande d’aide aux retraités en situation de rupture (ASIR) puis le renvoyer, dûment complété et accompagner des documents justificatifs, via le service « Transmettre mon formulaire » ou par voie postale à votre caisse régionale."
+   ],
+   "source": {
+    "name": "Droits en cas de décès – L'Assurance retraite",
+    "url": "https://www.lassuranceretraite.fr/portail-info/home/retraite/retraite-reversion-veuvage/pension-reversion.html",
+    "para": "Cette aide permet de faire face aux difficultés financières occasionnées par le décès de votre conjoint.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.lassuranceretraite.fr/portail-info/home/retraite/retraite-reversion-veuvage/pension-reversion.html",
+      "hash": "2d3fbec99f58fbda"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "2d3fbec99f58fbda"
+   }
+  },
+  {
+   "id": "FR-c7a47beb",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind lassuranceretraite.fr",
+   "title": "Aide au conjoint survivant (travailleur indépendant)",
+   "status": "draft",
+   "flags": [
+    "A deadline could not be confirmed on the page.",
+    "The two readers disagree on deadlines: none against 6 months from death.",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions.",
+    "The page seems to be from 2024. Look for a newer one."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-c7a47beb_1",
+      "is": true
+     },
+     "no": "The official page says: \"Vous venez de perdre votre conjoint qui était travailleur indépendant ?\"",
+     "quotes": [
+      "Vous venez de perdre votre conjoint qui était travailleur indépendant ?"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-c7a47beb_2",
+      "is": true
+     },
+     "no": "The official page says: \"L’aide au conjoint survivant n’est pas cumulable avec le capital décès.\"",
+     "quotes": [
+      "L’aide au conjoint survivant n’est pas cumulable avec le capital décès."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "vous devez remplir le formulaire de demande d’Aide aux retraités en situation de rupture"
+   ],
+   "steps": [],
+   "source": {
+    "name": "veuvage-mes-droits.pdf",
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "para": "Vous venez de perdre votre conjoint qui était travailleur indépendant ? Vous pouvez sous certaines conditions bénéficier d’une aide au conjoint survivant.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+      "hash": "2fdf7fee86b74b25"
+     }
+    ],
+    "page_date": "2024-11-19",
+    "read_on": "2026-12-23",
+    "page_hash": "2fdf7fee86b74b25"
+   }
+  },
+  {
+   "id": "FR-93e4a4f8",
+   "version": 1,
+   "event": "death",
+   "payer": "votre caisse de retraite",
+   "title": "Aide aux retraités en situation de rupture",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on deadlines: none against 1 years from refusal.",
+    "This may also matter: \"L’aide au conjoint survivant n’est pas cumulable avec le capital décès.\"",
+    "This may also matter: \"Cette aide exceptionnelle pourra être accordée après un examen détaillé de la situation, soumis à l’avis de la commission régionale\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-93e4a4f8_1",
+      "is": true
+     },
+     "no": "The official page says: \"était retraité\"",
+     "quotes": [
+      "était retraité"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-93e4a4f8_2",
+      "is": true
+     },
+     "no": "The official page says: \"avait cotisé principalement pendant sa carrière en qualité de travailleur indépendant (artisan ou commerçant)\"",
+     "quotes": [
+      "avait cotisé principalement pendant sa carrière en qualité de travailleur indépendant (artisan ou commerçant)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-93e4a4f8_3",
+      "is": true
+     },
+     "no": "The official page says: \"être retraité\"",
+     "quotes": [
+      "être retraité"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-93e4a4f8_4",
+      "is": true
+     },
+     "no": "The official page says: \"ne pas être en couple\"",
+     "quotes": [
+      "ne pas être en couple"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "the aid: up to EUR 2,000",
+    "parts": [
+     {
+      "value": 2000,
+      "currency": "EUR",
+      "kind": "upto",
+      "for": "the aid",
+      "quote": "Le montant de l’aide peut aller jusqu’à 2 000 euros."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [
+    "télécharger l’imprimé de Demande d’aide aux retraités en situation de rupture (ASIR)",
+    "accompagner des documents justificatifs"
+   ],
+   "steps": [
+    "vous devez télécharger l’imprimé de Demande d’aide aux retraités en situation de rupture (ASIR) puis le renvoyer, dûment complété et accompagner des documents justificatifs, via le service « Transmettre mon formulaire » ou par voie postale à votre caisse régionale."
+   ],
+   "source": {
+    "name": "Droits en cas de décès – L'Assurance retraite",
+    "url": "https://www.lassuranceretraite.fr/portail-info/home/retraite/retraite-reversion-veuvage/pension-reversion.html",
+    "para": "Sachez qu’il existe l’Aide aux retraités en situation de rupture.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.lassuranceretraite.fr/portail-info/home/retraite/retraite-reversion-veuvage/pension-reversion.html",
+      "hash": "2d3fbec99f58fbda"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "2d3fbec99f58fbda"
+   }
+  },
+  {
+   "id": "FR-0746fb26",
+   "version": 1,
+   "event": "death",
+   "payer": "Assurance retraite",
+   "title": "Allocation de veuvage",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"L’allocation de veuvage est versée pendant 2 ans à partir du 1er jour du mois qui comprend le décès. Si vous avez au moins 50 ans à la date du décès, l’allocation est prolongée jusqu’à votre 55e anniversaire.\"",
+    "This may also matter: \"L’allocation est supprimée le 1er jour du mois qui suit votre remariage ou votre 55e anniversaire.\"",
+    "This may also matter: \"Le paiement de l’allocation peut être suspendu si vous ne remplissez plus l’une des conditions (ressources, résidence, vie maritale, etc.).\"",
+    "This may also matter: \"En application des règlements européens ou de certains accords internationaux de sécurité sociale, d’autres lieux de résidence sont possibles, selon votre nationalité ou celle de votre conjoint\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-0746fb26_1",
+      "is": true
+     },
+     "no": "The official page says: \"votre conjoint est décédé ou a été déclaré absent par jugement du tribunal judiciaire\"",
+     "quotes": [
+      "votre conjoint est décédé ou a été déclaré absent par jugement du tribunal judiciaire"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-0746fb26_2",
+      "is": true
+     },
+     "no": "The official page says: \"votre conjoint décédé doit avoir été affilié à titre obligatoire ou volontaire, à l’Assurance retraite pendant une période d’au moins 3 mois (continue ou discontinue) au cours des 12 mois qui précèdent le mois du décès\"",
+     "quotes": [
+      "votre conjoint décédé doit avoir été affilié à titre obligatoire ou volontaire, à l’Assurance retraite pendant une période d’au moins 3 mois (continue ou discontinue) au cours des 12 mois qui précèdent le mois du décès"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-0746fb26_3",
+      "is": true
+     },
+     "no": "The official page says: \"vous avez moins de 55 ans\"",
+     "quotes": [
+      "vous avez moins de 55 ans"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-0746fb26_4",
+      "is": true
+     },
+     "no": "The official page says: \"vous n’êtes pas divorcé de votre conjoint décédé\"",
+     "quotes": [
+      "vous n’êtes pas divorcé de votre conjoint décédé"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-0746fb26_5",
+      "is": true
+     },
+     "no": "The official page says: \"vous n’êtes pas remarié\"",
+     "quotes": [
+      "vous n’êtes pas remarié"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-0746fb26_6",
+      "is": true
+     },
+     "no": "The official page says: \"vous n’avez pas conclu un pacte civil de responsabilité\"",
+     "quotes": [
+      "vous n’avez pas conclu un pacte civil de responsabilité"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-0746fb26_7",
+      "is": true
+     },
+     "no": "The official page says: \"vous ne vivez pas en couple\"",
+     "quotes": [
+      "vous ne vivez pas en couple"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-0746fb26_8",
+      "is": true
+     },
+     "no": "The official page says: \"vous n’avez pas de ressources ou vos ressources sont inférieures à un montant déterminé\"",
+     "quotes": [
+      "vous n’avez pas de ressources ou vos ressources sont inférieures à un montant déterminé"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-0746fb26_9",
+      "is": true
+     },
+     "no": "The official page says: \"vous devez résider en France métropolitaine ou dans un département d’outre-mer (Guadeloupe, Guyane, Martinique, Réunion, Mayotte), en Polynésie, en Nouvelle-Calédonie au moment de votre demande\"",
+     "quotes": [
+      "vous devez résider en France métropolitaine ou dans un département d’outre-mer (Guadeloupe, Guyane, Martinique, Réunion, Mayotte), en Polynésie, en Nouvelle-Calédonie au moment de votre demande"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "Submit the claim after the death or the judgment declaring absence",
+     "from": "death_date",
+     "months": 24,
+     "quote": "passé le délai de 2 ans suivant le décès ou le jugement déclaratif d’absence, nous ne pourrons plus accepter votre demande"
+    }
+   ],
+   "papers": [
+    "le justificatif de votre cessation d’activité",
+    "le justificatif de votre création d’entreprise",
+    "ses bulletins de salaire"
+   ],
+   "steps": [
+    "Ce formulaire vous permet de demander votre allocation de veuvage auprès de l’Assurance retraite",
+    "vous devez obligatoirement joindre les pièces indiquées dans les informations pratiques (page III de la notice jointe)"
+   ],
+   "source": {
+    "name": "demande-allocation-veuvage.pdf",
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/demande-allocation-veuvage.pdf",
+    "para": "L’allocation de veuvage est une aide financière temporaire destinée à protéger les conjoints survivants qui n’ont pas l’âge pour prétendre à une retraite de réversion.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/demande-allocation-veuvage.pdf",
+      "hash": "44498eff82a832d1"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "44498eff82a832d1"
+   }
+  },
+  {
+   "id": "FR-a37b520b",
+   "version": 1,
+   "event": "death",
+   "payer": "Caf (régime général) or MSA (régime agricole)",
+   "title": "Allocation versée en cas de décès d'un enfant",
+   "status": "draft",
+   "flags": [
+    "The second reader did not find: Are you covered by the general scheme (Caf)?",
+    "The second reader did not find: Are you covered by the agricultural scheme (MSA)?"
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-a37b520b_1",
+      "is": true
+     },
+     "no": "The official page says: \"À partir de la 20e semaine de grossesse\"",
+     "quotes": [
+      "À partir de la 20e semaine de grossesse"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-a37b520b_2",
+      "is": true
+     },
+     "no": "The official page says: \"Et avant son 25e anniversaire.\"",
+     "quotes": [
+      "Et avant son 25e anniversaire."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-a37b520b_3",
+      "is": true
+     },
+     "no": "The official page says: \"De plus, le décès de l'enfant doit être survenu il y a moins de 2 ans.\"",
+     "quotes": [
+      "De plus, le décès de l'enfant doit être survenu il y a moins de 2 ans."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-a37b520b_4",
+      "is": true
+     },
+     "no": "The official page says: \"L'allocation est versée à la personne ou au couple qui assumait, au moment du décès, la charge effective et permanente de l'enfant.\"",
+     "quotes": [
+      "L'allocation est versée à la personne ou au couple qui assumait, au moment du décès, la charge effective et permanente de l'enfant."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-a37b520b_7",
+      "is": true
+     },
+     "no": "The official page says: \"Vous ne pouvez pas cumuler l'allocation avec un capital décès versé par un organisme de Sécurité sociale (par exemple, la caisse d'Assurance maladie).\"",
+     "quotes": [
+      "Vous ne pouvez pas cumuler l'allocation avec un capital décès versé par un organisme de Sécurité sociale (par exemple, la caisse d'Assurance maladie)."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "FR-a37b520b_5",
+         "is": true
+        },
+        {
+         "fact": "FR-a37b520b_6",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"Il faut distinguer selon que vous dépendez du régime général (Caf) ou agricole (MSA).\" or \"Il faut distinguer selon que vous dépendez du régime général (Caf) ou agricole (MSA).\"",
+     "quotes": [
+      "Il faut distinguer selon que vous dépendez du régime général (Caf) ou agricole (MSA).",
+      "Il faut distinguer selon que vous dépendez du régime général (Caf) ou agricole (MSA)."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "household with 1 child, resources up to 99 940 €: EUR 2,319.32; household with 1 child, resources above 99 940 €: EUR 1,159.68; household with 2 children, resources up to 106 604 €: EUR 2,319.32; household with 2 children, resources above 106 604 €: EUR 1,159.68; household with 3 children, resources up to 113 268 €: EUR 2,319.32; household with 3 children, resources above 113 268 €: EUR 1,159.68",
+    "parts": [
+     {
+      "value": 2319.32,
+      "currency": "EUR",
+      "kind": "fixed",
+      "for": "household with 1 child, resources up to 99 940 €",
+      "quote": "Jusqu'à 99 940 € | 2 319,32 €"
+     },
+     {
+      "value": 1159.68,
+      "currency": "EUR",
+      "kind": "fixed",
+      "for": "household with 1 child, resources above 99 940 €",
+      "quote": "Plus de 99 940 € | 1 159,68 €"
+     },
+     {
+      "value": 2319.32,
+      "currency": "EUR",
+      "kind": "fixed",
+      "for": "household with 2 children, resources up to 106 604 €",
+      "quote": "Jusqu'à 106 604 € | 2 319,32 €"
+     },
+     {
+      "value": 1159.68,
+      "currency": "EUR",
+      "kind": "fixed",
+      "for": "household with 2 children, resources above 106 604 €",
+      "quote": "Plus de 106 604 € | 1 159,68 €"
+     },
+     {
+      "value": 2319.32,
+      "currency": "EUR",
+      "kind": "fixed",
+      "for": "household with 3 children, resources up to 113 268 €",
+      "quote": "Jusqu'à 113 268 € | 2 319,32 €"
+     },
+     {
+      "value": 1159.68,
+      "currency": "EUR",
+      "kind": "fixed",
+      "for": "household with 3 children, resources above 113 268 €",
+      "quote": "Plus de 113 268 € | 1 159,68 €"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [
+    "Si vous êtes en possession d'un acte de naissance sans vie, vous devez le transmettre à votre caisse."
+   ],
+   "steps": [
+    "Vous devez remplir le formulaire de demande d'allocation versée en cas de décès de l'enfant et l'envoyer à votre Caf: titleContent.",
+    "Vous devez vous inscrire en ligne sur le site de la MSA: titleContent.",
+    "Vous devez remplir un formulaire et l'envoyer à votre caisse :",
+    "Vous devez informer votre caisse de votre choix."
+   ],
+   "source": {
+    "name": "Allocation versée en cas de décès d'un enfant | Service Public",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35558",
+    "para": "Une aide peut être attribuée aux parents d'un enfant présent au foyer qui décède avant ses 25 ans.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35558",
+      "hash": "0351c6312b90c913"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "0351c6312b90c913"
+   }
+  },
+  {
+   "id": "FR-e970d1fd",
+   "version": 1,
+   "event": "death",
+   "payer": "CPAM, collectivité ou établissement employeur, ou Ircantec",
+   "title": "Capital décès (fonction publique)",
+   "status": "draft",
+   "flags": [
+    "The second reader also found these amounts: 33.33, 66.67.",
+    "The second reader did not find: Was the deceased a titulaire working 28 hours per week or more?",
+    "The second reader did not find: Are you the spouse not separated or divorced, or a Pacs partner whose Pacs was not dissolved and was concluded more than 2 years before the death?",
+    "The second reader did not find: Are you a child of the deceased aged under 21 at the date of death?",
+    "The second reader did not find: Are you a child of the deceased who is disabled and not liable to income tax?",
+    "The second reader did not find: Were you a child taken into the deceased's household, aged under 21 or disabled and not liable to income tax, and dependent on the deceased at the time of death?",
+    "The second reader did not find: Are you an ascendant dependent on the deceased at the time of death, with no spouse, Pacs partner or children?",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-e970d1fd_1",
+      "is": true
+     },
+     "no": "The official page says: \"Les proches d'un fonctionnaire peuvent bénéficier d'un capital décès si le décès du fonctionnaire survient alors qu'il est dans l'une des situations suivantes :\"",
+     "quotes": [
+      "Les proches d'un fonctionnaire peuvent bénéficier d'un capital décès si le décès du fonctionnaire survient alors qu'il est dans l'une des situations suivantes :"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-e970d1fd_2",
+      "is": true
+     },
+     "no": "The official page says: \"En position d'activité\"",
+     "quotes": [
+      "En position d'activité"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "FR-e970d1fd_3",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Les proches d'un fonctionnaire titulaire dont la durée de travail est égale ou supérieure à 28 heures par semaine peuvent bénéficier d'un capital décès\"",
+     "quotes": [
+      "Les proches d'un fonctionnaire titulaire dont la durée de travail est égale ou supérieure à 28 heures par semaine peuvent bénéficier d'un capital décès"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "FR-e970d1fd_4",
+         "is": true
+        },
+        {
+         "fact": "FR-e970d1fd_5",
+         "is": true
+        },
+        {
+         "fact": "FR-e970d1fd_6",
+         "is": true
+        },
+        {
+         "fact": "FR-e970d1fd_7",
+         "is": true
+        },
+        {
+         "fact": "FR-e970d1fd_8",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"Époux non séparé de corps, ni divorcé du fonctionnaire décédé ou partenaire de Pacs: titleContent non dissous avant le décès du fonctionnaire et conclu plus de 2 ans avant le décès du fonctionnaire\" or \"Enfants du fonctionnaire âgés, à la date du décès, de moins de 21 ans\" or \"Enfants du fonctionnaire infirmes et non imposables à l'impôt sur le revenu\" or \"Enfants recueillis au foyer du fonctionnaire, âgés, à la date du décès, de moins de 21 ans ou infirmes, non imposables à l'impôt sur le revenu et à la charge du fonctionnaire au moment du décès\" or \"Ascendants: titleContent du fonctionnaire à sa charge au moment du décès en l'absence d'époux, de partenaire de Pacs et d'enfants.\"",
+     "quotes": [
+      "Époux non séparé de corps, ni divorcé du fonctionnaire décédé ou partenaire de Pacs: titleContent non dissous avant le décès du fonctionnaire et conclu plus de 2 ans avant le décès du fonctionnaire",
+      "Enfants du fonctionnaire âgés, à la date du décès, de moins de 21 ans",
+      "Enfants du fonctionnaire infirmes et non imposables à l'impôt sur le revenu",
+      "Enfants recueillis au foyer du fonctionnaire, âgés, à la date du décès, de moins de 21 ans ou infirmes, non imposables à l'impôt sur le revenu et à la charge du fonctionnaire au moment du décès",
+      "Ascendants: titleContent du fonctionnaire à sa charge au moment du décès en l'absence d'époux, de partenaire de Pacs et d'enfants."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "capital décès versé par la CPAM ou l'employeur: EUR 4,009; des rémunérations perçues au cours des 12 mois précédant le décès: 75%",
+    "parts": [
+     {
+      "value": 4009,
+      "currency": "EUR",
+      "kind": "fixed",
+      "for": "capital décès versé par la CPAM ou l'employeur",
+      "quote": "Le montant du capital décès versé par la CPAM (ou par la collectivité ou l'établissement employeur de l'agent s'il était fonctionnaire stagiaire) est égal à 4 009 €."
+     },
+     {
+      "value": 75,
+      "currency": "",
+      "kind": "percent",
+      "for": "des rémunérations perçues au cours des 12 mois précédant le décès",
+      "quote": "Si le montant ainsi calculé est inférieur à 75 % des rémunérations perçues par l'agent au cours des 12 mois précédant la date de son décès, c'est ce montant de 75 % des rémunérations perçues au cours des 12 mois précédant la date du décès qui est versé."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "Les ayants droit du fonctionnaire doivent présenter une demande à la collectivité ou à l'établissement employeur du fonctionnaire au moment de son décès.",
+    "Si le fonctionnaire était en détachement dans la fonction publique territoriale, la demande de capital décès doit être formulée auprès de la collectivité ou de l'établissement de détachement."
+   ],
+   "source": {
+    "name": "Capital décès dans la fonction publique | Service Public",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1544",
+    "para": "Le capital décès est une aide financière accordée, sous certaines conditions, lors du décès d’un agent public en activité, aux personnes qui étaient à sa charge.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1544",
+      "hash": "9a2de7331a7898ee"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "9a2de7331a7898ee"
+   }
+  },
+  {
+   "id": "FR-1250f08d",
+   "version": 1,
+   "event": "death",
+   "payer": "Sécurité sociale (CPAM ou MSA dont dépendait le défunt)",
+   "title": "Capital décès (Sécurité sociale)",
+   "status": "draft",
+   "flags": [
+    "A condition could not be confirmed on the page.",
+    "A condition could not be used.",
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "This may also matter: \"Moins de 3 mois avant son décès, le défunt devait être dans l'une des situations suivantes :\"",
+    "This may also matter: \"Passé ce délai, vous perdez votre droit de priorité, mais vous pouvez vous manifester dans le délai de 2 ans comme les autres bénéficiaires.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "FR-1250f08d_4",
+        "is": true
+       },
+       {
+        "fact": "FR-1250f08d_5",
+        "is": true
+       },
+       {
+        "fact": "FR-1250f08d_6",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"Époux non séparé, ou au partenaire de Pacs: titleContent\" or \"Descendants: titleContent\" or \"Ascendants: titleContent.\"",
+     "quotes": [
+      "Époux non séparé, ou au partenaire de Pacs: titleContent",
+      "Descendants: titleContent",
+      "Ascendants: titleContent."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "FR-1250f08d_1",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Vous êtes bénéficiaire prioritaire si vous étiez à la charge effective, totale et permanente du défunt au jour de son décès.\"",
+     "quotes": [
+      "Vous êtes bénéficiaire prioritaire si vous étiez à la charge effective, totale et permanente du défunt au jour de son décès."
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "FR-1250f08d_2",
+         "is": true
+        },
+        {
+         "fact": "FR-1250f08d_3",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"Époux(se) ou partenaire de Pacs: titleContent\" or \"Ascendants: titleContent.\"",
+     "quotes": [
+      "Époux(se) ou partenaire de Pacs: titleContent",
+      "Ascendants: titleContent."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "capital décès: EUR 4,009",
+    "parts": [
+     {
+      "value": 4009,
+      "currency": "EUR",
+      "kind": "fixed",
+      "for": "capital décès",
+      "quote": "Il est égal à 4 009 €."
+     }
+    ]
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "request the capital décès as a priority beneficiary",
+     "from": "death_date",
+     "months": 1,
+     "quote": "Si vous êtes bénéficiaire prioritaire, vous avez un mois maximum à partir de la date du décès."
+    },
+    {
+     "who": "you",
+     "say": "request the capital décès as a non-priority beneficiary",
+     "from": "death_date",
+     "months": 24,
+     "quote": "Si vous n'êtes pas bénéficiaire prioritaire, vous avez 2 ans à partir de la date du décès."
+    }
+   ],
+   "papers": [
+    "Vous devez remplir le formulaire cerfa de demande de capital décès :",
+    "Les documents à joindre sont indiqués dans la notice du formulaire."
+   ],
+   "steps": [
+    "Vous devez adresser la demande à l'organisme de sécurité sociale (CPAM: titleContent ou MSA: titleContent) dont dépendait le défunt(e) au moment du décès."
+   ],
+   "source": {
+    "name": "Capital décès versé pour le décès d'un salarié du secteur privé | Service Public",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3005",
+    "para": "Le capital décès est une aide financière versée par la Sécurité sociale destinée à couvrir les frais liés au décès et à soutenir financièrement les personnes qui étaient à la charge du défunt.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3005",
+      "hash": "736e4769e9318dc0"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "736e4769e9318dc0"
+   }
+  },
+  {
+   "id": "FR-6d4654a9",
+   "version": 1,
+   "event": "death",
+   "payer": "Fonds de Garantie des Victimes",
+   "title": "Offre d’indemnisation en cas de décès",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on deadlines: 5 years from accident against none.",
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "The second reader did not find: Can you show that the person responsible could not be identified?",
+    "The second reader did not find: Can you show that the person responsible is uninsured or that their insurer is insolvent?",
+    "This may also matter: \"En cas de décès :\nL’offre d’indemnisation est adressée aux ayants droit.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions.",
+    "The page seems to be from 2020. Look for a newer one.",
+    "A time limit applies: \"dans le délai de 5 ans à compter de l’accident,\navoir conclu un accord ou avoir intenté une action en justice\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-6d4654a9_1",
+      "is": true
+     },
+     "no": "The official page says: \"dans le cas d’un accident de la circulation causé par un véhicule terrestre à moteur\n• dans le cas d’un accident de la circulation causé par une personne (piéton, cycliste...) ou un\nanimal\n• dans le cas d’un accident de chasse\"",
+     "quotes": [
+      "dans le cas d’un accident de la circulation causé par un véhicule terrestre à moteur\n• dans le cas d’un accident de la circulation causé par une personne (piéton, cycliste...) ou un\nanimal\n• dans le cas d’un accident de chasse"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-6d4654a9_4",
+      "is": true
+     },
+     "no": "The official page says: \"Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre\ntitre.\"",
+     "quotes": [
+      "Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre\ntitre."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "FR-6d4654a9_2",
+         "is": true
+        },
+        {
+         "fact": "FR-6d4654a9_3",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"soit que le responsable de l’accident n’a pu être identifié,\" or \"soit qu’il n’est pas assuré ou que son assureur est insolvable.\"",
+     "quotes": [
+      "soit que le responsable de l’accident n’a pu être identifié,",
+      "soit qu’il n’est pas assuré ou que son assureur est insolvable."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "formulaire à compléter par l’ayant droit en cas de décès."
+   ],
+   "steps": [
+    "l’accepter,\n• la discuter,\n• la refuser : le montant de l’indemnité est alors déterminé judiciairement."
+   ],
+   "source": {
+    "name": "Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "url": "https://www.fondsdegarantie.fr/sites/default/files/documents/2025-03/Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "para": "L’offre d’indemnisation est adressée aux ayants droit. Elle comprend l’indemnisation des préjudices\nmoraux, des frais d’obsèques, des frais restés à charge et du préjudice économique",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/sites/default/files/documents/2025-03/Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+      "hash": "4eab2c1ee9f32eac"
+     }
+    ],
+    "page_date": "2020-06-09",
+    "read_on": "2026-12-23",
+    "page_hash": "4eab2c1ee9f32eac"
+   }
+  },
+  {
+   "id": "FR-cff8f5dc",
+   "version": 1,
+   "event": "death",
+   "payer": "votre caisse de retraite",
+   "title": "Pension de vieillesse de veuve ou de veuf",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"Après comparaison avec la retraite de réversion du régime général, le montant le plus avantageux vous est payé.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-cff8f5dc_1",
+      "is": true
+     },
+     "no": "The official page says: \"Elle est attribuée dès que vous atteignez 55 ans par votre caisse de retraite.\"",
+     "quotes": [
+      "Elle est attribuée dès que vous atteignez 55 ans par votre caisse de retraite."
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-cff8f5dc_2",
+      "is": false
+     },
+     "no": "The official page says: \"Elle ne se cumule pas avec la retraite de réversion.\"",
+     "quotes": [
+      "Elle ne se cumule pas avec la retraite de réversion."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Droits en cas de décès – L'Assurance retraite",
+    "url": "https://www.lassuranceretraite.fr/portail-info/home/retraite/retraite-reversion-veuvage/pension-reversion.html",
+    "para": "La pension de vieillesse de veuve ou de veuf se substitue à la pension d’invalidité de veuve ou de veuf versée par l’Assurance Maladie.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.lassuranceretraite.fr/portail-info/home/retraite/retraite-reversion-veuvage/pension-reversion.html",
+      "hash": "2d3fbec99f58fbda"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "2d3fbec99f58fbda"
+   }
+  },
+  {
+   "id": "FR-6f527689",
+   "version": 1,
+   "event": "death",
+   "payer": "votre caisse régionale",
+   "title": "Retraite de réversion",
+   "status": "draft",
+   "flags": [
+    "The second reader did not find: Did your spouse or ex-spouse die before 1 January 2009 or disappear before 1 January 2008 (in which case the age is lowered to 51)?",
+    "This may also matter: \"Elles sont examinées sur la période des 3 mois précédant le point de départ de votre retraite de réversion.\"",
+    "This may also matter: \"Son montant ne peut pas être inférieur au montant minimum si votre conjoint ou ex-conjoint décédé totalisait 60 trimestres au régime général. S’il réunissait moins de 60 trimestres, ce minimum est réduit proportionnellement.\"",
+    "This may also matter: \"La retraite de réversion est soumise à des prélèvements.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-6f527689_1",
+      "is": true
+     },
+     "no": "The official page says: \"avoir au moins 55 ans\"",
+     "quotes": [
+      "avoir au moins 55 ans"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-6f527689_3",
+      "is": true
+     },
+     "no": "The official page says: \"être ou avoir été marié avec la personne décédée\"",
+     "quotes": [
+      "être ou avoir été marié avec la personne décédée"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-6f527689_4",
+      "is": false
+     },
+     "no": "The official page says: \"Le pacte civil de solidarité (Pacs) et le concubinage ne permettent pas d’obtenir une retraite de réversion\"",
+     "quotes": [
+      "Le pacte civil de solidarité (Pacs) et le concubinage ne permettent pas d’obtenir une retraite de réversion"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-6f527689_5",
+      "is": true
+     },
+     "no": "The official page says: \"vos ressources personnelles et professionnelles ou celles de votre nouveau ménage ne doivent pas dépasser un certain plafond\"",
+     "quotes": [
+      "vos ressources personnelles et professionnelles ou celles de votre nouveau ménage ne doivent pas dépasser un certain plafond"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "FR-6f527689_2",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Cet âge est abaissé à 51 ans si votre conjoint (ou ex-conjoint) est décédé avant le 1er janvier 2009 ou a disparu avant le 1er janvier 2008\"",
+     "quotes": [
+      "Cet âge est abaissé à 51 ans si votre conjoint (ou ex-conjoint) est décédé avant le 1er janvier 2009 ou a disparu avant le 1er janvier 2008"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "the deceased spouse's or ex-spouse's pension, excluding pension increases: 54%; automatic increase of the reversion pension: 11.1%; increase if you had or raised at least 3 children: 10%",
+    "parts": [
+     {
+      "value": 54,
+      "currency": "",
+      "kind": "percent",
+      "for": "the deceased spouse's or ex-spouse's pension, excluding pension increases",
+      "quote": "La retraite de réversion est égale à 54 % de la retraite que percevait ou aurait pu percevoir votre conjoint ou ex-conjoint décédé, sans tenir compte des majorations de retraite."
+     },
+     {
+      "value": 11.1,
+      "currency": "",
+      "kind": "percent",
+      "for": "automatic increase of the reversion pension",
+      "quote": "Votre retraite de réversion est automatiquement majorée de 11,1 %"
+     },
+     {
+      "value": 10,
+      "currency": "",
+      "kind": "percent",
+      "for": "increase if you had or raised at least 3 children",
+      "quote": "de 10 % si vous avez eu ou élevé au moins 3 enfants"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "En cas de décès de votre conjoint, vous devez informer votre caisse régionale.",
+    "La retraite de réversion n’est pas attribuée automatiquement, vous devez en faire la demande.",
+    "Vous pouvez demander votre retraite de réversion en ligne via le service « Demander une retraite de réversion » accessible depuis votre espace personnel.",
+    "Vous pouvez demander une retraite de réversion par courrier. Dans ce cas, il faudra effectuer une demande auprès de chaque régime de retraite dont dépendait votre conjoint décédé."
+   ],
+   "source": {
+    "name": "Droits en cas de décès – L'Assurance retraite",
+    "url": "https://www.lassuranceretraite.fr/portail-info/home/retraite/retraite-reversion-veuvage/pension-reversion.html",
+    "para": "Vous pourrez peut-être bénéficier d’une retraite de réversion.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.lassuranceretraite.fr/portail-info/home/retraite/retraite-reversion-veuvage/pension-reversion.html",
+      "hash": "2d3fbec99f58fbda"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "2d3fbec99f58fbda"
+   }
+  },
+  {
+   "id": "FR-ae7eebf8",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind lassuranceretraite.fr",
+   "title": "Retraite de réversion du régime complémentaire (travailleur indépendant)",
+   "status": "draft",
+   "flags": [
+    "A condition could not be confirmed on the page.",
+    "This may also matter: \"L’aide au conjoint survivant n’est pas cumulable avec le capital décès.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions.",
+    "The page seems to be from 2024. Look for a newer one.",
+    "No condition could be confirmed, so it is unclear who qualifies."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "the gross complementary pension the spouse received or could have received: 60%",
+    "parts": [
+     {
+      "value": 60,
+      "currency": "",
+      "kind": "percent",
+      "for": "the gross complementary pension the spouse received or could have received",
+      "quote": "correspond à 60 % du montant brut de retraite complémentaire"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "veuvage-mes-droits.pdf",
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "para": "Votre retraite de réversion du régime complémentaire correspond à 60 % du montant brut de retraite complémentaire que percevait votre conjoint ou qu’il aurait pu percevoir.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+      "hash": "2fdf7fee86b74b25"
+     }
+    ],
+    "page_date": "2024-11-19",
+    "read_on": "2026-12-23",
+    "page_hash": "2fdf7fee86b74b25"
+   }
+  },
+  {
+   "id": "FR-c748cce7",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Service d’Aide au Recouvrement des Victimes d’Infractions (SARVI)",
+   "title": "Aide du SARVI au recouvrement des dommages et intérêts",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-c748cce7_1",
+      "is": true
+     },
+     "no": "The official page says: \"les victimes d'infractions\"",
+     "quotes": [
+      "les victimes d'infractions"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-c748cce7_2",
+      "is": true
+     },
+     "no": "The official page says: \"dommages et intérêts qui leur ont été accordés par une décision de justice définitive\"",
+     "quotes": [
+      "dommages et intérêts qui leur ont été accordés par une décision de justice définitive"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "Je sollicite le SARVI"
+   ],
+   "source": {
+    "name": "Accueil | Fonds de garantie des victimes",
+    "url": "https://www.fondsdegarantie.fr/accueil",
+    "para": "qui aide les victimes d'infractions à obtenir le paiement des dommages et intérêts qui leur ont été accordés par une décision de justice définitive",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/accueil",
+      "hash": "fbffeeeafdccb7da"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "fbffeeeafdccb7da"
+   }
+  },
+  {
+   "id": "FR-ed1e3b72",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Fonds de Garantie des Assurances Obligatoires de dommages (FGAO)",
+   "title": "Indemnisation des dommages immobiliers d'origine minière",
+   "status": "draft",
+   "flags": [
+    "A condition could not be confirmed on the page.",
+    "A deadline starts from something other than the event.",
+    "This may also matter: \"pour les dommages immobiliers survenus à compter du 31 décembre 2007\"",
+    "This may also matter: \"Si ces dommages font l'objet d'une couverture d'assurance², l’indemnisation versée par le FGAO viendra compléter celle de l’assureur.\"",
+    "This amount is dated 2007 on the page and may have changed: \"Le FGAO prendra en charge la réparation du dommage 400 000 € pour les dommages immobiliers survenus à compter du 31 décembre 2007.\"",
+    "A time limit applies: \"Je dispose d’un délai de 6 mois à compter de la manifestation des dommages pour saisir le FGAO.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "FR-ed1e3b72_1",
+        "is": true
+       },
+       {
+        "fact": "FR-ed1e3b72_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"Je suis propriétaire du bien constituant votre résidence principale\" or \"Je suis bailleur du bien et mon locataire en a fait sa résidence principale\"",
+     "quotes": [
+      "Je suis propriétaire du bien constituant votre résidence principale",
+      "Je suis bailleur du bien et mon locataire en a fait sa résidence principale"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ed1e3b72_3",
+      "is": true
+     },
+     "no": "The official page says: \"Le dommage résulte d'une activité minière\"",
+     "quotes": [
+      "Le dommage résulte d'une activité minière"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ed1e3b72_4",
+      "is": true
+     },
+     "no": "The official page says: \"Le dommage est survenu après le 1er septembre 1998\"",
+     "quotes": [
+      "Le dommage est survenu après le 1er septembre 1998"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ed1e3b72_5",
+      "is": false
+     },
+     "no": "The official page says: \"un local à usage professionnel\"",
+     "quotes": [
+      "un local à usage professionnel"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ed1e3b72_6",
+      "is": false
+     },
+     "no": "The official page says: \"une résidence secondaire\"",
+     "quotes": [
+      "une résidence secondaire"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ed1e3b72_7",
+      "is": false
+     },
+     "no": "The official page says: \"un local loué à un autre usage que l'habitation (garages, magasins, et entrepôts, etc.)\"",
+     "quotes": [
+      "un local loué à un autre usage que l'habitation (garages, magasins, et entrepôts, etc.)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-ed1e3b72_8",
+      "is": false
+     },
+     "no": "The official page says: \"un bâtiment administratif ou à usage de bureaux\"",
+     "quotes": [
+      "un bâtiment administratif ou à usage de bureaux"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "damage to the property: up to EUR 400,000",
+    "parts": [
+     {
+      "value": 400000,
+      "currency": "EUR",
+      "kind": "upto",
+      "for": "damage to the property",
+      "quote": "Le FGAO prendra en charge la réparation du dommage 400 000 € pour les dommages immobiliers survenus à compter du 31 décembre 2007."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [
+    "Une photocopie de ma carte d’identité, du passeport ou de ma carte de séjour",
+    "Un titre de propriété actuel ou copie certifiée conforme de l’acte par lequel le bien immobilier a été acquis, ainsi que les contrats de mutation antérieurs déterminant l’origine de la propriété (copie certifiée conforme des actes de vente ou de mutation immobilière du bien immobilier sinistré à usage d’habitation principale)",
+    "Un extrait du fichier immobilier des hypothèques ou extrait du feuillet du livre foncier auprès du tribunal d’instance dont dépend le bien immobilier",
+    "Tout document probant justifiant l’usage d’habitation à titre principal du bien immobilier au moment du sinistre (copie de la taxe d’habitation)",
+    "Une attestation sur l'honneur par laquelle je m'engage à indiquer si d’autres procédures d’indemnisation, de caractère judiciaire ou non, sont en cours (attestation téléchargeable ci-dessous)."
+   ],
+   "steps": [
+    "Je dois adresser un dossier au FGAO par voie postale en lettre recommandée.",
+    "Je constitue un dossier en suivant les étapes ci-après. Ce dossier doit, par la suite, être transmis au FGAO",
+    "Une personne du FGAO, accompagnée d’un ou plusieurs experts, se rend sur place pour vous rencontrer, observer, écouter, faire des relevés.",
+    "Je constitue un dossier administratif en collaboration avec le représentant du FGAO qui vérifie si toutes les pièces nécessaires sont réunies.",
+    "Une quittance m'est envoyée pour signature afin de permettre le versement des fonds correspondants à l’indemnité."
+   ],
+   "source": {
+    "name": "Victime d'un dommage immobilier d'origine minière | Fonds de garantie des victimes",
+    "url": "https://www.fondsdegarantie.fr/victime-dommage-immobilier-dorigine-miniere",
+    "para": "Le Fonds de Garantie des Assurances Obligatoires de dommages (FGAO) indemnise les victimes de dommage immobilier d'origine minière lorsqu'il s'agit d'une habitation principale.",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/victime-dommage-immobilier-dorigine-miniere",
+      "hash": "98dbe1c86ae88b67"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "98dbe1c86ae88b67"
+   }
+  },
+  {
+   "id": "FR-5f0c5ba8",
+   "version": 1,
+   "event": "hospital",
+   "payer": "FGTI (Fonds de Garantie des Victimes des actes de Terrorisme et d’autres Infractions)",
+   "title": "Indemnisation des victimes d'actes de terrorisme par le FGTI",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "FR-5f0c5ba8_1",
+        "is": true
+       },
+       {
+        "fact": "FR-5f0c5ba8_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"Les victimes françaises ou étrangères d’attentats survenus en France\" or \"Les victimes françaises d’attentats ayant eu lieu à l’étranger\"",
+     "quotes": [
+      "Les victimes françaises ou étrangères d’attentats survenus en France",
+      "Les victimes françaises d’attentats ayant eu lieu à l’étranger"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Nos missions | Fonds de garantie des victimes",
+    "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+    "para": "Le FGTI indemnise les victimes d’actes de terrorisme et d’infractions de droit commun (violences faites aux personnes ou atteintes aux biens).",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+      "hash": "7e246b23bf5cc03f"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "7e246b23bf5cc03f"
+   }
+  },
+  {
+   "id": "FR-deccc67e",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Fonds de Garantie des Victimes",
+   "title": "Offre d’indemnisation en cas de blessures",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on deadlines: 5 years from accident against 1 years from other; 5 years from accident.",
+    "The second reader did not find: Can you show that the person responsible could not be identified?",
+    "The second reader did not find: Can you show that the person responsible is uninsured or that their insurer is insolvent?",
+    "This may also matter: \"Pour les personnes et les animaux, l’accident doit se produire dans un lieu ouvert à la circulation publique (cela exclut les lieux privés).\"",
+    "This may also matter: \"Si la victime peut être indemnisée partiellement à un autre titre (par le régime de la sécurité sociale, les mutuelles, l’employeur, une assurance bris de glace…), le Fonds de Garantie des Victimes ne prend en charge que le complément.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions.",
+    "The page seems to be from 2020. Look for a newer one."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "FR-deccc67e_1",
+      "is": true
+     },
+     "no": "The official page says: \"dans le cas d’un accident de la circulation causé par un véhicule terrestre à moteur\n• dans le cas d’un accident de la circulation causé par une personne (piéton, cycliste...) ou un\nanimal\n• dans le cas d’un accident de chasse\"",
+     "quotes": [
+      "dans le cas d’un accident de la circulation causé par un véhicule terrestre à moteur\n• dans le cas d’un accident de la circulation causé par une personne (piéton, cycliste...) ou un\nanimal\n• dans le cas d’un accident de chasse"
+     ]
+    },
+    {
+     "if": {
+      "fact": "FR-deccc67e_4",
+      "is": true
+     },
+     "no": "The official page says: \"Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre\ntitre.\"",
+     "quotes": [
+      "Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre\ntitre."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "FR-deccc67e_2",
+         "is": true
+        },
+        {
+         "fact": "FR-deccc67e_3",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"soit que le responsable de l’accident n’a pu être identifié,\" or \"soit qu’il n’est pas assuré ou que son assureur est insolvable.\"",
+     "quotes": [
+      "soit que le responsable de l’accident n’a pu être identifié,",
+      "soit qu’il n’est pas assuré ou que son assureur est insolvable."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "conclude an agreement or bring a court action",
+     "from": "accident_date",
+     "months": 60,
+     "quote": "dans le délai de 5 ans à compter de l’accident,\navoir conclu un accord ou avoir intenté une action en justice"
+    }
+   ],
+   "papers": [
+    "des certificats mé-\ndicaux transmis, des justificatifs des frais restés à charge et des pertes de revenus",
+    "formulaire à compléter par la victime,"
+   ],
+   "steps": [
+    "Le Fonds de Garantie des Victimes verse une ou plusieurs indemnités provisionnelles.",
+    "Le Fonds de Garantie des Victimes demande à son médecin-conseil d’examiner la victime qui\npeut se faire assister par le médecin de son choix",
+    "lorsque l’état de santé est stabilisé, adresse à la victime un\ndécompte détaillé de l’indemnité proposée sur la base du rapport médical",
+    "l’accepter,\n• la discuter,\n• la refuser : le montant de l’indemnité est alors déterminé judiciairement."
+   ],
+   "source": {
+    "name": "Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "url": "https://www.fondsdegarantie.fr/sites/default/files/documents/2025-03/Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "para": "Pour une atteinte à la personne, le Fonds de Garantie des Victimes propose une offre d’indemni-\nsation :\n• en cas de blessures\n• en cas de décès",
+    "site": "listed",
+    "parts": [
+     {
+      "url": "https://www.fondsdegarantie.fr/sites/default/files/documents/2025-03/Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+      "hash": "4eab2c1ee9f32eac"
+     }
+    ],
+    "page_date": "2020-06-09",
+    "read_on": "2026-12-23",
+    "page_hash": "4eab2c1ee9f32eac"
+   }
+  }
+ ],
+ "facts": {
+  "crash": {
+   "type": "yesno",
+   "label": "crash",
+   "ask": "Was there a road crash?"
+  },
+  "FR-3adff1b2_1": {
+   "type": "yesno",
+   "label": "Has the driver of the vehicle that caused the accident remained unidentified",
+   "ask": "Has the driver of the vehicle that caused the accident remained unidentified?",
+   "find": "The official page says: \"le responsable de l'accident est inconnu (par exemple, en cas de délit de fuite)\""
+  },
+  "FR-3adff1b2_2": {
+   "type": "yesno",
+   "label": "Was the vehicle that caused the accident registered in France",
+   "ask": "Was the vehicle that caused the accident registered in France?",
+   "find": "The official page says: \"Le véhicule qui est à l’origine de votre accident n’est pas assuré et doit être immatriculé en France\""
+  },
+  "FR-3adff1b2_3": {
+   "type": "yesno",
+   "label": "Was the vehicle that caused the accident uninsured",
+   "ask": "Was the vehicle that caused the accident uninsured?",
+   "find": "The official page says: \"le responsable de l'accident n'est pas assuré\""
+  },
+  "FR-3adff1b2_4": {
+   "type": "yesno",
+   "label": "Did the accident happen in mainland France or in Guadeloupe, French Guiana, Martinique, Mayotte, New Caledonia, French Polynesia, Réunion or Saint-Pierre-et-Miquelon",
+   "ask": "Did the accident happen in mainland France or in Guadeloupe, French Guiana, Martinique, Mayotte, New Caledonia, French Polynesia, Réunion or Saint-Pierre-et-Miquelon?",
+   "find": "The official page says: \"L’accident dont vous êtes victime doit être survenu, soit en France métropolitaine, soit en Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie française, Réunion, Saint-Pierre-et-Miquelon\""
+  },
+  "FR-3adff1b2_5": {
+   "type": "yesno",
+   "label": "Were you the person who caused the accident",
+   "ask": "Were you the person who caused the accident?",
+   "find": "The official page says: \"Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause\""
+  },
+  "FR-3adff1b2_6": {
+   "type": "yesno",
+   "label": "Were you the owner of the vehicle involved",
+   "ask": "Were you the owner of the vehicle involved?",
+   "find": "The official page says: \"Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause\""
+  },
+  "FR-3adff1b2_7": {
+   "type": "yesno",
+   "label": "Are you a French national, or is your main residence in France",
+   "ask": "Are you a French national, or is your main residence in France?",
+   "find": "The official page says: \"Vous devez, soit être de nationalité française ou avoir votre résidence principale sur le territoire français\""
+  },
+  "FR-3adff1b2_8": {
+   "type": "yesno",
+   "label": "Are you a Moroccan, Tunisian or Swiss national",
+   "ask": "Are you a Moroccan, Tunisian or Swiss national?",
+   "find": "The official page says: \"soit être de nationalité marocaine, tunisienne ou suisse\""
+  },
+  "FR-3adff1b2_9": {
+   "type": "yesno",
+   "label": "Are you a national or resident of a State of the European Economic Area or of the Holy See",
+   "ask": "Are you a national or resident of a State of the European Economic Area or of the Holy See?",
+   "find": "The official page says: \"soit être ressortissant ou résident d’un État de l’Espace Économique Européen ou du Saint-Siège.\""
+  },
+  "FR-3adff1b2_10": {
+   "type": "yesno",
+   "label": "Did you or another person in the accident have a hospital stay of more than 7 days followed by total temporary incapacity of at least one month, or a permanent functional deficit of at least 10%, or did a person die",
+   "ask": "Did you or another person in the accident have a hospital stay of more than 7 days followed by total temporary incapacity of at least one month, or a permanent functional deficit of at least 10%, or did a person die?",
+   "find": "The official page says: \"vous ou une autre personne avez subi une hospitalisation de plus de 7 jours suivie d’une incapacité temporaire totale égale ou supérieure à un mois ou d’un déficit fonctionnel permanent d’au moins 10 %, ou, si une personne est décédée.\""
+  },
+  "FR-ffe255fc_1": {
+   "type": "yesno",
+   "label": "Was the accident caused by a vehicle registered in France",
+   "ask": "Was the accident caused by a vehicle registered in France?",
+   "find": "The official page says: \"Le véhicule qui est à l’origine de votre accident n’est pas assuré et doit être immatriculé en France\""
+  },
+  "FR-ffe255fc_2": {
+   "type": "yesno",
+   "label": "Was the vehicle that caused the accident uninsured",
+   "ask": "Was the vehicle that caused the accident uninsured?",
+   "find": "The official page says: \"le responsable de l'accident n'est pas assuré\""
+  },
+  "FR-ffe255fc_3": {
+   "type": "yesno",
+   "label": "Did the accident happen in mainland France or in Guadeloupe, French Guiana, Martinique, Mayotte, New Caledonia, French Polynesia, Réunion or Saint-Pierre-et-Miquelon",
+   "ask": "Did the accident happen in mainland France or in Guadeloupe, French Guiana, Martinique, Mayotte, New Caledonia, French Polynesia, Réunion or Saint-Pierre-et-Miquelon?",
+   "find": "The official page says: \"L’accident dont vous êtes victime doit être survenu, soit en France métropolitaine, soit en Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie française, Réunion, Saint-Pierre-et-Miquelon\""
+  },
+  "FR-ffe255fc_4": {
+   "type": "yesno",
+   "label": "Were you the person who caused the accident",
+   "ask": "Were you the person who caused the accident?",
+   "find": "The official page says: \"Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause\""
+  },
+  "FR-ffe255fc_5": {
+   "type": "yesno",
+   "label": "Were you the owner of the vehicle involved",
+   "ask": "Were you the owner of the vehicle involved?",
+   "find": "The official page says: \"Vous ne devez pas être l’auteur de l’accident ni être le propriétaire du véhicule en cause\""
+  },
+  "FR-ffe255fc_6": {
+   "type": "yesno",
+   "label": "Are you a French national, or is your main residence in France",
+   "ask": "Are you a French national, or is your main residence in France?",
+   "find": "The official page says: \"Vous devez, soit être de nationalité française ou avoir votre résidence principale sur le territoire français\""
+  },
+  "FR-ffe255fc_7": {
+   "type": "yesno",
+   "label": "Are you a Moroccan, Tunisian or Swiss national",
+   "ask": "Are you a Moroccan, Tunisian or Swiss national?",
+   "find": "The official page says: \"soit être de nationalité marocaine, tunisienne ou suisse\""
+  },
+  "FR-ffe255fc_8": {
+   "type": "yesno",
+   "label": "Are you a national or resident of a State of the European Economic Area or of the Holy See",
+   "ask": "Are you a national or resident of a State of the European Economic Area or of the Holy See?",
+   "find": "The official page says: \"soit être ressortissant ou résident d’un État de l’Espace Économique Européen ou du Saint-Siège.\""
+  },
+  "accident_date": {
+   "type": "date",
+   "label": "Date of the accident",
+   "ask": "What date did the accident happen?"
+  },
+  "FR-b18a5bd3_1": {
+   "type": "yesno",
+   "label": "Did the accident happen in a place open to public traffic",
+   "ask": "Did the accident happen in a place open to public traffic?",
+   "find": "The official page says: \"L’accident dont vous êtes victime doit s’être produit dans un lieu ouvert à la circulation publique, sur le territoire français (métropole et départements d'outremer)\""
+  },
+  "FR-b18a5bd3_2": {
+   "type": "yesno",
+   "label": "Are you neither the person who caused the accident nor the owner or keeper of the animal, thing or person responsible, nor their spouse, ascendant or descendant",
+   "ask": "Are you neither the person who caused the accident nor the owner or keeper of the animal, thing or person responsible, nor their spouse, ascendant or descendant?",
+   "find": "The official page says: \"Vous ne devez être ni l’auteur de l’accident, ni le propriétaire de l’animal, de la chose ou la personne qui en a la garde ou celle dont la responsabilité peut être engagée, ni le conjoint, l'ascendant ou le descendant de toutes ces personnes.\""
+  },
+  "FR-b18a5bd3_3": {
+   "type": "yesno",
+   "label": "Are you a French national or is your main residence in France",
+   "ask": "Are you a French national or is your main residence in France?",
+   "find": "The official page says: \"Vous devez être de nationalité française ou avoir votre résidence principale sur le territoire français.\""
+  },
+  "FR-b18a5bd3_4": {
+   "type": "yesno",
+   "label": "Was the accident caused by an identified person or an animal with an identified owner, with no insurer able to act",
+   "ask": "Was the accident caused by an identified person or an animal with an identified owner, with no insurer able to act?",
+   "find": "The official page says: \"Si l’accident a été provoqué par une personne identifiée ou un animal dont le propriétaire est identifié sans qu’il y ait possibilité d’intervention d’un assureur, vous obtenez l’indemnisation de vos dommages corporels et matériels.\""
+  },
+  "FR-b18a5bd3_5": {
+   "type": "yesno",
+   "label": "Was the accident caused by an unidentified person",
+   "ask": "Was the accident caused by an unidentified person?",
+   "find": "The official page says: \"Si l’accident a été provoqué par une personne non identifiée vous pouvez obtenir l’indemnisation de vos dommages corporels mais vous ne pouvez pas obtenir l’indemnisation de vos dommages matériels\""
+  },
+  "FR-b18a5bd3_6": {
+   "type": "yesno",
+   "label": "Was the accident caused by an animal (domestic or wild)",
+   "ask": "Was the accident caused by an animal (domestic or wild)?",
+   "find": "The official page says: \"Si l'accident a été causé par un animal qu’il soit domestique ou sauvage, vous obtenez l’indemnisation de vos dommages corporels\""
+  },
+  "FR-b18a5bd3_7": {
+   "type": "yesno",
+   "label": "If the accident was caused by an animal, was it a domestic animal whose owner is identified",
+   "ask": "If the accident was caused by an animal, was it a domestic animal whose owner is identified?",
+   "find": "The official page says: \"le dommage matériel ne sera indemnisé que si l’accident a été causé par un animal domestique dont le propriétaire est identifié.\""
+  },
+  "FR-14fde028_1": {
+   "type": "yesno",
+   "label": "Do you have your habitual residence in France",
+   "ask": "Do you have your habitual residence in France?",
+   "find": "The official page says: \"Pour pouvoir saisir le FGAO, vous devez avoir votre résidence habituelle en France.\""
+  },
+  "FR-14fde028_2": {
+   "type": "yesno",
+   "label": "Did the road accident happen in one of the 48 countries that belong to the green card system",
+   "ask": "Did the road accident happen in one of the 48 countries that belong to the green card system?",
+   "find": "The official page says: \"Vous devez être victime d'un accident de la circulation survenu sur le territoire de l'un des 48 pays adhérents au système dit de la carte verte.\""
+  },
+  "FR-14fde028_3": {
+   "type": "yesno",
+   "label": "Does the responsible vehicle come from a member state of the European Economic Area",
+   "ask": "Does the responsible vehicle come from a member state of the European Economic Area?",
+   "find": "The official page says: \"Le véhicule du responsable vient d'un État membre de l'Espace Économique Européen (EEE)\""
+  },
+  "FR-14fde028_4": {
+   "type": "yesno",
+   "label": "Did the responsible party's insurer give you no reasoned reply within 3 months of your request",
+   "ask": "Did the responsible party's insurer give you no reasoned reply within 3 months of your request?",
+   "find": "The official page says: \"L'assureur du responsable ne vous a présenté aucune réponse motivée dans un délai de 3 mois suivant votre demande\""
+  },
+  "FR-14fde028_5": {
+   "type": "yesno",
+   "label": "Did the responsible party's insurer fail to appoint a representative in your country of residence",
+   "ask": "Did the responsible party's insurer fail to appoint a representative in your country of residence?",
+   "find": "The official page says: \"L’assureur du responsable n’a pas désigné de représentant dans votre pays de résidence\""
+  },
+  "FR-14fde028_6": {
+   "type": "yesno",
+   "label": "Is the responsible vehicle unidentifiable or its insurer unknown, with the accident having occurred in an EEA state",
+   "ask": "Is the responsible vehicle unidentifiable or its insurer unknown, with the accident having occurred in an EEA state?",
+   "find": "The official page says: \"Le véhicule du responsable ne peut être identifié ou l'assureur de celui-ci demeure inconnu (uniquement pour les accident survenue dans un État de l'EEE)\""
+  },
+  "FR-0c48e070_1": {
+   "type": "yesno",
+   "label": "Is the person responsible identified",
+   "ask": "Is the person responsible identified?",
+   "find": "The official page says: \"Le Fonds de Garantie des Victimes intervient, à condition que le responsable soit identifié :\""
+  },
+  "FR-0c48e070_2": {
+   "type": "yesno",
+   "label": "Was the accident caused by a motor vehicle, or by a person or a domestic animal whose owner is identified",
+   "ask": "Was the accident caused by a motor vehicle, or by a person or a domestic animal whose owner is identified?",
+   "find": "The official page says: \"dans le cas d’un accident de la circulation causé par un véhicule terrestre à moteur,\n• dans le cas d’un accident de la circulation causé par une personne (piéton, cycliste...) ou un\nanimal.\""
+  },
+  "FR-0c48e070_3": {
+   "type": "yesno",
+   "label": "If the responsible person is not identified, was the driver or another person in the accident killed",
+   "ask": "If the responsible person is not identified, was the driver or another person in the accident killed?",
+   "find": "The official page says: \"soit être décédé,\""
+  },
+  "FR-0c48e070_4": {
+   "type": "yesno",
+   "label": "If the responsible person is not identified, was the driver or another person in the accident hospitalised at least 7 days, then totally unable to work for at least 1 month, or left with a functional deficit of at least 10%",
+   "ask": "If the responsible person is not identified, was the driver or another person in the accident hospitalised at least 7 days, then totally unable to work for at least 1 month, or left with a functional deficit of at least 10%?",
+   "find": "The official page says: \"soit être hospitalisé au moins 7 jours, puis avoir été en incapacité temporaire totale égale ou\nsupérieure à 1 mois ou conserver un déficit fonctionnel d’au moins 10 %.\""
+  },
+  "FR-7f9f24f8_1": {
+   "type": "yesno",
+   "label": "Did the accident involve a motor vehicle in circulation, or a person or an animal",
+   "ask": "Did the accident involve a motor vehicle in circulation, or a person or an animal?",
+   "find": "The official page says: \"un véhicule terrestre à moteur en circulation,\n• ou une personne ou un animal.\""
+  },
+  "FR-7f9f24f8_2": {
+   "type": "yesno",
+   "label": "Did the accident happen in mainland France or in one of the listed overseas territories",
+   "ask": "Did the accident happen in mainland France or in one of the listed overseas territories?",
+   "find": "The official page says: \"en France métropolitaine,\n• en Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie fran-\nçaise, Réunion, Saint-Pierre-et-Miquelon.\""
+  },
+  "FR-7f9f24f8_3": {
+   "type": "yesno",
+   "label": "If the accident involved a person or an animal, did it happen in a place open to public traffic",
+   "ask": "If the accident involved a person or an animal, did it happen in a place open to public traffic?",
+   "find": "The official page says: \"l’accident doit se produire dans un lieu ouvert à la circulation\npublique (cela exclut les lieux privés).\""
+  },
+  "FR-7f9f24f8_4": {
+   "type": "yesno",
+   "label": "Can you show that the person responsible could not be identified",
+   "ask": "Can you show that the person responsible could not be identified?",
+   "find": "The official page says: \"soit que le responsable de l’accident n’a pu être identifié,\""
+  },
+  "FR-7f9f24f8_5": {
+   "type": "yesno",
+   "label": "Can you show that the person responsible is uninsured or that their insurer is insolvent",
+   "ask": "Can you show that the person responsible is uninsured or that their insurer is insolvent?",
+   "find": "The official page says: \"soit qu’il n’est pas assuré ou que son assureur est insolvable.\""
+  },
+  "FR-7f9f24f8_6": {
+   "type": "yesno",
+   "label": "Can you show that the accident cannot be compensated in full on another basis",
+   "ask": "Can you show that the accident cannot be compensated in full on another basis?",
+   "find": "The official page says: \"Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre\ntitre.\""
+  },
+  "FR-84062559_1": {
+   "type": "yesno",
+   "label": "Are you a French national",
+   "ask": "Are you a French national?",
+   "find": "The official page says: \"Les victimes françaises\""
+  },
+  "FR-84062559_2": {
+   "type": "yesno",
+   "label": "Did the accident occur in a country of the European Economic Area",
+   "ask": "Did the accident occur in a country of the European Economic Area?",
+   "find": "The official page says: \"dans un pays de l’EEE\""
+  },
+  "FR-cf65c361_1": {
+   "type": "yesno",
+   "label": "Are you a national of a country in the European Economic Area",
+   "ask": "Are you a national of a country in the European Economic Area?",
+   "find": "The official page says: \"ressortissantes de pays membres de l’Espace Économique Européen\""
+  },
+  "FR-cf65c361_2": {
+   "type": "yesno",
+   "label": "Was the accident caused in France by an uninsured vehicle",
+   "ask": "Was the accident caused in France by an uninsured vehicle?",
+   "find": "The official page says: \"dans un accident causé en France par un véhicule non assuré\""
+  },
+  "death": {
+   "type": "yesno",
+   "label": "death",
+   "ask": "Has someone died?"
+  },
+  "FR-5b1198d6_1": {
+   "type": "yesno",
+   "label": "Was your spouse a retiree",
+   "ask": "Was your spouse a retiree?",
+   "find": "The official page says: \"était retraité\""
+  },
+  "FR-5b1198d6_2": {
+   "type": "yesno",
+   "label": "Did your spouse mainly contribute during their career as a self-employed worker (artisan or trader)",
+   "ask": "Did your spouse mainly contribute during their career as a self-employed worker (artisan or trader)?",
+   "find": "The official page says: \"avait cotisé principalement pendant sa carrière en qualité de travailleur indépendant (artisan ou commerçant)\""
+  },
+  "FR-5b1198d6_3": {
+   "type": "yesno",
+   "label": "Are you a retiree",
+   "ask": "Are you a retiree?",
+   "find": "The official page says: \"être retraité\""
+  },
+  "FR-5b1198d6_4": {
+   "type": "yesno",
+   "label": "Are you not in a couple",
+   "ask": "Are you not in a couple?",
+   "find": "The official page says: \"ne pas être en couple\""
+  },
+  "FR-5b1198d6_5": {
+   "type": "yesno",
+   "label": "Are you claiming the capital décès as well",
+   "ask": "Are you claiming the capital décès as well?",
+   "find": "The official page says: \"L’aide au conjoint survivant n’est pas cumulable avec le capital décès.\""
+  },
+  "refusal_date": {
+   "type": "date",
+   "label": "Date of refusal",
+   "ask": "What date is on the refusal letter?"
+  },
+  "FR-c7a47beb_1": {
+   "type": "yesno",
+   "label": "Was your late spouse a self-employed worker",
+   "ask": "Was your late spouse a self-employed worker?",
+   "find": "The official page says: \"Vous venez de perdre votre conjoint qui était travailleur indépendant ?\""
+  },
+  "FR-c7a47beb_2": {
+   "type": "yesno",
+   "label": "Did you not receive the capital décès",
+   "ask": "Did you not receive the capital décès?",
+   "find": "The official page says: \"L’aide au conjoint survivant n’est pas cumulable avec le capital décès.\""
+  },
+  "FR-93e4a4f8_1": {
+   "type": "yesno",
+   "label": "Was your spouse a retiree",
+   "ask": "Was your spouse a retiree?",
+   "find": "The official page says: \"était retraité\""
+  },
+  "FR-93e4a4f8_2": {
+   "type": "yesno",
+   "label": "Did your spouse mainly contribute during their career as a self-employed worker (artisan or trader)",
+   "ask": "Did your spouse mainly contribute during their career as a self-employed worker (artisan or trader)?",
+   "find": "The official page says: \"avait cotisé principalement pendant sa carrière en qualité de travailleur indépendant (artisan ou commerçant)\""
+  },
+  "FR-93e4a4f8_3": {
+   "type": "yesno",
+   "label": "Are you a retiree",
+   "ask": "Are you a retiree?",
+   "find": "The official page says: \"être retraité\""
+  },
+  "FR-93e4a4f8_4": {
+   "type": "yesno",
+   "label": "Are you not in a couple",
+   "ask": "Are you not in a couple?",
+   "find": "The official page says: \"ne pas être en couple\""
+  },
+  "FR-0746fb26_1": {
+   "type": "yesno",
+   "label": "Was your spouse deceased or declared absent by a court judgment",
+   "ask": "Was your spouse deceased or declared absent by a court judgment?",
+   "find": "The official page says: \"votre conjoint est décédé ou a été déclaré absent par jugement du tribunal judiciaire\""
+  },
+  "FR-0746fb26_2": {
+   "type": "yesno",
+   "label": "Was your deceased spouse affiliated to the Assurance retraite for at least 3 months during the 12 months before the month of death",
+   "ask": "Was your deceased spouse affiliated to the Assurance retraite for at least 3 months during the 12 months before the month of death?",
+   "find": "The official page says: \"votre conjoint décédé doit avoir été affilié à titre obligatoire ou volontaire, à l’Assurance retraite pendant une période d’au moins 3 mois (continue ou discontinue) au cours des 12 mois qui précèdent le mois du décès\""
+  },
+  "FR-0746fb26_3": {
+   "type": "yesno",
+   "label": "Are you under 55 years old",
+   "ask": "Are you under 55 years old?",
+   "find": "The official page says: \"vous avez moins de 55 ans\""
+  },
+  "FR-0746fb26_4": {
+   "type": "yesno",
+   "label": "Are you not divorced from your deceased spouse",
+   "ask": "Are you not divorced from your deceased spouse?",
+   "find": "The official page says: \"vous n’êtes pas divorcé de votre conjoint décédé\""
+  },
+  "FR-0746fb26_5": {
+   "type": "yesno",
+   "label": "Are you not remarried",
+   "ask": "Are you not remarried?",
+   "find": "The official page says: \"vous n’êtes pas remarié\""
+  },
+  "FR-0746fb26_6": {
+   "type": "yesno",
+   "label": "Have you not entered into a civil partnership (PACS)",
+   "ask": "Have you not entered into a civil partnership (PACS)?",
+   "find": "The official page says: \"vous n’avez pas conclu un pacte civil de responsabilité\""
+  },
+  "FR-0746fb26_7": {
+   "type": "yesno",
+   "label": "Are you not living as a couple",
+   "ask": "Are you not living as a couple?",
+   "find": "The official page says: \"vous ne vivez pas en couple\""
+  },
+  "FR-0746fb26_8": {
+   "type": "yesno",
+   "label": "Are your resources below the set amount (or do you have no resources)",
+   "ask": "Are your resources below the set amount (or do you have no resources)?",
+   "find": "The official page says: \"vous n’avez pas de ressources ou vos ressources sont inférieures à un montant déterminé\""
+  },
+  "FR-0746fb26_9": {
+   "type": "yesno",
+   "label": "Do you live in metropolitan France, an overseas department, Polynesia or New Caledonia at the time of the claim",
+   "ask": "Do you live in metropolitan France, an overseas department, Polynesia or New Caledonia at the time of the claim?",
+   "find": "The official page says: \"vous devez résider en France métropolitaine ou dans un département d’outre-mer (Guadeloupe, Guyane, Martinique, Réunion, Mayotte), en Polynésie, en Nouvelle-Calédonie au moment de votre demande\""
+  },
+  "death_date": {
+   "type": "date",
+   "label": "Date of death",
+   "ask": "What date is on the death certificate?"
+  },
+  "FR-a37b520b_1": {
+   "type": "yesno",
+   "label": "Did the child's death occur from the 20th week of pregnancy onwards",
+   "ask": "Did the child's death occur from the 20th week of pregnancy onwards?",
+   "find": "The official page says: \"À partir de la 20e semaine de grossesse\""
+  },
+  "FR-a37b520b_2": {
+   "type": "yesno",
+   "label": "Did the child die before their 25th birthday",
+   "ask": "Did the child die before their 25th birthday?",
+   "find": "The official page says: \"Et avant son 25e anniversaire.\""
+  },
+  "FR-a37b520b_3": {
+   "type": "yesno",
+   "label": "Did the death occur less than 2 years ago",
+   "ask": "Did the death occur less than 2 years ago?",
+   "find": "The official page says: \"De plus, le décès de l'enfant doit être survenu il y a moins de 2 ans.\""
+  },
+  "FR-a37b520b_4": {
+   "type": "yesno",
+   "label": "Were you the person or couple who had effective and permanent charge of the child at the time of death",
+   "ask": "Were you the person or couple who had effective and permanent charge of the child at the time of death?",
+   "find": "The official page says: \"L'allocation est versée à la personne ou au couple qui assumait, au moment du décès, la charge effective et permanente de l'enfant.\""
+  },
+  "FR-a37b520b_5": {
+   "type": "yesno",
+   "label": "Are you covered by the general scheme (Caf)",
+   "ask": "Are you covered by the general scheme (Caf)?",
+   "find": "The official page says: \"Il faut distinguer selon que vous dépendez du régime général (Caf) ou agricole (MSA).\""
+  },
+  "FR-a37b520b_6": {
+   "type": "yesno",
+   "label": "Are you covered by the agricultural scheme (MSA)",
+   "ask": "Are you covered by the agricultural scheme (MSA)?",
+   "find": "The official page says: \"Il faut distinguer selon que vous dépendez du régime général (Caf) ou agricole (MSA).\""
+  },
+  "FR-a37b520b_7": {
+   "type": "yesno",
+   "label": "Are you not already receiving a capital décès from a social security body",
+   "ask": "Are you not already receiving a capital décès from a social security body?",
+   "find": "The official page says: \"Vous ne pouvez pas cumuler l'allocation avec un capital décès versé par un organisme de Sécurité sociale (par exemple, la caisse d'Assurance maladie).\""
+  },
+  "FR-e970d1fd_1": {
+   "type": "yesno",
+   "label": "Was the deceased a fonctionnaire (titulaire or stagiaire) rather than a contractuel",
+   "ask": "Was the deceased a fonctionnaire (titulaire or stagiaire) rather than a contractuel?",
+   "find": "The official page says: \"Les proches d'un fonctionnaire peuvent bénéficier d'un capital décès si le décès du fonctionnaire survient alors qu'il est dans l'une des situations suivantes :\""
+  },
+  "FR-e970d1fd_2": {
+   "type": "yesno",
+   "label": "Was the deceased, at the time of death, in one of the listed positions (activité, détachement, disponibilité d'office pour raisons de santé, congé parental)",
+   "ask": "Was the deceased, at the time of death, in one of the listed positions (activité, détachement, disponibilité d'office pour raisons de santé, congé parental)?",
+   "find": "The official page says: \"En position d'activité\""
+  },
+  "FR-e970d1fd_3": {
+   "type": "yesno",
+   "label": "Was the deceased a titulaire working 28 hours per week or more",
+   "ask": "Was the deceased a titulaire working 28 hours per week or more?",
+   "find": "The official page says: \"Les proches d'un fonctionnaire titulaire dont la durée de travail est égale ou supérieure à 28 heures par semaine peuvent bénéficier d'un capital décès\""
+  },
+  "FR-e970d1fd_4": {
+   "type": "yesno",
+   "label": "Are you the spouse not separated or divorced, or a Pacs partner whose Pacs was not dissolved and was concluded more than 2 years before the death",
+   "ask": "Are you the spouse not separated or divorced, or a Pacs partner whose Pacs was not dissolved and was concluded more than 2 years before the death?",
+   "find": "The official page says: \"Époux non séparé de corps, ni divorcé du fonctionnaire décédé ou partenaire de Pacs: titleContent non dissous avant le décès du fonctionnaire et conclu plus de 2 ans avant le décès du fonctionnaire\""
+  },
+  "FR-e970d1fd_5": {
+   "type": "yesno",
+   "label": "Are you a child of the deceased aged under 21 at the date of death",
+   "ask": "Are you a child of the deceased aged under 21 at the date of death?",
+   "find": "The official page says: \"Enfants du fonctionnaire âgés, à la date du décès, de moins de 21 ans\""
+  },
+  "FR-e970d1fd_6": {
+   "type": "yesno",
+   "label": "Are you a child of the deceased who is disabled and not liable to income tax",
+   "ask": "Are you a child of the deceased who is disabled and not liable to income tax?",
+   "find": "The official page says: \"Enfants du fonctionnaire infirmes et non imposables à l'impôt sur le revenu\""
+  },
+  "FR-e970d1fd_7": {
+   "type": "yesno",
+   "label": "Were you a child taken into the deceased's household, aged under 21 or disabled and not liable to income tax, and dependent on the deceased at the time of death",
+   "ask": "Were you a child taken into the deceased's household, aged under 21 or disabled and not liable to income tax, and dependent on the deceased at the time of death?",
+   "find": "The official page says: \"Enfants recueillis au foyer du fonctionnaire, âgés, à la date du décès, de moins de 21 ans ou infirmes, non imposables à l'impôt sur le revenu et à la charge du fonctionnaire au moment du décès\""
+  },
+  "FR-e970d1fd_8": {
+   "type": "yesno",
+   "label": "Are you an ascendant dependent on the deceased at the time of death, with no spouse, Pacs partner or children",
+   "ask": "Are you an ascendant dependent on the deceased at the time of death, with no spouse, Pacs partner or children?",
+   "find": "The official page says: \"Ascendants: titleContent du fonctionnaire à sa charge au moment du décès en l'absence d'époux, de partenaire de Pacs et d'enfants.\""
+  },
+  "FR-1250f08d_1": {
+   "type": "yesno",
+   "label": "Were you, at the day of death, effectively, totally and permanently dependent on the deceased",
+   "ask": "Were you, at the day of death, effectively, totally and permanently dependent on the deceased?",
+   "find": "The official page says: \"Vous êtes bénéficiaire prioritaire si vous étiez à la charge effective, totale et permanente du défunt au jour de son décès.\""
+  },
+  "FR-1250f08d_2": {
+   "type": "yesno",
+   "label": "Are you the surviving spouse or PACS partner",
+   "ask": "Are you the surviving spouse or PACS partner?",
+   "find": "The official page says: \"Époux(se) ou partenaire de Pacs: titleContent\""
+  },
+  "FR-1250f08d_3": {
+   "type": "yesno",
+   "label": "Are you an ascendant of the deceased",
+   "ask": "Are you an ascendant of the deceased?",
+   "find": "The official page says: \"Ascendants: titleContent.\""
+  },
+  "FR-1250f08d_4": {
+   "type": "yesno",
+   "label": "If you are not a priority beneficiary, are you the non-separated spouse or PACS partner",
+   "ask": "If you are not a priority beneficiary, are you the non-separated spouse or PACS partner?",
+   "find": "The official page says: \"Époux non séparé, ou au partenaire de Pacs: titleContent\""
+  },
+  "FR-1250f08d_5": {
+   "type": "yesno",
+   "label": "If you are not a priority beneficiary, are you a descendant of the deceased",
+   "ask": "If you are not a priority beneficiary, are you a descendant of the deceased?",
+   "find": "The official page says: \"Descendants: titleContent\""
+  },
+  "FR-1250f08d_6": {
+   "type": "yesno",
+   "label": "If you are not a priority beneficiary, are you an ascendant of the deceased",
+   "ask": "If you are not a priority beneficiary, are you an ascendant of the deceased?",
+   "find": "The official page says: \"Ascendants: titleContent.\""
+  },
+  "FR-6d4654a9_1": {
+   "type": "yesno",
+   "label": "Was the death caused by a road accident involving a motor vehicle, or by a person or an animal, or by a hunting accident",
+   "ask": "Was the death caused by a road accident involving a motor vehicle, or by a person or an animal, or by a hunting accident?",
+   "find": "The official page says: \"dans le cas d’un accident de la circulation causé par un véhicule terrestre à moteur\n• dans le cas d’un accident de la circulation causé par une personne (piéton, cycliste...) ou un\nanimal\n• dans le cas d’un accident de chasse\""
+  },
+  "FR-6d4654a9_2": {
+   "type": "yesno",
+   "label": "Can you show that the person responsible could not be identified",
+   "ask": "Can you show that the person responsible could not be identified?",
+   "find": "The official page says: \"soit que le responsable de l’accident n’a pu être identifié,\""
+  },
+  "FR-6d4654a9_3": {
+   "type": "yesno",
+   "label": "Can you show that the person responsible is uninsured or that their insurer is insolvent",
+   "ask": "Can you show that the person responsible is uninsured or that their insurer is insolvent?",
+   "find": "The official page says: \"soit qu’il n’est pas assuré ou que son assureur est insolvable.\""
+  },
+  "FR-6d4654a9_4": {
+   "type": "yesno",
+   "label": "Can you show that the accident cannot be compensated in full on another basis",
+   "ask": "Can you show that the accident cannot be compensated in full on another basis?",
+   "find": "The official page says: \"Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre\ntitre.\""
+  },
+  "FR-cff8f5dc_1": {
+   "type": "yesno",
+   "label": "Have you reached age 55",
+   "ask": "Have you reached age 55?",
+   "find": "The official page says: \"Elle est attribuée dès que vous atteignez 55 ans par votre caisse de retraite.\""
+  },
+  "FR-cff8f5dc_2": {
+   "type": "yesno",
+   "label": "Are you also receiving the retraite de réversion",
+   "ask": "Are you also receiving the retraite de réversion?",
+   "find": "The official page says: \"Elle ne se cumule pas avec la retraite de réversion.\""
+  },
+  "FR-6f527689_1": {
+   "type": "yesno",
+   "label": "Are you at least 55 years old",
+   "ask": "Are you at least 55 years old?",
+   "find": "The official page says: \"avoir au moins 55 ans\""
+  },
+  "FR-6f527689_2": {
+   "type": "yesno",
+   "label": "Did your spouse or ex-spouse die before 1 January 2009 or disappear before 1 January 2008 (in which case the age is lowered to 51)",
+   "ask": "Did your spouse or ex-spouse die before 1 January 2009 or disappear before 1 January 2008 (in which case the age is lowered to 51)?",
+   "find": "The official page says: \"Cet âge est abaissé à 51 ans si votre conjoint (ou ex-conjoint) est décédé avant le 1er janvier 2009 ou a disparu avant le 1er janvier 2008\""
+  },
+  "FR-6f527689_3": {
+   "type": "yesno",
+   "label": "Were you married to the deceased person",
+   "ask": "Were you married to the deceased person?",
+   "find": "The official page says: \"être ou avoir été marié avec la personne décédée\""
+  },
+  "FR-6f527689_4": {
+   "type": "yesno",
+   "label": "Are you in a PACS or a concubinage relationship with the deceased rather than a marriage",
+   "ask": "Are you in a PACS or a concubinage relationship with the deceased rather than a marriage?",
+   "find": "The official page says: \"Le pacte civil de solidarité (Pacs) et le concubinage ne permettent pas d’obtenir une retraite de réversion\""
+  },
+  "FR-6f527689_5": {
+   "type": "yesno",
+   "label": "Are your personal and professional resources, or those of your new household, below the resource ceiling",
+   "ask": "Are your personal and professional resources, or those of your new household, below the resource ceiling?",
+   "find": "The official page says: \"vos ressources personnelles et professionnelles ou celles de votre nouveau ménage ne doivent pas dépasser un certain plafond\""
+  },
+  "hospital": {
+   "type": "yesno",
+   "label": "hospital",
+   "ask": "Is or was someone ill, hurt or in hospital?"
+  },
+  "FR-c748cce7_1": {
+   "type": "yesno",
+   "label": "Was the person a victim of an offence",
+   "ask": "Was the person a victim of an offence?",
+   "find": "The official page says: \"les victimes d'infractions\""
+  },
+  "FR-c748cce7_2": {
+   "type": "yesno",
+   "label": "Were damages and interest awarded to the person by a final court decision",
+   "ask": "Were damages and interest awarded to the person by a final court decision?",
+   "find": "The official page says: \"dommages et intérêts qui leur ont été accordés par une décision de justice définitive\""
+  },
+  "FR-ed1e3b72_1": {
+   "type": "yesno",
+   "label": "Is the damaged property your main residence as owner",
+   "ask": "Is the damaged property your main residence as owner?",
+   "find": "The official page says: \"Je suis propriétaire du bien constituant votre résidence principale\""
+  },
+  "FR-ed1e3b72_2": {
+   "type": "yesno",
+   "label": "Are you the landlord and does your tenant use the property as their main residence",
+   "ask": "Are you the landlord and does your tenant use the property as their main residence?",
+   "find": "The official page says: \"Je suis bailleur du bien et mon locataire en a fait sa résidence principale\""
+  },
+  "FR-ed1e3b72_3": {
+   "type": "yesno",
+   "label": "Does the damage result from a mining activity",
+   "ask": "Does the damage result from a mining activity?",
+   "find": "The official page says: \"Le dommage résulte d'une activité minière\""
+  },
+  "FR-ed1e3b72_4": {
+   "type": "yesno",
+   "label": "Did the damage occur after 1 September 1998",
+   "ask": "Did the damage occur after 1 September 1998?",
+   "find": "The official page says: \"Le dommage est survenu après le 1er septembre 1998\""
+  },
+  "FR-ed1e3b72_5": {
+   "type": "yesno",
+   "label": "Is the damaged property a premises for professional use",
+   "ask": "Is the damaged property a premises for professional use?",
+   "find": "The official page says: \"un local à usage professionnel\""
+  },
+  "FR-ed1e3b72_6": {
+   "type": "yesno",
+   "label": "Is the damaged property a second home",
+   "ask": "Is the damaged property a second home?",
+   "find": "The official page says: \"une résidence secondaire\""
+  },
+  "FR-ed1e3b72_7": {
+   "type": "yesno",
+   "label": "Is the damaged property rented for a use other than housing (garages, shops, warehouses, etc.)",
+   "ask": "Is the damaged property rented for a use other than housing (garages, shops, warehouses, etc.)?",
+   "find": "The official page says: \"un local loué à un autre usage que l'habitation (garages, magasins, et entrepôts, etc.)\""
+  },
+  "FR-ed1e3b72_8": {
+   "type": "yesno",
+   "label": "Is the damaged property an administrative or office building",
+   "ask": "Is the damaged property an administrative or office building?",
+   "find": "The official page says: \"un bâtiment administratif ou à usage de bureaux\""
+  },
+  "FR-5f0c5ba8_1": {
+   "type": "yesno",
+   "label": "Are you a French or foreign victim of an attack that occurred in France",
+   "ask": "Are you a French or foreign victim of an attack that occurred in France?",
+   "find": "The official page says: \"Les victimes françaises ou étrangères d’attentats survenus en France\""
+  },
+  "FR-5f0c5ba8_2": {
+   "type": "yesno",
+   "label": "Are you a French victim of an attack that occurred abroad",
+   "ask": "Are you a French victim of an attack that occurred abroad?",
+   "find": "The official page says: \"Les victimes françaises d’attentats ayant eu lieu à l’étranger\""
+  },
+  "FR-deccc67e_1": {
+   "type": "yesno",
+   "label": "Was the injury caused by a road accident involving a motor vehicle, or by a person or an animal, or by a hunting accident",
+   "ask": "Was the injury caused by a road accident involving a motor vehicle, or by a person or an animal, or by a hunting accident?",
+   "find": "The official page says: \"dans le cas d’un accident de la circulation causé par un véhicule terrestre à moteur\n• dans le cas d’un accident de la circulation causé par une personne (piéton, cycliste...) ou un\nanimal\n• dans le cas d’un accident de chasse\""
+  },
+  "FR-deccc67e_2": {
+   "type": "yesno",
+   "label": "Can you show that the person responsible could not be identified",
+   "ask": "Can you show that the person responsible could not be identified?",
+   "find": "The official page says: \"soit que le responsable de l’accident n’a pu être identifié,\""
+  },
+  "FR-deccc67e_3": {
+   "type": "yesno",
+   "label": "Can you show that the person responsible is uninsured or that their insurer is insolvent",
+   "ask": "Can you show that the person responsible is uninsured or that their insurer is insolvent?",
+   "find": "The official page says: \"soit qu’il n’est pas assuré ou que son assureur est insolvable.\""
+  },
+  "FR-deccc67e_4": {
+   "type": "yesno",
+   "label": "Can you show that the accident cannot be compensated in full on another basis",
+   "ask": "Can you show that the accident cannot be compensated in full on another basis?",
+   "find": "The official page says: \"Elles doivent également justifier que l’accident ne peut donner droit à indemnisation à un autre\ntitre.\""
+  }
+ },
+ "listed": [
+  "cnav-demain.fr",
+  "caf.fr",
+  "assurance-maladie.ameli.fr",
+  "lassuranceretraite.fr",
+  "fondsdegarantie.fr",
+  "cnam.eu",
+  "cnam.fr",
+  "ameli.fr"
+ ],
+ "basis": {
+  "cnav-demain.fr": "Wikidata Q133803633",
+  "caf.fr": "Wikidata Q1395254",
+  "assurance-maladie.ameli.fr": "Wikidata Q2933316",
+  "lassuranceretraite.fr": "Wikidata Q2933317",
+  "fondsdegarantie.fr": "Wikidata Q3075830",
+  "cnam.eu": "Wikidata Q524289",
+  "cnam.fr": "Wikidata Q524289",
+  "ameli.fr": "Wikidata Q2868312"
+ },
+ "leads": [
+  {
+   "title": "Indemnisation par le FGAO des victimes d'accidents de la circulation",
+   "event": "crash",
+   "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+   "quote": "Créé en 1951, le FGAO indemnise, les victimes d'accidents de la circulation causés par des conducteurs non assurés ou ayant pris la fuite, quels que soient les véhicules impliqués"
+  },
+  {
+   "title": "Indemnisation des victimes d'accidents causés par des personnes non assurées ou inconnues circulant sur le sol",
+   "event": "crash",
+   "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+   "quote": "Les victimes d’accidents causés par des personnes non assurées ou inconnues (piétons, cyclistes, skieurs, etc.) circulant sur le sol dans les lieux ouverts à la circulation."
+  },
+  {
+   "title": "Indemnisation des victimes blessées lors d'accidents impliquant des animaux",
+   "event": "crash",
+   "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+   "quote": "Les victimes blessées lors d’accidents impliquant des animaux domestiques non assurés ou des animaux sauvages."
+  },
+  {
+   "title": "Allocation versée en cas de décès d'un enfant âgé de 16 à 25 ans",
+   "event": "death",
+   "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R58037",
+   "quote": "Choix entre l'allocation versée en cas de décès d'un enfant et le capital décès."
+  },
+  {
+   "title": "Indemnisation des victimes d'actes de terrorisme",
+   "event": "death",
+   "url": "https://www.fondsdegarantie.fr/accueil",
+   "quote": "Le Fonds de Garantie des Victimes est à vos côtés pour vous accompagner et vous indemniser."
+  },
+  {
+   "title": "Indemnisation des victimes d'infractions de droit commun",
+   "event": "hospital",
+   "url": "https://www.fondsdegarantie.fr/accueil",
+   "quote": "Le Fonds de Garantie des Victimes est le service public qui indemnise les victimes d'actes de terrorisme, d'infractions de droit commun"
+  }
+ ],
+ "report": {
+  "country": "France",
+  "cc": "FR",
+  "started": "2026-12-23T13:00:21.182Z",
+  "sites": [],
+  "refused": [
+   {
+    "url": "https://www.fgao.fr",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://www.fgao.fr/accidents-de-la-circulation",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://validate.perfdrive.com/ef5ead12d2c340cef8e2dde598c60b9a/?ssa=4a300ecb-10dd-4736-97c5-2c8644589e75&ssb=80680281999&ssc=https%3A%2F%2Fwww.caf.fr%2F&ssi=968fcdac-cpt7-484c-93a3-389435c36203&ssk=botmanager_support@radware.com&ssm=06835922980185943109706577948327&ssn=1044c009b6349f446eac1e77dded70ac47a75924cfb0-3b27-406f-bf65b6&sso=fe1005e9-e07e537bd7089e58ecc8c84c2cded750fde70f00e88a3216&ssp=96386316091798049680179807691574154&ssq=37663893084912527600330849070518019775782&ssr=NDkuMzYuOS4xNTI=&sst=rules-scout/0.1&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNhZi5mciIsInV6bXgiOiI3ZmMwMDBmMGNkYWJiZC1iOGU1LTQyMGMtYTY4Ny02ZDQyZTExZmRlYzMxLTE3OTgwMzA4NDkwNzYwLTAxM2ZjYjAyYzEzZDExMmFhYmQxMCIsIl9fdXptZiI6IjdmOTAwMDU5MjRjZmIwLTNiMjctNDA2Zi1iNWU5LWUwN2U1MzdiZDcwODEtMTc5ODAzMDg0OTA3NjAtMDA2NTJiNWZmNWNjN2MzNWYzYzEwIn0=",
+    "why": "not a confirmed official site"
+   },
+   {
+    "url": "https://validate.perfdrive.com/ef5ead12d2c340cef8e2dde598c60b9a/?ssa=cd53e063-f680-4091-bf9e-b3baed8e4505&ssb=80680281999&ssc=https%3A%2F%2Fwww.caf.fr%2Fallocataires%2Faides-et-demarches%2Fmes-aides&ssi=f2f65d19-cpt7-44bf-a043-99069d7e6c25&ssk=botmanager_support@radware.com&ssm=06835922980185943109706577948327&ssn=1044c009495683e0df9da461a82170ac47a72a0402fc-d2c3-4623-af65b6&sso=fe1007e0-e2d4763736b49e58ecc81bd25cf1b56315ea4450e88a3216&ssp=96386316091798049680179807691574154&ssq=37663893084912527600330849070518019775782&ssr=NDkuMzYuOS4xNTI=&sst=rules-scout/0.1&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNhZi5mciIsInV6bXgiOiI3ZmMwMDBlZDVlMmJiOC1iOWU1LTQzMDctODY2MC02NDE2NDc4MTkxNGQxLTE3OTgwMzA4NDk2OTYwLTAxM2E2ZDkxNzk5ZTg3ODMxZjkxMCIsIl9fdXptZiI6IjdmOTAwMDJhMDQwMmZjLWQyYzMtNDYyMy1hN2UwLWUyZDQ3NjM3MzZiNDEtMTc5ODAzMDg0OTY5NjAtMDA2YjQyMWYzZjY4NjgxMDE4ZTEwIn0=",
+    "why": "not a confirmed official site"
+   },
+   {
+    "url": "https://www.ameli.fr/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/victimes-accidents-circulation",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://assurance-maladie.ameli.fr/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1501",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ameli.fr/assure/remboursements/accident-travail-maladie-professionnelle",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F162",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.sante.gouv.fr/soins-et-remboursements",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ameli.fr/assure/remboursements/rembourse/accident",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/home/actif/salarie/allocations-deces.html",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://lannuaire.service-public.gouv.fr/gouvernement/9e0792cb-40f7-49f5-b0ea-73e2af151fb2/avertissement-demande-de-mise-a-jour",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://lannuaire.service-public.gouv.fr/gouvernement/688a4155-0b43-4130-8fac-aad8df30d085/avertissement-demande-de-mise-a-jour",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://lannuaire.service-public.gouv.fr/gouvernement/3ceaafb1-0515-491a-a091-dd535e32f9bf/avertissement-demande-de-mise-a-jour",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://lannuaire.service-public.gouv.fr/gouvernement/b1238e6c-5be7-4804-b913-a7cc2281938f/avertissement-demande-de-mise-a-jour",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053228984",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000031665215",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000555144/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042841038",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://validate.perfdrive.com/ef5ead12d2c340cef8e2dde598c60b9a/?ssa=87b04d29-4cd2-4f9c-be82-d1f73e6ef33f&ssb=86093230184&ssc=https%3A%2F%2Fwww.caf.fr%2Fallocataires%2Faides-et-demarches%2Fdroits-et-prestations%2Faccident-de-vie%2Fl-allocation-versee-en-cas-de-deces-d-enfant&ssi=d0f2d408-cpt7-4888-b2b8-bdf39f1b7d6b&ssk=botmanager_support@radware.com&ssm=68805664047444390101505978882219&ssn=4cf462e67311fee86527297c22af82ec09ac64278136-4985-4186-8d568a&sso=99076f4d-332ef45d8d91649d8d35c53adecaecf99ad13571abc0d9c9&ssp=84039268651798011900179803028292491&ssq=47784493087947392972130879712632482979349&ssr=NDkuMzYuOS4xNTI=&sst=rules-scout/0.1&ssu=&ssv=&ssw=&ssx=eyJyZCI6ImNhZi5mciIsInV6bXgiOiI3ZmMwMDBhOWVmOTEzZS0yZjcyLTQzZWUtOGI4NC1jMTFiZGJlZWMzYWQxLTE3OTgwMzA4Nzk3ODYwLTAxM2I1MGRlZjZmMDU4ZWRlNWExMCIsIl9fdXptZiI6IjdmOTAwMDY0Mjc4MTM2LTQ5ODUtNDE4Ni04ZjRkLTMzMmVmNDVkOGQ5MTEtMTc5ODAzMDg3OTc4NjAtMDA2ODk3MDlhNDNlN2QzZDcxYTEwIn0=",
+    "why": "not a confirmed official site"
+   },
+   {
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000042739385",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/index.php/sites/default/files/documents/2026-06/Forumlaire%20de%20demande%20d%27indemnisation%20CIRCU%20-%20Victime.pdf",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.cnam.fr/",
+    "why": "DownloadTimeoutError"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/demande-allocation-veuvage.pdf",
+    "title": "demande-allocation-veuvage.pdf",
+    "kind": "listed",
+    "dated": null,
+    "hash": "44498eff82a832d1",
+    "cut": true,
+    "sent": 8998,
+    "of": 24145,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/index.php/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+    "title": "Victime d'un accident de la circulation en France causé par un véhicule motorisé | Fonds de garantie des victimes",
+    "kind": "listed",
+    "dated": null,
+    "hash": "f242f59222437d6e",
+    "cut": false,
+    "sent": 7086,
+    "of": 7086,
+    "schemes": 5
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F744",
+    "title": "Allocation veuvage | Service Public",
+    "kind": "government",
+    "dated": null,
+    "hash": "1f9546088b507e8e",
+    "cut": false,
+    "sent": 5811,
+    "of": 5811,
+    "schemes": 1
+   },
+   {
+    "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33665",
+    "title": "Cotisations sociales accidents du travail et maladies professionnelles (AT/MP) | Service Public Entreprendre",
+    "kind": "government",
+    "dated": null,
+    "hash": "ff90419746d984e5",
+    "cut": true,
+    "sent": 8466,
+    "of": 10393,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3005",
+    "title": "Capital décès versé pour le décès d'un salarié du secteur privé | Service Public",
+    "kind": "government",
+    "dated": null,
+    "hash": "736e4769e9318dc0",
+    "cut": false,
+    "sent": 6038,
+    "of": 6038,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/victime-circulation-etranger",
+    "title": "Victime d'un accident de la circulation à l'étranger | Fonds de garantie des victimes",
+    "kind": "listed",
+    "dated": null,
+    "hash": "ceb9b4ffa32242d2",
+    "cut": false,
+    "sent": 6062,
+    "of": 6062,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/home/actif/vie-personnelle-retraite/parentalite-droits-retraite.html",
+    "title": "Être parent – L'Assurance retraite",
+    "kind": "listed",
+    "dated": null,
+    "hash": "382338d87c60a936",
+    "cut": true,
+    "sent": 3004,
+    "of": 10944,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/home/retraite/retraite-reversion-veuvage/pension-reversion.html",
+    "title": "Droits en cas de décès – L'Assurance retraite",
+    "kind": "listed",
+    "dated": null,
+    "hash": "2d3fbec99f58fbda",
+    "cut": false,
+    "sent": 8556,
+    "of": 8556,
+    "schemes": 4
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/victime-circu-fr-non-vtm",
+    "title": "Victime d'un accident de la circulation en France sans véhicule impliqué | Fonds de garantie des victimes",
+    "kind": "listed",
+    "dated": null,
+    "hash": "3087ad36a4ed1980",
+    "cut": false,
+    "sent": 6122,
+    "of": 6122,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/index.php/nos-missions",
+    "title": "Nos missions | Fonds de garantie des victimes",
+    "kind": "listed",
+    "dated": null,
+    "hash": "7e246b23bf5cc03f",
+    "cut": true,
+    "sent": 8840,
+    "of": 10718,
+    "schemes": 3
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35558",
+    "title": "Allocation versée en cas de décès d'un enfant | Service Public",
+    "kind": "government",
+    "dated": null,
+    "hash": "0351c6312b90c913",
+    "cut": false,
+    "sent": 5301,
+    "of": 5301,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/sites/default/files/documents/2025-03/Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "title": "Livret-Accident-circulation-chasse_NewChart_Aout_2020_EP.pdf",
+    "kind": "listed",
+    "dated": "2020-06-09",
+    "hash": "4eab2c1ee9f32eac",
+    "cut": true,
+    "sent": 8969,
+    "of": 16307,
+    "schemes": 4
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "veuvage-mes-droits.pdf",
+    "kind": "listed",
+    "dated": "2024-11-19",
+    "hash": "2fdf7fee86b74b25",
+    "cut": true,
+    "sent": 8820,
+    "of": 28602,
+    "schemes": 3
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1544",
+    "title": "Capital décès dans la fonction publique | Service Public",
+    "kind": "government",
+    "dated": null,
+    "hash": "9a2de7331a7898ee",
+    "cut": true,
+    "sent": 8844,
+    "of": 32230,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/accueil",
+    "title": "Accueil | Fonds de garantie des victimes",
+    "kind": "listed",
+    "dated": null,
+    "hash": "fbffeeeafdccb7da",
+    "cut": false,
+    "sent": 8459,
+    "of": 8459,
+    "schemes": 2
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15293",
+    "title": "En cas de décès d'un demandeur d'emploi, qui peut percevoir l'allocation décès ? | Service Public",
+    "kind": "government",
+    "dated": null,
+    "hash": "bca2799a70784801",
+    "cut": true,
+    "sent": 8668,
+    "of": 9325,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R58037",
+    "title": "Choix pour le versement de l'allocation versée en cas de décès d'un enfant âgé de 16 à 25 ans | Service Public",
+    "kind": "government",
+    "dated": null,
+    "hash": "cfd721eaac2d1f85",
+    "cut": false,
+    "sent": 1058,
+    "of": 1058,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/victime-dommage-immobilier-dorigine-miniere",
+    "title": "Victime d'un dommage immobilier d'origine minière | Fonds de garantie des victimes",
+    "kind": "listed",
+    "dated": null,
+    "hash": "98dbe1c86ae88b67",
+    "cut": false,
+    "sent": 4444,
+    "of": 4444,
+    "schemes": 1
+   }
+  ],
+  "dropped": [
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3005",
+    "title": "Capital décès (Sécurité sociale)",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Enfants"
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/accueil",
+    "title": "Indemnisation des victimes d'actes de terrorisme",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "en France"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15293",
+    "title": "Allocation décès (death allowance for a deceased jobseeker)",
+    "why": "no currency",
+    "what": "amount",
+    "quote": "Elle est égale à 120 fois le montant journalier de l'allocation dont bénéficiait ou aurait bénéficié le défunt (soit environ 4 mois d'allocations chômage)."
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15293",
+    "title": "Allocation décès (death allowance for a deceased jobseeker)",
+    "why": "no currency",
+    "what": "amount",
+    "quote": "Cette somme vaut 45 fois le montant quotidien brut (soit environ un mois et demi d'allocations chômage) par enfant à charge."
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15293",
+    "title": "Allocation décès (death allowance for a deceased jobseeker)",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Les enfants à la charge effective totale et permanente de la personne décédée au jour de son décès"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15293",
+    "title": "Allocation décès (death allowance for a deceased jobseeker)",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Les ascendants à la charge effective totale et permanente de la personne décédée au jour de son décès."
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15293",
+    "title": "Allocation décès (death allowance for a deceased jobseeker)",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Soit en cours d'indemnisation ou en période de différé d'indemnisation ou de délai d'attente"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15293",
+    "title": "Allocation décès (death allowance for a deceased jobseeker)",
+    "why": "the quote is not on the page",
+    "what": "paper",
+    "quote": "Pièce justifiant le statut de conjoint (acte de mariage, contrat de Pacs, facture ou justifiant de vie commune)"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15293",
+    "title": "Allocation décès (death allowance for a deceased jobseeker)",
+    "why": "nothing on the page describes this payment"
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/victime-dommage-immobilier-dorigine-miniere",
+    "title": "Indemnisation des dommages immobiliers d'origine minière",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "un commerce"
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Retraite de réversion du régime complémentaire (travailleur indépendant)",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Vous devez avoir été marié avec un artisan ou commerçant ;"
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Retraite de réversion du régime complémentaire (travailleur indépendant)",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "vos ressources ne doivent pas dépasser un certain plafond."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Retraite de réversion du régime complémentaire (travailleur indépendant)",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "Le service en ligne et le formulaire concernent à la fois la retraite de réversion de base et la retraite complémentaire des travailleurs indépendants."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Retraite de réversion du régime complémentaire (travailleur indépendant)",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "Si vous avez demandé votre retraite de réversion de base, vous n’avez donc pas d’autre démarche à effectuer."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Aide au conjoint survivant (travailleur indépendant)",
+    "why": "the quote is not on the page",
+    "what": "deadline",
+    "quote": "adresser votre demande dans les 6 mois suivant le décès de votre conjoint"
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Aide au conjoint survivant (travailleur indépendant)",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "adresser votre demande dans les 6 mois suivant le décès de votre conjoint"
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Aide au conjoint survivant (travailleur indépendant)",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "Pour en savoir plus, rapprochez-vous de votre caisse régionale."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "the quote is not on the page",
+    "what": "deadline",
+    "quote": "Vous devez en faire la demande dans les 2 ans qui suivent le décès de votre conjoint."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Vous devez être marié avec la personne au moment de son décès."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "vous ne devez pas vivre en couple avec une autre personne lors de votre demande (concubinage, pacs, remariage)."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Vous devez résider en France métropolitaine, dans un département d’outre-mer, en Polynésie française ou en Nouvelle-Calédonie."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "vous pouvez également habiter dans l’un des États membres de la zone d’application des règlements européens ou dans l’un des pays ayant passé une convention de sécurité sociale avec la France."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Il doit avoir cotisé au régime général pendant une période d’au moins 3 mois (continue ou discontinue) au cours des 12 mois qui précèdent le mois de son décès."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Vos ressources personnelles ne doivent pas dépasser un certain plafond."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "envoyez-le à cette adresse : Carsat Bourgogne-Franche-Comté Centre national de traitement de l’allocation veuvage 21044 Dijon cedex."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "Si vous résidez à l’étranger, adressez votre demande à la caisse régionale dont vous dépendez."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Capital décès (travailleurs indépendants)",
+    "why": "the quote is not on the page",
+    "what": "deadline",
+    "quote": "La demande doit être faite dans un délai de 2 ans après le décès."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Capital décès (travailleurs indépendants)",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "au jour du décès, étaient à la charge effective, totale et permanente de l’assuré"
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Capital décès (travailleurs indépendants)",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Ces personnes ne doivent pas dépasser un certain plafond de ressources."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Capital décès (travailleurs indépendants)",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "La demande doit être faite dans un délai de 2 ans après le décès."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Capital décès (travailleurs indépendants)",
+    "why": "nothing on the page describes this payment"
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Complémentaire santé solidaire",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "Pour savoir si vous pouvez y avoir droit, rendez-vous sur ameli.fr."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Complémentaire santé solidaire",
+    "why": "nothing on the page describes this payment"
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Prise en charge des frais de santé",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Vos frais de santé sont pris en charge si vous résidez en France ou si vous exercez une activité professionnelle."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Prise en charge des frais de santé",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Vos frais de santé sont pris en charge si vous résidez en France ou si vous exercez une activité professionnelle."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Prise en charge des frais de santé",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "Contactez sa caisse d’assurance maladie ou rendez-vous sur ameli.fr."
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Prise en charge des frais de santé",
+    "why": "nothing on the page describes this payment"
+   },
+   {
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F744",
+    "title": "Allocation veuvage",
+    "why": "same payment as FR-0746fb26"
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/index.php/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+    "title": "Compensation for bodily injury when the driver who caused the accident is not identified",
+    "why": "same payment as FR-3adff1b2"
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/index.php/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+    "title": "Compensation for bodily injury when the driver who caused the accident is identified",
+    "why": "same payment as FR-3adff1b2"
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/index.php/victime-dun-accident-de-la-circulation-en-france-cause-par-un-vehicule-motorise",
+    "title": "Compensation for material damage when the driver who caused the accident is identified",
+    "why": "same payment as FR-3adff1b2"
+   },
+   {
+    "url": "https://www.lassuranceretraite.fr/portail-info/files/live/sites/pub/files/PDF/veuvage-mes-droits.pdf",
+    "title": "Allocation de veuvage",
+    "why": "same payment as FR-0746fb26"
+   },
+   {
+    "url": "https://www.fondsdegarantie.fr/accueil",
+    "title": "Indemnisation des victimes d'accidents de la circulation",
+    "why": "same payment as FR-7f9f24f8"
+   }
+  ],
+  "notes": [],
+  "forum": [
+   {
+    "title": "Catherine Middleton topless pictures ruling - why €100k in damages?",
+    "url": "https://law.stackexchange.com/questions/22469/catherine-middleton-topless-pictures-ruling-why-%e2%82%ac100k-in-damages"
+   },
+   {
+    "title": "Expert trying to blame me for an accident",
+    "url": "https://law.stackexchange.com/questions/36348/expert-trying-to-blame-me-for-an-accident"
+   },
+   {
+    "title": "Street cleaning in France led to broken leg - Can City be sued?",
+    "url": "https://law.stackexchange.com/questions/24716/street-cleaning-in-france-led-to-broken-leg-can-city-be-sued"
+   },
+   {
+    "title": "In France, can the insurance not apply if my motorcycle has racing parts?",
+    "url": "https://law.stackexchange.com/questions/94527/in-france-can-the-insurance-not-apply-if-my-motorcycle-has-racing-parts"
+   }
+  ],
+  "crawl": {
+   "by_curl": [],
+   "pages": 295,
+   "characters": 1111644,
+   "sites": 16,
+   "seconds": 50,
+   "whole_page_used": 15,
+   "ended": "closespider_pagecount"
+  },
+  "seconds": 143,
+  "model": {
+   "calls": 54,
+   "in": 147726,
+   "out": 30781,
+   "failed": 0
+  }
+ }
+}

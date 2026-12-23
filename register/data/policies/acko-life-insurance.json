@@ -1,0 +1,1411 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "164B004V01",
+   "name": "Acko Life Accidental Death Benefit Rider",
+   "insurer": "acko-life-insurance",
+   "category": "life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-accidental-death-benefit-rider-164b004v01",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23",
+   "approved": "2023-12-06",
+   "summary": "",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164B005V01",
+   "name": "Acko Life Accidental Total and Permanent Disability Rider",
+   "insurer": "acko-life-insurance",
+   "category": "life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-accidental-total-and-permanent-disability-rider-164b005v01",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23",
+   "approved": "2023-12-06",
+   "summary": "",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164B006V01",
+   "name": "Acko Life Critical Illness Rider",
+   "insurer": "acko-life-insurance",
+   "category": "life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-critical-illness-rider-164b006v01",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23",
+   "approved": "2023-12-06",
+   "summary": "",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164B008V01",
+   "name": "Acko Life Accidental Total and Permanent Disability Rider",
+   "insurer": "acko-life-insurance",
+   "category": "life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-accidental-total-and-permanent-disability-rider-164b008v01",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23",
+   "approved": "2024-10-01",
+   "summary": "",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164N001V02",
+   "name": "Acko Life Group Credit Protect",
+   "insurer": "acko-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-164n001v02",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Minimum 1 month; selected by Master Policyholder and specified in Schedule",
+     "quote": "“Policy Term” means the term of the Policy as selected by the Master Policyholder and as specified in the Schedule; ... the proposed Period of Coverage on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date is not less than 1 (One) month.",
+     "clause": "1.1(b)(iii), p. 5; 1.1.1, p. 10",
+     "note": "The exact term is schedule-specific."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "At the earliest, in writing",
+     "quote": "the Master Policyholder with respect to any Member must notify Us in writing of the happening of the Insured Event, at the earliest.",
+     "clause": "2.1, p. 10"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claimant’s statement, original Certificate of Insurance, original death certificate, identity proofs with bank details, and any other documents required",
+     "quote": "For processing a claim request under this Policy, We will require all of the following documents: i) claimant’s statement in the prescribed form; ii) original Certificate of Insurance; iii) original death certificate issued by the local/municipal authority; iv) identity proof of the Member and the ...",
+     "clause": "2.2, p. 10"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from claim intimation with all relevant papers; 45 days for investigation cases",
+     "quote": "TAT for claim settlement: Death claim under the policy shall be processed within 15 days from the date of receipt of claim intimation along with all relevant papers. However, where the circumstances of a claim warrant an investigation, the claim shall be settled within 45 days thereafter from the ...",
+     "clause": "p. 2",
+     "note": "This timing is stated in the Customer Information Sheet; the policy wording states the claim documents but not a ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide claim in the first year of risk coverage for death benefit",
+     "quote": "No other exclusion except suicide claim in the first year of risk coverage for death benefit. ... if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date, as the case may be, such Member’s Insurance ...",
+     "clause": "p. 3; 7.1, p. 11"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer helpdesk first; then Grievance Redressal Officer if no satisfaction or no response within 5 days",
+     "quote": "All consumer grievances and/or queries may be first addressed to Our customer helpdesk as mentioned below or the office as mentioned in the Schedule: ... In case the Complainant is not satisfied with the decision or has not received any response within 5 (five) days: ... Complainant may file a ...",
+     "clause": "1, p. 15; 2, p. 15; 2.1, p. 15"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Option A: Sum Assured outstanding as per COI schedule; Option B: Sum Assured chosen and specified in COI",
+     "quote": "If the Master Policyholder has chosen option – A as the Death Benefit Option under this Policy, the Sum Assured payable by Us shall be the Sum Assured outstanding as per the schedule of Sum Assured indicated in the Certificate of Insurance, irrespective of the actual loan outstanding on the date of ...",
+     "clause": "p. 7; p. 7",
+     "note": "No minimum or maximum Sum Assured amount is printed in the clauses provided."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Death during coverage pays Option A decreasing cover or Option B level cover to the Beneficiary",
+     "quote": "if this Policy and Insurance are in force, then, upon death of the Member during the Period of Coverage, We shall pay one of the Death Benefit specified below, depending upon the Death Benefit Option chosen by the Master Policyholder to the Beneficiary: ... Option A - Decreasing Cover ... Option B ...",
+     "clause": "p. 7; p. 7; p. 7",
+     "note": "The death benefit option is chosen by the Master Policyholder."
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity or survival benefits",
+     "quote": "No maturity or survival benefits are payable under the Policy.",
+     "clause": "1.3, p. 7"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium, payable on or before Entry Date",
+     "quote": "A single Premium is payable by the Master Policyholder/ the Member, as the case may be, in respect of each Member on or before his Entry Date",
+     "clause": "2.1, p. 7"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 years",
+     "quote": "will not be more than 70 (Seventy ) years of Age on the date the Insurance expires",
+     "clause": "1.1.1, p. 10"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 1 year: no Death Benefit; refund premium excluding taxes, without interest, after expenses, at least 80%",
+     "quote": "if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date, as the case may be, such Member’s Insurance shall cease immediately and no Death Benefit is payable under this Policy in relation to such Member. ...",
+     "clause": "7.1, p. 11"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Foreclosure of loan only; 50% of Premium paid × unexpired/total coverage months × applicable/initial Sum Assured",
+     "quote": "During the Period of Coverage, a Member may at any time request for the surrender of his Insurance (in case of foreclosure of loan only) by making a written request through the Master Policyholder or directly to Us. ... We shall pay the Surrender Value to the Member, based on the formula given ...",
+     "clause": "p. 8",
+     "note": "Fractions of a month are ignored; the applicable Sum Assured is as per the schedule in the Certificate of Insurance."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No lapse benefit/paid-up is payable",
+     "quote": "Non forfeiture | No lapse benefit/paid-up is payable | Not Applicable ... Paid – up value: Not applicable",
+     "clause": "I, p. 1"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Not Applicable",
+     "quote": "Lapse, paid-up and revival of the Policy | Not Applicable",
+     "clause": "p. 2",
+     "note": "The product is single premium."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "No questioning after 3 years; within 3 years for fraud or material misstatement with written grounds",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of policy or b) the date of commencement of risk or c) the date of revival of policy or d) the date of rider to the policy whichever is later. ... On the ground of ...",
+     "clause": "1, p. 20; 2, p. 20; 6, p. 20"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Master Policyholder and/or the Member have a period of 30 (Thirty) days from the date of receipt of this Policy and/or the Certificate of Insurance, as the case may be, to review the terms and conditions of this Policy and/or the Certificate of Insurance.",
+     "clause": "5, p. 8"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 65 years, both inclusive",
+     "quote": "is between 18 (Eighteen) years and 65 (Sixty Five) years (both inclusive) of Age on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date",
+     "clause": "1.1.1, p. 10"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium",
+     "quote": "A single Premium is payable by the Master Policyholder/ the Member, as the case may be, in respect of each Member on or before his Entry Date",
+     "clause": "2.1, p. 7"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "No; no maturity or survival benefits",
+     "quote": "No maturity or survival benefits are payable under the Policy.",
+     "clause": "1.3, p. 7"
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump sum; loan balance may be paid to lender if authorised, balance to Claimant",
+     "quote": "on policyholders’ death during the policy term (PT) the sum assured on death is payable as lump sum. ... We may make the payment of outstanding loan balance amount to You by deducting from the claim proceeds payable under the Policy, in accordance with the IRDAI guidelines as amended from time to ...",
+     "clause": "I, p. 1; 2.5.1, p. 11"
+    },
+    "medicals": {
+     "label": "Medical tests",
+     "say": "Evidence of insurability required; no health evidence up to Free Cover Limit",
+     "quote": "“Free Cover Limit” means the Sum Assured amount as specified in the Schedule, up to which Insurance cover can be allowed based on simple insurability conditions without requiring any evidence of health; ... by submitting an enrollment form for membership and satisfactory evidence of insurability ...",
+     "clause": "1.1(b)(iii), p. 5; 1.2.1, p. 10",
+     "note": "The Free Cover Limit amount is schedule-specific and is not printed in the provided clauses."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-164n001v02/document/1748"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-164n001v02/document/1741"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-164n001v02/document/1740"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-164n001v02/document/1746"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-12-21",
+   "summary": "Acko Life Group Credit Protect is a group single-premium pure risk credit life policy with decreasing or level death benefit based on the Certificate of Insurance. It has no maturity or survival benefit, a 30 days free-look period, and suicide within 1 year pays only a premium refund subject to the policy terms.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164N002V01",
+   "name": "Acko Life Group Credit Protect (Micro Insurance Product)",
+   "insurer": "acko-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-micro-insurance-product-164n002v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Master policy continues until terminated; member cover is for the Period of Coverage in the Certificate of Insurance.",
+     "quote": "Policy Term: The Policy continues, until terminated by either of the parties in accordance with Section 4 of Part D. ... “Period of Coverage” means the period specified in the Certificate of Insurance, during which the Insurance on the life of a Member continues under this Policy;",
+     "clause": "III, p. 4; 1.1(b)(iii), p. 5",
+     "note": "The proposed Period of Coverage must be at least 1 month."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 30 days from the date of the Insured Event.",
+     "quote": "the Master Policyholder with respect to any Member must notify Us in writing of the happening of the Insured Event, within 30 (Thirty) days from the date of happening of such an Insured Event.",
+     "clause": "2.1, p. 10"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claimant’s statement, original Certificate of Insurance, original death certificate, identity proof of the Member and Nominee(s), and any other required documents or information.",
+     "quote": "For processing a claim request under this Policy, We will require all of the following documents: i) claimant’s statement in the prescribed form; ii) original Certificate of Insurance; iii) original death certificate issued by the local/municipal authority; iv) identity proof of the Member and the ...",
+     "clause": "2.2, p. 10"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from claim intimation with all relevant papers; 45 days from claim intimation if investigation is needed.",
+     "quote": "TAT for claim settlement: Death claim under the policy shall be processed within 15 days from the date of receipt of claim intimation along with all relevant papers. However, where the circumstances of a claim warrant an investigation, the claim shall be settled within 45 days from the receipt of ...",
+     "clause": "p. 2",
+     "note": "Stated in the Customer Information Sheet."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 1 year from commencement of risk or Entry Date is excluded from Death Benefit.",
+     "quote": "Notwithstanding anything stated herein, if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date, as the case may be, such Member’s Insurance shall cease immediately and no Death Benefit is payable under ...",
+     "clause": "7.1, p. 11"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer helpdesk first; then Grievance Redressal Officer if not satisfied or no response within 15 days.",
+     "quote": "All consumer grievances and/or queries may be first addressed to Our customer helpdesk as mentioned below or the office as mentioned in the Schedule: ... In case the Complainant is not satisfied with the decision or has not received any response within 15 (fifteen) days: ... Complainant may file a ...",
+     "clause": "1, p. 14; 2, p. 14; 2.1, p. 14"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "As per Death Benefit Option in the Schedule and COI; limited to Rs.2 Lacs.",
+     "quote": "“Sum Assured” means the sum payable by Us upon the death of a Member during the Period of Coverage, as determined in accordance with Section 1 of Part C of this Policy, based on the Death Benefit Option chosen by the Master Policyholder, as indicated in the Schedule; ... *The Sum assured is limited ...",
+     "clause": "1.1(b)(iii), p. 5; I(ii), p. 1",
+     "note": "Option A is decreasing cover; Option B is level cover."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Option A: Sum Assured outstanding as per COI schedule. Option B: Sum Assured chosen and specified in the COI.",
+     "quote": "if this Policy and Insurance are in force, then, upon death of the Member during the Period of Coverage, We shall pay one of the Death Benefit specified below, depending upon the Death Benefit Option chosen by the Master Policyholder to the Beneficiary: ... the Sum Assured payable by Us shall be ...",
+     "clause": "p. 7; p. 7; p. 7"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity or survival benefits are payable.",
+     "quote": "No maturity or survival benefits are payable under the Policy.",
+     "clause": "p. 7"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium, payable on or before Entry Date.",
+     "quote": "A single Premium is payable by the Master Policyholder/ the Member, as the case may be, in respect of each Member on or before his Entry Date",
+     "clause": "2.1, p. 7"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Not more than 70 years at insurance expiry.",
+     "quote": "is between 18 (Eighteen) years and 65 (Sixty Five) years (both inclusive) of Age on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date and will not be more than 70 (Seventy ) years of Age on the date the Insurance expires;",
+     "clause": "1.1.1, p. 10"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 1 year: no Death Benefit; refund of premium received, excluding taxes, without interest and after expenses, not less than 80%.",
+     "quote": "if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date, as the case may be, such Member’s Insurance shall cease immediately and no Death Benefit is payable under this Policy in relation to such Member. ...",
+     "clause": "7.1, p. 11"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Allowed during Period of Coverage; SV = 50% of Premium paid × unexpired coverage months / total coverage months × current Sum Assured / initial Sum Assured.",
+     "quote": "During the Period of Coverage, a Member may at any time request for the surrender of his Insurance by making a written request through the Master Policyholder or directly to Us. ... Surrender Value = 50% of Premium paid * (Unexpired Period of Coverage in months on the date of Surrender^ / Total ...",
+     "clause": "p. 8",
+     "note": "Fractions of a month are ignored; current Sum Assured is as per the schedule in the Certificate of Insurance."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No lapse benefit/paid-up is payable.",
+     "quote": "Non forfeiture | No lapse benefit/paid-up is payable | Not Applicable ... • Paid – up value: Not applicable",
+     "clause": "I(ii), p. 1",
+     "note": "Stated in the prospectus."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Not applicable.",
+     "quote": "11 | Lapse, paid-up and revival of the Policy | Not Applicable",
+     "clause": "p. 2",
+     "note": "Stated in the Customer Information Sheet."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After 3 years, no questioning on any ground; fraud may be questioned within 3 years with written grounds and materials.",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of policy or b) the date of commencement of risk or c) the date of revival of policy or d) the date of rider to the policy whichever is later. ... On the ground of ...",
+     "clause": "1, p. 17; 2, p. 17"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Master Policyholder and/or the Member have a period of 30 (Thirty) days from the date of receipt of this Policy and/or the Certificate of Insurance, as the case may be, to review the terms and conditions of this Policy and/or the Certificate of Insurance. ... The Master Policyholder and/or the ...",
+     "clause": "5, p. 8; 5, p. 8",
+     "note": "The effective October 1, 2024 wording and CIS say 30 days. Another wording says 15 days, or 30 days if acquired through ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 65 years, both inclusive.",
+     "quote": "is between 18 (Eighteen) years and 65 (Sixty Five) years (both inclusive) of Age on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date",
+     "clause": "1.1.1, p. 10"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium.",
+     "quote": "A single Premium is payable by the Master Policyholder/ the Member, as the case may be, in respect of each Member on or before his Entry Date",
+     "clause": "2.1, p. 7"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "No; no maturity or survival benefits are payable.",
+     "quote": "No maturity or survival benefits are payable under the Policy.",
+     "clause": "p. 7",
+     "note": "The suicide clause separately provides a conditional premium refund for suicide within 1 year; this is not a ..."
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump sum.",
+     "quote": "on policyholders’ death during the policy term (PT) the sum assured on death is payable as lump sum.",
+     "clause": "I, p. 1",
+     "note": "Stated in the prospectus; the policy wording gives the death benefit calculations for Option A and Option B."
+    },
+    "medicals": {
+     "label": "Medical tests",
+     "say": "Required when total proposed Sum Assured, combined with other Acko Life cover, exceeds the Free Cover Limit.",
+     "quote": "submission of reports based on the medical examination, as determined by Us, shall be required for all Eligible Members whose total proposed Sum Assured, combined with amounts already insured or proposed to be insured under other policies issued by Us, exceeds the Free Cover Limit, as determined by ...",
+     "clause": "1.2.1(ii), p. 10",
+     "note": "The numeric Free Cover Limit is not stated in the provided wording."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-micro-insurance-product-164n002v01/document/1751"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-micro-insurance-product-164n002v01/document/1759"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-micro-insurance-product-164n002v01/document/1745"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-credit-protect-micro-insurance-product-164n002v01/document/1747"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2023-08-11",
+   "summary": "Acko Life Group Credit Protect (Micro-Insurance Product) is a group pure risk single premium micro insurance credit life plan with decreasing or level death benefit options. It has no maturity or survival benefit, and free-look wording conflicts between 30 days and 15 days or 30 days for distance marketing.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164N003V01",
+   "name": "Acko Life Flexi Term Plan",
+   "insurer": "acko-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-flexi-term-plan-164n003v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Base Policy",
+     "quote": "Base Policy a) The Policy has been written on a single life basis.",
+     "clause": "p. 5",
+     "note": "The policy wording lists death benefit options and optional riders, but does not name separate plan variants."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, police/FIR and investigation papers for unnatural death, post mortem/viscera if applicable, medical records, death and cremation/burial proof, claimant ID, bank details, legal heir certificate where needed; for CI/TPD/TI claims, physician statement, diagnosis certificate, medical records and disability proof where applicable.",
+     "quote": "In case of a Death claim: a) Claimant's statement/Claim form in the prescribed form; b) a copy of police complaint/ first information report/ Inquest report/ Panchnama and Charge-sheet/ Final police investigation report (in the case of unnatural death of the Life Insured); c) a copy of duly ...",
+     "clause": "p. 17",
+     "note": "Additional documents may be requested depending on the nature of the claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from intimation if all documents received; 15 working days to ask for additional documents and reminders every 15 working days up to 90 days; 45 days from intimation if investigation is needed.",
+     "quote": "TAT for claim settlement: ... If all the necessary information & documents has been received; the claim shall be processed within 15 days from the date of intimation of the claim. ... If additional documents are required, then a communication shall be sent within 15 working days from the date of ...",
+     "clause": "p. 2; 1, p. 4; 2, p. 4; 3, p. 4",
+     "note": "This timeline is stated in the Customer Information Sheet."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No benefits under a lapsed policy; suicide within 12 months from risk commencement or revival only returns specified premiums; increased sum assured is not paid if suicide occurs within 12 months of the increase.",
+     "quote": "No benefits are payable under Lapsed Policy ... if the Life Insured, whether minor/major, whether sane or insane commits suicide, within 12 {Twelve) months from the Date of Commencement of Risk of Policy or from the date of Revival of this Policy, as applicable, all risks and benefits under this ...",
+     "clause": "p. 16; p. 19",
+     "note": "Optional riders have separate exclusions; these are not listed as base policy exclusions."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First contact Customer Service Helpdesk; then Grievance Redressal Officer if not satisfied or no response within 14 days.",
+     "quote": "All consumer grievances and/or queries may be first addressed to Our customer helpdesk ... Helpline No: 1800 210 1992 Email: support.life@acko.com ... In case the Complainant is not satisfied with the decision or has not received any response within 14(fourteen) days: ... Complainant may file a ...",
+     "clause": "1, p. 21; 2, p. 21; 2.1, p. 21",
+     "note": "Another policy wording version says escalation after 15 days, but the route is the same."
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum Rs.25 Lakhs; maximum not stated; Sum Assured as specified in the Policy Schedule.",
+     "quote": "\"Sum Assured\" is the insurance cover issued at the inception of the Policy as specified in the Policy Schedule. ... The decrease in Sum Assured can be floored to Rs.25 Lakhs (being the minimum for this product).",
+     "clause": "p. 5; p. 6",
+     "note": "The policy wording does not print a maximum Sum Assured."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Highest of 7 times Annualised Premium, 105% of premiums received till death, Sum Assured opted at inception including changes, or Sum Assured.",
+     "quote": "Upon Death of the Life Insured during the Policy Term when the Policy is In-force, We will pay Death Benefit to the Claimant, depending upon the Death Benefit Option chosen by the Policyholder. \"Death Benefit\" shall mean an amount which will be highest of the following: ... a) 7 (Seven) times the ...",
+     "clause": "2.1, p. 6; 2.1(a), p. 6; 2.1(b), p. 6; 2.1(c), p. 6; 2.1(d),"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity value; no amount payable on maturity.",
+     "quote": "This Policy does not acquire any maturity value throughout the Policy Term and therefore there is no amount payable to You by Us upon maturity of this Policy. This Policy and all the rights under this Policy shall extinguish on the Maturity Date.",
+     "clause": "p. 8"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Premiums payable through the Policy Term; Premium Payment Term as specified in the Schedule.",
+     "quote": "\"Premium Payment Term\" means the term specified in the Schedule, during which the Premiums are payable by You. ... a) The Premiums are payable through the Policy Term",
+     "clause": "p. 4; p. 15"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 years",
+     "quote": "d) The maximum Age of the Life Insured on the Maturity Date cannot exceed 70 (Seventy) years.",
+     "clause": "p. 5"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months of commencement or revival: only Total Premiums Paid, modal loading and underwriting extra premium, if any, are refunded; increased Sum Assured is not paid if suicide occurs within 12 months of the increase.",
+     "quote": "if the Life Insured, whether minor/major, whether sane or insane commits suicide, within 12 {Twelve) months from the Date of Commencement of Risk of Policy or from the date of Revival of this Policy, as applicable, all risks and benefits under this Policy shall cease and in such an event We will ...",
+     "clause": "p. 19"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "No surrender value throughout the Policy Term.",
+     "quote": "This Policy does not acquire any surrender value throughout the Policy Term and therefore there is no amount payable to You upon surrender of this Policy. This Policy and all the rights under this Policy shall extinguish on surrender of this Policy.",
+     "clause": "6, p. 16"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No benefits are payable under a lapsed policy; no paid-up value stated.",
+     "quote": "No benefits are payable under Lapsed Policy",
+     "clause": "p. 16",
+     "note": "The wording mentions revival of a policy in Lapsed State or Paid-up State, but does not describe any paid-up benefit ..."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "5 years from the date of unpaid premium.",
+     "quote": "a) You have an option to Revive the Lapsed Policy within the Policy Term during its Revival period of 5 (five) years from the date of unpaid premium. ... b) You may make a request in writing to reinstate the Policy to its full benefit during the Revival period. The Revival of lapsed policy is ...",
+     "clause": "9, p. 16",
+     "note": "The same revival period applies to a rider if opted along with the base policy and not in isolation."
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Accidental Death Benefit, Accidental Total and Permanent Disability, and Critical Illness riders.",
+     "quote": "The following Riders can be attached to the Policy: a) Accidental Death Benefit (ADB) b) Accidental Total and Permanent Disability (ATPD) c) Critical Illness (Cl) ... The addition of Rider Benefit is subject to underwriting and payment of additional premium.",
+     "clause": "p. 8",
+     "note": "Riders are optional and subject to underwriting and additional premium."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "a) You have 30 days from the date of receipt of this policy document to review its terms and conditions, if you are not satisfied, you can return the policy stating the reasons for the objection in writing",
+     "clause": "7, p. 16",
+     "note": "Refund is after deductions for stamp duty, medical expenses if any, proportionate risk premium and proportionate taxes."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly premium payment; 30 days for other available premium payment frequencies",
+     "quote": "The Grace Period is 15 (Fifteen) days for monthly premium payment and 30 (thirty) days for other available Premium payment frequencies from the respective Premium payment due date.",
+     "clause": "p. 2",
+     "note": "Norm uses the shortest grace period, for monthly premium payment."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 65 years",
+     "quote": "b) The minimum Age of the Life Insured on the Date of Commencement of Risk should be 18 (Eighteen) years. c) The maximum Age of the Life Insured on the Date of Commencement of Risk should be 65 (Sixty five) years",
+     "clause": "p. 5"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Regular Pay; premiums payable through the Policy Term.",
+     "quote": "\"Regular Pay\" is where the Premium Payment Term is the same as compared to the Policy Term. ... a) The Premiums are payable through the Policy Term",
+     "clause": "p. 4; p. 15"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "No return of premium on maturity.",
+     "quote": "This Policy does not acquire any maturity value throughout the Policy Term and therefore there is no amount payable to You by Us upon maturity of this Policy.",
+     "clause": "p. 8"
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump Sum; Monthly Payouts; Increasing Payouts; Lump Sum Plus Payouts.",
+     "quote": "Option 1. - Lump Sum: If you have chosen this option, We shall pay 100% of the Death Benefit. Option 2 - Monthly Payouts: If You have chosen this option, We shall pay a specific percentage of Death Benefit every month to the Claimant. ... The Claimant can be paid the monthly payouts for a maximum ...",
+     "clause": "p. 6"
+    },
+    "increasing_cover": {
+     "label": "Increasing or life-stage cover",
+     "say": "Sum Assured increase/decrease once a year in units of Rs. 25 lakhs; Policy Term and Premium Payment Term can also be increased while in force, subject to underwriting.",
+     "quote": "A. You have the option to increase /decrease the Sum Assured at any point in time during the Policy Term in units of Rs. 25 (twenty five) lakhs. This option can be availed once a year during the Policy Term.' B. You may make a request for an increase in the Sum Assured ... The increase in Sum ...",
+     "clause": "p. 6",
+     "note": "One wording says decrease in Sum Assured can be availed after the first three years premiums are paid; another wording ..."
+    },
+    "waiver_of_premium": {
+     "label": "Waiver of premium",
+     "say": "Only with optional ATPD or Critical Illness riders; future premiums are waived on lump sum payment.",
+     "quote": "2) The following Riders can be attached to the Policy: a) Accidental Death Benefit (ADB) b) Accidental Total and Permanent Disability (ATPD) c) Critical Illness (Cl) ... C. The future Premiums shall be waived on payment of Lump Sum payment. ... A. This Benefit applies only to plans opting for ...",
+     "clause": "p. 8; p. 9; p. 10",
+     "note": "This is not a base benefit; it applies to the optional ATPD and Critical Illness riders if opted."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-flexi-term-plan-164n003v01/document/1733"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-flexi-term-plan-164n003v01/document/1735"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-flexi-term-plan-164n003v01/document/36835"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-flexi-term-plan-164n003v01/document/1730"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2023-12-06",
+   "summary": "Acko Life Flexi Term Plan is a pure risk term life policy with death benefit payout options of lump sum, monthly payouts, increasing payouts, or lump sum plus payouts. It has no maturity or surrender value, a 30-day free-look period, and a grace period of 15 days for monthly premiums or 30 days for other premium payment frequencies.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164N009V01",
+   "name": "Acko Life Saral Jeevan Bima",
+   "insurer": "acko-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-saral-jeevan-bima-164n009v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "5 to 40 years",
+     "quote": "Policy term (PT) | 5 to 40 years",
+     "clause": "p. 2"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of death",
+     "quote": "Within 90 days from the date of death, intimation of death along with death certificate must be notified in writing to the office of the Company where the policy is serviced. However, delay in intimation of the genuine claim by the claimant, may be condoned by the Company, on merit, and where delay ...",
+     "clause": "7(a), p. 15"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim forms, original policy document, NEFT mandate, proof of title, proof of death and other applicable death or accident documents",
+     "quote": "The normal documents which the claimant shall submit while lodging the claim in case of death of the Life Assured shall be claim forms, as prescribed by the Company, accompanied with original policy document, NEFT mandate from the claimant for direct credit of the claim amount to the bank account, ...",
+     "clause": "7(a), p. 15"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from intimation if documents are complete; 45 days from intimation if investigation is required",
+     "quote": "If all the necessary information & documents has been received; the claim shall be processed within 15 days from the date of intimation of the claim. ... If additional documents are required, then a communication shall be sent within 15 working days from the date of intimation & subsequently ...",
+     "clause": "1, p. 5; 2, p. 5; 3, p. 6",
+     "note": "This turnaround time is stated in the Customer Information Sheet."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Waiting-period non-accidental death and suicide within 12 months",
+     "quote": "In case of death due to other than accident, the Death Benefit is equal to 100% of all Premiums paid excluding taxes, if any. ... This Policy shall be void if the Life Assured commits suicide at any time within 12 months from the date of commencement of risk, provided the Policy is inforce or ...",
+     "clause": "1(a)(i), p. 9; 5(a), p. 14; 5(b), p. 14"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer Service Helpdesk first; Grievance Redressal Officer after 5 days if unsatisfied or no response",
+     "quote": "All consumer grievances and/or queries may be first addressed to Our customer helpdesk as mentioned below or the office as mentioned in the Schedule: Customer Service Helpdesk, Acko Life Insurance Limited, 36/5, Hustle Hub One East, Somasandrapalya, 27th Main Road, Sector 2, HSR Layout, ...",
+     "clause": "1, p. 16; 2, p. 16"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Rs 5 lakhs to Rs 25 lakhs; multiples of Rs 50,000",
+     "quote": "Minimum sum assured (Rs) | Rs 5 lakhs Sum assured on death” means an absolute amount of benefit which is guaranteed to become payable on death of the life assured in accordance with the terms and conditions of the policy. Maximum sum assured (Rs) | Rs 25 lakhs (SA allowed only in multiples of Rs ...",
+     "clause": "p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Lump-sum Sum Assured on Death after waiting period; accident-only Sum Assured during waiting period, otherwise 100% of premiums paid excluding taxes",
+     "quote": "i) On death of the Life Assured during the Waiting Period and provided the Policy is in force, the Death Benefit amount payable as a lump sum is: (1)In case of Accidental Death, for regular premium or limited premium payment policy, equal to Sum Assured on Death which is the highest of: a) 10 times ...",
+     "clause": "1(a)(i), p. 9"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity benefit",
+     "quote": "No Maturity Benefit shall be payable on the Life Assured surviving the stipulated Date of Maturity.",
+     "clause": "1(a)(i), p. 9"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Limited Pay: 5 or 10 years; Regular Pay: 5 to 40 years; Single Pay: Single (1)",
+     "quote": "Premium Payment Variant | Available Premium Payment Term (PPT) | Available Policy Term Limited Pay | 5, 10 years | (PPT plus 5) to 40 Years Regular Pay | 5 to 40 years | 5 to 40 Years Single Pay | Single (1) | 5 to 40 Years",
+     "clause": "p. 2",
+     "note": "The premium payment variant can only be chosen at policy inception and cannot be changed subsequently."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 years of age",
+     "quote": "Coverage up to 70 years of age and policy term of 5 to 40 years",
+     "clause": "p. 1"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "80% of premiums paid for regular/limited; 90% of single premium for single premium, if suicide within 12 months",
+     "quote": "Under Regular/Limited Premium Policy: This Policy shall be void if the Life Assured commits suicide at any time within 12 months from the date of commencement of risk, provided the Policy is inforce or within 12 months from the date of revival and the Company will not entertain any claim except for ...",
+     "clause": "5(a), p. 14; 5(b), p. 14",
+     "note": "For lapsed regular/limited policies, the suicide clause says nothing is payable."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Surrender value not applicable; policy cancellation value for single and limited premium policies",
+     "quote": "Surrender: Surrender value is not applicable under this Policy. ... Policy Cancellation Value shall be payable: a) upon the Policyholder applying for the same before the stipulated date of maturity in case of Single premium Policy; or b) upon the Policyholder applying for the same before the ...",
+     "clause": "5, p. 12; 6, p. 12; 6(c)(i), p. 13; 6(c)(ii), p. 13"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No paid-up cover; benefits cease after grace period on non-payment",
+     "quote": "In case of Regular Premium and Limited Premium payment policies, if the premium has not been paid in respect of this Policy and any subsequent premium be not duly paid, all the benefits shall cease after the expiry of grace period from the date of first unpaid premium and nothing shall be payable, ...",
+     "clause": "3(a), p. 11; 4(c), p. 12"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five consecutive years from the due date of first unpaid premium",
+     "quote": "Revival Period means the period of five consecutive years from the due date of first unpaid premium or as is allowed under applicable Product Regulations, during which period the policyholder is entitled to revive the policy which was discontinued due to the non-payment of premium. ... If the ...",
+     "clause": "12, p. 6; 4(a), p. 12; 4(b), p. 12"
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After expiry of 3 years, policy not called in question on any ground",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 yrs from (a) the date of issuance of policy or (b) the date of commencement of risk or (c) the date of revival of policy or d. the date of rider to the policy, whichever is later. 2.0n the ground of ...",
+     "clause": "2(a), p. 20"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Policyholder has a free look period of 30 days from the date of receipt of the policy document, to review the terms and conditions of the Policy and where the Policyholder disagrees to any of those terms and conditions, the Policy holder has the option to return the Policy to the Company for ...",
+     "clause": "2(a), p. 11"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days for yearly or half yearly; 15 days for monthly",
+     "quote": "A grace period of 30 days where the mode of payment of Premium is yearly or half yearly and 15 days in case of monthly, is allowed for the payment of each renewal Premium. If the premium is not paid before the expiry of the days of grace, the Policy lapses.",
+     "clause": "3, p. 10",
+     "note": "15 days applies when the mode of payment is monthly."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 65 years",
+     "quote": "Available issue ages* | Minimum entry age: 18 years Maximum entry age: 65 years",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Limited Pay, Regular Pay, Single Pay",
+     "quote": "Premium Payment Variant | Available Premium Payment Term (PPT) | Available Policy Term Limited Pay | 5, 10 years | (PPT plus 5) to 40 Years Regular Pay | 5 to 40 years | 5 to 40 Years Single Pay | Single (1) | 5 to 40 Years",
+     "clause": "p. 2"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "No; no maturity benefit is payable",
+     "quote": "No Maturity Benefit shall be payable on the Life Assured surviving the stipulated Date of Maturity.",
+     "clause": "1(a)(i), p. 9"
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump sum",
+     "quote": "the Death Benefit amount payable as a lump sum",
+     "clause": "1(a)(i), p. 9"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-saral-jeevan-bima-164n009v01/document/1744"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-saral-jeevan-bima-164n009v01/document/1732"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-saral-jeevan-bima-164n009v01/document/1737"
+    },
+    {
+     "kind": "benefit-illustration",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-saral-jeevan-bima-164n009v01/document/1736"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-12-30",
+   "summary": "ACKO Life Saral Jeevan Bima is a non-linked non-participating individual pure risk premium life insurance plan with policy terms of 5 to 40 years and sum assured of Rs 5 lakhs to Rs 25 lakhs. Death benefit is payable as a lump sum, there is a 45-day waiting period for non-accidental death, and no maturity benefit is payable.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164N010V01",
+   "name": "Acko Life Group Term Protect",
+   "insurer": "acko-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-term-protect-164n010v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Continues until terminated; prospectus: minimum 1 month, maximum 5 years",
+     "quote": "Policy Term: The Policy continues, until terminated by either of the parties in accordance with Section 4 of Part D. ... Policy Term | Minimum 1 month, Maximum 5 years",
+     "clause": "III, p. 4; p. 1",
+     "note": "The master policy wording gives the continuation rule; the prospectus gives the product term range."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Notify in writing at the earliest",
+     "quote": "the Master Policyholder with respect to any Member must notify Us in writing of the happening of the Insured Event, at the earliest.",
+     "clause": "2.1, p. 14"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claimant’s statement, Certificate of Insurance if applicable, death certificate, identity proofs with bank details, and any other documents required",
+     "quote": "For processing a claim request under this Policy, We will require all of the following documents: i) claimant’s statement in the prescribed form; ii) Certificate of Insurance, if applicable; iii) Copy of original death certificate issued by the local/municipal authority; iv) identity proof of the ...",
+     "clause": "2.2, p. 14"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from claim intimation with all relevant papers; 45 days thereafter if investigation is warranted",
+     "quote": "TAT for claim settlement: Death claim under the policy shall be processed within 15 days from the date of receipt of claim intimation along with all relevant papers. However, where the circumstances of a claim warrant an investigation, the claim shall be settled within 45 days thereafter from the ...",
+     "clause": "p. 2",
+     "note": "Stated in the Customer Information Sheet; the policy wording lists the claim process but not this settlement time."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No other exclusion except suicide claim in the first year; suicide exclusion not applicable for compulsory insurance coverage schemes",
+     "quote": "No other exclusion except suicide claim in the first year of risk coverage for death benefit. In case of schemes, where the Insurance Coverage is compulsory, suicide exclusion will not be applicable",
+     "clause": "p. 4"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer helpdesk first; then Grievance Redressal Officer if not satisfied or no response within 5 days",
+     "quote": "All consumer grievances and/or queries may be first addressed to Our customer helpdesk as mentioned below or the office as mentioned in the Schedule: ... In case the Complainant is not satisfied with the decision or has not received any response within 5 (five) days: ... Complainant may file a ...",
+     "clause": "1, p. 18; 2, p. 18; 2.1, p. 18"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum SA INR 5,000; maximum SA as per BAUP",
+     "quote": "Minimum SA | INR 5,000 Maximum SA | As per BAUP (Board Approved Underwriting Policy) ... Sum Assured means an absolute amount of Benefit which is guaranteed to become payable on the occurrence of Death of Insured Member (lumpsum Sum Assured in case of Death Benefit) or other insured events with ...",
+     "clause": "p. 1; p. 7"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Death benefit payable on death during coverage, as specified in the Certificate of Insurance or agreed with the master policyholder",
+     "quote": "if this Policy and Insurance are in force, then, upon death of the Member during the Period of Coverage, We shall pay the Death Benefit as specified in the Certificate of Insurance or as agreed with the master policyholder in PART A above.",
+     "clause": "4.1, p. 8"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity benefit payable",
+     "quote": "No maturity, survival or paid-up benefits are payable under the Policy.",
+     "clause": "4.2, p. 8"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "As specified in the schedule/COI/register; options are Single Premium, OYRGTA and Regular Premium",
+     "quote": "Premium Payment Term (PPT) means the period in years or months during the Policy Term / Member Coverage Term in which Premiums are payable by the Policyholder / Insured Member under the Policy, as specified in the Master Policy Schedule / Certificate of Insurance / Register of Insured Members. ... ...",
+     "clause": "p. 6; p. 1"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Maximum 70 years",
+     "quote": "is between 18 (Eighteen) years and 65 (Sixty Five) years (both inclusive) of Age on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date and will not be more than 70 (Seventy ) years of Age on the date the Insurance expires;",
+     "clause": "1.1.1, p. 14"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 1 year: no death benefit; refund premium excluding taxes, without interest, at least 80%; not applicable for compulsory schemes",
+     "quote": "if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date, as the case may be, such Member’s Insurance shall cease immediately and no Death Benefit is payable under this Policy in relation to such Member. ...",
+     "clause": "7.1, p. 15; 7.2, p. 16"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "90% of single/instalment premium adjusted for unexpired duration; written surrender request allowed if no death claim request received",
+     "quote": "In case of Surrender of the Master Policy or Member’s Insurance Coverage, an amount equal to 90% of the Single Premium adjusted for the unexpired duration of the Policy Term or Member Coverage Term of the discontinuing Members, as applicable, would be payable. ... In case of Surrender of the Master ...",
+     "clause": "1.2, p. 10; 1.3, p. 10",
+     "note": "For non-employer-employee groups, members may continue coverage after master policy surrender instead of taking ..."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No paid-up benefit payable",
+     "quote": "No maturity, survival or paid-up benefits are payable under the Policy.",
+     "clause": "4.2, p. 8"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from first unpaid premium, or Policy End Date if earlier; not for Single Pay",
+     "quote": "If due premiums (for other than Single Premium) are not paid within the Grace Period the policy moves to Lapse Status. The policy may be reinstated for full benefits, within five years from the date of the first unpaid premium, or Policy End Date as per this agreement, whichever is earlier. ... The ...",
+     "clause": "8(a), p. 12; 8(b), p. 12; 8(d), p. 12"
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After 3 years, not questioned on any ground; fraud can be questioned within 3 years with written grounds and materials",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of policy or b) the date of commencement of risk or c) the date of revival of policy or d) the date of rider to the policy whichever is later. ... On the ground of ...",
+     "clause": "1, p. 21; 2, p. 21"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Master Policyholder and/or the Member have a period of 30 (Thirty) days from the date of receipt of this Policy and/or the Certificate of Insurance, as the case may be, to review the terms and conditions of this Policy and/or the Certificate of Insurance.",
+     "clause": "4, p. 11"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly premium; 30 days for other applicable frequencies",
+     "quote": "A Grace Period of 15 days in respect of monthly Premium payment frequency and 30 days in other applicable frequencies from the instalment Premium Due Date shall be provided for one year renewable term (except for annual premium payment frequency in one year renewable term in which Grace Period ...",
+     "clause": "6, p. 9",
+     "note": "No grace period applies for annual premium payment frequency in one year renewable term."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 65 years, both inclusive",
+     "quote": "is between 18 (Eighteen) years and 65 (Sixty Five) years (both inclusive) of Age on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date",
+     "clause": "1.1.1, p. 14"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium, OYRGTA (one year Renewable Group Term Assurance), Regular Premium",
+     "quote": "Premium Payment Term | Single Premium, OYRGTA (one year Renewable Group Term Assurance) and Regular Premium",
+     "clause": "p. 1"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "No; no maturity or survival benefits are payable",
+     "quote": "No maturity, survival or paid-up benefits are payable under the Policy.",
+     "clause": "4.2, p. 8",
+     "note": "Separate surrender value may be payable on surrender as per the surrender provisions."
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump sum sum assured; lender-borrower groups may deduct outstanding loan balance with authorisation",
+     "quote": "Sum Assured means an absolute amount of Benefit which is guaranteed to become payable on the occurrence of Death of Insured Member (lumpsum Sum Assured in case of Death Benefit) ... We may make the payment of outstanding loan balance amount to You by deducting from the claim proceeds payable under ...",
+     "clause": "p. 7; 2.5.1, p. 15"
+    },
+    "terminal_illness": {
+     "label": "Terminal illness benefit",
+     "say": "No; other benefits/options payable are Not Applicable",
+     "quote": "Other benefits/options payable, specific to the policy, if any. | Not Applicable",
+     "clause": "p. 2",
+     "note": "The policy wording does not name a terminal illness benefit."
+    },
+    "increasing_cover": {
+     "label": "Increasing or life-stage cover",
+     "say": "No; options to policyholders for availing benefits are Not Applicable",
+     "quote": "Options to policyholders for availing benefits, if any, covered under the policy | Not Applicable",
+     "clause": "p. 2",
+     "note": "The policy wording does not name an increasing-cover or life-stage option."
+    },
+    "waiver_of_premium": {
+     "label": "Waiver of premium",
+     "say": "No; other benefits/options payable are Not Applicable",
+     "quote": "Other benefits/options payable, specific to the policy, if any. | Not Applicable",
+     "clause": "p. 2",
+     "note": "The policy wording does not name a waiver of premium benefit."
+    },
+    "medicals": {
+     "label": "Medical tests",
+     "say": "No individual underwriting up to Free Cover Limit; excess may require evidence of insurability",
+     "quote": "Free Cover Limit means the amount of Sum Assured granted on life of the Member without any need for individual underwriting for assessment of risk on account of Benefits offered under this Master Policy. Sum Assured in excess of Free Cover Limit may be accepted subject to evidence of insurability ...",
+     "clause": "p. 5",
+     "note": "The policy mentions medical examination expenses in free-look refund provisions, but does not state exact tests or ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-term-protect-164n010v01/document/1762"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-term-protect-164n010v01/document/1758"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-term-protect-164n010v01/document/1752"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2025-08-29",
+   "summary": "Acko Life Group Term Protect is a non-linked non-participating group pure risk life insurance plan with death benefit payable during coverage as specified in the certificate of insurance or agreed with the master policyholder. It has entry ages from 18 years to 65 years, a 30 day free-look period, and no maturity, survival or paid-up benefits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164N011V01",
+   "name": "ACKO Life Group Term Protect (Micro-Insurance) Product",
+   "insurer": "acko-life-insurance",
+   "category": "micro-insurance",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-term-protect-micro-insurance-product-164n011v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Base policy: Acko Life Group Term Protect (Micro-Insurance)",
+     "quote": "BASE POLICY – Acko Life Group Term Protect (Micro-Insurance)",
+     "clause": "I, p. 3"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Minimum 1 month, Maximum 5 years",
+     "quote": "Policy Term | Minimum 1 month, Maximum 5 years ... Policy Term: The Policy continues, until terminated by either of the parties in accordance with Section 4 of Part D.",
+     "clause": "p. 1; p. 4",
+     "note": "The master policy wording schedule gives the termination rule; the product prospectus gives the minimum and maximum ..."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Notify in writing at the earliest",
+     "quote": "the Master Policyholder with respect to any Member must notify Us in writing of the happening of the Insured Event, at the earliest.",
+     "clause": "2.1, p. 14"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claimant’s statement, Certificate of Insurance if applicable, death certificate, identity proof with bank details, and any other documents required",
+     "quote": "For processing a claim request under this Policy, We will require all of the following documents: i) claimant’s statement in the prescribed form; ii) Certificate of Insurance, if applicable; iii) Copy of original death certificate issued by the local/municipal authority; iv) identity proof of the ...",
+     "clause": "2.2, p. 14"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from claim intimation with all relevant papers; investigation claims within 45 days thereafter",
+     "quote": "TAT for claim settlement: Death claim under the policy shall be processed within 15 days from the date of receipt of claim intimation along with all relevant papers. However, where the circumstances of a claim warrant an investigation, the claim shall be settled within 45 days thereafter from the ...",
+     "clause": "p. 2",
+     "note": "This turnaround time is stated in the Customer Information Sheet; the policy wording describes claim processing but ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Death before entry or after expiry; suicide within 1 year except compulsory schemes",
+     "quote": "No Death Benefit under this Policy is payable, if the date of death of the Member precedes (exceeds) the Entry Date (expiry date) of that Member. ... if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry ...",
+     "clause": "2.2, p. 10; 7.1, p. 15; 7.2, p. 16"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer helpdesk first; then Grievance Redressal Officer after no satisfaction or no response within 5 days",
+     "quote": "All consumer grievances and/or queries may be first addressed to Our customer helpdesk as mentioned below or the office as mentioned in the Schedule: ... In case the Complainant is not satisfied with the decision or has not received any response within 5 (five) days: ... Complainant may file a ...",
+     "clause": "1, p. 18; 2, p. 18; 2.1, p. 18"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum INR 5,000; maximum as per BAUP, subject to INR 2 Lacs",
+     "quote": "The amount of life covered in respect of each member shall be guided by the scheme rules of the group. ... Minimum SA | INR 5,000 Maximum SA | As per BAUP (Board Approved Underwriting Policy), subject to maximum of INR 2 Lacs",
+     "clause": "p. 1",
+     "note": "The minimum and maximum are stated in the prospectus; the policy wording says Sum Assured is specified in the ..."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Death Benefit as specified in the Certificate of Insurance or agreed with the master policyholder",
+     "quote": "if this Policy and Insurance are in force, then, upon death of the Member during the Period of Coverage, We shall pay the Death Benefit as specified in the Certificate of Insurance or as agreed with the master policyholder in PART A above.",
+     "clause": "4.1, p. 8"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity benefit",
+     "quote": "No maturity, survival or paid-up benefits are payable under the Policy.",
+     "clause": "4.2, p. 8"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Premium, OYRGTA and Regular Premium",
+     "quote": "Premium Payment Term | Single Premium, OYRGTA (one year Renewable Group Term Assurance) and Regular Premium ... Premium Payment Term (PPT) means the period in years or months during the Policy Term / Member Coverage Term in which Premiums are payable by the Policyholder / Insured Member under the ...",
+     "clause": "p. 1; p. 6"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Maximum 70 years",
+     "quote": "is between 18 (Eighteen) years and 65 (Sixty Five) years (both inclusive) of Age on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date and will not be more than 70 (Seventy ) years of Age on the date the Insurance expires;",
+     "clause": "1.1.1, p. 14"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Suicide within 1 year: no death benefit; refund at least 80% of premium received; not applicable to compulsory schemes",
+     "quote": "if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date, as the case may be, such Member’s Insurance shall cease immediately and no Death Benefit is payable under this Policy in relation to such Member. ...",
+     "clause": "7.1, p. 15; 7.2, p. 16"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "50% of premium adjusted for unexpired duration, with formula differing for Single Pay/OYRGTA and Regular Pay",
+     "quote": "Single Pay and OYRGTA | In case of Surrender of the Master Policy or Member’s Insurance Coverage, an amount equal to 50% of the Single Premium adjusted for the unexpired duration of the Policy Term or Member Coverage Term of the discontinuing Members, as applicable, would be payable. ... Regular ...",
+     "clause": "1.2, p. 10",
+     "note": "A member may request surrender during the Period of Coverage, provided the insurer has not received a claim request for ..."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No paid-up benefit",
+     "quote": "No maturity, survival or paid-up benefits are payable under the Policy.",
+     "clause": "4.2, p. 8"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from first unpaid premium, or Policy End Date, whichever is earlier",
+     "quote": "If due premiums (for other than Single Premium) are not paid within the Grace Period the policy moves to Lapse Status. The policy may be reinstated for full benefits, within five years from the date of the first unpaid premium, or Policy End Date as per this agreement, whichever is earlier. ... The ...",
+     "clause": "8(a), p. 12; 8(b), p. 12; 8(d), p. 12"
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "No questioning after 3 years; fraud within 3 years with written grounds and materials",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of policy or b) the date of commencement of risk or c) the date of revival of policy or d) the date of rider to the policy whichever is later. ... On the ground of ...",
+     "clause": "1, p. 21; 2, p. 21"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Master Policyholder and/or the Member have a period of 30 (Thirty) days from the date of receipt of this Policy and/or the Certificate of Insurance, as the case may be, to review the terms and conditions of this Policy and/or the Certificate of Insurance.",
+     "clause": "4, p. 11"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly; 30 days for other applicable frequencies",
+     "quote": "A Grace Period of 15 days in respect of monthly Premium payment frequency and 30 days in other applicable frequencies from the instalment Premium Due Date shall be provided for one year renewable term (except for annual premium payment frequency in one year renewable term in which Grace Period ...",
+     "clause": "6, p. 9",
+     "note": "Annual premium payment frequency in one year renewable term has no grace period."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 65 years, both inclusive",
+     "quote": "is between 18 (Eighteen) years and 65 (Sixty Five) years (both inclusive) of Age on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date",
+     "clause": "1.1.1, p. 14"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium, OYRGTA and Regular Premium",
+     "quote": "Premium Payment Term | Single Premium, OYRGTA (one year Renewable Group Term Assurance) and Regular Premium",
+     "clause": "p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-term-protect-micro-insurance-product-164n011v01/document/1763"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-term-protect-micro-insurance-product-164n011v01/document/1761"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-life-group-term-protect-micro-insurance-product-164n011v01/document/1755"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Acko Life Group Term Protect (Micro-Insurance) is a non-linked, non-participating group pure risk life micro-insurance plan with death benefit as per the Certificate of Insurance or master policyholder terms. It has no maturity, survival or paid-up benefit, a 30-day free-look period and a 15-day monthly or 30-day other-frequency grace period.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164Y007V02",
+   "name": "Acko Group Credit Shield Combi Plan",
+   "insurer": "acko-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-group-credit-shield-combi-plan-164y007v02",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Life: within 30 days of death. Health: planned hospitalisation at least 3 days prior; emergency hospitalisation within 48 hours of admission but not later than discharge.",
+     "quote": "the Master Policyholder with respect to any Member must notify Us in writing of the happening of the Insured Event, within 30 (Thirty) days from the date of happening of such an Insured Event. ... i. In the case of Planned Hospitalization - The Insured Person will intimate such admission at least 3 ...",
+     "clause": "2.1, p. 14; p. 97"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Life death claim: claimant statement, original COI, death certificate, ID proofs and other documents. Health reimbursement: claim form, photo ID, discharge/death summary, OT notes if applicable, bills, reports, investigation/pharmacy slips, pharmacy bills, MLC/FIR/post mortem if applicable and other relevant information.",
+     "quote": "For processing a claim request under this Policy, We will require all of the following documents: i) claimant’s statement in the prescribed form; ii) original Certificate of Insurance; iii) original death certificate issued by the local/municipal authority; iv) identity proof of the Member and the ...",
+     "clause": "2.2, p. 14; p. 99"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Health claims: 30 days from last necessary document; investigation cases within 45 days from last necessary document.",
+     "quote": "The Company shall settle or reject a claim, as the case may be, within 30 days from the date of receipt of last necessary document. ... where the circumstances of a claim warrant an investigation in the opinion of the Company, it shall initiate and complete such investigation at the earliest, in ...",
+     "clause": "3(i), p. 87; 3(iii), p. 88",
+     "note": "The quoted timeline is in the health segment; the life segment provided does not state a fixed settlement timeline."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Main exclusions include suicide within 1 year for life cover; health waiting-period exclusions for PED, specified conditions and 30-day illness; and health exclusions for investigation-only admission, rest cure, obesity surgery, change of gender, cosmetic surgery, professional hazardous sports, criminal breach of law, substance abuse, unproven treatment, sterility/infertility and maternity unless covered.",
+     "quote": "if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date, as the case may be, such Member’s Insurance shall cease immediately and no Death Benefit is payable ... Expenses related to the treatment of a ...",
+     "clause": "7.1, p. 16; 1, p. 80; 2, p. 80; p. 81; 4, p. 81; 5, p. 81; 6",
+     "note": "Health exclusions may be waived or modified where the relevant benefit is expressly in force, as stated in the benefit ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First contact Acko Life customer helpdesk; if unsatisfied or no response within 15 days, write to the Grievance Redressal Officer.",
+     "quote": "All consumer grievances and/or queries may be first addressed to Our customer helpdesk as mentioned below or the office as mentioned in the Schedule: ... In case the Complainant is not satisfied with the decision or has not received any response within 15 (fifteen) days: ... Complainant may file a ...",
+     "clause": "1, p. 19; 2, p. 19; 2.1, p. 19"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Option A: scheduled decreasing Sum Assured in the COI. Option B: level Sum Assured chosen and specified in the COI.",
+     "quote": "the Sum Assured payable by Us shall be the Sum Assured outstanding as per the schedule of Sum Assured indicated in the Certificate of Insurance, irrespective of the actual loan outstanding on the date of death of such Member. ... We shall pay the Sum Assured as chosen by the Master Policyholder or ...",
+     "clause": "1.1.1, p. 10; 1.1.2, p. 10",
+     "note": "The documents do not state a rupee minimum or maximum in the provided wording."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "On death during the Period of Coverage, pays Option A decreasing scheduled Sum Assured or Option B level Sum Assured to the Beneficiary.",
+     "quote": "if this Policy and Insurance are in force, then, upon death of the Member during the Period of Coverage, We shall pay one of the Death Benefit specified below, depending upon the Death Benefit Option chosen by the Master Policyholder to the Beneficiary: ... the Sum Assured payable by Us shall be ...",
+     "clause": "1.1, p. 10; 1.1.1, p. 10; 1.1.2, p. 10"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity or survival benefits are payable.",
+     "quote": "No maturity or survival benefits are payable under the Policy.",
+     "clause": "1.3, p. 10"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium, payable on or before Entry Date.",
+     "quote": "A single Premium is payable by the Master Policyholder/ the Member, as the case may be, in respect of each Member on or before his Entry Date",
+     "clause": "2.1, p. 10"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Not more than 70 years at insurance expiry.",
+     "quote": "will not be more than 70 (Seventy ) years of Age on the date the Insurance expires",
+     "clause": "1.1.1, p. 14"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Suicide within 1 year: no Death Benefit; refund premium received excluding taxes, without interest, after proportional expenses, minimum 80% of premium received.",
+     "quote": "if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date, as the case may be, such Member’s Insurance shall cease immediately and no Death Benefit is payable under this Policy in relation to such Member. ...",
+     "clause": "7.1, p. 16"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Allowed during coverage for loan foreclosure only; SV = 50% of premium paid × unexpired months/total months × current Sum Assured/initial Sum Assured.",
+     "quote": "During the Period of Coverage, a Member may at any time request for the surrender of his Insurance (in case of foreclosure of loan only) ... Surrender Value = 50% of Premium paid * (Unexpired Period of Coverage in months on the date of Surrender^ / Total Period of Coverage in months) * (Sum Assured ...",
+     "clause": "1.1, p. 11; 1.2, p. 11"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Paid-up value: Not applicable.",
+     "quote": "• Paid – up value: Not applicable",
+     "clause": "p. 1",
+     "note": "From the prospectus."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After 3 years, no questioning on any ground. Within 3 years, fraud or material misstatement rules apply; non-fraud repudiation returns premium within 90 days.",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of policy or b) the date of commencement of risk or c) the date of revival of policy or d) the date of rider to the policy whichever is later. ... On the ground of ...",
+     "clause": "1, p. 24; 2, p. 24; 6, p. 24; 7, p. 24"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Master Policyholder and/or the Member have a free look period of 30 days beginning from the date of receipt of policy document and/or the Certificate of Insurance",
+     "clause": "5, p. 12",
+     "note": "Free-look applies to the entire combi policy, both life and health components."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 65 years at entry, both inclusive; not more than 70 years at expiry.",
+     "quote": "is between 18 (Eighteen) years and 65 (Sixty Five) years (both inclusive) of Age on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date and will not be more than 70 (Seventy ) years of Age on the date the Insurance expires",
+     "clause": "1.1.1, p. 14"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium",
+     "quote": "A single Premium is payable by the Master Policyholder/ the Member, as the case may be, in respect of each Member on or before his Entry Date",
+     "clause": "2.1, p. 10"
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Loan-linked cover: decreasing scheduled cover or level cover as specified in the COI.",
+     "quote": "Option A - Decreasing Cover ... the Sum Assured payable by Us shall be the Sum Assured outstanding as per the schedule of Sum Assured indicated in the Certificate of Insurance, irrespective of the actual loan outstanding on the date of death of such Member. ... Option B - Level Cover ... We shall ...",
+     "clause": "1.1.1, p. 10; 1.1.2, p. 10"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-group-credit-shield-combi-plan-164y007v02/document/1764"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-group-credit-shield-combi-plan-164y007v02/document/1756"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2025-01-17",
+   "summary": "Acko Group Credit Shield Combi Plan is a non-participating group combi insurance plan with a single-premium group credit life cover and a health component. The life cover pays either decreasing cover as per the Certificate of Insurance schedule or level cover, has no maturity or survival benefit, and has a 30-day free-look period.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "164Y007V03",
+   "name": "Acko Group Credit Shield Combi Plan",
+   "insurer": "acko-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/acko-life-insurance/acko-group-credit-shield-combi-plan-164y007v03",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Master policy runs until terminated; each member's cover runs for the period in the Certificate of Insurance (at least 1 month)",
+     "quote": "Policy Term: The Policy continues, until terminated by either of the parties in accordance with Section 4 of Part D. ... This Policy may be terminated by either the Master Policyholder or the Company by giving 90 (Ninety) days prior written notice to the other party. ... \"Period of Coverage\" means ...",
+     "clause": "III, p. 8; 4(i), p. 12; 1.1(b)(iii), p. 9; 1.1.1, p. 15",
+     "note": "If the master policy is terminated, each member's cover continues as an individual policy until the end of the Period ..."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 30 days of death, in writing, by the Master Policyholder",
+     "quote": "the Master Policyholder with respect to any Member must notify Us in writing of the happening of the Insured Event, within 30 (Thirty) days from the date of happening of such an Insured Event.",
+     "clause": "2.1, p. 15",
+     "note": "The prospectus adds that a claim can be notified by e-mail to claims.life@acko.com and that the claimant is asked to ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claimant's statement, original Certificate of Insurance, original death certificate, identity proof of member and nominee, other documents asked for",
+     "quote": "i) claimant's statement in the prescribed form; ii) original Certificate of Insurance; iii) original death certificate issued by the local/municipal authority; iv) identity proof of the Member and the Nominee(s) bearing their photographs and signatures; and v) any other documents or information ...",
+     "clause": "2.2, p. 15",
+     "note": "For lender groups, the lender also gives the member's credit account statement."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from intimation with all papers; 45 days if investigated",
+     "quote": "Death claim under thepolicy shall be processedwithin 15 daysfrom the date of receipt of claim intimationalong with allrelevant papers However . , where thecircumstancesof a claim warrant an investigation theclaim , shall be settled within 45days thereafter from thereceipt of claim intimation",
+     "clause": "p. 3",
+     "note": "From the Customer Information Sheet (life part); the policy wording does not print a time."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 1 year of cover starting (no other exclusion for the death benefit)",
+     "quote": "No other exclusion except suicide claim in the first year of risk coverage for death benefit. ... if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date",
+     "clause": "Section 2, p. 3; 7.1, p. 17",
+     "note": "This is the life component. The health component (Acko Group Health Insurance Policy) has its own exclusions in Segment ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Grievance Redressal Officer, Acko Life (1800 210 1992, grievance.life@acko.com), then GRO (gro.life@acko.com) after 14 days",
+     "quote": "Grievance Redressal Officer, Acko Life Insurance Limited ... Helpline No – 1800 210 1992 Email:grievance.life@acko.com ... In case the Complainant is not satisfied with the decision or has not received any response within 14 (fourteen) days: ... Email: gro.life@acko.com",
+     "clause": "1, p. 19; 2, p. 19; 2.1, p. 19",
+     "note": "A grievance on either component can be lodged with Acko Life or Acko General and is routed to the right insurer. ..."
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Loan schedule in the Certificate of Insurance (decreasing) or a level amount chosen",
+     "quote": "the Sum Assured payable by Us shall be the Sum Assured outstanding as per the schedule of Sum Assured indicated in the Certificate of Insurance ... We shall pay the Sum Assured as chosen by the Master Policyholder or the Member and specified in the Certificate of Insurance.",
+     "clause": "1.1.1, p. 11; 1.1.2, p. 11",
+     "note": "No minimum or maximum is printed. The Free Cover Limit is as specified in the Schedule."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Sum assured: decreasing per the Certificate of Insurance schedule (Option A) or level (Option B)",
+     "quote": "upon death of the Member during the Period of Coverage, We shall pay one of the Death Benefit specified below, depending upon the Death Benefit Option chosen by the Master Policyholder to the Beneficiary ... the Sum Assured payable by Us shall be the Sum Assured outstanding as per the schedule of ...",
+     "clause": "1.1, p. 11; 1.1.1, p. 11; 1.1.2, p. 11",
+     "note": "Option A can have a moratorium of 1 to 7 years in which the sum assured stays unchanged. For lender groups the ..."
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "None",
+     "quote": "No maturity or survival benefits are payable under the Policy.",
+     "clause": "1.3, p. 11"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium",
+     "quote": "A single Premium is payable by the Master Policyholder/ the Member, as the case may be, in respect of each Member on or before his Entry Date",
+     "clause": "2.1, p. 11"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 years",
+     "quote": "will not be more than 70 (Seventy ) years of Age on the date the Insurance expires",
+     "clause": "1.1.1, p. 15"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 1 year: premium refunded less expenses, at least 80% of premium",
+     "quote": "if a Member commits suicide, whether sane or insane, within 1 (One) year from the Date of Commencement of Risk /Effective Date of Coverage or Entry Date, as the case may be, such Member's Insurance shall cease immediately and no Death Benefit is payable under this Policy in relation to such Member. ...",
+     "clause": "7.1, p. 17",
+     "note": "If a co-borrower survives the borrower, the co-borrower's cover continues."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "On loan foreclosure: 50% of premium x unexpired period share x sum assured ratio",
+     "quote": "a Member may at any time request for the surrender of his Insurance (in case of foreclosure of loan only) ... Surrender Value = 50% of Premium paid * (Unexpired Period of Coverage in months on the date of Surrender^ / Total Period of Coverage in months) * (Sum Assured applicable on the date of ...",
+     "clause": "1.1, p. 12",
+     "note": "The prospectus caps the sum assured ratio at 1 for loans with a moratorium."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "None",
+     "quote": "Non forfeiture | Nolapsebenefit/paid -upispayable | NotApplicable ... • Paid – up value: Not applicable",
+     "clause": "Section 1, p. 1",
+     "note": "From the prospectus; the policy is single premium."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "Cannot be questioned after 3 years; within 3 years only for fraud or material misstatement",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from ... On the ground of fraud, a policy of Life Insurance may be called in question within 3 years from ... Life insurance Policy can be called in question within 3 years on the ground that ...",
+     "clause": "1, p. 23; 2, p. 23; 6, p. 23",
+     "note": "On repudiation for misstatement (not fraud), premiums collected are paid back within 90 days."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Master Policyholder and/or the Member have a free look period of 30 days beginning from the date of receipt of policy document and/or the Certificate of Insurance",
+     "clause": "5, p. 13",
+     "note": "Refund of premium after deducting proportionate risk premium, stamp duty and any medical examination expenses. Free ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 65 years",
+     "quote": "is between 18 (Eighteen) years and 65 (Sixty Five) years (both inclusive) of Age on the Date of Commencement of Risk /Effective Date of Coverage or the Entry Date",
+     "clause": "1.1.1, p. 15",
+     "note": "Members are borrowers or co-borrowers of the Master Policyholder; the minimum group size is 50 members. Age is age last ..."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium",
+     "quote": "A single Premium is payable by the Master Policyholder/ the Member, as the case may be, in respect of each Member on or before his Entry Date",
+     "clause": "2.1, p. 11"
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Loan outstanding (decreasing) or level cover",
+     "quote": "Option A - Decreasing Cover ... the Sum Assured payable by Us shall be the Sum Assured outstanding as per the schedule of Sum Assured indicated in the Certificate of Insurance ... Option B - Level Cover ... The moratorium period offered is 1 to 7 years in multiples of 1 year.",
+     "clause": "1.1.1, p. 11; 1.1.2, p. 11; 1.2.1, p. 11",
+     "note": "The prospectus lists covered loans: housing, personal, car, consumer, education, agriculture, heavy vehicle, credit ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-group-credit-shield-combi-plan-164y007v03/document/1757"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-group-credit-shield-combi-plan-164y007v03/document/1760"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-group-credit-shield-combi-plan-164y007v03/document/36838"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/acko-life-insurance/acko-group-credit-shield-combi-plan-164y007v03/document/1750"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-04-18",
+   "summary": "A group combi plan from Acko Life and Acko General that pairs single-premium credit life cover for borrowers of a lender (Acko Life Group Credit Protect) with the Acko Group Health Insurance Policy. On a member's death the life part pays the sum assured on a decreasing (loan schedule) or level basis, members join between ages 18 and 65 with cover ending by age 70, and there is no maturity benefit.",
+   "checked": "2026-12-23"
+  }
+ ]
+}

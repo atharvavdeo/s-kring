@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /bridge/
+
+Sitemap: http://localhost:8081/sitemap.xml

@@ -1,0 +1,1085 @@
+{
+ "country": "South Africa",
+ "cc": "ZA",
+ "language": "en",
+ "made": "2026-12-23",
+ "rules": [
+  {
+   "id": "ZA-d2dc9a59",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Director-General or the employer by whom compensation is payable",
+   "title": "Compensation for occupational injury or disease",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"Compensation may not be alienated or reduced.\"",
+    "This may also matter: \"Cession or relinquishment of benefits void.\"",
+    "This may also matter: \"Compensation in terms of this Act owing to the death of an employee shall not form part of his estate.\"",
+    "This may also matter: \"Employee to submit to medical examination.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "ZA-d2dc9a59_1",
+      "is": true
+     },
+     "no": "The official page says: \"in respect of any occupational injury or disease resulting in the disablement or death of such employee\"",
+     "quotes": [
+      "in respect of any occupational injury or disease resulting in the disablement or death of such employee"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-d2dc9a59_2",
+      "is": true
+     },
+     "no": "The official page says: \"No action shall lie by an employee or any dependant of an employee\"",
+     "quotes": [
+      "No action shall lie by an employee or any dependant of an employee"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-d2dc9a59_3",
+      "is": true
+     },
+     "no": "The official page says: \"A right to benefits in terms of this Act shall lapse if the accident in question is not brought to the attention of the commissioner or of the employer or mutual association concerned, as the case may be, within 12 months after the date of such accident.\"",
+     "quotes": [
+      "A right to benefits in terms of this Act shall lapse if the accident in question is not brought to the attention of the commissioner or of the employer or mutual association concerned, as the case may be, within 12 months after the date of such accident."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "Bring the accident to the attention of the commissioner, employer or mutual association",
+     "from": "accident_date",
+     "months": 12,
+     "quote": "within 12 months after the date of such accident"
+    }
+   ],
+   "papers": [],
+   "steps": [
+    "The Director-General shall consider and adjudicate on a claim for compensation"
+   ],
+   "source": {
+    "name": "Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+    "url": "https://www.labour.gov.za/DocumentCenter/Acts/Compensation%20for%20Occupational%20Injuries%20and%20Diseases/Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+    "para": "No action shall lie by an employee or any dependant of an employee for the recovery of damages in respect of any occupational injury or disease resulting in the disablement or death of such employee against such employee's employer, and no liability for compensation on the part of such employer shall arise save under the provisions of this Act in respect of such disablement or death.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.labour.gov.za/DocumentCenter/Acts/Compensation%20for%20Occupational%20Injuries%20and%20Diseases/Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+      "hash": "653c9de1cd9fc9fd"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "653c9de1cd9fc9fd"
+   }
+  },
+  {
+   "id": "ZA-3f9bcf7a",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind labour.gov.za",
+   "title": "Compensation for seaman or airman injured outside the Republic",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on deadlines: 12 months from death against 12 months from other.",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions.",
+    "A time limit applies: \"within 12 months after news of the death has been received by any dependant claiming compensation\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "ZA-3f9bcf7a_1",
+      "is": true
+     },
+     "no": "The official page says: \"If any seaman or airman meets with an accident outside the Republic\"",
+     "quotes": [
+      "If any seaman or airman meets with an accident outside the Republic"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-3f9bcf7a_2",
+      "is": true
+     },
+     "no": "The official page says: \"meets with an accident outside the Republic\"",
+     "quotes": [
+      "meets with an accident outside the Republic"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-3f9bcf7a_3",
+      "is": true
+     },
+     "no": "The official page says: \"except if such seaman or airman is himself the person in command\"",
+     "quotes": [
+      "except if such seaman or airman is himself the person in command"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "a claim for compensation shall be instituted within 12 months after news of the death has been received by any dependant claiming compensation"
+   ],
+   "source": {
+    "name": "Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+    "url": "https://www.labour.gov.za/DocumentCenter/Acts/Compensation%20for%20Occupational%20Injuries%20and%20Diseases/Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+    "para": "If any seaman or airman meets with an accident outside the Republic resulting in death, a claim for compensation shall be instituted within 12 months after news of the death has been received by any dependant claiming compensation.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.labour.gov.za/DocumentCenter/Acts/Compensation%20for%20Occupational%20Injuries%20and%20Diseases/Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+      "hash": "653c9de1cd9fc9fd"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "653c9de1cd9fc9fd"
+   }
+  },
+  {
+   "id": "ZA-3b18ba13",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Mines and Works Compensation Fund",
+   "title": "One Sum Benefits – 1st degree compensation",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions.",
+    "Another official page gives other amounts: https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2020-2021.pdf"
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "ZA-3b18ba13_1",
+      "is": true
+     },
+     "no": "The official page says: \"current or ex-workers must be certified to be compensable by the MBOD\"",
+     "quotes": [
+      "current or ex-workers must be certified to be compensable by the MBOD"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-3b18ba13_2",
+      "is": true
+     },
+     "no": "The official page says: \"must have worked at a controlled mine or works\"",
+     "quotes": [
+      "must have worked at a controlled mine or works"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-3b18ba13_3",
+      "is": true
+     },
+     "no": "The official page says: \"1st degree compensation is the impairment of the cardio-respiratory system of between 10% and 40%.\"",
+     "quotes": [
+      "1st degree compensation is the impairment of the cardio-respiratory system of between 10% and 40%."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "1st degree compensation claim: up to ZAR 65,946",
+    "parts": [
+     {
+      "value": 65946,
+      "currency": "ZAR",
+      "kind": "upto",
+      "for": "1st degree compensation claim",
+      "quote": "The claim amount payable for first degree is up to R65 946."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "MWCF-Annual-Report-2020-2021.pdf",
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2020-2021.pdf",
+    "para": "1st degree compensation is the impairment of the cardio-respiratory system of between 10% and 40%.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2020-2021.pdf",
+      "hash": "0edf1a30bcc4e702"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "0edf1a30bcc4e702"
+   }
+  },
+  {
+   "id": "ZA-2815a0a2",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Director-General or the employer by whom compensation is payable",
+   "title": "Recovery of compensation from a third party",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"In awarding damages in an action referred to in subsection (1)(a) the court shall have regard to the compensation paid in terms of this Act.\"",
+    "This may also matter: \"the amount recoverable shall not exceed the amount of damages, if any, which in the opinion of the court would have been awarded to the employee but for this Act.\"",
+    "This may also matter: \"compensation includes the cost of medical aid already incurred and any amount paid or payable in terms of section 28, 54(2) or 72(2)\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "ZA-2815a0a2_1",
+      "is": true
+     },
+     "no": "The official page says: \"was caused in circumstances resulting in some person other than the employer of the employee concerned (in this section referred to as the \"third party\") being liable for damages in respect of such injury or disease\"",
+     "quotes": [
+      "was caused in circumstances resulting in some person other than the employer of the employee concerned (in this section referred to as the \"third party\") being liable for damages in respect of such injury or disease"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-2815a0a2_2",
+      "is": true
+     },
+     "no": "The official page says: \"If an occupational injury or disease in respect of which compensation is payable\"",
+     "quotes": [
+      "If an occupational injury or disease in respect of which compensation is payable"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "the employee may claim compensation in terms of this Act and may also institute action for damages in a court of law against the third party",
+    "the Director-General or the employer by whom compensation is payable may institute action in a court of law against the third party for the recovery of compensation that he is obliged to pay in terms of this Act"
+   ],
+   "source": {
+    "name": "Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+    "url": "https://www.labour.gov.za/DocumentCenter/Acts/Compensation%20for%20Occupational%20Injuries%20and%20Diseases/Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+    "para": "the Director-General or the employer by whom compensation is payable may institute action in a court of law against the third party for the recovery of compensation that he is obliged to pay in terms of this Act.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.labour.gov.za/DocumentCenter/Acts/Compensation%20for%20Occupational%20Injuries%20and%20Diseases/Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+      "hash": "653c9de1cd9fc9fd"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "653c9de1cd9fc9fd"
+   }
+  },
+  {
+   "id": "ZA-f3b931d4",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Mines and Works Compensation Fund",
+   "title": "Reimbursement for loss of earnings during TB treatment",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "ZA-f3b931d4_1",
+      "is": true
+     },
+     "no": "The official page says: \"The Fund compensates workers and ex-workers, in controlled mines and works\"",
+     "quotes": [
+      "The Fund compensates workers and ex-workers, in controlled mines and works"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-f3b931d4_2",
+      "is": true
+     },
+     "no": "The official page says: \"reimbursement for loss of earnings incurred during TB treatment\"",
+     "quotes": [
+      "reimbursement for loss of earnings incurred during TB treatment"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "MWCF-Annual-Report-2019-2020.pdf",
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2019-2020.pdf",
+    "para": "reimbursement for loss of earnings incurred during TB treatment",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2019-2020.pdf",
+      "hash": "df813b11709e624e"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "df813b11709e624e"
+   }
+  },
+  {
+   "id": "ZA-fd62a336",
+   "version": 1,
+   "event": "hospital",
+   "payer": "SASSA",
+   "title": "Social relief of distress in the form of food parcels",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "ZA-fd62a336_1",
+      "is": true
+     },
+     "no": "The official page says: \"beneficiaries whose disability grants expired in April 2020\"",
+     "quotes": [
+      "beneficiaries whose disability grants expired in April 2020"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-fd62a336_2",
+      "is": true
+     },
+     "no": "The official page says: \"Grant beneficiaries who did not receive their grants for whatever reason will be prioritised.\"",
+     "quotes": [
+      "Grant beneficiaries who did not receive their grants for whatever reason will be prioritised."
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-fd62a336_3",
+      "is": true
+     },
+     "no": "The official page says: \"Preference for support will be given to citizens who are not receiving support from any other source\"",
+     "quotes": [
+      "Preference for support will be given to citizens who are not receiving support from any other source"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "Social relief of distress requires an application process but during the declared state of disaster, applications will be done telephonically on SASSA KZN Regional Office: 033 846 3400, SASSA KZN What’s App: 0716071514.",
+    "The forms which have been circulating on social media and other platforms will not be accepted from the public because applications are done telephonically and only an authorised SASSA official completes the forms."
+   ],
+   "source": {
+    "name": "Department of Social Development - SASSA provides solution to temporary disability grants during Coronavirus Covid-19 lockdown SASSA Statement on Lapsed Temporary Disability Grants during Lockdown",
+    "url": "https://www.dsd.gov.za/21-latest-news/89-sassa-provides-solution-to-temporary-disability-grants-during-coronavirus-covid-19-lockdown-sassa-statement-on-lapsed-temporary-disability-grants-during-lockdown?highlight=WyJkaXNhYmlsaXR5IiwiZ3JhbnQiLCJkaXNhYmlsaXR5IGdyYW50Il0=",
+    "para": "SASSA is providing social relief of distress in the form of food parcels to beneficiaries whose disability grants expired in April 2020 as an interim measure to cushion the impact of the termination of the grant benefit.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.dsd.gov.za/21-latest-news/89-sassa-provides-solution-to-temporary-disability-grants-during-coronavirus-covid-19-lockdown-sassa-statement-on-lapsed-temporary-disability-grants-during-lockdown?highlight=WyJkaXNhYmlsaXR5IiwiZ3JhbnQiLCJkaXNhYmlsaXR5IGdyYW50Il0=",
+      "hash": "72a88180834e7b52"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "72a88180834e7b52"
+   }
+  },
+  {
+   "id": "ZA-1feda8f7",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Mines and Works Compensation Fund",
+   "title": "TB benefits – reimbursement of loss of earnings",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "ZA-1feda8f7_1",
+      "is": true
+     },
+     "no": "The official page says: \"current or ex-workers must be certified to be compensable by the MBOD\"",
+     "quotes": [
+      "current or ex-workers must be certified to be compensable by the MBOD"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-1feda8f7_2",
+      "is": true
+     },
+     "no": "The official page says: \"must have worked at a controlled mine or works\"",
+     "quotes": [
+      "must have worked at a controlled mine or works"
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-1feda8f7_3",
+      "is": true
+     },
+     "no": "The official page says: \"reimbursements of loss of earnings incurred during TB treatment\"",
+     "quotes": [
+      "reimbursements of loss of earnings incurred during TB treatment"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "lost earnings during TB treatment: 75%",
+    "parts": [
+     {
+      "value": 75,
+      "currency": "",
+      "kind": "percent",
+      "for": "lost earnings during TB treatment",
+      "quote": "Only 75% of lost earnings are payable."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "MWCF-Annual-Report-2020-2021.pdf",
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2020-2021.pdf",
+    "para": "TB benefits are in the form of reimbursements of loss of earnings incurred during TB treatment for a maximum period of 6 months.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2020-2021.pdf",
+      "hash": "0edf1a30bcc4e702"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "0edf1a30bcc4e702"
+   }
+  },
+  {
+   "id": "ZA-57c06cac",
+   "version": 1,
+   "event": "hospital",
+   "payer": "SASSA",
+   "title": "Temporary Disability Grant",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "ZA-57c06cac_1",
+      "is": true
+     },
+     "no": "The official page says: \"If on lapsing of the grant, the client is still unable to be employed as a result of the disability or medical condition, he/she needs to re-apply for the grant.\"",
+     "quotes": [
+      "If on lapsing of the grant, the client is still unable to be employed as a result of the disability or medical condition, he/she needs to re-apply for the grant."
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-57c06cac_2",
+      "is": true
+     },
+     "no": "The official page says: \"Where the disability or medical condition is likely to improve with treatment or other interventions, the grant may be awarded for a temporary period of between 6 and 12 months.\"",
+     "quotes": [
+      "Where the disability or medical condition is likely to improve with treatment or other interventions, the grant may be awarded for a temporary period of between 6 and 12 months."
+     ]
+    },
+    {
+     "if": {
+      "fact": "ZA-57c06cac_3",
+      "is": true
+     },
+     "no": "The official page says: \"After this time, the grant lapses, in accordance with the conditions set in the Social Assistance Act, 2004.\"",
+     "quotes": [
+      "After this time, the grant lapses, in accordance with the conditions set in the Social Assistance Act, 2004."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "with a detailed referral report from their treating doctor, which confirms the impact of the medical condition or disability"
+   ],
+   "steps": [
+    "We encourage affected citizens to continue reporting to the nearest SASSA office, with a detailed referral report from their treating doctor, which confirms the impact of the medical condition or disability",
+    "he/she needs to re-apply for the grant"
+   ],
+   "source": {
+    "name": "Department of Social Development - SASSA on reapplication process for Temporary Disability and Care Dependency Grants in KwaZulu-Natal 25 Jan 2021...",
+    "url": "https://www.dsd.gov.za/21-latest-news/326-sassa-on-reapplication-process-for-temporary-disability-and-care-dependency-grants-in-kwazulu-natal-25-jan-2021?highlight=WyJkaXNhYmlsaXR5IiwiZ3JhbnQiLCJkaXNhYmlsaXR5IGdyYW50Il0=",
+    "para": "Where the disability or medical condition is likely to improve with treatment or other interventions, the grant may be awarded for a temporary period of between 6 and 12 months.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.dsd.gov.za/21-latest-news/326-sassa-on-reapplication-process-for-temporary-disability-and-care-dependency-grants-in-kwazulu-natal-25-jan-2021?highlight=WyJkaXNhYmlsaXR5IiwiZ3JhbnQiLCJkaXNhYmlsaXR5IGdyYW50Il0=",
+      "hash": "864533789be402eb"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "864533789be402eb"
+   }
+  }
+ ],
+ "facts": {
+  "hospital": {
+   "type": "yesno",
+   "label": "hospital",
+   "ask": "Is or was someone ill, hurt or in hospital?"
+  },
+  "ZA-d2dc9a59_1": {
+   "type": "yesno",
+   "label": "Was the injury or disease an occupational injury or disease resulting in disablement or death",
+   "ask": "Was the injury or disease an occupational injury or disease resulting in disablement or death?",
+   "find": "The official page says: \"in respect of any occupational injury or disease resulting in the disablement or death of such employee\""
+  },
+  "ZA-d2dc9a59_2": {
+   "type": "yesno",
+   "label": "Is the claim brought by the employee or a dependant of the employee",
+   "ask": "Is the claim brought by the employee or a dependant of the employee?",
+   "find": "The official page says: \"No action shall lie by an employee or any dependant of an employee\""
+  },
+  "ZA-d2dc9a59_3": {
+   "type": "yesno",
+   "label": "Was the accident brought to the attention of the commissioner, employer or mutual association within 12 months after the date of the accident",
+   "ask": "Was the accident brought to the attention of the commissioner, employer or mutual association within 12 months after the date of the accident?",
+   "find": "The official page says: \"A right to benefits in terms of this Act shall lapse if the accident in question is not brought to the attention of the commissioner or of the employer or mutual association concerned, as the case may be, within 12 months after the date of such accident.\""
+  },
+  "accident_date": {
+   "type": "date",
+   "label": "Date of the accident",
+   "ask": "What date did the accident happen?"
+  },
+  "ZA-3f9bcf7a_1": {
+   "type": "yesno",
+   "label": "Is the claimant a seaman or airman, or a dependant of one",
+   "ask": "Is the claimant a seaman or airman, or a dependant of one?",
+   "find": "The official page says: \"If any seaman or airman meets with an accident outside the Republic\""
+  },
+  "ZA-3f9bcf7a_2": {
+   "type": "yesno",
+   "label": "Did the accident happen outside the Republic",
+   "ask": "Did the accident happen outside the Republic?",
+   "find": "The official page says: \"meets with an accident outside the Republic\""
+  },
+  "ZA-3f9bcf7a_3": {
+   "type": "yesno",
+   "label": "Is the seaman or airman not himself the person in command",
+   "ask": "Is the seaman or airman not himself the person in command?",
+   "find": "The official page says: \"except if such seaman or airman is himself the person in command\""
+  },
+  "ZA-3b18ba13_1": {
+   "type": "yesno",
+   "label": "Have you been certified as compensable by the MBOD",
+   "ask": "Have you been certified as compensable by the MBOD?",
+   "find": "The official page says: \"current or ex-workers must be certified to be compensable by the MBOD\""
+  },
+  "ZA-3b18ba13_2": {
+   "type": "yesno",
+   "label": "Did you work at a controlled mine or works",
+   "ask": "Did you work at a controlled mine or works?",
+   "find": "The official page says: \"must have worked at a controlled mine or works\""
+  },
+  "ZA-3b18ba13_3": {
+   "type": "yesno",
+   "label": "Is your impairment of the cardio-respiratory system between 10% and 40%",
+   "ask": "Is your impairment of the cardio-respiratory system between 10% and 40%?",
+   "find": "The official page says: \"1st degree compensation is the impairment of the cardio-respiratory system of between 10% and 40%.\""
+  },
+  "ZA-2815a0a2_1": {
+   "type": "yesno",
+   "label": "Was the occupational injury or disease caused in circumstances resulting in some person other than the employer being liable for damages",
+   "ask": "Was the occupational injury or disease caused in circumstances resulting in some person other than the employer being liable for damages?",
+   "find": "The official page says: \"was caused in circumstances resulting in some person other than the employer of the employee concerned (in this section referred to as the \"third party\") being liable for damages in respect of such injury or disease\""
+  },
+  "ZA-2815a0a2_2": {
+   "type": "yesno",
+   "label": "Is compensation payable under the Act for that injury or disease",
+   "ask": "Is compensation payable under the Act for that injury or disease?",
+   "find": "The official page says: \"If an occupational injury or disease in respect of which compensation is payable\""
+  },
+  "ZA-f3b931d4_1": {
+   "type": "yesno",
+   "label": "Is the person a worker or ex-worker in a controlled mine or works",
+   "ask": "Is the person a worker or ex-worker in a controlled mine or works?",
+   "find": "The official page says: \"The Fund compensates workers and ex-workers, in controlled mines and works\""
+  },
+  "ZA-f3b931d4_2": {
+   "type": "yesno",
+   "label": "Did the person lose earnings during TB treatment",
+   "ask": "Did the person lose earnings during TB treatment?",
+   "find": "The official page says: \"reimbursement for loss of earnings incurred during TB treatment\""
+  },
+  "ZA-fd62a336_1": {
+   "type": "yesno",
+   "label": "Did your temporary disability grant expire in April 2020",
+   "ask": "Did your temporary disability grant expire in April 2020?",
+   "find": "The official page says: \"beneficiaries whose disability grants expired in April 2020\""
+  },
+  "ZA-fd62a336_2": {
+   "type": "yesno",
+   "label": "Are you a grant beneficiary who did not receive your grant for whatever reason",
+   "ask": "Are you a grant beneficiary who did not receive your grant for whatever reason?",
+   "find": "The official page says: \"Grant beneficiaries who did not receive their grants for whatever reason will be prioritised.\""
+  },
+  "ZA-fd62a336_3": {
+   "type": "yesno",
+   "label": "Are you a citizen who is not receiving support from any other source",
+   "ask": "Are you a citizen who is not receiving support from any other source?",
+   "find": "The official page says: \"Preference for support will be given to citizens who are not receiving support from any other source\""
+  },
+  "ZA-1feda8f7_1": {
+   "type": "yesno",
+   "label": "Have you been certified as compensable by the MBOD",
+   "ask": "Have you been certified as compensable by the MBOD?",
+   "find": "The official page says: \"current or ex-workers must be certified to be compensable by the MBOD\""
+  },
+  "ZA-1feda8f7_2": {
+   "type": "yesno",
+   "label": "Did you work at a controlled mine or works",
+   "ask": "Did you work at a controlled mine or works?",
+   "find": "The official page says: \"must have worked at a controlled mine or works\""
+  },
+  "ZA-1feda8f7_3": {
+   "type": "yesno",
+   "label": "Did you incur loss of earnings during TB treatment",
+   "ask": "Did you incur loss of earnings during TB treatment?",
+   "find": "The official page says: \"reimbursements of loss of earnings incurred during TB treatment\""
+  },
+  "ZA-57c06cac_1": {
+   "type": "yesno",
+   "label": "Is the person unable to be employed as a result of the disability or medical condition",
+   "ask": "Is the person unable to be employed as a result of the disability or medical condition?",
+   "find": "The official page says: \"If on lapsing of the grant, the client is still unable to be employed as a result of the disability or medical condition, he/she needs to re-apply for the grant.\""
+  },
+  "ZA-57c06cac_2": {
+   "type": "yesno",
+   "label": "Is the disability or medical condition likely to improve with treatment or other interventions",
+   "ask": "Is the disability or medical condition likely to improve with treatment or other interventions?",
+   "find": "The official page says: \"Where the disability or medical condition is likely to improve with treatment or other interventions, the grant may be awarded for a temporary period of between 6 and 12 months.\""
+  },
+  "ZA-57c06cac_3": {
+   "type": "yesno",
+   "label": "Has the person's temporary disability grant lapsed",
+   "ask": "Has the person's temporary disability grant lapsed?",
+   "find": "The official page says: \"After this time, the grant lapses, in accordance with the conditions set in the Social Assistance Act, 2004.\""
+  }
+ },
+ "listed": [
+  "fsca.co.za"
+ ],
+ "basis": {
+  "fsca.co.za": "linked from https://www.sars.gov.za/guide-to-complete-the-lump-sum-tax-directive-application-forms/"
+ },
+ "leads": [
+  {
+   "title": "Care Dependency Grant",
+   "event": "hospital",
+   "url": "https://www.dsd.gov.za/21-latest-news/326-sassa-on-reapplication-process-for-temporary-disability-and-care-dependency-grants-in-kwazulu-natal-25-jan-2021?highlight=WyJkaXNhYmlsaXR5IiwiZ3JhbnQiLCJkaXNhYmlsaXR5IGdyYW50Il0=",
+   "quote": "The reapplication process commenced on 05 January 2021 emanating from the suspension of 43 861 medically related grants that lapsed in December 2020 comprising 40 875 Temporary Disability Grants (TDG) and 2 986 Care Dependency Grants (CDG)."
+  }
+ ],
+ "report": {
+  "country": "South Africa",
+  "cc": "ZA",
+  "started": "2026-12-23T12:39:41.020Z",
+  "sites": [],
+  "refused": [
+   {
+    "url": "https://www.raf.co.za",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://www.medicalschemes.co.za",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://www.gepf.co.za",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://www.raf.co.za/Pages/Claims.aspx",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://www.raf.co.za/Pages/Frequently-Asked-Questions.aspx",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://www.medicalschemes.co.za/consumers/",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://www.gepf.co.za/benefits/",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://www.labour.gov.za/CompensationFund",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.labour.gov.za/CompensationFund/Pages/Claims.aspx",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.labour.gov.za/CompensationFund/Pages/Benefits.aspx",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.health.gov.za/component/content/category/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://fsca.co.za/",
+    "why": "DownloadFailedError"
+   },
+   {
+    "url": "https://www.health.gov.za/nhi-edp-stgs-eml/https:/www.health.gov.za/wp-content/uploads/2026/03/Adult-Hospital-Chapter-7-Nephrology-Draft-STG-4-External-Comment-6-March-2026.odt",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.sassa.gov.za/",
+    "why": "DownloadTimeoutError"
+   },
+   {
+    "url": "https://www.sassa.gov.za/social-grants/Pages/Funeral-Benefit.aspx",
+    "why": "DownloadTimeoutError"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://www.sars.gov.za/guide-to-complete-the-lump-sum-tax-directive-application-forms/",
+    "title": "Guide to Complete the Lump Sum Tax Directive Application Forms | South African Revenue Service",
+    "kind": "government",
+    "dated": "2026-05-21",
+    "hash": "90ae0a27f1eb1029",
+    "cut": true,
+    "sent": 8922,
+    "of": 411377,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.sars.gov.za/types-of-tax/personal-income-tax/",
+    "title": "Personal Income Tax | South African Revenue Service",
+    "kind": "government",
+    "dated": "2026-08-19",
+    "hash": "f5eada77a31f08c5",
+    "cut": true,
+    "sent": 8602,
+    "of": 26464,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.sars.gov.za/wp-content/uploads/Ops/Guides/LAPD-IT-G03-Guide-on-the-calculation-of-the-tax-payable-on-lump-sum-benefits.pdf",
+    "title": "LAPD-IT-G03-Guide-on-the-calculation-of-the-tax-payable-on-lump-sum-benefits.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "ff545e8805a26bab",
+    "cut": true,
+    "sent": 8849,
+    "of": 50057,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.sars.gov.za/wp-content/uploads/Docs/Webinarsuppdocs/Disability-Rights-Awareness-Webinar-Presentation_13112025.pdf",
+    "title": "Disability-Rights-Awareness-Webinar-Presentation_13112025.pdf",
+    "kind": "government",
+    "dated": "2025-11-13",
+    "hash": "8069eff2fc8bcaae",
+    "cut": true,
+    "sent": 8808,
+    "of": 15516,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.dsd.gov.za/21-latest-news/326-sassa-on-reapplication-process-for-temporary-disability-and-care-dependency-grants-in-kwazulu-natal-25-jan-2021?highlight=WyJkaXNhYmlsaXR5IiwiZ3JhbnQiLCJkaXNhYmlsaXR5IGdyYW50Il0=",
+    "title": "Department of Social Development - SASSA on reapplication process for Temporary Disability and Care Dependency Grants in KwaZulu-Natal 25 Jan 2021...",
+    "kind": "government",
+    "dated": null,
+    "hash": "864533789be402eb",
+    "cut": false,
+    "sent": 2551,
+    "of": 2551,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.sars.gov.za/wp-content/uploads/Ops/Guides/IT-AE-41-G02-Guide-to-Complete-the-Lump-sum-Tax-Directive-Application-Forms-External-Guide.pdf",
+    "title": "IT-AE-41-G02-Guide-to-Complete-the-Lump-sum-Tax-Directive-Application-Forms-External-Guide.pdf",
+    "kind": "government",
+    "dated": "2026-04-16",
+    "hash": "54ec096a858d0eea",
+    "cut": true,
+    "sent": 8612,
+    "of": 222884,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.sars.gov.za/businesses-and-employers/third-party-data/",
+    "title": "Third-Party Data | South African Revenue Service",
+    "kind": "government",
+    "dated": "2026-12-03",
+    "hash": "9de8acdd8fbf5454",
+    "cut": true,
+    "sent": 9033,
+    "of": 47778,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.sars.gov.za/wp-content/uploads/Ops/Guides/LAPD-IT-G08a-List-of-Qualifying-Physical-Impairment-or-Disability-Expenditure-Effective-1-March-2020.pdf",
+    "title": "LAPD-IT-G08a-List-of-Qualifying-Physical-Impairment-or-Disability-Expenditure-Effective-1-March-2020.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "ae6354039996e073",
+    "cut": true,
+    "sent": 8470,
+    "of": 22398,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.labour.gov.za/DocumentCenter/Acts/Compensation%20for%20Occupational%20Injuries%20and%20Diseases/Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+    "title": "Act%20-%20Compensation%20for%20Occupational%20Injuries%20and%20Diseases.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "653c9de1cd9fc9fd",
+    "cut": true,
+    "sent": 8859,
+    "of": 148370,
+    "schemes": 3
+   },
+   {
+    "url": "https://www.dsd.gov.za/21-latest-news/89-sassa-provides-solution-to-temporary-disability-grants-during-coronavirus-covid-19-lockdown-sassa-statement-on-lapsed-temporary-disability-grants-during-lockdown?highlight=WyJkaXNhYmlsaXR5IiwiZ3JhbnQiLCJkaXNhYmlsaXR5IGdyYW50Il0=",
+    "title": "Department of Social Development - SASSA provides solution to temporary disability grants during Coronavirus Covid-19 lockdown SASSA Statement on Lapsed Temporary Disability Grants during Lockdown",
+    "kind": "government",
+    "dated": null,
+    "hash": "72a88180834e7b52",
+    "cut": false,
+    "sent": 2641,
+    "of": 2641,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.dsd.gov.za/",
+    "title": "Department of Social Development - Home",
+    "kind": "government",
+    "dated": null,
+    "hash": "22ed8608982146c5",
+    "cut": false,
+    "sent": 3150,
+    "of": 3150,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2019-2020.pdf",
+    "title": "MWCF-Annual-Report-2019-2020.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "df813b11709e624e",
+    "cut": true,
+    "sent": 8930,
+    "of": 147385,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2020-2021.pdf",
+    "title": "MWCF-Annual-Report-2020-2021.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "0edf1a30bcc4e702",
+    "cut": true,
+    "sent": 8587,
+    "of": 143969,
+    "schemes": 3
+   },
+   {
+    "url": "https://www.labour.gov.za/compensation-fund-obligations-of-the-employer",
+    "title": "Compensation Fund: obligations of the employer",
+    "kind": "government",
+    "dated": null,
+    "hash": "41e04154265b5a77",
+    "cut": false,
+    "sent": 5145,
+    "of": 5145,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.fsca.co.za/FAQs/",
+    "title": "FAQs",
+    "kind": "listed",
+    "dated": null,
+    "hash": "a130715075e0a3bb",
+    "cut": true,
+    "sent": 2172,
+    "of": 39752,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.health.gov.za/2022/01/",
+    "title": "January 2022 – National Department of Health",
+    "kind": "government",
+    "dated": null,
+    "hash": "74e03bd7f9815c23",
+    "cut": false,
+    "sent": 734,
+    "of": 734,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.health.gov.za/nhi-faq/",
+    "title": "NHI – FAQ – National Department of Health",
+    "kind": "government",
+    "dated": null,
+    "hash": "fbf1dbfb970b3491",
+    "cut": true,
+    "sent": 8818,
+    "of": 21418,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.fsca.co.za/Latest-News/",
+    "title": "Latest News",
+    "kind": "listed",
+    "dated": null,
+    "hash": "d13a26af56dc9919",
+    "cut": true,
+    "sent": 6415,
+    "of": 73121,
+    "schemes": 0
+   }
+  ],
+  "dropped": [
+   {
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2019-2020.pdf",
+    "title": "Compensation for impairment or diseases of the cardio-respiratory system",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "for impairment or diseases of the cardio-respiratory system"
+   },
+   {
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2019-2020.pdf",
+    "title": "Compensation for impairment or diseases of the cardio-respiratory system",
+    "why": "nothing on the page describes this payment"
+   },
+   {
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2019-2020.pdf",
+    "title": "Compensation for beneficiaries of a deceased worker or ex-worker",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "In the case where the worker or ex-worker is deceased, the Fund compensates the beneficiaries."
+   },
+   {
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2019-2020.pdf",
+    "title": "Compensation for beneficiaries of a deceased worker or ex-worker",
+    "why": "nothing on the page describes this payment"
+   },
+   {
+    "url": "https://www.health.gov.za/wp-content/uploads/2024/11/MWCF-Annual-Report-2020-2021.pdf",
+    "title": "One Sum Benefits – 2nd degree compensation",
+    "why": "same payment as ZA-3b18ba13"
+   }
+  ],
+  "notes": [],
+  "forum": [],
+  "crawl": {
+   "by_curl": [],
+   "pages": 164,
+   "characters": 3484983,
+   "sites": 5,
+   "seconds": 92,
+   "whole_page_used": 13,
+   "ended": "closespider_timeout"
+  },
+  "seconds": 127,
+  "model": {
+   "calls": 29,
+   "in": 62434,
+   "out": 5235,
+   "failed": 0
+  }
+ }
+}

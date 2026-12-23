@@ -1,0 +1,90 @@
+{
+  "brand": "säkring Assistant",
+  "networks": [
+    {
+      "name": "sakring",
+      "front_man": "desk_assistant",
+      "hocon": "./sakring.network.json",
+      "description": "Say what happened after a death, a hospital stay or a crash. See what may be owed, the last dates, and the letters to send.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "My father died on 12 November. He was 52, had a bank account with 4 lakh and worked in a factory with PF.",
+        "मेरे पिता का देहांत हो गया है। हमें कौन से पैसे मिल सकते हैं?",
+        "What is the first date I must not miss?",
+        "Look up the Star Comprehensive policy.",
+        "Which hospitals does my insurer have a cashless arrangement with?",
+        "Write the letter for the family pension."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://localhost:8790/v1",
+    "publisher_funded": true,
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://localhost:8080",
+    "http://localhost:8082",
+    "http://localhost:8083"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls only the partner sites in allowed_peers, after the visitor agrees, plus page-local actions."
+  },
+  "agent_mcp": {
+    "protocol": "sakring-agent-mcp/v1",
+    "network": "sakring",
+    "front_man": "desk_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#202a5c"
+  },
+  "linking": {
+    "protocol": "sakring-link/v1",
+    "exports": [
+      {
+        "network": "sakring",
+        "front_man": "desk_assistant",
+        "aliases": [
+          "sakring",
+          "desk_assistant"
+        ],
+        "url": "sakring"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_case",
+      "choose_country",
+      "note_details",
+      "explain_result",
+      "find_policy",
+      "open_policy",
+      "find_hospital_lists",
+      "show_checklist",
+      "open_letter"
+    ]
+  }
+}

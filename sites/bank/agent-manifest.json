@@ -1,0 +1,76 @@
+{
+  "brand": "Neem Tree Bank Assistant",
+  "networks": [
+    {
+      "name": "neem_tree_claims_desk",
+      "front_man": "claims_assistant",
+      "hocon": "./neem_tree_claims_desk.network.json",
+      "description": "See which papers the bank needs after an account holder dies, and where a claim stands.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Which papers do you need if there is a nominee?",
+        "Where is my claim NT-1001?",
+        "There is no nominee and 4 lakh in the account. What do you need?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://localhost:8790/v1",
+    "publisher_funded": true,
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "neemtree-agent-mcp/v1",
+    "network": "neem_tree_claims_desk",
+    "front_man": "claims_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1d5136"
+  },
+  "linking": {
+    "protocol": "neemtree-link/v1",
+    "exports": [
+      {
+        "network": "neem_tree_claims_desk",
+        "front_man": "claims_assistant",
+        "aliases": [
+          "neem_tree_claims_desk",
+          "claims_assistant"
+        ],
+        "url": "neem_tree_claims_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "claim_papers",
+      "claim_status"
+    ]
+  }
+}

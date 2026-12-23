@@ -1,0 +1,274 @@
+/* säkring means fuse: a clear glass capsule with a wire that glows. Everything here is that:
+   capsules, thin bright edges, one warm wire. js/glass.js draws the light behind the glass. */
+@font-face { font-family: "Familjen Grotesk"; font-weight: 400 700; font-display: swap; src: url(fonts/familjen-grotesk-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Familjen Grotesk"; font-weight: 400 700; font-display: swap; src: url(fonts/familjen-grotesk-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+20A0-20AB, U+20AD-20C0, U+2113; }
+:root {
+  color-scheme: light; --ink: #10161f; --soft: #46525f; --page: #d5e2e8; --page-2: #eef3f5; --glass: rgb(255 255 255 / .58); --glass-2: rgb(255 255 255 / .62); --solid: #f4f8f9; --edge: rgb(255 255 255 / .95); --line: rgb(16 22 31 / .09); --pale: rgb(16 22 31 / .06); --field: rgb(255 255 255 / .75); --field-edge: #74828e;
+  --main: #10161f; --on-main: #f7fafb; --wire: #d9611c; --mark: #a8430c; --warm: #ffe06a; --on-warm: #1b1a0b; --warm-pale: rgb(255 226 120 / .55); --good: #0d5c50; --bad: #a32414; --bad-fill: #a32414; --shadow: 0 24px 60px rgb(40 66 82 / .16), 0 2px 6px rgb(40 66 82 / .07);
+  --sans: "Familjen Grotesk", "Avenir Next", "Segoe UI", "Noto Sans", system-ui, sans-serif; --up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 19V5M6 11l6-6 6 6'/%3E%3C/svg%3E"); --spring: cubic-bezier(.2, 1.3, .4, 1); --ease: cubic-bezier(.2, .7, .1, 1);
+}
+:root[data-theme="dark"] {
+  color-scheme: dark; --ink: #eff4ec; --soft: #b4c1b6; --page: #0d1510; --page-2: #1c2a20; --glass: rgb(38 52 44 / .64); --glass-2: rgb(48 63 54 / .72); --solid: #1a251e; --edge: rgb(233 245 232 / .2); --line: rgb(233 245 232 / .09); --pale: rgb(233 245 232 / .09); --field: rgb(9 15 11 / .5); --field-edge: #84948a;
+  --main: #e9f0e8; --on-main: #111a14; --wire: #ffe15a; --mark: #ffe15a; --warm: #ffe15a; --on-warm: #1b1a0b; --warm-pale: rgb(255 225 90 / .16); --good: #9be7b6; --bad: #ffab97; --bad-fill: #b9371f; --shadow: 0 30px 70px rgb(0 0 0 / .38), 0 2px 6px rgb(0 0 0 / .2);
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { background: var(--page); scrollbar-color: var(--field-edge) transparent; interpolate-size: allow-keywords; }
+body { margin: 0; color: var(--ink); font: 18px/1.5 var(--sans); min-height: 100vh; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, blockquote { margin: 0; }
+h1, h2, h3, h4 { font-weight: 600; line-height: 1.12; text-wrap: balance; letter-spacing: -.02em; }
+h1 { font-size: clamp(2.1rem, 5.4vw, 3.3rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.04; } h2 { font-size: 1.35rem; } h3 { font-size: 1.2rem; }
+a { color: var(--ink); text-decoration-color: var(--wire); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--wire); outline-offset: 3px; } [tabindex="-1"]:focus { outline: none; }
+.skip { position: absolute; inset-inline-start: 16px; top: -200px; } .skip:focus { top: 8px; background: var(--solid); padding: 8px 14px; border-radius: 20px; z-index: 30; }
+.i { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+/* The water behind the glass. Without WebGL, slow colour drifts instead. */
+.water { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: 0; } .water { transition: opacity .7s; } .living .water { opacity: 1; }
+html:not(.living) body::before { content: ""; position: fixed; inset: -20%; z-index: -1; background: radial-gradient(40% 50% at 30% 30%, var(--page-2), transparent), radial-gradient(45% 40% at 75% 65%, color-mix(in srgb, var(--wire) 22%, transparent), transparent), var(--page); animation: drift 40s ease-in-out infinite alternate; }
+@keyframes drift { to { transform: translate(6%, -5%) rotate(8deg) scale(1.1); } }
+
+/* The bar at the top */
+.top { display: flex; align-items: center; gap: 10px; max-width: 1240px; margin: 0 auto; padding: 18px 28px; position: relative; z-index: 8; }
+.brand { display: inline-flex; align-items: center; gap: 12px; margin-inline-end: auto; font-size: 1.5rem; font-weight: 600; letter-spacing: -.035em; text-decoration: none; padding: 6px 0; } .fuse { width: 48px; height: 24px; overflow: visible; transition: transform .5s var(--spring); } .brand:hover .fuse { transform: scaleX(1.08); }
+.round, .top .danger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 48px; height: 48px; border: 1px solid var(--edge); border-radius: 24px; background: var(--glass); color: var(--ink); cursor: pointer; font: inherit; }
+.top .danger { background: var(--bad-fill); border-color: transparent; color: #fff; font-weight: 600; padding: 0 20px; text-decoration: none; white-space: nowrap; }
+.round .moon, [data-theme="dark"] .round .sun { display: block; } .round .sun, [data-theme="dark"] .round .moon { display: none; } #theme:hover .i { transform: rotate(35deg); } #theme .i { transition: transform .5s var(--spring); }
+.menu { position: relative; } .menu > summary { list-style: none; padding: 0 12px; } .menu > summary::-webkit-details-marker { display: none; }
+.menu > div { position: absolute; inset-inline-end: 0; top: 58px; width: min(290px, 86vw); padding: 20px; display: grid; gap: 16px; background: var(--solid); border: 1px solid var(--edge); border-radius: 26px; box-shadow: var(--shadow); } .menu[open] > div { animation: pop .3s var(--ease); }
+@keyframes pop { from { opacity: 0; transform: translateY(-10px) scale(.97); } }
+
+/* One view at a time. Words stand on calm space, and each thing gets a soft tile of its own.
+   No divider lines and no arrows: space and shape do that work. */
+.desk { max-width: 1000px; margin: 0 auto; padding: 24px 28px 160px; display: grid; gap: 30px; align-content: start; }
+.desk > section { display: grid; gap: 22px; min-width: 0; } .desk > section:not(#start) { width: 100%; max-width: 860px; margin: 0 auto; } .desk > section > h1 { margin-top: 10px; } .desk > section { scroll-margin-top: 240px; }
+.tile { background: var(--glass); border-radius: 26px; padding: 20px 22px; min-width: 0; transition: background .25s, transform .35s var(--spring), box-shadow .3s; } div.tile { display: grid; gap: 16px; padding: clamp(20px, 3.5vw, 32px); border-radius: 32px; }
+.tiles { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; } .tiles.two { grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); }
+.lead { font-size: 1.2rem; color: var(--soft); } .lead:empty { display: none; } .note, footer { color: var(--soft); font-size: .95rem; } footer { margin: 26px auto 0; text-align: center; text-wrap: balance; }
+.head { display: flex; justify-content: space-between; gap: 12px; align-items: center; } .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; } .row:empty { display: none; } [role="status"]:empty { display: none; }
+.tabs { position: relative; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; width: fit-content; max-width: 100%; margin: 0 auto; padding: 5px; white-space: nowrap; background: var(--glass); border-radius: 30px; }
+.tabs a { padding: 9px 20px; text-decoration: none; color: var(--soft); border-radius: 24px; transition: background .25s, color .25s; } .tabs a:hover { color: var(--ink); background: var(--line); } .tabs a[aria-current] { background: var(--main); color: var(--on-main); font-weight: 600; }
+
+/* Pills that switch between parts of a page */
+.seg { display: flex; flex-wrap: wrap; gap: 8px; } .desk .seg button { min-height: 46px; padding: 6px 20px; background: var(--glass); color: var(--ink); font-weight: 500; gap: 9px; } .desk .seg button small { color: var(--soft); font-size: .84rem; } .desk .seg [aria-pressed="true"] { background: var(--main); color: var(--on-main); } .desk .seg [aria-pressed="true"] small { color: inherit; opacity: .7; }
+
+/* Things that open: a pill with a plus, and its content below on the full width */
+summary { list-style: none; cursor: pointer; } summary::-webkit-details-marker { display: none; }
+.folds { display: flex; flex-wrap: wrap; gap: 8px; } .folds:empty { display: none; } .folds > details { min-width: 0; } .folds > details[open] { flex: 1 1 100%; }
+.folds > details > summary, .letter summary, #agent-app summary { display: inline-flex; align-items: center; gap: 10px; min-height: 42px; padding: 6px 12px 6px 18px; border-radius: 22px; background: var(--glass); font-weight: 500; transition: background .2s; } .tile .folds > details > summary { background: var(--pale); }
+.folds > details > summary:hover { background: var(--glass-2); } .folds summary small { color: var(--soft); } .folds > details > summary::after, .letter summary::after, #agent-app summary::after { content: ""; width: 20px; height: 20px; flex: none; background: linear-gradient(currentColor, currentColor) center / 11px 1.8px no-repeat, linear-gradient(currentColor, currentColor) center / 1.8px 11px no-repeat; opacity: .65; transition: transform .35s var(--spring); } details[open] > summary::after { transform: rotate(45deg); } .folds > details > :not(summary) { margin: 12px 0 14px; }
+
+/* Controls: capsules, with a light that follows the pointer */
+:is(.desk, .letter, .assistant > .head, .menu) :is(button, input, select, textarea) { font: inherit; }
+:is(.desk, .letter) button, .urgent, .call { position: relative; isolation: isolate; overflow: hidden; display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 9px 24px; border: 1px solid transparent; border-radius: 28px; background: var(--main); color: var(--on-main); font-weight: 600; cursor: pointer; text-decoration: none; transition: transform .35s var(--spring), border-color .2s, background .2s, box-shadow .3s; }
+:is(.desk, .letter) button::before, .urgent::before, .dock a::before, .dock button::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: radial-gradient(130px circle at var(--x, 50%) var(--y, 50%), color-mix(in srgb, var(--wire) 60%, transparent), transparent 75%); opacity: 0; transition: opacity .3s; }
+:is(.desk, .letter) button:hover::before, .urgent:hover::before { opacity: .55; } :is(.desk, .letter) button:active, .urgent:active, .round:active, .dock :is(a, button):active { transform: scale(.965); }
+:is(.desk, .letter) button:disabled { opacity: .45; cursor: default; }
+.desk button.quiet, .letter button.quiet, .assistant button.quiet, .desk button.pick { background: var(--glass-2); color: var(--ink); border-color: var(--field-edge); } :is(.desk, .letter) :is(.quiet, .pick):hover { border-color: var(--ink); }
+.desk button.tiny { min-height: 38px; padding: 2px 16px; font-size: .9rem; } .urgent { background: var(--warm); color: var(--on-warm); } .urgent::before { background: radial-gradient(130px circle at var(--x, 50%) var(--y, 50%), #fff, transparent 75%); }
+:is(.desk, .letter, .menu) :is(input:not([type="checkbox"]), select, textarea) { width: 100%; min-height: 50px; padding: 9px 18px; border: 1px solid var(--field-edge); border-radius: 25px; background: var(--field); color: var(--ink); transition: border-color .2s, box-shadow .2s; } :is(.desk, .letter, .menu) textarea { border-radius: 20px; } :is(.desk, .letter, .menu) option { background: var(--solid); color: var(--ink); }
+:is(.desk, .letter, .menu) :is(input, select, textarea):focus { outline: none; border-color: var(--wire); box-shadow: 0 0 0 4px color-mix(in srgb, var(--wire) 30%, transparent); } ::placeholder { color: var(--soft); opacity: 1; }
+input[type="checkbox"] { appearance: none; width: 26px; height: 26px; margin: 0; flex: none; border: 1.5px solid var(--field-edge); border-radius: 9px; background: var(--field); cursor: pointer; display: grid; place-items: center; transition: background .2s, border-color .2s, transform .35s var(--spring); }
+input[type="checkbox"]::after { content: ""; width: 13px; height: 7px; margin-top: -3px; border: solid var(--on-main); border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg) scale(0); transition: transform .35s var(--spring); } input[type="checkbox"]:checked { background: var(--main); border-color: var(--main); } input[type="checkbox"]:checked::after { transform: rotate(-45deg) scale(1); } input[type="checkbox"]:active { transform: scale(.85); }
+input[type="checkbox"].switch { width: 50px; height: 30px; border-radius: 15px; justify-items: start; padding: 0 3px; } input.switch[type="checkbox"]::after { width: 22px; height: 22px; margin: 0; border: 0; border-radius: 50%; background: var(--soft); transform: none; } input.switch[type="checkbox"]:checked::after { transform: translateX(19px); background: var(--on-main); }
+.check { display: flex; gap: 16px; align-items: flex-start; cursor: pointer; } small { color: var(--soft); font-size: .93rem; }
+.desk details::details-content { height: 0; overflow: clip; transition: height .35s var(--ease), content-visibility .35s allow-discrete; } .desk details[open]::details-content { height: auto; }
+
+/* Loaders. Patterns from dotsengine.dev, saved as strips of 24 pictures and coloured by the page. */
+.dots, .busy::before, #agent-app .ns-turn-status-spinner { --size: 26px; display: inline-block; flex: none; width: var(--size); height: var(--size); background: var(--mark); -webkit-mask: url(dots/orbit.png) 0 0 / calc(var(--size) * 24) var(--size) no-repeat; mask: url(dots/orbit.png) 0 0 / calc(var(--size) * 24) var(--size) no-repeat; animation: dots 1.4s steps(24) infinite; }
+@keyframes dots { to { -webkit-mask-position: calc(var(--size) * -24) 0; mask-position: calc(var(--size) * -24) 0; } }
+.dots.radar { -webkit-mask-image: url(dots/radar.png); mask-image: url(dots/radar.png); animation-duration: 2s; } .dots.heartbeat { -webkit-mask-image: url(dots/heartbeat.png); mask-image: url(dots/heartbeat.png); animation-duration: 1.8s; } .dots.breathe { -webkit-mask-image: url(dots/breathe.png); mask-image: url(dots/breathe.png); animation-duration: 4.8s; }
+.dots.typing { -webkit-mask-image: url(dots/typing.png); mask-image: url(dots/typing.png); }
+.busy { display: flex; align-items: center; gap: 12px; } .busy::before { content: ""; }
+
+/* Home */
+#start { padding-top: clamp(20px, 7vh, 80px); } #start h1 { font-size: clamp(3rem, 10.5vw, 7rem); letter-spacing: -.06em; line-height: .94; } #start .lead { font-size: clamp(1.15rem, 2.2vw, 1.45rem); color: var(--ink); }
+.events { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: clamp(12px, 3vh, 34px); }
+.desk .event { display: grid; grid-template-rows: 1fr auto auto; justify-content: stretch; justify-items: start; align-items: end; gap: 6px; min-height: 230px; padding: 26px; text-align: start; border-radius: 32px; background: var(--glass); color: var(--ink); border-color: var(--edge); box-shadow: var(--shadow); }
+.event .dots { --size: 60px; align-self: start; } .event b { font-size: 1.65rem; font-weight: 500; letter-spacing: -.035em; line-height: 1.1; } .event span { color: var(--soft); font-weight: 400; } .desk .event::before { background: radial-gradient(260px circle at var(--x, 50%) var(--y, 50%), color-mix(in srgb, var(--wire) 45%, transparent), transparent 75%); }
+@media (hover: hover) { .desk .event:hover { transform: translateY(-6px); } .desk .event[data-event="death"]:hover { transform: translateY(-2px); } }
+.after { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 6px; }
+
+/* A question */
+.ask { background: var(--glass); border-radius: 36px; padding: clamp(24px, 5vw, 48px); box-shadow: var(--shadow); } .ask h2 { font-size: clamp(1.9rem, 5vw, 2.9rem); font-weight: 500; letter-spacing: -.04em; line-height: 1.06; }
+.picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 6px; } .picks.long { grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); } .desk .picks button { min-height: 76px; padding: 14px 20px; border-radius: 26px; background: var(--glass-2); color: var(--ink); font-size: 1.12rem; font-weight: 500; } @media (hover: hover) { .desk .picks button:hover { background: var(--main); color: var(--on-main); transform: translateY(-2px); } }
+.ask .find, .ask .left { color: var(--soft); font-size: .97rem; } .desk .ask .small button { background: none; border-color: transparent; color: var(--soft); padding: 4px 16px; min-height: 42px; } .desk .ask .small { margin-inline-start: -16px; gap: 2px; } .desk .ask .small button:hover { color: var(--ink); background: var(--pale); } .ask-status { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.typed { display: flex; gap: 10px; max-width: 540px; } .typed input { flex: 1; min-width: 0; } .typed button, .search button { flex: none; }
+.things label { display: flex; gap: 14px; align-items: center; min-height: 66px; padding: 12px 18px; border-radius: 24px; background: var(--glass-2); cursor: pointer; transition: background .25s; } .things label:has(:checked) { background: var(--main); color: var(--on-main); } .things label :checked { border-color: var(--on-main); } .things i { display: none; } .things b { font-weight: 500; }
+.waiting { width: 100%; max-width: 860px; margin: 0 auto; background: var(--warm-pale); border-radius: 32px; padding: 26px; } .waiting ul { list-style: none; padding: 0; display: grid; gap: 8px; } .waiting li { display: grid; grid-template-columns: 1fr 1fr auto; gap: 4px 16px; align-items: center; padding: 10px 10px 10px 18px; border-radius: 22px; background: var(--glass); }
+
+/* Results: two facts first, then one tile per claim */
+.tops { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; } .tops:empty { display: none; } .top-tile { display: grid; align-content: start; gap: 4px; padding: 24px 26px; border-radius: 32px; background: var(--glass); text-decoration: none; transition: transform .35s var(--spring); } .top-tile b { font-size: clamp(1.9rem, 4.6vw, 2.9rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.1; } .top-tile span { color: var(--soft); } .top-tile.warm { background: var(--warm); color: var(--on-warm); } .top-tile.warm small { color: inherit; } a.top-tile:hover { transform: translateY(-3px); }
+.claims { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; } .claim.tile { padding: 0; border-radius: 30px; } .claim[open], .claims > ul { grid-column: 1 / -1; } @media (hover: hover) { .claim:not([open]):hover { background: var(--glass-2); transform: translateY(-3px); } }
+.claim > summary { display: grid; gap: 22px; padding: 22px 24px; min-height: 158px; align-content: space-between; } .claim[open] > summary { min-height: 0; grid-template-columns: 1fr auto; } .what, .much { display: grid; gap: 3px; align-content: start; } .what b { font-size: 1.24rem; font-weight: 600; line-height: 1.2; letter-spacing: -.02em; } .much { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; } .claim[open] .much { flex-direction: column; align-items: flex-end; justify-content: start; }
+.much b { font-size: 1.24rem; font-weight: 600; } .much small { padding: 4px 13px; border-radius: 16px; background: var(--pale); color: var(--ink); } .much b:empty, .much small:empty { display: none; } .likely .much b { color: var(--good); } .much small.passed, .passed .days { color: var(--bad); }
+.claim > :not(summary) { margin: 0 24px 18px; } .plain { padding: 0; list-style: none; display: grid; gap: 14px; counter-reset: n; } .plain li { display: grid; grid-template-columns: 30px 1fr; gap: 12px; } .plain li > * { grid-column: 2; } ol.plain > li::before { counter-increment: n; content: counter(n); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--pale); font-size: .9rem; font-weight: 600; } ul.plain { gap: 8px; } ul.plain > li { display: block; padding-inline-start: 18px; position: relative; } ul.plain > li::before { content: ""; position: absolute; inset-inline-start: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--wire); }
+.finds li { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding: 16px 16px 16px 22px; } .finds li > span { display: grid; gap: 1px; } .finds b { font-weight: 500; } .finds button { flex: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; } .desk .chip { min-height: 38px; padding: 4px 14px; background: var(--pale); color: var(--ink); font-weight: 400; font-size: .92rem; }
+
+/* Dates, papers, answers */
+#dateline { display: grid; gap: 14px; } #dateline h2 { margin: 12px 0 0 6px; } .dateline li { display: grid; grid-template-columns: 190px 1fr auto; gap: 4px 20px; align-items: center; } .dateline time { font-size: 1.18rem; font-weight: 600; letter-spacing: -.02em; } .dateline b { font-weight: 400; } .days { padding: 4px 13px; border-radius: 16px; background: var(--pale); color: var(--ink); white-space: nowrap; }
+#papers-list li { display: grid; gap: 12px; align-content: space-between; } #papers-list b { font-weight: 500; } #papers-list .folds { margin-inline-start: 42px; } #papers-list .folds summary { min-height: 34px; padding: 2px 8px 2px 14px; font-size: .92rem; } #papers-list .plain, #papers-list ul { font-size: .95rem; list-style: none; padding: 0; }
+.tile:has(> .check :checked) { background: var(--pale); } .check > span { background: linear-gradient(currentColor, currentColor) 0 55% / 0 1.5px no-repeat; transition: background-size .4s var(--ease), color .3s; } .tile:has(> .check input:not(.switch):checked) .check > span { color: var(--soft); }
+.desk .answer { display: grid; grid-template-columns: 1fr auto; justify-content: stretch; gap: 2px 14px; width: 100%; height: 100%; min-height: 84px; padding: 16px 22px; text-align: start; color: var(--ink); font-weight: 400; background: var(--glass); border-radius: 26px; } .answer b { grid-column: 1; font-size: 1.12rem; font-weight: 600; } .answer small { grid-column: 1; } .answer i { grid-area: 1 / 2 / 3; align-self: center; font-style: normal; font-size: .9rem; color: var(--soft); opacity: 0; transition: opacity .2s; } .answer:is(:hover, :focus-visible) i { opacity: 1; } @media (hover: none) { .answer i { opacity: 1; } }
+.saved .check { justify-content: space-between; align-items: center; } .saved .check > span { background: none; } .record { max-height: 320px; overflow: auto; padding-inline-start: 34px; font-size: .95rem; color: var(--soft); display: grid; gap: 8px; } .record button { margin-inline-start: 10px; }
+
+/* First steps: one stage at a time, each step a tile you can tick */
+#now-steps li { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 0 14px 0 0; min-height: 78px; font-size: 1.1rem; line-height: 1.4; } #now-steps .check { flex: 1; align-items: center; padding: 18px 0 18px 22px; } #now-steps input { width: 32px; height: 32px; border-radius: 50%; }
+.call { flex: none; min-height: 52px; padding: 10px 28px; background: var(--bad-fill); color: #fff; font-size: 1.08rem; } #now-helper { font-size: 1.15rem; padding: 28px; border-radius: 32px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .wide { grid-column: 1 / -1; } :is(.grid, .search) label { display: block; margin: 0 0 6px 6px; color: var(--soft); font-size: .95rem; }
+
+/* Look up */
+.search { display: grid; } .search div { display: flex; gap: 10px; } .links, .options { display: grid; gap: 14px; list-style: none; padding: 0; } .links.tile { padding: 24px; } .links li, .options li { display: grid; gap: 2px; } .links.tiles { gap: 12px; } .links.tiles a { font-size: 1.24rem; font-weight: 600; letter-spacing: -.02em; } .links span, .options span { color: var(--soft); font-size: .95rem; } .links a { justify-self: start; }
+.desk .option { justify-self: start; justify-content: start; min-height: 0; background: none; border: 0; border-radius: 4px; overflow: visible; padding: 4px 0; color: var(--ink); text-align: start; text-decoration: underline var(--wire) 2px; text-underline-offset: 4px; } .desk .option::before { display: none; }
+#policy-card { display: grid; gap: 16px; } #policy-card h3 { font-size: 1.6rem; font-weight: 500; letter-spacing: -.03em; } .clock { background: var(--warm-pale); padding: 16px 20px; border-radius: 22px; } .facts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 10px; } .facts > div { padding: 16px 20px; border-radius: 22px; background: var(--pale); } .facts dt { color: var(--soft); font-size: .93rem; } .facts dd { overflow-wrap: anywhere; } .facts small { display: block; } .facts summary { text-decoration: underline var(--wire) 2px; text-underline-offset: 4px; padding: 6px 0; } blockquote { background: var(--glass-2); border-radius: 16px; padding: 12px 16px; font-size: .95rem; }
+
+/* Letters and other windows */
+.letter { width: min(760px, 94vw); max-height: 92vh; border: 1px solid var(--edge); border-radius: 32px; padding: clamp(20px, 4vw, 36px); background: var(--solid); color: var(--ink); box-shadow: var(--shadow); } .letter[open] { display: grid; gap: 14px; } .letter textarea { line-height: 1.5; min-height: 300px; }
+dialog::backdrop { background: rgb(8 14 11 / .5); backdrop-filter: blur(6px); } dialog[open] { animation: rise .4s var(--ease); }
+#print { display: none; }
+@media print { html, body { background: #fff; color: #000; } body > * { display: none !important; } #print { display: block !important; white-space: pre-wrap; font: 12pt/1.5 var(--sans); } }
+.translated { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: center; width: fit-content; max-width: calc(100% - 32px); margin: 0 auto 8px; padding: 6px 20px; background: var(--warm-pale); border: 1px solid var(--edge); border-radius: 24px; font-size: .92rem; } .translated button { font: inherit; font-weight: 600; min-height: 32px; padding: 2px 14px; border: 1px solid var(--field-edge); border-radius: 18px; background: transparent; color: var(--ink); cursor: pointer; }
+html:not([lang="en"]) { --sans: "Noto Sans", "Kohinoor Devanagari", "Kohinoor Bangla", "Kohinoor Telugu", "Tamil Sangam MN", "Kohinoor Gujarati", "Kannada Sangam MN", "Oriya Sangam MN", "Malayalam Sangam MN", "Gurmukhi MN", "Noto Nastaliq Urdu", "Nirmala UI", system-ui, sans-serif; } .brand { font-family: "Familjen Grotesk", sans-serif; }
+html:not([lang="en"]) :is(h1, h2, h3, b) { line-height: 1.4 !important; letter-spacing: 0 !important; } html:not([lang="en"]) #start h1 { font-size: clamp(2.2rem, 7vw, 4.4rem); } html[lang="ur"] body { line-height: 2; } .letter, .assistant { direction: ltr; }
+
+/* The dock: low on the left on a wide screen, along the bottom on a phone */
+.dock { position: fixed; z-index: 7; inset-inline-start: 24px; bottom: 24px; display: grid; gap: 4px; padding: 8px; width: 92px; background: var(--glass); border: 1px solid var(--edge); border-radius: 34px; box-shadow: var(--shadow); }
+.dock :is(a, button) { position: relative; z-index: 1; display: grid; justify-items: center; align-content: center; gap: 3px; min-height: 62px; padding: 6px 4px; border: 0; border-radius: 26px; background: none; color: var(--ink); font: 500 .8rem/1.15 var(--sans); text-align: center; text-decoration: none; cursor: pointer; transition: color .3s, transform .35s var(--spring); }
+.dock .i { transition: transform .45s var(--spring); } @media (hover: hover) { .dock :is(a, button):hover .i { transform: translateY(-3px) scale(1.12); } .dock :is(a, button):hover::before { opacity: .4; } }
+.dock [aria-current] { color: var(--on-main); } .dock #dock-glow { position: absolute; left: 0; top: 0; border-radius: 26px; background: var(--main); transition: transform .5s var(--spring), width .3s, height .3s; } #dock #talk { background: var(--warm); color: var(--on-warm); margin-top: 4px; } .dock a:not([hidden]) { animation: rise .45s var(--ease) backwards; }
+
+/* Arrivals. Only when something really arrives. */
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+.desk > section:not(#start) { animation: rise .5s var(--ease); } #start > *, .events > *, #ask > * { animation: rise .6s var(--ease) backwards; } #start > :nth-child(2), #ask > :nth-child(2) { animation-delay: .06s; } #ask > :nth-child(3) { animation-delay: .1s; } .events > :nth-child(1) { animation-delay: .1s; } .events > :nth-child(2) { animation-delay: .17s; } .events > :nth-child(3) { animation-delay: .24s; } #start > :nth-child(4) { animation-delay: .3s; }
+.turning::view-transition-old(root), .turning::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+.still *, .still *::before, .still *::after, .still::view-transition-group(*) { animation-duration: .001s !important; animation-delay: 0s !important; transition-duration: .001s !important; } .still :is(.dots, .busy::before) { animation: none !important; -webkit-mask-position: calc(var(--size) * -6) 0; mask-position: calc(var(--size) * -6) 0; } .still body::before { animation: none !important; }
+@media (prefers-contrast: more) { :root { --glass: var(--solid); --glass-2: var(--solid); --edge: var(--field-edge); --line: var(--field-edge); } } @media (prefers-reduced-transparency: reduce) { :root { --glass: var(--solid); --glass-2: var(--solid); } }
+
+/* The assistant: the runtime ships its own look, and these rules fit it to this page. */
+.assistant-panels {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* Set the height once the runtime has mounted the chat, so a failed load leaves no
+   empty box. */
+#agent-app.ns-composed-app [data-ns-slot="chat"] { height: 720px; }
+/* The runtime gives the chat no background of its own. Keep --ns-msgbg different from
+   --ns-bg, or bot replies lose their bubble. */
+#agent-app .ns-chat { background: var(--ns-bg); }
+
+/* Site-wide form rules often stretch the runtime's own controls. Undo them here. */
+#agent-app input[type="checkbox"],
+#agent-app input[type="radio"] { width: auto; }
+#agent-app .ns-header { flex-wrap: wrap; }
+/* Site label rules add margins and bold text, and the inputs inside the labels inherit
+   the weight. */
+#agent-app .ns-settings-body label { margin: 4px 0; font-weight: 400; }
+/* Chat forms label radio groups with a legend, so site legend fonts would reach them. */
+#agent-app .ns-w-label { font-family: inherit; }
+/* Site label rules add margins to chat form fields and make their options bold. */
+#agent-app .ns-widget label { margin: 0; }
+#agent-app .ns-w-radio label,
+#agent-app .ns-w-multi label,
+#agent-app .ns-w-toggle { font-weight: 400; }
+/* The runtime sizes radio and multi-choice options but not the checkbox label. */
+#agent-app .ns-w-toggle { font-size: 13px; }
+/* The runtime spaces its buttons with gap. A site's button margin pushes Send below the input. */
+#agent-app button { margin: 0; }
+/* Chat choices are buttons with a light background. A site's button color can hide their
+   titles. */
+#agent-app .ns-w-choice { color: var(--ns-fg); }
+/* A site's button:hover background also reaches the runtime's plain buttons, behind
+   their dark text. Keep the runtime's own backgrounds. */
+#agent-app .ns-devtoggle:not(.on):hover,
+#agent-app .ns-modal-close:hover { background: transparent; }
+#agent-app .ns-w-choice:disabled:hover { background: #fafbfc; }
+/* The runtime's message rule hides the partner consent card's own background, and its
+   Decline label then has too little contrast. */
+#agent-app .ns-consent { background: #fffbeb; }
+/* While a consent card waits, the status line above it already says "Contacting", though
+   nothing has been sent. Hide it until the visitor answers. */
+#agent-app .ns-msgs:has(.ns-consent-actions) > .ns-turn-status { display: none; }
+/* Long links in a reply would run out of the bubble on a phone. "anywhere" would also
+   let the consent card's buttons shrink and split their labels. */
+#agent-app .ns-msg { overflow-wrap: break-word; }
+/* On a phone the consent card is too narrow for its three buttons in one row, and
+   "Always allow" breaks onto two lines. Keep each label whole and wrap the row. */
+#agent-app .ns-consent-actions { flex-wrap: wrap; }
+#agent-app .ns-consent-actions button { white-space: nowrap; }
+
+/* site.js and the runtime add their confirmation dialogs to <body>, outside #agent-app.
+   Site h2 rules reach the heading, and the two buttons touch. A right margin keeps
+   wrapped buttons lined up on the left. */
+body > dialog h2 { margin: 0 0 12px; font: 700 1.25em system-ui, sans-serif; }
+body > dialog button { margin-right: 8px; }
+.assistant-review button { min-height: 44px; padding: 8px 18px; margin-top: 8px; border: 1px solid var(--main); border-radius: 6px; background: var(--main); color: #fff; font: 600 1rem var(--sans); cursor: pointer; }
+/* site.js's dialog: the details in two columns, and a plain decline button, so the two
+   choices do not look the same. */
+.assistant-review { max-width: 640px; width: 85%; max-height: 85vh; overflow: auto; border: 1px solid #888; border-radius: 12px; padding: 24px; font: 16px system-ui, sans-serif; }
+.assistant-review dl { display: grid; grid-template-columns: fit-content(40%) 1fr; gap: 4px 16px; margin: 12px 0; }
+.assistant-review dt { font-weight: 600; }
+.assistant-review dd { margin: 0; overflow-wrap: anywhere; }
+.assistant-review details { margin: 12px 0; }
+.assistant-review pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+.assistant-review .assistant-decline { background: transparent; color: var(--main); border: 1px solid var(--main); }
+
+@media (max-width: 760px) {
+  .assistant-panels { grid-template-columns: 1fr; }
+  /* On a phone, each detail goes under its label, so an email is not split. */
+  .assistant-review dl { grid-template-columns: 1fr; gap: 0; }
+  .assistant-review dd { margin-bottom: 8px; }
+}
+
+/* The assistant waits in a drawer: words above, one pill to type in below, everything else behind one button. */
+.assistant { position: fixed; right: 16px; top: 16px; bottom: 16px; z-index: 12; width: min(440px, calc(100vw - 32px)); padding: 16px; display: flex; flex-direction: column; gap: 10px; background: color-mix(in srgb, var(--solid) 90%, transparent); backdrop-filter: blur(30px) saturate(1.5); -webkit-backdrop-filter: blur(30px) saturate(1.5); border-radius: 34px; box-shadow: var(--shadow), inset 0 0 0 1px var(--edge); visibility: hidden; transform: translateX(calc(100% + 24px)); transition: transform .45s var(--ease), visibility .45s; }
+.talking .assistant { visibility: visible; transform: none; transition: transform .45s var(--ease); } @media (min-width: 1100px) { .talking .desk { margin-inline: 0 456px; padding-inline-start: 140px; max-width: none; } .talking .top { margin-inline: 0 456px; max-width: none; } } @media (min-width: 1100px) and (max-width: 1500px) { .talking .events { grid-template-columns: 1fr; } .talking .desk .event { min-height: 120px; } .talking #start h1 { font-size: 4.6rem; } }
+.assistant > .head { gap: 6px; padding-inline-start: 8px; } .assistant > .head h2 { margin-inline-end: auto; font-weight: 500; font-size: 1.45rem; letter-spacing: -.03em; } .assistant .round { min-width: 44px; height: 44px; border: 0; background: var(--pale); } .assistant .round[aria-pressed="true"] { background: var(--main); color: var(--on-main); }
+#assistant-status { padding: 12px 16px; border-radius: 20px; background: var(--warm-pale); font-size: .95rem; } #assistant-status.fine { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; padding: 0; overflow: hidden; }
+#agent-app { flex: 1; min-height: 0; display: flex; flex-direction: column; --ns-font: var(--sans); --ns-bg: transparent; --ns-fg: var(--ink); --ns-primary: var(--main); --ns-accent: var(--mark); --ns-border: var(--line); --ns-panelbg: transparent; --ns-msgbg: var(--pale); --ns-muted: var(--soft); --ns-user-bg: var(--main); --ns-user-fg: var(--on-main); --ns-radius: 22px; font-family: var(--sans); }
+.assistant-panels { flex: 1; min-height: 0; display: flex; margin: 0; } #agent-app.ns-composed-app [data-ns-slot="chat"] { flex: 1; min-width: 0; height: auto; } #agent-app .ns-chat { overflow: visible; min-height: 0; border: 0; border-radius: 0; } #agent-app .ns-msgs { padding: 6px 2px 12px; gap: 8px; scrollbar-width: thin; } #agent-app .ns-msg { padding: 12px 17px; line-height: 1.45; font-size: 1rem; max-width: 88%; } #agent-app .ns-msg.user { border-end-end-radius: 8px; } #agent-app .ns-msg.bot { border-end-start-radius: 8px; }
+#agent-app .ns-inputbar { flex-wrap: nowrap; align-items: center; gap: 6px; padding: 6px; border: 0; border-radius: 32px; background: var(--field); box-shadow: inset 0 0 0 1px var(--field-edge); transition: box-shadow .2s; } #agent-app .ns-inputbar:focus-within { box-shadow: inset 0 0 0 1px var(--wire), 0 0 0 4px color-mix(in srgb, var(--wire) 28%, transparent); } #agent-app .ns-inputbar input { flex: 1 1 0; padding: 10px 14px; border: 0; background: none; font: 400 16px var(--sans); outline: none; box-shadow: none; }
+#agent-app #ns-newchat { display: none; } #agent-app .ns-send { flex: none; width: 48px; height: 48px; padding: 0; border-radius: 50%; font-size: 0; background: var(--warm); color: var(--on-warm); display: grid; place-items: center; transition: transform .35s var(--spring); } #agent-app .ns-send::after { content: ""; width: 22px; height: 22px; background: currentColor; -webkit-mask: var(--up) center / contain no-repeat; mask: var(--up) center / contain no-repeat; } #agent-app .ns-send:hover { transform: scale(1.07); } #agent-app .ns-send:active { transform: scale(.94); }
+.starters { display: grid; justify-items: start; gap: 8px; padding: 0 2px 14px; } .starters button { padding: 11px 18px; border: 0; border-radius: 22px; background: var(--pale); color: var(--ink); font: 500 .97rem/1.3 var(--sans); text-align: start; cursor: pointer; transition: background .2s, transform .35s var(--spring); } .starters button:hover { background: var(--main); color: var(--on-main); } .starters button:active { transform: scale(.97); } .ns-chat:has(.ns-msg.user) .starters { display: none; }
+.assistant-set { display: none; overflow: auto; gap: 12px; align-content: start; grid-auto-rows: max-content; scrollbar-width: thin; } .setting .assistant-set { display: grid; } .setting .assistant-panels { display: none; } .assistant-set > * { padding: 16px 18px; border-radius: 24px; background: var(--pale); } .assistant-set > :empty { display: none; } .assistant-set h3, #agent-app .ns-agents h3 { margin: 0 0 6px; font: 600 1.05rem var(--sans); color: var(--ink); text-transform: none; letter-spacing: 0; } :is(.assistant-note, #own-key) p { font-size: .95rem; color: var(--soft); } #own-key { order: -1; } #own-key[hidden] { display: none; } #own-key button { margin-top: 12px; min-height: 42px; padding: 6px 18px; border: 0; border-radius: 21px; background: var(--main); color: var(--on-main); font: 600 .97rem var(--sans); cursor: pointer; }
+#agent-app .ns-header { padding: 0; gap: 8px; border: 0; } #agent-app .ns-title, #agent-app .ns-breadcrumb { display: none; } #agent-app .ns-devtoggle { margin-inline-start: auto; } #agent-app .ns-agents { padding: 0; border: 0; background: none; } #agent-app .ns-settings { border: 0; padding: 0; background: none; } #agent-app .ns-settings > summary, #agent-app .ns-action-status > summary { background: none; padding: 0; min-height: 30px; font: 600 1.05rem var(--sans); color: var(--ink); width: 100%; justify-content: space-between; } #agent-app .ns-action-status { max-height: none !important; padding: 16px 18px !important; font-size: .95rem !important; }
+#agent-app :is(.ns-devtoggle, .ns-settings-body button, .ns-settings-body input, .ns-settings-body select, .ns-consent button, .ns-w-btn, .ns-w-row input, .ns-w-row select) { border-radius: 20px; min-height: 40px; padding-inline: 14px; font-family: var(--sans); }
+#agent-app :is(input, select, textarea):not([type="checkbox"]):not([type="radio"]):not(#ns-input) { background: var(--field); color: var(--ink); border-color: var(--field-edge); } #agent-app option { background: var(--solid); }
+#agent-app .ns-msg { animation: rise .35s var(--ease); } #agent-app .ns-turn-status-spinner { border: 0; border-radius: 0; flex-basis: 26px; } #agent-app .ns-turn-status { background: none; color: var(--soft); padding-inline: 6px; }
+/* The runtime paints some panels white by itself. These lines give them the page's glass. */
+#agent-app :is(.ns-anode, .ns-tbox, .ns-mact, .ns-row, .ns-w-choice, .ns-widget, .ns-modal-card, .ns-key-providers a, .ns-pill, .ns-row pre, .ns-modal-card pre, .ns-consent, .ns-linker), .ns-modal-card, .ns-modal-card pre { background: var(--solid); color: var(--ink); } #agent-app .ns-consent { background: var(--solid); border-color: var(--wire); } #agent-app .ns-w-choice:disabled:hover { background: var(--solid); }
+#agent-app .ns-consent-req { color: var(--soft); } #agent-app .ns-consent-actions button.ghost { color: var(--mark); border-color: var(--mark); } #agent-app .ns-consent-done { color: var(--good); } #agent-app :is(.ns-key-help a, .ns-openrouter-key a, .ns-otari-key a, .ns-key-providers a, .ns-msg a) { color: var(--ink); border-color: var(--field-edge); } #agent-app .ns-hint.warn { color: var(--mark); } #agent-app .ns-devtoggle.on { background: var(--main); color: var(--on-main); }
+#agent-app .ns-llmbadge { background: transparent !important; color: var(--soft) !important; border-color: var(--line) !important; font-weight: 500; } #agent-app .ns-llmbadge.error { color: var(--bad) !important; border-color: var(--bad) !important; }
+.assistant-review, body > dialog:not(.letter) { background: var(--solid) !important; color: var(--ink) !important; border: 1px solid var(--edge) !important; border-radius: 30px !important; font-family: var(--sans) !important; box-shadow: var(--shadow); } body > dialog h2 { font: 500 1.7rem/1.1 var(--sans); letter-spacing: -.03em; } .assistant-review button { min-height: 50px; padding: 8px 24px; border-radius: 26px; color: var(--on-main); } .assistant-review .assistant-decline { border-color: var(--field-edge); }
+.reply-check { margin: 4px 0 10px; padding: 10px 16px; background: var(--warm-pale); border-radius: 18px; font-size: .9rem; }
+/* Each block of text follows its own writing direction, so Urdu, Sindhi and Kashmiri read right to left. */
+#agent-app .ns-msg, #agent-app .ns-msg :is(p, li, h1, h2, h3, h4), #agent-app textarea, #agent-app input, dialog dd { unicode-bidi: plaintext; text-align: start; }
+
+@media (max-width: 1290px) and (min-width: 721px) { .desk, .top { padding-inline-start: 140px; } }
+@media (max-width: 720px) {
+  body { font-size: 17px; } .top { padding: 12px 16px; gap: 8px; } .brand { font-size: 1.3rem; gap: 9px; } .fuse { width: 38px; height: 19px; } .top .danger { padding: 0 15px; } .desk { padding: 10px 14px calc(120px + env(safe-area-inset-bottom)); gap: 16px; }
+  #start { padding: 26px 4px 0; } .events { grid-template-columns: 1fr; gap: 10px; } .desk .event { min-height: 0; grid-template: "d b" auto "d s" auto / auto 1fr; gap: 0 18px; padding: 20px; border-radius: 28px; } .event .dots { grid-area: d; --size: 46px; align-self: center; } .event b { grid-area: b; font-size: 1.35rem; } .event span { grid-area: s; } .after > * { flex: 1 1 100%; }
+  .tile { padding: 18px; } .tabs a { padding: 8px 14px; font-size: .97rem; } .ask { border-radius: 30px; } .claims { grid-template-columns: 1fr; } .claim > summary { min-height: 0; } .claim[open] > summary { grid-template-columns: 1fr; } .claim[open] .much { flex-direction: row; align-items: center; justify-content: space-between; }
+  .seg { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -14px; padding-inline: 14px; } .seg button { flex: none; white-space: nowrap; } #now-steps li:has(.call) { display: grid; padding: 0 18px 18px; gap: 0; } #now-steps li:has(.call) .check { padding-inline-start: 0; } #now-steps .check { padding-inline-start: 18px; }
+  .grid, .waiting li, .dateline li { grid-template-columns: 1fr; } .days { justify-self: start; } .picks { grid-template-columns: 1fr 1fr; } .picks.long { grid-template-columns: 1fr; } .desk .picks button { min-height: 66px; } .head { flex-wrap: wrap; }
+  .dock { inset-inline: 12px; bottom: calc(10px + env(safe-area-inset-bottom)); width: auto; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 0; padding: 6px; border-radius: 32px; background: color-mix(in srgb, var(--solid) 74%, transparent); backdrop-filter: blur(20px) saturate(1.5); -webkit-backdrop-filter: blur(20px) saturate(1.5); } .dock :is(a, button) { min-height: 56px; font-size: .74rem; padding: 4px 2px; } #dock #talk { margin: 0; }
+  .assistant { inset: auto 0 0 0; width: 100%; height: 94dvh; border-radius: 32px 32px 0 0; transform: translateY(105%); padding: 14px 14px calc(14px + env(safe-area-inset-bottom)); }
+}
+
+/* The runtime hides the provider list while the free model works. Someone with a key of their own needs it. */
+#agent-app .ns-key-help[hidden] { display: grid !important; gap: 8px; } #agent-app .ns-settings-body { display: grid; gap: 12px; padding-top: 14px; font-size: .97rem; } #agent-app .ns-settings-body label { display: grid; gap: 5px; } #agent-app .ns-settings-body :is(input, select) { width: 100%; font-size: 16px; } #agent-app .ns-start-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } #agent-app .ns-key-providers { display: flex; flex-wrap: wrap; gap: 6px; } #agent-app .ns-key-providers a { padding: 7px 14px; border-radius: 18px; text-decoration: none; font-weight: 500; }
+#agent-app #ns-apply { background: var(--main); color: var(--on-main); border: 0; font-weight: 600; } #agent-app .ns-start-actions button:not(#ns-apply), #agent-app .ns-profile-actions button { background: var(--solid); color: var(--ink); border: 0; font-weight: 500; } #agent-app .ns-settings-advanced > summary { min-height: 34px; padding: 2px 0; background: none; } #agent-app .ns-hint { font-size: .9rem; color: var(--soft); }
+#agent-app .ns-key-help { padding: 16px; border: 0; border-radius: 20px; background: var(--glass-2); } #agent-app .ns-key-providers a { border: 0; background: var(--solid); } #agent-app .ns-settings-advanced { border: 0; padding: 0; } #agent-app .ns-agents [class*="agent"] { border: 0; }
+
+/* The edge of a glass panel is drawn here, so it stays sharp when the moving picture behind it is drawn small. */
+[data-glass] { box-shadow: var(--shadow), inset 0 0 0 1px var(--edge), inset 0 1px 1px rgb(255 255 255 / .28); }
+
+/* The first heading is there from the first moment, so the page never looks empty while it loads. */
+#start > h1, #start > .lead { animation: none !important; }
+
+/* On a phone the emergency button is a phone sign and the number, which fits and reads the same in every language. */
+.top .danger { flex: none; white-space: nowrap; } .top .danger :is(.i, b) { display: none; } .top .danger b { font-weight: 600; }
+@media (max-width: 600px) { .top .danger span { position: absolute; clip-path: inset(50%); } .top .danger :is(.i, b) { display: block; } } @media (max-width: 400px) { html:not([lang="en"]) .menu summary span { display: none; } }

@@ -1,0 +1,9 @@
+{
+  "origins": [
+    "https://sakring.vercel.app",
+    "https://sakring-insurer.vercel.app",
+    "https://sakring-transport.vercel.app",
+    "https://sakring-bank.vercel.app",
+    "chrome-extension://iefelmgjmgagikiokmniahblhmhjhfpb"
+  ]
+}

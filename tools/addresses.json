@@ -1,0 +1,7 @@
+{
+  "desk": "https://sakring.vercel.app",
+  "insurer": "https://sakring-insurer.vercel.app",
+  "transport": "https://sakring-transport.vercel.app",
+  "bank": "https://sakring-bank.vercel.app",
+  "proxy": "https://sakring-proxy.vercel.app"
+}

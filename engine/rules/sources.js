@@ -1,0 +1,30 @@
+// Where each rule comes from. `file` is our saved copy; `read` is how closely it was checked.
+const CHECKED = "2026-12-23";
+const src = (name, url, file, read = "official text") => Object.freeze({ name, url, file, read, checked: CHECKED });
+export const SOURCES = Object.freeze({
+  rbi: src("RBI directions on deceased customers' accounts, 26 September 2025", "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12901&Mode=0", "rbi-deceased-claims-2025-09-26.html"),
+  irdai: src("IRDAI policyholder circular, 5 September 2024", "https://www.caalley.com/irdai_mc/MC_Protection_of_Policyholders_interests_2024.pdf", "irdai-policyholder-protection-2024-09-05.pdf", "official text, copy on another site"),
+  health: src("IRDAI health insurance circular, 29 May 2024", "https://irdai.gov.in/documents/37343/365525/%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a4%be%e0%a4%b8%e0%a5%8d%e0%a4%a5%e0%a5%8d%e0%a4%af+%e0%a4%ac%e0%a5%80%e0%a4%ae%e0%a4%be+%e0%a4%b5%e0%a5%8d%e0%a4%af%e0%a4%b5%e0%a4%b8%e0%a4%be%e0%a4%af+%e0%a4%aa%e0%a4%b0+%e0%a4%ae%e0%a4%be%e0%a4%b8%e0%a5%8d%e0%a4%9f%e0%a4%b0+%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0+_+Master+Circular++on+Health++Insurance+Business++29052024.pdf/5e707a91-b5de-1ec1-cf18-b66273a6839d?t=1716962621002&version=1.0", "irdai-health-master-circular-2024-05-29.pdf"),
+  jjby: src("PMJJBY rules, from 1 June 2022", "https://www.jkbank.com/pdfs/fid/PMJJBY/PMJJBY%20Policy%20Details.pdf", "pmjjby-rules-2022-06-01.pdf", "scheme rules, bank copy"),
+  sby: src("PMSBY rules, from 1 June 2022", "https://www.indusind.bank.in/content/dam/indusind-platform-images/home/pdf/final-rules-PMSBY.pdf", "pmsby-rules-2022-06-01.pdf", "scheme rules, bank copy"),
+  sbyClaim: src("PMSBY claims procedure, 10 June 2021", "https://www.Kotak.com/content/dam/Kotak/form/Revised-claim-procedure-PMSBY.pdf", "pmsby-claims-procedure-2021-06-10.pdf", "scheme procedure, bank copy"),
+  edli26: src("Employees' Deposit-Linked Insurance Scheme, 2026, G.S.R. 526(E)", "https://www.sgcms.com/regulatory-updates/wp-content/uploads/2026/07/Employees-Depoist-Linked-Insurance-Scheme-2026.pdf", "edli-scheme-2026-gsr526e.pdf", "gazette text; the September 2026 correction was not read"),
+  edli76: src("EPFO page on the 1976 insurance scheme", "https://pmvbry.epfindia.gov.in/insurance-scheme-edli/", "epfo-edli-page.html", "official page, not the scheme text"),
+  hitRun: src("Hit and run compensation scheme, 2022, as amended 2 March 2026", "https://morth.gov.in/backend/documents/uploaded/1775644469_VjM3VV638p.pdf", "morth-hit-and-run-amendment-2026-03-02.pdf", "official amendment; the 2022 scheme was read on a law site (hit-and-run-scheme-2022.html)"),
+  rahat: src("PM-RAHAT press release", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238637", "pib-pm-rahat-2238637.html", "official press release"),
+  tribunal: src("Supreme Court office report, 19 March 2026", "https://api.sci.gov.in/officereport/2025/30733/30733_2025_2026-03-19.pdf", "supreme-court-office-report-2026-03-19.pdf", "official text; the final result is not known"),
+  ombudsman: src("Insurance Ombudsman", "https://www.cioins.co.in/Complaint", "ombudsman-complaint-page.html", "official site"),
+  code: src("Code on Social Security, 2020", "https://egazette.gov.in/WriteReadData/2020/222111.pdf", "code-on-social-security-2020.pdf"),
+  ssRules: src("Social Security (Central) Rules, 2026, G.S.R. 344(E)", "https://egazette.gov.in/WriteReadData/2026/272366.pdf", "social-security-central-rules-2026-gsr344e.pdf"),
+  epf26: src("Employees' Provident Funds Scheme, 2026, G.S.R. 525(E)", "https://egazette.gov.in/WriteReadData/2026/273957.pdf", "provident-funds-scheme-2026-gsr525e.pdf"),
+  eps26: src("Employees' Pension Scheme, 2026, G.S.R. 527(E)", "https://egazette.gov.in/WriteReadData/2026/273951.pdf", "pension-scheme-2026-gsr527e.pdf"),
+  nps: src("PFRDA press release on leaving the NPS, 19 December 2025", "https://www.gconnect.in/gc22/wp-content/uploads/2025/12/Press-Release-Key-changes-Exit-Regulations-.pdf", "pfrda-nps-exit-press-release-2025-12-19.pdf", "official press release, copy on another site; the regulations were not read"),
+  apy: src("Atal Pension Yojana scheme details", "https://jansuraksha.gov.in/Files/APY/ENGLISH/APY.pdf", "atal-pension-yojana-scheme.pdf"),
+  savings: src("Government Savings Promotion rules on deaths, as amended in 2023 (SB Order 16/2023)", "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=8894", "post-sb-order-16-2023.pdf", "official amendment; the full 2018 rules were not read"),
+  sebi: src("SEBI circular on passing on shares and funds, 23 July 2026", "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784869499027.pdf", "sebi-transmission-2026-07-23.pdf"),
+  nsap: src("Government note on the National Social Assistance Programme, November 2025", "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025117686801.pdf", "pib-nsap-2025-11.pdf", "official summary, not the scheme rules"),
+  pmjay: src("PM-JAY press release, 22 December 2026", "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353019&reg=48&lang=2", "pib-pmjay-2353019.html", "official press release"),
+  mvAct: src("Motor Vehicles (Amendment) Act, 2019", "https://egazette.gov.in/WriteReadData/2019/210413.pdf", "motor-vehicles-amendment-act-2019.pdf"),
+  accidentRules: src("Central Motor Vehicles (Fifth Amendment) Rules, 2022", "https://taxguru.in/?p=808189", "cmv-fifth-amendment-rules-2022.html", "official text, copy on another site"),
+  ownerCover: src("No official source found yet", "", "", "only insurer pages and 2018 news in search results"),
+});

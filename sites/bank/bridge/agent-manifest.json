@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "neem_tree_claims_desk"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

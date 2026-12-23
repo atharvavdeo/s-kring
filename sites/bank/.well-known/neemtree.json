@@ -1,0 +1,18 @@
+{
+  "protocol": "neemtree-link/v1",
+  "exports": [
+    {
+      "network": "neem_tree_claims_desk",
+      "front_man": "claims_assistant",
+      "aliases": [
+        "neem_tree_claims_desk",
+        "claims_assistant"
+      ],
+      "url": "neem_tree_claims_desk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

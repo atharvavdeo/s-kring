@@ -1,0 +1,4 @@
+certifi==2026.11.20
+lxml==6.2.1
+scrapy==2.20.0
+trafilatura==2.4.0

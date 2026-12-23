@@ -1,0 +1,2492 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "IRDAN141CP0001V02201819",
+   "name": "TechPro Complete Liability Insurance",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/techpro-complete-liability-insurance-irdan141cp0001v02201819",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141CPLB0001V02202627",
+   "name": "Cyber Protect Insurance Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/cyber-protect-insurance-policy-irdan141cplb0001v02202627",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141CPLB0004V02202526",
+   "name": "Qcyber Protect Insurance policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/qcyber-protect-insurance-policy-irdan141cplb0004v02202526",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141P0001V01200910",
+   "name": "Boiler Pressure Plant Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "engineering",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/boiler-pressure-plant-policy-irdan141p0001v01200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141P0002V01200910",
+   "name": "Erection All Risks Insurance",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "engineering",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/erection-all-risks-insurance-irdan141p0002v01200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141P0004V01200910",
+   "name": "Consequential Loss (Fire)",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/consequential-loss-fire-irdan141p0004v01200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141P0011V01200910",
+   "name": "Electronic Equipment Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "engineering",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/electronic-equipment-policy-irdan141p0011v01200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141P0012V01200910",
+   "name": "Machinery Breakdown Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "engineering",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/machinery-breakdown-policy-irdan141p0012v01200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141P0024V01200910",
+   "name": "Fidelity Guarantee Insurance",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/fidelity-guarantee-insurance-irdan141p0024v01200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141P0026V01200910",
+   "name": "Money Insurance",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/money-insurance-irdan141p0026v01200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0001V02201112",
+   "name": "Clinical Trials Insurance",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "other-general",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/clinical-trials-insurance-irdan141rp0001v02201112",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0001V03200809",
+   "name": "Private Car Package Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-car",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-irdan141rp0001v03200809",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately or as soon as reasonably possible; theft within 48 hours",
+     "quote": "If the claim is for theft, insured should report to the police as well as insurer within 48 hours from theft and file a FIR and obtain copy of the FIR or written acknowledgment from the police authority. ... Notice of claim must be given by you to us immediately after an actual or potential loss ...",
+     "clause": "3(III), p. 9; 3(IV), p. 9"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, RC, policy copy, driving licence and supporting documents; FIR for theft; death/post-mortem/disability documents for injury or death",
+     "quote": "Completed & Signed claim form along with supporting documents. Minimum documents required are as below: o Registration Certificate o Policy Copy o Driving License o Claim Form ... In the event of theft, a copy of FIR or written acknowledgement from the Police Authority. ... In the event of death ...",
+     "clause": "p. 15",
+     "note": "The company reserves the right to call for additional documents depending on the circumstances and nature of claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Interest if not settled within 30 days from receipt of last relevant and necessary document",
+     "quote": "In the event the claim is not settled within 30 days, the Company shall be liable to pay interest at a rate, which is 2% above the bank rate from the date of receipt of last relevant and necessary document from the insured/ claimant by Company till the date of actual payment.",
+     "clause": "3(VII), p. 10"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Wear and tear, breakdown, tyres unless vehicle also damaged, drunk/drug driving, outside geographical area, contractual liability, improper use or driver, nuclear/radioactivity and war risks",
+     "quote": "Consequential loss, depreciation, wear and tear, mechanical or electrical breakdown failures or breakages; ... Damage to tyres and tubes unless the vehicle is damaged at the same time ... under the influence of intoxicating liquor or drugs. ... Any accidental loss or damage and/or liability caused ...",
+     "clause": "5, p. 2; p. 5; 3(a), p. 5; 3(b), p. 5"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Call 1800-102-7723, email complaintsofficer@rahejaqbe.com, or write to the Grievance Cell before approaching the Insurance Ombudsman",
+     "quote": "Call us at toll free helpline 1800-102-7723 (9 am to 8 pm, Monday to Saturday) Email us at complaintsofficer@rahejaqbe.com Write to us at: The Grievance Cell, Raheja QBE General Insurance Co. Ltd., Fulcrum, 501 & 502, A wing, 5th Floor, International Airport project road, Sahar, Andheri East, ...",
+     "clause": "p. 41; p. 43"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Fire, theft, riot/strike, earthquake, flood/storm, accidental external means, malicious act, terrorism, transit, landslide and rockslide",
+     "quote": "I) By fire, explosion, self- ignition or lightning; II) By burglary, housebreaking or theft; III) By riot and strike; IV) By earthquake (fire and shock damage); V) By flood, typhoon, hurricane, storm, tempest, inundation, cyclone, hailstorm or frost; VI. By accidental external means; VII. By ...",
+     "clause": "Section I, p. 1"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Package policy: third-party liability plus own damage",
+     "quote": "This policy is designed to cover the compulsory Third Party Liability as required by Motor Vehicles Act, together with loss or damage to the vehicle itself.",
+     "clause": "p. 1"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Legal liability for death or bodily injury to any person and damage to third-party property, subject to schedule limits",
+     "quote": "Subject to the limits of liability as laid down in the schedule hereto, the Company will indemnify the insured in the event of accident caused by or arising out of the use of the vehicle against all sums which the insured shall become legally liable to pay in respect of ... death of or bodily ...",
+     "clause": "1, p. 3; 1(i), p. 3; 1(ii), p. 3",
+     "note": "The wording points to the schedule for the limits of liability and does not print an unlimited death or injury limit in ..."
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "IDV is the sum insured, based on manufacturer’s listed selling price less depreciation; market value for TL/CTL",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the Insured vehicle. ... The IDV of the vehicle (and accessories, if any, fitted to the vehicle) is to be fixed on the ...",
+     "clause": "p. 2; p. 3; 3(a)(ii), p. 6"
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Parts: 50% rubber/nylon/plastic/tyres/tubes/batteries, 30% fibre glass, Nil glass; other parts Nil to 50% by age; painting 50% on material cost",
+     "quote": "For all rubber/ nylon/ plastic parts, tyres, tubes and batteries | 50% 2. For fibre glass components | 30% 3. For all parts made of glass | Nil ... Not exceeding 6 months | Nil Exceeding 6months but not exceeding 1 year | 5% Exceeding 1 year but not exceeding 2 years | 10% Exceeding 2 years but not ...",
+     "clause": "Section I, p. 1; 4, p. 1; 5, p. 2"
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "Own Damage NCB at renewal after 12 months: 20%, 25%, 35%, 45%, 50%",
+     "quote": "No Claim Bonus (NCB) can be earned only in the Own Damage Section of the policy. An insured becomes entitled to NCB only at renewal of a policy after the expiry of the full duration of 12 months. ... All Type of Vehicles | %age of discount on Own Damage Premium No Claim made or pending during the ...",
+     "clause": "3(f)(i), p. 7; 3(f)(ii), p. 7",
+     "note": "The printed table repeats “preceding 2 consecutive years of insurance” in the 50% row."
+    },
+    "deductible": {
+     "label": "Voluntary deductible",
+     "say": "Optional: Rs 2500, Rs 5000, Rs 7500 or Rs 15000 voluntary deductible slabs",
+     "quote": "It is hereby declared and agreed that the Insured having opted a voluntary deductible of Rs...................* a reduction in premium of Rs ..................... ** under Section 1 of the Policy is hereby allowed. ... If insured for a higher deductible value, discount shall be allowed as per ...",
+     "clause": "p. 18; p. 4",
+     "note": "The policy wording provides blanks to insert the amount; the prospectus prints the available slabs."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Owner-driver PA: Rs. 15,00,000; 100% for death or specified major disablement, 50% for one limb or one eye",
+     "quote": "Personal Accident Cover for Owner Driver for Rs. 15,00,000 ... Details of Injury | Scale of compensation i) Death | 100% ii) Loss of two limbs or sight of two eyes or one limb and sight of one eye. | 100% iii) Loss of one limb or sight of one eye | 50% iv) Permanent total disablement from injuries ...",
+     "clause": "p. 1; Section III, p. 4; 3(a), p. 5; 3(b), p. 5; 3(c), p. 5",
+     "note": "The policy wording says total liability shall not exceed the sum mentioned in the policy schedule; the Rs. 15,00,000 ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Zero depreciation, return to invoice, consumables, daily conveyance, engine protector, key protect, personal belongings, NCB retention, tyre and rim, emergency medical expenses, PAYD, roadside assistance and EV Secure Plus covers",
+     "quote": "1. Zero Depreciation ... 2. Return to Invoice ... 3. Consumable Expenses ... 4. Daily Conveyance Benefit ... 5 Engine Protector ... 6. Key Protect Cover ... 7 Loss of Personal Belongings ... 8 NCB Retention Cover ... 9 Tyre & Rim Protector ... 10 Emergency Medical Expenses ... 11 Pay As You Drive ...",
+     "clause": "p. 23; p. 24; p. 25; p. 25; 5, p. 27; p. 27; 7, p. 29; 8, p.",
+     "note": "These are add-on covers, applicable when shown in the policy schedule and/or on payment of additional premium."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Wear and tear/ageing, consequential loss/depreciation/breakdown, wrong use, no valid licence, drunk/drug driving, war/nuclear risks, outside geographical area, contractual liability, tyres unless vehicle also damaged, racing/rallying/motor sports",
+     "quote": "Normal wear, tear and general ageing of vehicle ... Consequential loss, depreciation Mechanical and electrical breakdown Vehicle being used otherwise than in accordance with limitation as to use Damage to/ by a person driving the vehicle without a valid license Damage to/ by a person driving the ...",
+     "clause": "p. 2; p. 5; 5, p. 2; p. 41",
+     "note": "The no-valid-licence wording is quoted from the prospectus; the policy wording separately excludes use not matching the ..."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV based on manufacturer’s listed selling price less depreciation",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the Insured vehicle. The IDV of the vehicle (and accessories, if any, fitted to the vehicle) is to be fixed on the ...",
+     "clause": "p. 2; p. 3"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-irdan141rp0001v03200809/document/14740"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-irdan141rp0001v03200809/document/39500"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-irdan141rp0001v03200809/document/14733"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-irdan141rp0001v03200809/document/14735"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2009-03-05",
+   "summary": "This is a private car package policy that covers third-party liability together with loss or damage to the vehicle itself. The vehicle sum insured is the IDV, and optional add-ons include zero depreciation, return to invoice, engine protector, tyre and rim protector, pay as you drive and roadside assistance.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0001V03201920",
+   "name": "Stand Alone Own Damage Private Car Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-car",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/stand-alone-own-damage-private-car-policy-irdan141rp0001v03201920",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Own Damage 1 Years",
+     "quote": "Policy Period: Own Damage 1 Years",
+     "clause": "p. 1",
+     "note": "From the prospectus; the policy wording refers to the Period of Insurance but does not print a duration."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately; theft to police and insurer within 48 hours",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental loss or damage in the event of any claim and thereafter the insured shall give all such information and assistance as the Company shall require. ... If the claim is for theft, insured should report to ...",
+     "clause": "5(a)(i), p. 5; 5(III), p. 8; 5(IV), p. 9"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Completed & Signed claim form, Registration Certificate, Policy Copy, Driving License, Claim Form; FIR or written police acknowledgement for theft",
+     "quote": "Completed & Signed claim form along with supporting documents. Minimum documents required are as below: o Registration Certificate o Policy Copy o Driving License o Claim Form • In the event of theft, a copy of FIR or written acknowledgement from the Police Authority.",
+     "clause": "p. 13",
+     "note": "The company reserves the right to call for additional documents depending on the circumstances and nature of claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "30 days from receipt of last relevant and necessary document; 2% above bank rate interest if delayed",
+     "quote": "In the event the claim is not settled within 30 days, the Company shall be liable to pay interest at a rate, which is 2% above the bank rate from the date of receipt of last relevant and necessary document from the insured/ claimant by Company till the date of actual payment.",
+     "clause": "5(VI), p. 9"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Consequential loss, wear and tear, breakdown, tyres/tubes unless vehicle damaged, intoxication, outside geographical area, contractual liability, use outside limitations, unauthorised driver, nuclear and war risks",
+     "quote": "Consequential loss, depreciation, wear and tear, mechanical or electrical breakdown failures or breakages; ... Damage to tyres and tubes unless the vehicle is damaged at the same time in which case the liability of the Company shall be limited to 50% of the cost of replacement. ... under the ...",
+     "clause": "5(a), p. 2; 5(b), p. 2; 5(c), p. 2; p. 3; 5(a), p. 3; 5(b), "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Raheja QBE toll-free helpline, complaintsofficer@rahejaqbe.com or Grievance Cell first; response within 15 days; Ombudsman after 30 days if unsatisfied",
+     "quote": "Call us at toll free helpline 1800-102-7723 (9 am to 8 pm, Monday to Saturday) Email us at complaintsofficer@rahejaqbe.com Write to us at: The Grievance Cell, Raheja QBE General Insurance Co. Ltd., Fulcrum, 501 & 502, A wing, 5th Floor, International Airport project road, Sahar, Andheri East, ...",
+     "clause": "p. 31"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Fire, explosion, self-ignition or lightning; burglary, housebreaking or theft; riot and strike; earthquake; flood and other natural perils; accidental external means; malicious act; terrorist activity; transit; landslide and rockslide",
+     "quote": "I) By fire, explosion, self- ignition or lightning; II) By burglary, housebreaking or theft; III) By riot and strike; IV) By earthquake (fire and shock damage); V) By flood, typhoon, hurricane, storm, tempest, inundation, cyclone, hailstorm or frost; VI) By accidental external means; VII) By ...",
+     "clause": "Section I, p. 1"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Standalone Own Damage",
+     "quote": "Standalone Own Damage Policy- Private Car ... This policy is designed to cover the loss or damage to the vehicle itself.",
+     "clause": "p. 1; p. 1"
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "IDV is the sum insured, fixed at commencement; manufacturer’s listed selling price adjusted for depreciation; market value for TL/CTL; CTL above 75% of IDV",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the Insured vehicle. The IDV of the vehicle (and accessories, if any, fitted to the vehicle) is to be fixed on the ...",
+     "clause": "p. 2; p. 2"
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Parts depreciation: rubber/nylon/plastic/tyres/tubes/batteries 50%; fibre glass 30%; glass Nil; other parts Nil to 50% by age; painting 50% on material cost",
+     "quote": "1. For all rubber/ nylon/ plastic parts, tyres, tubes and batteries | 50% 2. For fibre glass components | 30% 3. For all parts made of glass | Nil ... AGE OF VEHICLE | % OF DEPRECIATION Not exceeding 6 months | Nil Exceeding 6months but not exceeding 1 year | 5% Exceeding 1 year but not exceeding 2 ...",
+     "clause": "Section I, p. 1; 4, p. 1; 5, p. 2"
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "Own Damage NCB: 20% to 50% discount after claim-free full years; earned at renewal after 12 months",
+     "quote": "No Claim Bonus (NCB) can be earned only in the Own Damage Section of the policy. An insured becomes entitled to NCB only at renewal of a policy after the expiry of the full duration of 12 months. ... All Type of Vehicles | %age of discount on Own Damage Premium No Claim made or pending during the ...",
+     "clause": "5(g)(i), p. 7; 5(g)(ii), p. 7",
+     "note": "The printed table shows the 50% row against \"preceding 2 consecutive years of insurance\"."
+    },
+    "deductible": {
+     "label": "Voluntary deductible",
+     "say": "Optional: Rs 2500, Rs 5000, Rs 7500 or Rs 15000 voluntary deductible",
+     "quote": "It is hereby declared and agreed that the Insured having opted a voluntary deductible of Rs...................* a reduction in premium of Rs ..................... ** under Section 1 of the Policy is hereby allowed. ... Voluntary Deductible | Discount Rs 2500 | 20% on the OD Premium subject to ...",
+     "clause": "p. 15; p. 4",
+     "note": "The policy wording uses placeholders for the chosen amount; slab amounts are from the prospectus."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Zero Depreciation, Return to Invoice, Consumable Expenses, Daily Conveyance Benefit, Engine Protector, Key Protect Cover, Loss of Personal Belongings, NCB Retention Cover, Tyre & Rim Protector, Road Side Assistance, Battery & BMS Cover, Motor Cover and Charger Cover",
+     "quote": "1. Zero Depreciation (Standalone Own Damage- Private Car) ... 2. Return to Invoice (Standalone Own Damage- Private Car) ... 3. Consumable Expenses (Standalone Own Damage- Private Car) ... 4. Daily Conveyance Benefit (Standalone Own Damage- Private Car) ... 5. Engine Protector (Standalone Own ...",
+     "clause": "p. 19; p. 20; p. 21; p. 21; p. 23; 6, p. 24; 7, p. 24; 8, p.",
+     "note": "These covers apply only if shown on the policy schedule or bought for additional premium; EV Secure Plus covers are for ..."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Outside geographical area, contractual liability, use outside limitations, unauthorised driver, consequential loss/wear and tear/breakdown, tyres/tubes unless vehicle also damaged, intoxication, nuclear and war risks",
+     "quote": "Any accidental loss damage and/or liability caused sustained or incurred outside the Geographical Area. 2. Any claim arising out of any contractual liability. ... Being used otherwise than in accordance with the ‘Limitations as to Use’ ... Being driven by or is for the purpose of being driven by ...",
+     "clause": "p. 3; 5(a), p. 3; 5(b), p. 3; 5(a), p. 2; 5(b), p. 2; 5(c), "
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV basis: manufacturer’s listed selling price adjusted for depreciation",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the Insured vehicle. The IDV of the vehicle (and accessories, if any, fitted to the vehicle) is to be fixed on the ...",
+     "clause": "p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/stand-alone-own-damage-private-car-policy-irdan141rp0001v03201920/document/14758"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/stand-alone-own-damage-private-car-policy-irdan141rp0001v03201920/document/39502"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/stand-alone-own-damage-private-car-policy-irdan141rp0001v03201920/document/14759"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/stand-alone-own-damage-private-car-policy-irdan141rp0001v03201920/document/14762"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "This is a standalone own damage private car policy with Own Damage 1 Years policy period and IDV as the sum insured. It covers loss or damage to the vehicle from listed perils such as fire, theft, accidental external means, natural perils, transit, malicious act and terrorist activity, with optional add-ons including zero depreciation and road side assistance.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0002V03201920",
+   "name": "Liability Only Two Wheeler Insurance Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-two-wheeler",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-two-wheeler-insurance-policy-irdan141rp0002v03201920",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately: 1800-102-7723 or customercare@rahejaqbe.com",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental loss or damage in the event of any claim ... Every letter, claim, writ summons and/or process or copy thereof shall be forwarded to the Company immediately on receipt by the insured. ... The insured/ ...",
+     "clause": "p. 8; p. 11",
+     "note": "The call centre is open 9 am to 8 pm, Monday to Saturday. In case of theft or a criminal act, immediate notice to the ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "30 days from the last document, or interest at 2% above bank rate",
+     "quote": "In the event the claim is not settled within 30 days, the Company shall be liable to pay interest at a rate, which is 2% above the bank rate from the date of receipt of last relevant and necessary document from the insured/ claimant by Company till the date of actual payment.",
+     "clause": "p. 11"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Use outside the Limitations as to Use, unauthorised or drunk driver, contractual liability, outside the geographical area, war, nuclear risks, sanctions",
+     "quote": "The Company shall not be liable under this policy in respect of any accidental loss or damage and/or liability caused, sustained or incurred outside the geographical area as mentioned in the schedule of the policy ... being used otherwise than in accordance with the 'Limitations as to Use' or being ...",
+     "clause": "7(a), p. 6; 7(a)(ii), p. 8",
+     "note": "Liability excluded by section 150(2) of the Motor Vehicles Act 1988 is also not covered."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "1800-102-7723 or complaintsofficer@rahejaqbe.com, reply within 15 days; Ombudsman after 30 days",
+     "quote": "Call us 24*7 toll free helpline 1800-102-7723 (9 am to 8 pm, Monday to Saturday) Email us at complaintsofficer@rahejaqbe.com Write to us at: The Grievance Cell, Raheja QBE General Insurance Co. Ltd. ... Please visit our website at www.rahejaqbe.com/in to know the contact details of the Grievance ...",
+     "clause": "p. 15; p. 16"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third party death, bodily injury and property damage, owner-insured personal accident, optional occupant covers",
+     "quote": "death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act 1988. damage to property other than property belonging to the insured ... The Company will also pay all costs and expenses incurred, with its written consent. ... MANDATORY PERSONAL ...",
+     "clause": "Section I, p. 3; 7, p. 5; p. 4; 7(a), p. 6"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India, plus any extended area agreed",
+     "quote": "arising out of the use of the Motor Vehicle anywhere in India and such other extended geographical area as agreed",
+     "clause": "Section I, p. 3",
+     "note": "Endorsement IMT.1 can extend the area to Nepal, Sri Lanka, Maldives, Bhutan, Pakistan or Bangladesh for an additional ..."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Liability only (third party)",
+     "quote": "Liability Only Policy- Two- Wheeler ... This policy is designed to cover compulsory Third Party Liability as required",
+     "clause": "p. 1; p. 1",
+     "note": "No own damage cover."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death, injury and property damage, as required by the Motor Vehicles Act 1988",
+     "quote": "death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act 1988. damage to property other than property belonging to the insured ... Under Section I- (i) and I- (ii) of the policy - Such amount as is necessary to meet the requirements of the ...",
+     "clause": "Section I, p. 3; p. 11",
+     "note": "Endorsement IMT.20 can limit property damage liability to Rs. 6000 for a premium reduction of Rs 50."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Mandatory, Rs. 15,00,000: death 100%, loss of one limb or eye 50%",
+     "quote": "MANDATORY PERSONAL ACCIDENT COVER FOR OWNER-INSURED ... only an individual registered owner is entitled to the mandatory cover ... (i)Death | 100% ... (iii)Lossofonelimborsightofoneeye | 50% ... (iv)Permanenttotaldisablementfrominjuriesother | 100% ... It covers for Owner insured for Rs. 15,00,000",
+     "clause": "7, p. 5; Section III, p. 1",
+     "note": "The Rs. 15,00,000 figure is from the prospectus; the wording leaves the sum to the schedule. Not available for company ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Optional occupant liability and occupant personal accident (up to Rs 2 Lacs)",
+     "quote": "Section Ii - Legal Liability To Occupants Or Pillion Rider Including Employee Of The Insured(Optional) ... Passengers on named/unnamed basis up to maximum of Rs 2 Lacs",
+     "clause": "p. 4; Section III, p. 1",
+     "note": "Endorsements such as IMT.1 (geographical extension) and IMT.32 (soldiers, sailors, airmen as drivers) are available for ..."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Hire or reward, carrying goods, racing, motor trade, unlicensed or drunk driver, outside the geographical area",
+     "quote": "Hire or Reward Carriage of goods (other than samples or personal luggage) Organized racing Pace making Speed testing Reliability Trials Any purpose in connection with Motor Trade ... holding a valid and effective Driving license at the time of the accident ... in the charge of any person under the ...",
+     "clause": "p. 8; 7(a), p. 6",
+     "note": "A learner's licence holder who meets Rule 3 of the Central Motor Vehicles Rules 1989 may also drive."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "As required by the Motor Vehicles Act; PA as per the capital sum insured",
+     "quote": "Under Section I- (i) and I- (ii) of the policy - Such amount as is necessary to meet the requirements of the Motor Vehicles Act Under section-II - As per the option chosen by the insured Under Section III - As per the Capital Sum Insured specified there in",
+     "clause": "p. 11"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-two-wheeler-insurance-policy-irdan141rp0002v03201920/document/14722"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-two-wheeler-insurance-policy-irdan141rp0002v03201920/document/39497"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-two-wheeler-insurance-policy-irdan141rp0002v03201920/document/14720"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-two-wheeler-insurance-policy-irdan141rp0002v03201920/document/39495"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Raheja QBE's Liability Only Two Wheeler policy covers the insured's legal liability to third parties for death, bodily injury and property damage as required by the Motor Vehicles Act 1988, anywhere in India, with mandatory personal accident cover for an individual owner-insured. Legal liability to occupants and personal accident cover for occupants are optional, and claims not settled within 30 days of the last document carry interest at 2% above the bank rate.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0004V03201920",
+   "name": "Liability Only Private Car Insurance",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-car",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-private-car-insurance-irdan141rp0004v03201920",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, in writing; call 1800-102-7723 or e-mail customercare@rahejaqbe.com",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental loss or damage in the event of any claim ... The insured/ claimant will intimate claims to RQBE via- Call Centre Toll Free Number- 1800-102-7723 (9 am to 8 pm, Monday to Saturday) Email- ...",
+     "clause": "p. 13; p. 17",
+     "note": "The call centre works 9 am to 8 pm, Monday to Saturday. Every letter, claim, writ or summons must be forwarded ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Letters, writs and summons received; loss details; policy number and loss particulars when calling",
+     "quote": "Every letter, claim, writ summons and/or process or copy thereof shall be forwarded to the Company immediately on receipt by the insured. Notice shall also be given in writing to the Company immediately the insured shall have knowledge of any impending prosecution, inquest or fatal inquiry ... ...",
+     "clause": "p. 13; p. 17",
+     "note": "The prospectus also asks the insured to furnish required documents and clarifications, without listing them."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "30 days; interest at 2% above bank rate if later",
+     "quote": "In the event the claim is not settled within 30 days, the Company shall be liable to pay interest at a rate, which is 2% above the bank rate from the date of receipt of last relevant and necessary document from the insured/ claimant by Company till the date of actual payment.",
+     "clause": "p. 17",
+     "note": "Interest runs from receipt of the last relevant and necessary document; the wording does not say from when the 30 days ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Outside the area, use outside limitations, unlicensed driver, alcohol or drugs, contractual liability, war, nuclear, sanctions",
+     "quote": "The Company shall not be liable under this policy in respect of any accidental loss or damage and/or liability caused, sustained or incurred outside the geographical area as mentioned in the schedule of the policy ... being used otherwise than in accordance with the ... Limitations as to Use ... ...",
+     "clause": "p. 12"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Toll-free 1800-102-7723 or complaintsofficer@rahejaqbe.com; reply in 15 days; Ombudsman after 30 days",
+     "quote": "Call us toll free helpline 1800-102-7723 (9 am to 8 pm, Monday to Saturday) Email us at complaintsofficer@rahejaqbe.com Write to us at: The Grievance Cell, Raheja QBE General Insurance Co. Ltd., Fulcrum, 501 & 502, A wing, 5th Floor, International Airport project road, Sahar, Andheri East, Mumbai ...",
+     "clause": "p. 19",
+     "note": "The Grievance Redressal Officer's contact details are on www.rahejaqbe.com. A list of Ombudsman offices is printed in ..."
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third-party death, injury and property damage; owner-driver PA; optional occupant liability and occupant PA",
+     "quote": "the Company will indemnify the insured in the event of accident caused by or arising out of the use of the Motor Vehicle anywhere in India ... death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act 1988. damage to property other than ...",
+     "clause": "1, p. 3; p. 1; Section III, p. 1",
+     "note": "The policy also covers legal costs incurred with the insurer's written consent, and indemnifies any driver driving with ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India; extension to Nepal, Sri Lanka, Maldives, Bhutan, Pakistan or Bangladesh by endorsement",
+     "quote": "arising out of the use of the Motor Vehicle anywhere in India and such other extended geographical area as agreed ... In consideration of the payment of an additional premium of Rs....... it is hereby understood and agreed that notwithstanding anything contained in this Policy to the contrary the ...",
+     "clause": "1, p. 3; p. 18",
+     "note": "The extension excludes sea voyage or air passage to ferry the vehicle."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Liability only (compulsory third-party cover)",
+     "quote": "This policy is designed to cover compulsory Third Party Liability as ... required by Motor Vehicle Act.",
+     "clause": "p. 1",
+     "note": "No own damage cover is part of this product."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "As required by the Motor Vehicles Act 1988, for death, injury and property damage",
+     "quote": "death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act 1988. damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured so far as it is necessary to meet the requirements ...",
+     "clause": "1, p. 3; p. 16",
+     "note": "The IMT 20 endorsement limits property damage cover to Rs. 6000 for a premium reduction of Rs 100."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Rs. 15,00,000 for the individual owner-driver",
+     "quote": "It covers for Owner insured for Rs. 15,00,000 ... This benefit is not available for Company owned vehicles. ... (i)Death | 100% ... (ii)Lossoftwolimbsorsightoftwoeyesoronelimbandsightof oneeye . | 100% ... (iii)Lossofonelimborsightofoneeye | 50% ... ...",
+     "clause": "Section III, p. 1; p. 5; 1(a), p. 7",
+     "note": "The Rs. 15,00,000 figure is from the prospectus; the wording says the total liability is the sum specified in the ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Occupant liability, passenger PA up to Rs 2 Lacs, geographical extension, rallies, defence-personnel drivers",
+     "quote": "Section II - Legal Liability to Occupants including Employees of the Insured (Optional) ... Personal Accident Cover for: ... a) Passengers on named/unnamed basis up to maximum of Rs 2 Lacs ... IMT. 1. Extension of Geographical Area ... IMT.31. Reliability trials and rallies ... IMT.32. ACCIDENTS TO ...",
+     "clause": "p. 1; Section III, p. 1; p. 18; p. 19; p. 19",
+     "note": "Each is bought for an additional premium. IMT 20 instead reduces the property damage limit to Rs. 6000 for a premium ..."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Hire or reward, carrying goods, racing, motor trade, no valid licence, alcohol or drugs",
+     "quote": "The Policy covers use of the vehicle for any purpose other than: ... Hire or Reward Carriage of goods (other than samples or personal luggage) Organized racing Pace making Speed testing Reliability Trials Any purpose in connection with Motor Trade ... holding a valid and effective Driving license ...",
+     "clause": "2(a), p. 14; p. 12"
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "Third-party as required by the Motor Vehicles Act; other sections as chosen or as per Capital Sum Insured",
+     "quote": "Under Section I- (i) and I- (ii) of the policy - Such amount as is necessary to meet the requirements of the Motor Vehicles Act ... Under section-II ... As per the option chosen by the insured ... Under Section III - As per the Capital Sum Insured specified there in",
+     "clause": "p. 16; 2(c), p. 16"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-private-car-insurance-irdan141rp0004v03201920/document/14721"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-private-car-insurance-irdan141rp0004v03201920/document/39496"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-private-car-insurance-irdan141rp0004v03201920/document/14718"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/liability-only-private-car-insurance-irdan141rp0004v03201920/document/39494"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Raheja QBE's Liability Only Policy for private cars covers legal liability for death, bodily injury and third-party property damage as required by the Motor Vehicles Act 1988, anywhere in India, with mandatory personal accident cover for an individual owner-driver (Rs. 15,00,000 in the prospectus). Optional covers include legal liability to occupants and employees, passenger personal accident cover up to Rs 2 lakh, and an extension to neighbouring countries.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0004V04201011",
+   "name": "Multimedia Professional Indemnity Insurance Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/multimedia-professional-indemnity-insurance-policy-irdan141rp0004v04201011",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0006V03200910",
+   "name": "Standard Fire & Special Perils",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/standard-fire-and-special-perils-irdan141rp0006v03200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0007V02200910",
+   "name": "Workmen's Compensation",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/workmen-s-compensation-irdan141rp0007v02200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0008V02200910",
+   "name": "1)Zero Depreciation-Goods Carrying Vehicle Package Policy- Add On Cover",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-addon",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-goods-carrying-vehicle-package-policy-add-on-cover-irdan141rp0008v02200910",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately upon occurrence; theft/criminal act: immediate notice to police.",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental loss or damage and in the event of any claim ... In case of theft or criminal act which may be the subject of a claim under this policy the insured shall give immediate notice to the police",
+     "clause": "4(b), p. 7"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Information and assistance required by the company, every letter/claim/writ/summons/process copy, repair estimate, FIR for specified claims, and police final investigation report for theft.",
+     "quote": "the insured shall give all such information and assistance as the Company shall require. Every letter claim writ summons and/or process or copy thereof shall be forwarded to the Company immediately on receipt by the insured. ... the Company is furnished forthwith with a detailed estimate of the ...",
+     "clause": "4(b), p. 7; 5(b), p. 3; p. 1; 3, p. 1",
+     "note": "The FIR requirement is stated in the Loss of Income add-on for total loss, constructive total loss, burglary, ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Main exclusions include consequential loss, depreciation, wear and tear, breakdown, overloading/strain, tyre/tube-only damage, intoxication, outside geographical area, contractual liability, use outside limitations, invalid driver, nuclear/radioactivity, war risks, and zero-depreciation total loss/CTL/theft claims.",
+     "quote": "consequential loss, depreciation, wear and tear, mechanical or electrical breakdown, failures or breakages nor for damage caused by overloading or strain of the insured vehicle ... damage to Tyres and Tubes unless the vehicle insured is damaged at the same time ... under the influence of ...",
+     "clause": "5(a), p. 3; 5(b), p. 3; 5(c), p. 3; 4(a), p. 7; 4(a), p. 7; ",
+     "note": "The total loss/constructive total loss/theft exclusion is specific to the Zero Depreciation add-on."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Raheja QBE Grievance Committee, then Raheja QBE complaint channels and Grievance Officer, before the Insurance Ombudsman.",
+     "quote": "At the insured’s request, the claim will be considered afresh by the Grievance Committee of Raheja QBE. If the insured is not satisfied with the decision of the Grievance Committee, the insured may approach the offices of the Insurance Ombudsmen ... If the insured is not satisfied with Raheja QBE’s ...",
+     "clause": "p. 18; p. 18"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Fire/explosion/self-ignition/lightning, burglary/housebreaking/theft, riot/strike, earthquake, flood and storm perils, accidental external means, malicious act, terrorism, transit, landslide/rockslide.",
+     "quote": "i) by fire, explosion, self-ignition or lightning; ii) by burglary, housebreaking or theft; iii) by riot and strike; iv) by earthquake (fire and shock damage); v) by flood typhoon hurricane storm tempest inundation cyclone hailstorm frost; vi) by accidental external means; vii) by malicious act; ...",
+     "clause": "Section I, p. 2"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Goods Carrying Vehicle Package Policy with own-damage and third-party liability sections.",
+     "quote": "Goods Carrying Vehicle Package Policy ... Section I LOSS OF OR DAMAGE TO THE VEHICLE INSURED ... Section II LIABILITY TO THIRD PARTIES",
+     "clause": "p. 2; Section I, p. 2; Section II, p. 4"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death/bodily injury: amount necessary to meet the Motor Vehicles Act, 1988; property damage: Rs.6000/- to Rs.7.5 lakhs as applicable.",
+     "quote": "The Company will indemnify the insured in the event of an accident caused by or arising out of the use of the vehicle against all sums including claimant's cost and expenses which the insured shall become legally liable to pay in respect of ... i) death of or bodily injury to any person caused by ...",
+     "clause": "1, p. 4; 1(i), p. 4; 1(ii), p. 4; p. 17"
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "IDV is the sum insured, based on manufacturer’s listed selling price adjusted for depreciation, and is the market value for TL/CTL.",
+     "quote": "The Insured‟s Declared Value (IDV) of the vehicle will be deemed to be the „SUM INSURED‟ for the purpose of this policy which is fixed at the commencement of each policy period for the insured vehicle. The IDV of the vehicle (and accessories if any fitted to the vehicle) is to be fixed on the basis ...",
+     "clause": "p. 3; p. 4; 4(a), p. 9"
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Parts depreciation: 50% rubber/nylon/plastic/tyres/tubes/batteries/air bags; 30% fibre glass; Nil glass; other parts Nil to 50% by age.",
+     "quote": "Subject to a deduction for depreciation at the rates mentioned below in respect of parts replaced : 1.For all rubber/nylon/plastic parts, tyres, tubes, batteries and air bags - | 50% 2.For fibre glass components | - 30% 3.For all parts made of glass | - | Nil 4.Rate of depreciation for all other ...",
+     "clause": "Section I, p. 2"
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "20%, 25%, 35%, 45%, 50% on OD premium for one to five claim-free years; renewal within 90 days.",
+     "quote": "The insured is entitled for a No Claim Bonus (NCB) on the Own Damage section of the policy, if no claim is made or pending during the preceding year (s), as per the following table: Period of Insurance | % of NCB on OD premium The preceding year | 20 % Preceding Two consecutive years | 25 % ...",
+     "clause": "p. 17"
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Owner-driver PA up to Rs. 15 lakh; 100% for death/PTD or specified double losses, 50% for one limb/eye, subject to ownership and licence conditions.",
+     "quote": "the Company undertakes to pay compensation as per the following scale for bodily injury/ death sustained by the owner-driver of the vehicle ... Nature of injury | Scale of compensation (i) Death | 100% (ii) Loss of two limbs or sight of two eyes or one limb and sight of one eye. | 100% (iii) Loss ...",
+     "clause": "Section IV, p. 6; 4(a), p. 7"
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Zero Depreciation, Return to Invoice, Consumable Expenses, Engine Protector, Loss of Income.",
+     "quote": "Zero Depreciation ... Return to Invoice ... Consumable Expenses ... Engine Protector ... Loss of Income",
+     "clause": "p. 1; p. 1; p. 1; p. 1; p. 1",
+     "note": "Each add-on applies only if shown on the policy schedule."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Main motor exclusions include invalid driver, intoxication, use outside limitations, outside geographical area, consequential loss/wear and tear/breakdown, overloading or strain, tyre/tube-only damage, contractual liability, nuclear/radioactivity, nuclear weapons and war risks.",
+     "quote": "being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver's Clause. ... Provided that a person driving hold an effective driving license at the time of the accident and is not disqualified from holding or obtaining such ...",
+     "clause": "4(b), p. 7; p. 15; 5(c), p. 3; 4(a), p. 7; 4(a), p. 7; 5(a),"
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV, based on manufacturer’s listed selling price adjusted for depreciation.",
+     "quote": "The Insured‟s Declared Value (IDV) of the vehicle will be deemed to be the „SUM INSURED‟ for the purpose of this policy which is fixed at the commencement of each policy period for the insured vehicle. The IDV of the vehicle (and accessories if any fitted to the vehicle) is to be fixed on the basis ...",
+     "clause": "p. 3; p. 4"
+    },
+    "addon_cover": {
+     "label": "What the add-on pays",
+     "say": "Pays depreciation deducted on replaced parts under Section 1 own-damage claim.",
+     "quote": "We will pay You the amount of depreciation deducted on the value of parts replaced under own damage claim, lodged under section 1 (own damage) of the policy.",
+     "clause": "p. 1",
+     "note": "This answer is for the Zero Depreciation-Goods Carrying Vehicle Package Policy add-on named in product.json. Other ..."
+    },
+    "addon_limits": {
+     "label": "Limits on the add-on",
+     "say": "Only if shown on schedule; maximum admissible claims as per schedule; requires part replacement and authorised repair; excludes TL/CTL/theft; deductible as per schedule.",
+     "quote": "This cover is applicable if it is shown on Your policy schedule. ... This cover shall be available only for a maximum of (Refer policy schedule) admissible claims during the period of insurance. ... A claim where replacement of any part is not involved and no depreciation is deducted under own ...",
+     "clause": "p. 1; p. 1; p. 1",
+     "note": "The actual maximum claim count and cover-specific deductible amount are not printed in the wording and are referred to ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-goods-carrying-vehicle-package-policy-add-on-cover-irdan141rp0008v02200910/document/26896"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-goods-carrying-vehicle-package-policy-add-on-cover-irdan141rp0008v02200910/document/26897"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-goods-carrying-vehicle-package-policy-add-on-cover-irdan141rp0008v02200910/document/26898"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-goods-carrying-vehicle-package-policy-add-on-cover-irdan141rp0008v02200910/document/26899"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2020-11-13",
+   "summary": "This is a goods carrying vehicle package policy add-on, with zero depreciation paying the depreciation deducted on replaced parts under an own-damage claim when shown on the schedule. The underlying package policy covers own-damage perils and third-party liability, and the documents also include return to invoice, consumable expenses, engine protector and loss of income add-on wordings.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0009V01200910",
+   "name": "1)Zero Depreciation-Miscellaneous Vehicle Package Policy- Add On Covers",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-addon",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-miscellaneous-vehicle-package-policy-add-on-covers-irdan141rp0009v01200910",
+   "read": "once",
+   "facts": {
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Final police investigation report for theft; police report for total loss/CTL/burglary/housebreaking/theft; valid documentary evidence of 30 days' commercial use for Loss of Income.",
+     "quote": "Final investigation report of police confirming the theft of the vehicle in case of ... theft claim is not submitted to Us. ... A police report must be filed for claims due to total loss, constructive total loss, burglary, housebreaking or theft. ... minimum 30 days prior to the date of accident ...",
+     "clause": "3, p. 1; p. 1; p. 2"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Excludes TL/CTL/theft under Zero Depreciation, invalid Section 1 claims, uninsured accessories, imported vehicles, non-admissible consumables, warranty/recall/maintenance losses, aggravated engine loss due to delay, repairs without prior approval, and windscreen/glass-only claims under Loss of Income.",
+     "quote": "No indemnity shall be granted to Total Loss/ Constructive Total Loss or Theft claims ... The total loss/ CTL and theft claim is not valid and admissible under Section 1 of ... the policy. ... any non- built in electrical/ electronic and non- electrical/ electronic ... accessories including bi-fuel ...",
+     "clause": "p. 1; 1, p. 1; 2, p. 1; 4, p. 1; 1, p. 1; 2, p. 1; 1, p. 1; ",
+     "note": "These are the add-on exclusions printed in the add-on wordings; standard base-policy exclusions are not reproduced."
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Own-damage parts replacement, total loss/CTL following an accident, stolen and not recovered, accident-related consumables, water ingress in engine, and lubricant leakage from engine/respective assembly.",
+     "quote": "own damage claim, lodged under section 1 (own damage) of the policy. ... Total Loss/ CTL following an accident or Stolen during the period of insurance and is not recovered. ... arising from an accident to the insured vehicle. ... Provided loss or damage is due to ingress of water in the engine or ...",
+     "clause": "p. 1; p. 1; p. 1; p. 1",
+     "note": "Coverage is add-on-specific and applies only if the relevant cover is shown on the policy schedule."
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Zero Depreciation pays depreciation deducted on the value of parts replaced under own damage claim.",
+     "quote": "We will pay You the amount of depreciation deducted on the value of parts replaced under own damage claim, lodged under section 1 (own damage) of the policy. ... A claim where replacement of any part is not involved and no depreciation is deducted under own damage claim, will not be considered as ...",
+     "clause": "p. 1; p. 1",
+     "note": "Applies only where a part is replaced and depreciation is deducted; total loss, constructive total loss and theft ..."
+    },
+    "compulsory_deductible": {
+     "label": "Compulsory deductible",
+     "say": "Standard Deductible under Section 1 applies to RTI, Consumables and Engine Protector; Zero Depreciation has cover-specific deductible as per schedule.",
+     "quote": "Deductible specific to this cover as specified in the policy schedule. ... Standard Deductible under Section 1 of the policy shall be applicable to claims under this cover. ... Standard Deductible under Section 1 of the policy shall be applicable to claims under this cover. ... Standard Deductible ...",
+     "clause": "p. 1; 4, p. 1; 3, p. 1; p. 1",
+     "note": "The amount of the standard deductible or cover-specific deductible is not printed in these add-on wordings."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Zero Depreciation, Return to Invoice, Consumable Expenses, Engine Protector, Loss of Income.",
+     "quote": "Zero Depreciation ... Return to Invoice ... Consumable Expenses ... Engine Protector ... Loss of Income",
+     "clause": "p. 1; p. 1; p. 1; p. 1; p. 1",
+     "note": "Each cover applies only if shown on the policy schedule."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Main add-on motor exclusions include TL/CTL/theft under Zero Depreciation, invalid or inadmissible Section 1 claims, missing final police theft report, imported vehicles, unauthorised-garage repair, warranty/recall/maintenance losses, delay-aggravated engine loss, and repair without prior approval.",
+     "quote": "No indemnity shall be granted to Total Loss/ Constructive Total Loss or Theft claims ... The total loss/ CTL and theft claim is not valid and admissible under Section 1 of ... the policy. ... Final investigation report of police confirming the theft of the vehicle in case of ... theft claim is not ...",
+     "clause": "p. 1; 1, p. 1; 3, p. 1; 4, p. 1; 3, p. 1; 1, p. 1; 2, p. 1; ",
+     "note": "These are exclusions in the add-on wordings; standard base motor exclusions such as licence, drunk driving and ..."
+    },
+    "addon_cover": {
+     "label": "What the add-on pays",
+     "say": "Pays zero-dep depreciation, return-to-invoice shortfall plus first registration/road tax, accident consumables, engine/gearbox-related consequential damage from water ingress or oil leakage, and scheduled loss of income during repair.",
+     "quote": "We will pay You the amount of depreciation deducted on the value of parts replaced under own damage claim, lodged under section 1 (own damage) of the policy. ... We will pay the financial shortfall between the amount You receive under Section 1 of the policy and the purchase price of the vehicle as ...",
+     "clause": "p. 1; p. 1; p. 1; p. 1; p. 1",
+     "note": "Each add-on is payable only when applicable and subject to its own conditions and exclusions."
+    },
+    "addon_limits": {
+     "label": "Limits on the add-on",
+     "say": "Limits include schedule-based maximum claims/deductible for Zero Dep, authorised-garage/admissible OD claim conditions, Engine Protector towing within 2 days, and Loss of Income after 5 days with Rs 2000 to Rs 8000 per day and 30 days' prior commercial use.",
+     "quote": "This cover shall be available only for a maximum of (Refer policy schedule) admissible claims during the period of insurance. ... Deductible specific to this cover as specified in the policy schedule. ... The finance company/ bank whose interest is endorsed on the policy must agree in writing, in ...",
+     "clause": "p. 1; p. 1; p. 1; 4, p. 1; 2, p. 1; 3, p. 1; p. 1; p. 1; p. ",
+     "note": "Several amounts and counts are left to the policy schedule, including Zero Depreciation claim count, deductible and ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-miscellaneous-vehicle-package-policy-add-on-covers-irdan141rp0009v01200910/document/26901"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-miscellaneous-vehicle-package-policy-add-on-covers-irdan141rp0009v01200910/document/26902"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-miscellaneous-vehicle-package-policy-add-on-covers-irdan141rp0009v01200910/document/26903"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/1-zero-depreciation-miscellaneous-vehicle-package-policy-add-on-covers-irdan141rp0009v01200910/document/26904"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2020-11-13",
+   "summary": "This is a set of add-on covers for a Miscellaneous Vehicle Package Policy: Zero Depreciation, Return to Invoice, Consumable Expenses, Engine Protector and Loss of Income. The covers apply only when shown in the policy schedule and include authorised-garage repair, standard or schedule deductibles, and schedule-based limits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0014V02200910",
+   "name": "Combined General Liability Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/combined-general-liability-policy-irdan141rp0014v02200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0016V03201920",
+   "name": "Private Car Package Policy - Bundled",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-car",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-bundled-irdan141rp0016v03201920",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Own damage 1 year, third party 3 years",
+     "quote": "Policy Period: Own Damage- 1 Years & Third Party- 3 Years",
+     "clause": "Section IV, p. 1",
+     "note": "From the prospectus; the wording's cancellation table also works on three third party policy years."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately; theft within 48 hours to police and insurer",
+     "quote": "Toll Free Number- 1800-102-7723 (9 am to 8 pm, Monday to Saturday) ii) Email- customercare@rahejaqbe.com ... If the claim is for theft, insured should report to the police as well as insurer within 48 hours from theft and file a FIR ... Notice of claim must be given by you to us immediately after ...",
+     "clause": "14(d)(viii), p. 18",
+     "note": "Tyre and rim protector claims must be made within 3 working days of damage; EV Secure Plus claims notified after 30 ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, registration certificate, policy copy, driving licence; FIR for theft",
+     "quote": "Completed & Signed claim form along with supporting documents. Minimum documents required are as below: o Registration Certificate o Policy Copy o Driving License o Claim Form ... In the event of theft, a copy of FIR or written acknowledgement from the Police Authority. ... In the event of death ...",
+     "clause": "p. 16",
+     "note": "From the prospectus; additional documents may be called for."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "30 days from the last document, or interest at 2% above bank rate",
+     "quote": "In the event the claim is not settled within 30 days, the Company shall be liable to pay interest at a rate, which is 2% above the bank rate from the date of receipt of last relevant and necessary document from the insured/ claimant by Company till the date of actual payment.",
+     "clause": "14(d)(viii), p. 18"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Wear and tear, breakdown, consequential loss, drunk or unlicensed driving, use outside the Limitations as to Use, contractual liability, war, nuclear risks",
+     "quote": "a) Consequential loss, depreciation, wear and tear, mechanical or electrical breakdown failures or breakages; ... b) Damage to tyres and tubes unless the vehicle is damaged at the same time ... c) Any accidental loss or damage suffered whilst the insured or any person driving the vehicle with the ...",
+     "clause": "6(a), p. 10; 6(b), p. 10; 6(c), p. 10; p. 10; 6(a), p. 11; 6",
+     "note": "Liability excluded by section 150(2) of the Motor Vehicles Act 1988 is also not covered."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "1800-102-7723 or complaintsofficer@rahejaqbe.com, reply within 15 days; Ombudsman after 30 days",
+     "quote": "Call Us at toll free helpline 1800-102-7723 (9 am to 8 pm, Monday to Saturday) Email Us at complaintsofficer@rahejaqbe.com ... Please visit Our website at www.rahejaqbe.com to know the contact details of the Grievance Redressal Officer. ... We will send Our response within a period of 15 days from ...",
+     "clause": "p. 55; p. 55"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third party liability, own damage from fire, theft, riot, natural perils, accidents, terrorism and transit, owner-insured personal accident",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act 1988. ii) damage to property other than property belonging to the insured ... i) By fire, explosion, self- ignition or lightning; ii) By burglary, housebreaking or theft; iii) By ...",
+     "clause": "1, p. 3; p. 6; 6(a), p. 7",
+     "note": "Protection and removal to the nearest repairer is paid up to Rs. 1500 per accident."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India, plus any extended area agreed",
+     "quote": "arising out of the use of the Motor Vehicle anywhere in India and such other extended geographical area as agreed",
+     "clause": "1, p. 3",
+     "note": "Loss outside the geographical area in the schedule is excluded; endorsement IMT.1 can extend the area to Nepal, Sri ..."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Comprehensive bundled policy: TP 3 years, OD 1 year",
+     "quote": "This Private Car Bundled Policy is structured into four coverage sections: Section I - Liability to Third Parties; Section II - Legal Liability to Occupants including Employees of the Insured (Optional); Section III - Personal Accident Cover on payment of additional premium; and Section IV - Loss ...",
+     "clause": "p. 1; Section IV, p. 1"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death, injury and property damage, as required by the Motor Vehicles Act 1988",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act 1988. ii) damage to property other than property belonging to the insured ... a) Under Section I- (i) and I- (ii) of the policy - Such amount as is necessary to meet the ...",
+     "clause": "1, p. 3; p. 15",
+     "note": "Third party cover runs for 3 years. Endorsement IMT.20 can limit property damage liability to Rs. 6000."
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "Listed selling price less 5% (up to 6 months) to 50% (4 to 5 years)",
+     "quote": "The Insured's Declared Value (IDV) of the vehicle will be deemed to be the 'SUM INSURED' ... fixed on the basis of the manufacturer's listed selling price of the brand and model of the vehicle insured at the commencement of insurance/renewal and adjusted for depreciation ... Notexceeding6months | ...",
+     "clause": "p. 10; p. 10",
+     "note": "The vehicle is a constructive total loss if retrieval and repair cost exceeds 75% of the IDV."
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Rubber, plastic, tyres, batteries 50%; fibreglass 30%; glass nil; other parts nil to 50% by age",
+     "quote": "Forallrubber/nylon/plasticparts tyres tubesandbatteries , , | 50% ... Forfibreglasscomponents | 30% ... Forallpartsmadeofglass | Nil ... Notexceeding6months | Nil ... Exceeding6monthsbutnotexceeding1year | 5% ... Exceeding10years | 50% ... In the case of painting, the depreciation rate of 50% shall ...",
+     "clause": "6(a), p. 7",
+     "note": "Other parts: 5% (6 months to 1 year), 10% (1 to 2 years), 15% (2 to 3), 25% (3 to 4), 35% (4 to 5), 40% (5 to 10 ..."
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "20% to 50% for 1 to 5 claim-free years",
+     "quote": "NoClaimmadeorpendingduringtheprecedingfullyearofinsurance | 20% ... NoClaimmadeorpendingduringthepreceding2consecutiveyearsof insurance | 25% ... NoClaimmadeorpendingduringthepreceding3consecutiveyearsof insurance | 35% ... NoClaimmadeorpendingduringthepreceding4consecutiveyearsof insurance | 45% ...",
+     "clause": "14(d)(ii), p. 16",
+     "note": "No NCB when a policy is not renewed within 90 days of expiry; NCB follows the insured, not the vehicle."
+    },
+    "compulsory_deductible": {
+     "label": "Compulsory deductible",
+     "say": "Rs 1000 (up to 1500 cc), Rs 2000 (above 1500 cc)",
+     "quote": "The deductible in respect of Any one Accident shall be the amount of Deductible for Section 1 Own Damage as specified below: ... PrivateCarsincludingthreewheelersratedasPrivateCars(Notexceeding1500 cc) | 1000/ - ... PrivateCarsincludingthreewheelersratedasPrivateCars(Exceeding1500cc) | 2000/ - ... ...",
+     "clause": "p. 16",
+     "note": "Electric cars: Rs 1000 up to 65 KW, Rs 2000 above 65 KW."
+    },
+    "deductible": {
+     "label": "Voluntary deductible",
+     "say": "None unless opted: Rs 2500, 5000, 7500 or 15000",
+     "quote": "If insured for a higher deductible value, discount shall be allowed as per following slab: ... Rs 2500 | 20%ontheODPremiumsubjecttomaximumofRs 750 ... Rs 5000 | 25%ontheODPremiumsubjecttomaximumofRs 1500 ... Rs 7500 | 30%ontheODPremiumsubjecttomaximum ofRs 2000 ... Rs 15000 | ...",
+     "clause": "p. 6",
+     "note": "Discounts from 20% (up to Rs 750) for Rs 2500 to 35% (up to Rs 2500) for Rs 15000, from the prospectus; the wording's ..."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Mandatory, Rs. 15,00,000: death 100%, loss of one limb or eye 50%",
+     "quote": "MANDATORY PERSONAL ACCIDENT COVER FOR OWNER-INSURED ... only an individual registered owner is entitled to the mandatory cover ... (i)Death | 100% ... (iii)Lossofonelimborsightofoneeye | 50% ... Personal Accident Cover for Owner Insured for Rs. 15,00,000 (Annual)",
+     "clause": "p. 6; p. 1",
+     "note": "The Rs. 15,00,000 figure is from the prospectus, which also says PA can be opted for 1, 2 or 3 years and for a lesser ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Zero depreciation, return to invoice, consumables, daily conveyance, engine protector, key protect, personal belongings, NCB retention, tyre and rim, emergency medical, EV Secure Plus, pay as you drive, roadside assistance (standard and Gold)",
+     "quote": "1. Zero Depreciation- Bundled (Private Car) ... 2. Return to Invoice- Bundled (Private Car) ... 3. Consumable Expenses- Bundled (Private Car) ... 4. Daily Conveyance Benefit- Bundled (Private Car) ... 5. Engine Protector- Bundled (Private Car) ... 6. Key Protect Cover- Bundled (Private Car) ... 7. ...",
+     "clause": "p. 6; p. 7; p. 7; p. 7; p. 8; 6, p. 8; 7, p. 9; 8, p. 9; 9, ",
+     "note": "Roadside Assistance Gold tows up to 100 km; Key Protect and Personal Belongings carry 10% of the claim, minimum INR 500."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Wear and tear, breakdown, drunk or unlicensed driving, hire or reward, racing, motor trade",
+     "quote": "a) Consequential loss, depreciation, wear and tear, mechanical or electrical breakdown failures or breakages; ... under the influence of intoxicating liquor or drugs ... holding a valid and effective Driving license at the time of the accident ... a) Hire or Reward b) Carriage of goods (other than ...",
+     "clause": "6(a), p. 10; 6(c), p. 10; 14, p. 15; 6(b), p. 10",
+     "note": "Tyre and tube damage, when the vehicle is damaged at the same time, is limited to 50% of the replacement cost."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV for own damage; TP as required by the Motor Vehicles Act",
+     "quote": "The Insured's Declared Value (IDV) of the vehicle will be deemed to be the 'SUM INSURED' for the purpose of this policy ... IDV shall be treated as the 'Market Value' throughout the Policy period without any further depreciation for the purpose of total loss (TL) / constructive total loss (CTL) ...",
+     "clause": "p. 10; p. 10; p. 15"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-bundled-irdan141rp0016v03201920/document/14738"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-bundled-irdan141rp0016v03201920/document/39503"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-bundled-irdan141rp0016v03201920/document/14737"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/private-car-package-policy-bundled-irdan141rp0016v03201920/document/14741"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Raheja QBE's Private Car Package Policy, Bundled combines 3 years of third party liability with 1 year of own damage cover for a new private car, plus mandatory personal accident cover for an individual owner-insured. Own damage claims carry a compulsory deductible of Rs 1000 (up to 1500 cc) or Rs 2000 (above 1500 cc), the no claim bonus runs from 20% to 50%, and fourteen add-ons are offered, including zero depreciation, return to invoice, tyre and rim protector and EV Secure Plus.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0021V03200910",
+   "name": "Professional Indemnity Insurance",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/professional-indemnity-insurance-irdan141rp0021v03200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0022V02200910",
+   "name": "Public Liability Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/public-liability-policy-irdan141rp0022v02200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0023V02200910",
+   "name": "Product Liability Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/product-liability-policy-irdan141rp0023v02200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0035V03201920",
+   "name": "Two Wheeler Package Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-two-wheeler",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-package-policy-irdan141rp0035v03201920",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately or as soon as reasonably possible; theft to police and insurer within 48 hours",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental loss or damage in the event of any claim and thereafter the insured shall give all such information and assistance as the Company shall require. ... If the claim is for theft, insured should report to ...",
+     "clause": "3(a)(i), p. 7; 3(III), p. 10; 3(IV), p. 10"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Completed & Signed claim form, Registration Certificate, Policy Copy, Driving Licence, Claim Form, Police Information Report/FIR where applicable, and death/postmortem/disability documents for injury or death claims",
+     "quote": "Completed & Signed claim form along with supporting documents. Minimum documents required are as below: o Registration Certificate o Policy Copy o Driving Licence o Claim Form Additionally, Police Information Report and other documents relevant for adjudication of a claim shall be required as per ...",
+     "clause": "p. 8; 3(III), p. 10; 3(V), p. 10",
+     "note": "The company may ask for additional documents depending on the claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "30 days from receipt of last relevant and necessary document; interest at 2% above bank rate if delayed",
+     "quote": "In the event the claim is not settled within 30 days, the Company shall be liable to pay interest at a rate, which is 2% above the bank rate from the date of receipt of last relevant and necessary document from the insured/ claimant by Company till the date of actual payment.",
+     "clause": "3(VII), p. 11"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Main exclusions include wear and tear, mechanical/electrical breakdown, tyre-only damage, accessories theft unless the vehicle is stolen, drunk/drugged driving, outside geographical area, contractual liability, use/driver breaches, radiation, nuclear weapons, war and sanctions.",
+     "quote": "The Company shall not be liable to make any payment in respect of : a) Consequential loss, depreciation, wear and tear, mechanical or electrical breakdown failures or breakages; b) Damage to tyres and tubes unless the vehicle is damaged at the same time in which case the liability of the Company ...",
+     "clause": "5, p. 2; p. 5; 3(a), p. 5; 3(b), p. 5"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First complain to Raheja QBE by helpline/email/write to Grievance Cell or Grievance Redressal Officer; Ombudsman after 30 days if unsatisfied",
+     "quote": "if you are not satisfied with our services and wish to lodge a complaint, please feel free to contact us through below channels: Call us at toll free helpline 1800-102-7723 (9 am to 8 pm, Monday to Saturday) Email us at complaintsofficer@rahejaqbe.com Write to us at: The Grievance Cell, Raheja QBE ...",
+     "clause": "p. 30; p. 31"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Own-damage perils include fire, explosion, theft, riot/strike, earthquake, flood/storm/cyclone, accidental external means, malicious act, terrorist activity, transit, landslide and rockslide.",
+     "quote": "The Company will indemnify the Insured against loss or damage to the vehicle Insured hereunder and/or its accessories whilst thereon I) By fire, explosion, self- ignition or lightning; II) By burglary, housebreaking or theft; III) By riot and strike; IV) By earthquake (fire and shock damage); V) By ...",
+     "clause": "Section I, p. 1"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Package policy: third-party liability together with loss or damage to the vehicle itself",
+     "quote": "This policy is designed to cover the compulsory Third Party Liability as required by Motor Vehicles Act, together with loss or damage to the vehicle itself.",
+     "clause": "p. 1",
+     "note": "The document describes this as a Two Wheeler Package Policy rather than using the word comprehensive."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Legal liability for death or bodily injury and third-party property damage, subject to schedule limits",
+     "quote": "Subject to the limits of liability as laid down in the schedule hereto, the Company will indemnify the insured in the event of an accident caused by or arising out of the use of the insured vehicle against all sums which the insured shall become legally liable to pay in respect of ... i) death of ...",
+     "clause": "1, p. 3; 1(i), p. 3; 1(ii), p. 3",
+     "note": "The wording does not print an unlimited amount for death or injury; it refers to limits of liability in the schedule."
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "IDV is the Sum Insured; for total loss/constructive total loss, maximum is IDV less wreck value",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the Insured vehicle. The IDV of the vehicle (and side car/ accessories, if any, fitted to the vehicle) is to be fixed ...",
+     "clause": "p. 2; 3(a)(v), p. 7"
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Parts depreciation: rubber/nylon/plastic, tyres, tubes and batteries 50%; fibre glass 30%; glass Nil; other parts Nil to 50% by age; painting 50% on material cost",
+     "quote": "Subject to a deduction for depreciation at the rates mentioned below in respect of parts of the vehicle replaced; 1. For all rubber/ nylon/ plastic parts, tyres, tubes and batteries | 50% 2. For fibre glass components | 30% 3. For all parts made of glass | Nil ... AGE OF VEHICLE | % OF DEPRECIATION ...",
+     "clause": "Section I, p. 1; 4, p. 1; 5, p. 2"
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "20% to 50% own-damage premium discount after claim-free years; earned at renewal after 12 months",
+     "quote": "No Claim Bonus (NCB) can be earned only in the Own Damage Section of the policy. An insured becomes entitled to NCB only at renewal of a policy after the expiry of the full duration of 12 months. ... No Claim Bonus, wherever applicable, will be as per the following table: All Type of Vehicles | ...",
+     "clause": "3(f)(i), p. 8; 3(f)(ii), p. 8",
+     "note": "The policy table prints the 50% row as 'preceding 2 consecutive years of insurance'."
+    },
+    "deductible": {
+     "label": "Voluntary deductible",
+     "say": "Voluntary deductible options Rs 500, Rs 750, Rs 1000, Rs 1500 or Rs 3000",
+     "quote": "If insured for a higher deductible value, discount shall be allowed as per following slab: Voluntary Deductible | Discount Rs 500 | 5% on the OD Premium subject to maximum of Rs 50 Rs 750 | 10% on the OD Premium subject to maximum of Rs 75 Rs 1000 | 15% on the OD Premium subject to maximum of Rs ...",
+     "clause": "p. 4",
+     "note": "The slab amounts are from the prospectus; the policy wording endorsement has blanks for the selected amount."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Owner-driver PA cover Rs. 15,00,000; scale includes 100% for death/PTD/two limbs or eyes and 50% for one limb or eye",
+     "quote": "Personal Accident Cover for Owner Driver for Rs. 15,00,000 ... the Company undertakes to pay compensation as per the following scale for bodily injury/ death sustained by the owner- driver of the vehicle in direct connection with the vehicle insured ... Details of Injury | Scale of compensation i) ...",
+     "clause": "p. 1; Section III, p. 4; 3(a), p. 4; 3(b), p. 5; 3(c), p. 5",
+     "note": "The amount is from the prospectus; the policy wording refers to the sum mentioned in the policy schedule."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Zero Depreciation, Return to Invoice, Consumable Expenses, Helmet Cover, NCB Retention Cover, Engine Protector and Daily Conveyance Benefit",
+     "quote": "Two Wheeler Package Policy-Add on Covers ... 1. Zero Depreciation ... 2. Return to Invoice ... 3. Consumable Expenses ... 4 Helmet Cover ... 5 NCB Retention Cover ... 6 Engine Protector ... 7 Daily Conveyance Benefit",
+     "clause": "p. 24; p. 24; p. 25; p. 26; 4, p. 26; 5, p. 27; 6, p. 27; 7,",
+     "note": "These covers are add-ons and are applicable only if shown on the policy schedule."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Main motor exclusions include wear and tear, accessories theft unless vehicle is stolen, consequential loss/depreciation, mechanical/electrical breakdown, breach of limitation as to use, no valid licence, drugs or liquor, war/mutiny/nuclear risks, driver-clause breach and contractual liability.",
+     "quote": "Any loss or damage to the vehicle and/ or its accessories will not be covered if caused by the following: • Normal wear, tear and general ageing of vehicle • Loss of accessories by burglary, housebreaking or theft unless the vehicle is stolen at the same time. • Consequential loss, depreciation • ...",
+     "clause": "p. 2",
+     "note": "The consolidated wording here is from the prospectus; the policy wording also contains these categories across Section ..."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV based on manufacturer’s listed selling price adjusted for depreciation; treated as Market Value for TL/CTL",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the Insured vehicle. The IDV of the vehicle (and side car/ accessories, if any, fitted to the vehicle) is to be fixed ...",
+     "clause": "p. 2; p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-package-policy-irdan141rp0035v03201920/document/14770"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-package-policy-irdan141rp0035v03201920/document/14775"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-package-policy-irdan141rp0035v03201920/document/24819"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-package-policy-irdan141rp0035v03201920/document/26906"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2020-01-30",
+   "summary": "This is a two wheeler package policy covering compulsory third-party liability and own damage to the insured vehicle based on IDV. It includes owner-driver personal accident cover of Rs. 15,00,000 and offers add-ons such as Zero Depreciation, Return to Invoice, Consumable Expenses, Helmet Cover, NCB Retention Cover, Engine Protector and Daily Conveyance Benefit.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0036V03201920",
+   "name": "Two Wheeler Standalone Own Damage Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-two-wheeler",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-standalone-own-damage-policy-irdan141rp0036v03201920",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year",
+     "quote": "Policy Period: Own Damage- 1 Years",
+     "clause": "p. 1",
+     "note": "From the prospectus; the wording leaves the dates to the schedule."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately; theft within 48 hours to police and insurer",
+     "quote": "Notice of claim must be given by you to Us immediately after an actual or potential loss begins or as soon as reasonably possible after actual loss or potential loss begins. ... If the claim is for theft, insured should report to the police as well as insurer within 48 hours from theft and file a ...",
+     "clause": "5(d)(iv), p. 13; 5(d)(iii), p. 13; 5(d)(i), p. 12; 5(d)(ii),",
+     "note": "The call centre is open 9 am to 8 pm, Monday to Saturday. The prospectus also gives claims@rahejaqbe.com and ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, registration certificate, policy copy, driving licence; FIR for theft",
+     "quote": "Completed & Signed claim form along with supporting documents. Minimum documents required are as below: o Registration Certificate o Policy Copy o Driving License o Claim Form ... In the event of theft, a copy of FIR or written acknowledgement from the Police Authority.",
+     "clause": "p. 7",
+     "note": "From the prospectus; additional documents may be called for."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "30 days from the last document, or interest at 2% above bank rate",
+     "quote": "In the event the claim is not settled within 30 days, the Company shall be liable to pay interest at a rate, which is 2% above the bank rate from the date of receipt of last relevant and necessary document from the insured/ claimant by Company till the date of actual payment.",
+     "clause": "5(d)(vii), p. 13"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Wear and tear, breakdown, consequential loss, drunk or unlicensed driving, use outside the Limitations as to Use, war, nuclear risks",
+     "quote": "a) Consequential Loss, depreciation, wear and tear, mechanical or electrical breakdown failures or breakages; ... b) Damage to tyres and tubes unless the vehicle is damaged at the same time ... c) Loss of or damage to accessories by burglary, housebreaking or theft unless the vehicle is Stolen at ...",
+     "clause": "5(a), p. 4; 5(b), p. 4; 5(c), p. 4; 5(d), p. 4; p. 5; 5(a), "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "1800-102-7723 or complaints@rahejaqbe.com, reply within 10 days; IGMS or Ombudsman after 30 days",
+     "quote": "Call Us 24*7 toll free helpline 1800-102-7723 ... Email Us at - complaints@rahejaqbe.com ... Write to Us at: The Grievance Cell ... Please visit Our website at www.rahejaqbe.com to know the contact details of the Grievance Redressal Officer. ... We will send Our response within a period of 10 days ...",
+     "clause": "p. 33; p. 35"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Fire, theft, riot, earthquake, flood and storm, accidents, malicious act, terrorism, transit, landslide",
+     "quote": "I. By fire, explosion, self- ignition or lightning; II. By burglary, housebreaking or theft; III. By riot and strike; IV. By earthquake (fire and shock damage); V. By flood, typhoon, hurricane, storm, tempest, inundation, cyclone, hailstorm or frost; VI. By accidental external means; VII. By ...",
+     "clause": "p. 3",
+     "note": "Covers the vehicle and its accessories whilst thereon. Protection and removal to the nearest repairer is paid up to Rs. ..."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Standalone own damage (third party cover needed separately)",
+     "quote": "This policy is designed to cover the loss or damage to the vehicle itself. The standalone Own Damage Policy shall be offered only to those who already have a TP cover.",
+     "clause": "p. 1"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Not included: a separate TP cover is required",
+     "quote": "This policy is designed to cover the loss or damage to the vehicle itself. The standalone Own Damage Policy shall be offered only to those who already have a TP cover.",
+     "clause": "p. 1"
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "Listed selling price less 5% (up to 6 months) to 50% (4 to 5 years)",
+     "quote": "The Insured's Declared Value (IDV) of the vehicle will be deemed to be the 'SUM INSURED' ... fixed on the basis of the manufacturer's listed selling price of the brand and model of the vehicle insured at the commencement of insurance/renewal and adjusted for depreciation ... Notexceeding6months | ...",
+     "clause": "p. 5; p. 5",
+     "note": "The vehicle is a constructive total loss if retrieval and repair cost exceeds 75% of the IDV."
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Rubber, plastic, tyres, batteries 50%; fibreglass 30%; glass nil; other parts nil to 50% by age",
+     "quote": "Forallrubber/nylon/plasticparts tyres tubesandbatteries . , , | 50% ... Forfibreglasscomponents . | 30% ... Forallpartsmadeofglass . | Nil ... Notexceeding6months | Nil ... Exceeding6monthsbutnotexceeding1year | 5% ... Exceeding10years | 50% ... In the case of painting, the depreciation rate of 50% ...",
+     "clause": "p. 3; 4, p. 3; 5, p. 4",
+     "note": "Other parts: 5% (6 months to 1 year), 10% (1 to 2 years), 15% (2 to 3), 25% (3 to 4), 35% (4 to 5), 40% (5 to 10 ..."
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "20% to 50% for 1 to 5 claim-free years",
+     "quote": "NoClaimmadeorpendingduringtheprecedingfullyearofinsurance | 20% ... NoClaimmadeorpendingduringthepreceding2consecutiveyearsof insurance | 25% ... NoClaimmadeorpendingduringthepreceding3consecutiveyearsof insurance | 35% ... NoClaimmadeorpendingduringthepreceding4consecutiveyearsof insurance | 45% ...",
+     "clause": "p. 10",
+     "note": "No NCB when a policy is not renewed within 90 days of expiry; NCB follows the insured, not the vehicle."
+    },
+    "deductible": {
+     "label": "Voluntary deductible",
+     "say": "None unless opted: Rs 500, 750, 1000, 1500 or 3000",
+     "quote": "If insured for a higher deductible value, discount shall be allowed as per following slab: ... Rs 500 | 5% ontheODPremium subject tomaximum of Rs 50 ... Rs 750 | 10% ontheODPremium subject tomaximum ofRs 75 ... Rs 1000 | 15% ontheODPremium subject tomaximum ofRs 125 ... Rs 1500 | 20% ontheODPremium ...",
+     "clause": "p. 4",
+     "note": "Discounts from 5% (up to Rs 50) for Rs 500 to 25% (up to Rs 250) for Rs 3000, from the prospectus; the wording's ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Zero depreciation, return to invoice, consumables, helmet, NCB retention, engine protector, daily conveyance, pay as you drive, roadside assistance",
+     "quote": "1. Zero Depreciation- Standalone Own Damage Policy- Two-Wheeler ... 2. Return to Invoice- Standalone Own Damage Policy- Two-Wheeler ... 3. Consumable Expenses- Standalone Own Damage Policy- Two-Wheeler ... 4. Helmet Cover- Standalone Own Damage Policy- Two-Wheeler ... 5. NCB Retention Cover- ...",
+     "clause": "p. 23; p. 24; p. 25; p. 26; p. 26; 6, p. 27; 7, p. 28; 8, p.",
+     "note": "Roadside assistance tows up to 50 kms; helmet cover has a deductible of 5% of the helmet sum insured, minimum Rs 100; ..."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Wear and tear, breakdown, drunk or unlicensed driving, hire or reward, racing, motor trade",
+     "quote": "a) Consequential Loss, depreciation, wear and tear, mechanical or electrical breakdown failures or breakages; ... under the influence of intoxicating liquor or drugs ... holding a valid and effective Driving license at the time of the accident ... a) Hire or Reward ... b) Carriage of goods (other ...",
+     "clause": "5(a), p. 4; 5(d), p. 4; 5(a), p. 10; 5(a), p. 10; 5(b), p. 1",
+     "note": "Tyre and tube damage, when the vehicle is damaged at the same time, is limited to 50% of the replacement cost."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV (treated as market value for total loss)",
+     "quote": "The Insured's Declared Value (IDV) of the vehicle will be deemed to be the 'SUM INSURED' for the purpose of this policy ... IDV shall be treated as the 'Market Value' throughout the Policy period without any further depreciation for the purpose of total loss (TL) / Constructive Total Loss (CTL) ...",
+     "clause": "p. 5; p. 5"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-standalone-own-damage-policy-irdan141rp0036v03201920/document/14768"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-standalone-own-damage-policy-irdan141rp0036v03201920/document/14770"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-standalone-own-damage-policy-irdan141rp0036v03201920/document/39505"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-standalone-own-damage-policy-irdan141rp0036v03201920/document/14771"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Raheja QBE's Two Wheeler Standalone Own Damage Policy covers loss of or damage to the insured two-wheeler from fire, theft, natural perils, riot, terrorism, accidents and transit, for a 1 year period, and is offered only to those who already have a third party cover. The IDV is the sum insured, no claim bonus runs from 20% to 50%, and nine add-ons are offered, including zero depreciation, return to invoice, engine protector and roadside assistance.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0037V03201920",
+   "name": "Two Wheeler Bundled Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "motor-two-wheeler",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-bundled-policy-irdan141rp0037v03201920",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Own Damage- 1 Years & Third Party- 5 Years",
+     "quote": "Policy Period: Own Damage- 1 Years & Third Party- 5 Years",
+     "clause": "p. 1",
+     "note": "From the prospectus; the policy wording defines the policy period by reference to the schedule."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately/as soon as reasonably possible; theft within 48 hours",
+     "quote": "If the claim is for theft, insured should report to the police as well as insurer within 48 hours from theft and file a FIR and obtain copy of the FIR or written acknowledgment from the police authority. ... Notice of claim must be given by you to us immediately after an actual or potential loss ...",
+     "clause": "3(III), p. 11; 3(IV), p. 12"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form and supporting documents including RC, policy copy, driving licence, FIR/theft papers and death or disability papers where applicable",
+     "quote": "Completed & Signed claim form along with supporting documents. Minimum documents required are as below: o Registration Certificate o Policy Copy o Driving License o Claim Form In the event of theft, a copy of FIR or written acknowledgement from the Police Authority i.e. Police Information Report ...",
+     "clause": "p. 7",
+     "note": "From the prospectus; the wording also says additional information and assistance may be required."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "30 days from receipt of last relevant and necessary document; interest 2% above bank rate thereafter",
+     "quote": "In the event the claim is not settled within 30 days, the Company shall be liable to pay interest at a rate, which is 2% above the bank rate from the date of receipt of last relevant and necessary document from the insured/ claimant by Company till the date of actual payment.",
+     "clause": "3(VII), p. 12"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Key exclusions include wear and tear/mechanical breakdown, tyres and tubes unless the vehicle is also damaged, accessory theft unless the vehicle is stolen, intoxication, outside geographical area, contractual liability, use outside limitations, unauthorised driver, nuclear/radiation, war and sanctions.",
+     "quote": "Consequential loss, depreciation, wear and tear, mechanical or electrical breakdown failures or breakages; ... Damage to tyres and tubes unless the vehicle is damaged at the same time in which case the liability of the Company shall be limited to 50% of the cost of replacement. ... Loss of or ...",
+     "clause": "5, p. 2; p. 5; 3(a), p. 5; 3(b), p. 5"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Call 1800-102-7723, email complaints@rahejaqbe.com or write to the Grievance Cell; Ombudsman after 30 days if not satisfied",
+     "quote": "Call us 24*7 toll free helpline 1800-102-7723 Email us at complaints@rahejaqbe.com Write to us at: The Grievance Cell, Raheja QBE General Insurance Co. Ltd., Ground Floor, P&G Plaza, Cardinal Gracious Road, Chakala, Andheri East, Mumbai- 400099 ... Please visit our website at www.rahejaqbe.com to ...",
+     "clause": "p. 25; p. 25"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Own-damage perils, third-party death/injury and property damage, and owner-driver personal accident cover",
+     "quote": "The Company will indemnify the Insured against loss or damage to the vehicle Insured hereunder and/or its accessories whilst thereon I) By fire, explosion, self- ignition or lightning; II) By burglary, housebreaking or theft; III) By riot and strike; IV) By earthquake (fire and shock damage); V) By ...",
+     "clause": "Section I, p. 1; 1(i), p. 3; 1(ii), p. 3; Section III, p. 4"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Bundled third-party liability plus own damage",
+     "quote": "This policy is designed to cover the compulsory Third Party Liability as required by Motor Vehicles Act, together with loss or damage to the vehicle itself.",
+     "clause": "p. 1",
+     "note": "The product is a bundled two-wheeler policy, not a standalone own-damage or third-party-only policy."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Covers third-party death/bodily injury and third-party property damage, subject to schedule limits",
+     "quote": "Subject to the limits of liability as laid down in the schedule hereto, the Company will indemnify the insured in the event of an accident caused by or arising out of the use of the insured vehicle against all sums which the insured shall become legally liable to pay in respect of ... death of or ...",
+     "clause": "1, p. 3; 1(i), p. 3; 1(ii), p. 3",
+     "note": "The provided wording refers to the schedule for limits; it does not print an unlimited death or injury limit in the ..."
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "IDV is the sum insured; TL/CTL liability up to IDV less wreck, CTL if cost exceeds 75% of IDV",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the Insured vehicle. The IDV of the vehicle (and side car/ accessories, if any, fitted to the vehicle) is to be fixed ...",
+     "clause": "p. 2; p. 3; 3(a)(ii), p. 6"
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Parts: 50% rubber/nylon/plastic/tyres/tubes/batteries, 30% fibre glass, Nil glass; other parts Nil to 50% by vehicle age; painting 50% on material cost",
+     "quote": "Subject to a deduction for depreciation at the rates mentioned below in respect of parts of the vehicle replaced; 1. For all rubber/ nylon/ plastic parts, tyres, tubes and batteries | 50% 2. For fibre glass components | 30% 3. For all parts made of glass | Nil ... AGE OF VEHICLE | % OF DEPRECIATION ...",
+     "clause": "Section I, p. 1; 4, p. 1; 5, p. 2"
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "20% to 50% discount on Own Damage Premium after claim-free years",
+     "quote": "No Claim Bonus (NCB) can be earned only in the Own Damage Section of the policy. An insured becomes entitled to NCB only at renewal of a policy after the expiry of the full duration of 12 months. ii. No Claim Bonus, wherever applicable, will be as per the following table: All Type of Vehicles | ...",
+     "clause": "3(e)(i), p. 10",
+     "note": "The wording prints the 50% row as 'preceding 2 consecutive years of insurance', which appears inconsistent with the ..."
+    },
+    "deductible": {
+     "label": "Voluntary deductible",
+     "say": "Optional Rs 500, Rs 750, Rs 1000, Rs 1500 or Rs 3000",
+     "quote": "If insured for a higher deductible value, discount shall be allowed as per following slab: Voluntary Deductible | Discount Rs 500 | 5% on the OD Premium subject to maximum of Rs 50 Rs 750 | 10% on the OD Premium subject to maximum of Rs 75 Rs 1000 | 15% on the OD Premium subject to maximum of Rs ...",
+     "clause": "p. 6",
+     "note": "From the prospectus; it applies only if the insured chooses the voluntary deductible."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Rs. 15,00,000 annual owner-driver PA; 100% for death/PTD or two-limb/two-eye losses, 50% for one limb/eye",
+     "quote": "Personal Accident Cover for Owner Driver for Rs. 15,00,000 (Annual) ... Details of Injury | Scale of compensation i) Death | 100% ii) Loss of two limbs or sight of two eyes or one limb and sight of one eye. | 100% iii) Loss of one limb or sight of one eye | 50% iv) Permanent total disablement from ...",
+     "clause": "p. 1; Section III, p. 4; 3(a), p. 5; 3(b), p. 5; 3(c), p. 5",
+     "note": "The prospectus also says there is no need for a separate PA cover if the owner-driver already has 24-hour PA cover ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Optional IMT endorsements include geographical extension, PA covers, electrical/electronic fittings, loss of accessories and legal liability to paid driver/conductor/cleaner",
+     "quote": "IMT.1 EXTENTION OF GEOGRAPHICAL AREA ... In consideration of the payment of an additional premium ... IMT 15. PERSONAL ACCIDENT COVER TO THE INSURED OR ANY NAMED PERSON OTHER THAN PAID DRIVER OR CLEANER In consideration of the payment of an additional premium ... IMT.16. PERSONAL ACCIDENT TO ...",
+     "clause": "p. 13; p. 17; p. 18; p. 18; p. 19; p. 21; p. 23; p. 22",
+     "note": "These are endorsements/additional-premium covers in the policy wording; applicability depends on the policy schedule."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Wear and tear, breakdown, use outside limitations, no valid licence, drunk/drugged driving, war/nuclear risks, contractual liability, accessory theft unless vehicle stolen, outside geographical area and wrong driver",
+     "quote": "Normal wear, tear and general ageing of vehicle Loss of accessories by burglary, housebreaking or theft unless the vehicle is stolen at the same time. Consequential loss, depreciation Mechanical and electrical breakdown Vehicle being used otherwise than in accordance with “Limitation as to Use” as ...",
+     "clause": "p. 2; p. 5; 3(b), p. 5",
+     "note": "The no-valid-licence wording is taken from the prospectus because the policy wording refers to the Driver’s clause but ..."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV based on manufacturer’s listed selling price less depreciation; treated as Market Value for TL/CTL",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the Insured vehicle. The IDV of the vehicle (and side car/ accessories, if any, fitted to the vehicle) is to be fixed ...",
+     "clause": "p. 2; p. 3"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-bundled-policy-irdan141rp0037v03201920/document/14773"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-bundled-policy-irdan141rp0037v03201920/document/24832"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-bundled-policy-irdan141rp0037v03201920/document/14772"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/two-wheeler-bundled-policy-irdan141rp0037v03201920/document/39506"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2020-03-05",
+   "summary": "This is a bundled two-wheeler motor policy with own-damage cover for 1 year and third-party cover for 5 years. It covers loss or damage to the insured vehicle, third-party liability and owner-driver personal accident cover of Rs. 15,00,000.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0040V01202021",
+   "name": "The Raheja QBE General Insurance Co Ltd Bharat Sookshma Udyam Suraksha",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/the-raheja-qbe-general-insurance-co-ltd-bharat-sookshma-udyam-suraksha-irdan141rp0040v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0041V01202021",
+   "name": "Raheja QBE Bharat Griha Raksha",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "home",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/raheja-qbe-bharat-griha-raksha-irdan141rp0041v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN141RP0042V01202021",
+   "name": "The Raheja QBE General Insurance Co Ltd Bharat Laghu Udyam Suraksha",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/the-raheja-qbe-general-insurance-co-ltd-bharat-laghu-udyam-suraksha-irdan141rp0042v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "RQBHLGP26042V022526",
+   "name": "Group Health Insurance",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "group-health",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-health-insurance-rqbhlgp26042v022526",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Individual basis; Floater basis",
+     "quote": "On Individual basis – SI shall apply to each individual family member On Floater basis – SI shall apply to the entire family",
+     "clause": "2, p. 1",
+     "note": "These are coverage bases printed in the prospectus, not named plan labels."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 Year",
+     "quote": "Period of Insurance 1 Year",
+     "clause": "p. 6",
+     "note": "From the prospectus."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 24 hours for emergency hospitalization or before discharge, whichever is earlier; at least 48 hours before planned hospitalization.",
+     "quote": "Within 24 hours from the date of emergency hospitalization required or before the Insured person’s discharge from Hospital, whichever is earlier. At least 48 hours prior to admission in Hospital in case of a planned Hospitalization.",
+     "clause": "7.3, p. 44"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, medical records and bills, prescriptions, consultation and investigation papers, applicable police/death/disability documents, KYC and bank details.",
+     "quote": "1 | Claim form duly completed in all respects | √ | √ | √ | √ | √ ... 2 | Medical Case History / Summary | √ | X | √ | √ | √ 3 | Medical Records (Optional Documents may be asked on need basis: Indoor case papers, OT notes, PAC notes etc.) | √ | X | √ | √ | √ 4 | Original Hospital Main Bill | √ | X ...",
+     "clause": "Row 1, p. 45; Row 2, p. 45",
+     "note": "The table applies documents by claim type and also says additional documents may be called for case by case."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; if investigated, 30 days to investigate and 45 days to settle.",
+     "quote": "The Company shall settle or reject a claim, as may be the case, within 15 days from the date of receipt of last necessary document. ... where the circumstances of a claim warrant an investigation in the opinion of the Company, it shall initiate and complete such investigation at the earliest, in ...",
+     "clause": "7.7(i), p. 47; 7.7(iii), p. 47",
+     "note": "Delay beyond the stipulated period carries interest at 2% above bank rate."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "12-month specific illness waiting period; domiciliary exclusions for listed conditions; AYUSH outpatient and preventive/rejuvenation treatments not paid",
+     "quote": "Expenses related to the treatment of the listed conditions, surgeries/treatments shall be excluded until the expiry of 12 months of continuous coverage after the date of inception of the first policy with the Insurer. This exclusion shall not be applicable for claims arising due to an accident. ... ...",
+     "clause": "p. 39; A.2, p. 11; 4.3.3, p. 15",
+     "note": "The 12-month specific illness waiting period is not applicable for claims arising due to an accident."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First contact Raheja QBE customer care or a branch; then the grievance officer at complaintsofficer@rahejaqbe.com.",
+     "quote": "In case of any grievance the Insured Person may contact the company through Website: | www.rahejaqbe.com Toll free: | 1800-102- 7723 (9 am to 8 pm, Monday to Saturday) E-mail: | customercare@rahejaqbe.com ... If Insured person is not satisfied with the redressal of grievance through one of the ...",
+     "clause": "8, p. 56; p. 57"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered.",
+     "clause": "p. 40",
+     "note": "Does not apply if the insured person has continuous coverage for more than twelve months."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36/24/12 months",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36/24/12 months of continuous coverage after the date of inception of the first policy with insurer.",
+     "clause": "Excl01, p. 39",
+     "note": "The wording prints 36/24/12 months; the applicable period depends on the policy terms."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "12 months",
+     "quote": "Expenses related to the treatment of the listed conditions, surgeries/treatments shall be excluded until the expiry of 12 months of continuous coverage after the date of inception of the first policy with the Insurer.",
+     "clause": "p. 39",
+     "note": "This exclusion does not apply for claims arising due to an accident."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Benign ENT disorders, tonsillectomy, adenoidectomy, mastoidectomy, tympanoplasty, hysterectomy, benign tumours/cysts/polyps, benign prostate hypertrophy, cataract, ulcers, gout and rheumatism, hernia, hydrocele, arthritis, piles/fissures/fistula, pilonidal sinus/sinusitis, spinal disc/spinal diseases, calculi and varicose veins/ulcers.",
+     "quote": "List of applicable disease for 12 months waiting period are: i) Benign ENT disorders ii) Tonsillectomy iii) Adenoidectomy iv) Mastoidectomy v) Tympanoplasty vi) Hysterectomy vii) All internal or external benign tumors, cyst, sinus, polyps of any kind including benign breast lump viii) Benign ...",
+     "clause": "p. 39"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "sixty continuous months",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no claim shall be contestable by the insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud. This period of sixty continuous months is ...",
+     "clause": "7.34, p. 55",
+     "note": "Enhanced sum insured gets a separate sixty-month period from the date of enhancement for enhanced limits."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Can port to other insurers with accrued continuity benefits in waiting periods.",
+     "quote": "The Insured Person will have the option to port the Policy to other insurers as per extant Guidelines related to portability. If such person is presently covered and has been continuously covered without any lapses under any health insurance plan with an Indian General/Health insurer as per ...",
+     "clause": "7.30, p. 54",
+     "note": "Portability benefit is limited to the extent of previous sum insured and accrued bonus as part of base sum insured."
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Yes, maximum age: no limit and ordinarily renewable.",
+     "quote": "Age Limit | Adults covered from the age of 18 yrs. Maximum Age: No Limit ... The Policy shall ordinarily be renewable except on grounds of fraud, moral hazard, misrepresentation by the insured person provided that the policy is not withdrawn",
+     "clause": "2, p. 1; 7.31, p. 54",
+     "note": "The wording does not use the phrase lifelong renewal, but states no maximum age and ordinary renewability."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "All medical treatment for the purpose of this insurance will have to be taken in India only.",
+     "clause": "7.19, p. 50"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "thirty days",
+     "quote": "The insured shall be allowed a period of thirty days from date of receipt of the Policy, whether received electronically or otherwise, to review the terms and conditions of the Policy.",
+     "clause": "7.35, p. 55",
+     "note": "Applicable at inception of the policy and not on renewals or at the time of porting."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days for monthly",
+     "quote": "A Grace Period of 30 days is available for Renewal of the Policy. ... The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where premium payment mode is monthly and thirty days in all other cases.",
+     "clause": "7.24, p. 51",
+     "note": "The premium instalment table also states yearly, half yearly and quarterly have 30 Days and monthly has 15 Days."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Adults from 18 yrs, maximum age no limit; child from 91 Days upto 25 yrs.",
+     "quote": "Age Limit | Adults covered from the age of 18 yrs. Maximum Age: No Limit Child covered: From 91 Days upto the age of 25 yrs (no upper age limit for widow daughter and disabled child)",
+     "clause": "2, p. 1",
+     "note": "From the prospectus."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Home care, organ donor, health check-up, maternity, baby day one, pre/post natal, reinstatement/recharge, ambulances, corporate buffer, outpatient, wellness and other add-on covers.",
+     "quote": "Addon covers ... 3 | Home Care treatment | ... 4 | Organ Donor Cover | ... 5 | Health Check up | ... 6 | Maternity a) With 9 months waiting period b) Without 9 months waiting period | ... 7 | Baby Day One cover | ... 8 | Pre and Post Natal Expenses | ... 9 | Reinstatement of Sum Insured | ... 10 | ...",
+     "clause": "p. 2",
+     "note": "The prospectus states these can be opted in combination with base cover by paying premium for the opted cover."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Coverage is not available during the grace period; instalment policies are stated to get coverage during grace if premium is paid.",
+     "quote": "At the end of the policy period, the policy shall terminate and can be renewed within the Grace Period to maintain continuity of benefits without Breakin Policy. Coverage is not available during the grace period. ... Any Illness, disease or condition contracted during Grace Period will not be ...",
+     "clause": "7.31, p. 54; 7.24, p. 51",
+     "note": "The wording contains these statements in different clauses; this is not marked as a document conflict because both are ..."
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Optional maternity cover for first two living children; waiting period as mentioned in Policy Schedule, unless waiver is opted.",
+     "quote": "If Insured has opted for this Cover, we will pay the Maternity Expenses incurred towards the delivery of a baby and/or treatment related to any complication of pregnancy or medically necessary termination. This is up to the Sum Insured opted by Insured and as mentioned in the Policy Schedule ...",
+     "clause": "5.4, p. 17",
+     "note": "Maternity expenses are otherwise listed as an exclusion that can be waived off on payment of additional premium."
+    },
+    "ped_cover_group": {
+     "label": "Pre-existing diseases",
+     "say": "No day-one PED cover unless waived; otherwise excluded for 36/24/12 months.",
+     "quote": "Exclusions* (which can be waived off on payment of additional premium) ... Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36/24/12 months of continuous coverage after the date of inception of the first policy with ...",
+     "clause": "p. 39; Excl01, p. 39",
+     "note": "The policy does not state a general day-one PED cover for all groups."
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Available at network providers, subject to pre-authorization by the Company or authorized TPA.",
+     "quote": "Treatment may be taken in a network provider and is subject to pre authorization by the Company or its authorized TPA. ... In case of denial of cashless access, the insured person may obtain the treatment as per treating doctor’s advice and submit the claim documents to the Company / TPA for ...",
+     "clause": "7.1(i), p. 43; 7.1(ii), p. 44"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "Company or authorized TPA; TPA does not settle or reject claims.",
+     "quote": "Treatment may be taken in a network provider and is subject to pre authorization by the Company or its authorized TPA. ... Servicing of claims, i.e., claim admissions and assessments, under this Policy by way of pre-authorization of cashless treatment or processing of claims other than cashless ...",
+     "clause": "7.1(i), p. 43; 7.9, p. 48"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, floater basis available.",
+     "quote": "On Floater basis – SI shall apply to the entire family ... Family Floater - means a Policy described as such in the Policy Schedule where You and Your Dependents named in the Policy Schedule are covered under this Policy as at the Commencement Date. The Sum Insured for a Family Floater is the ...",
+     "clause": "2, p. 1; p. 3"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-health-insurance-rqbhlgp26042v022526/document/14707"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-health-insurance-rqbhlgp26042v022526/document/28708"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-health-insurance-rqbhlgp26042v022526/document/14705"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-health-insurance-rqbhlgp26042v022526/document/14662"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2021-03-26",
+   "summary": "This is a group health indemnity policy with in-patient hospitalization, day care, domiciliary hospitalization, pre-hospitalization and post-hospitalization covers subject to the policy schedule. Sum insured is from Rs. 25,000 to Rs. 1 crore and the policy has individual and floater bases.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "RQBHLGP26045V032526",
+   "name": "Hospital Daily Cash - Group",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "hospital-cash",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/hospital-daily-cash-group-rqbhlgp26045v032526",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, within 7 days of the event",
+     "quote": "must notify Us immediately at the call centre or in writing within seven (7) days of occurrence of such event. ... immediately but not later than 15 days of event, to avail the Claim.",
+     "clause": "7.6, p. 22; 7.7, p. 22",
+     "note": "Delay can be accepted in hardship, but no proof is accepted later than one year after the loss."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, discharge summary, final hospital bill, death certificate and MLC/FIR/post mortem if applicable, KYC, cancelled cheque, proof of loss of income if opted",
+     "quote": "1. Claim Form Duly Filled and Signed (Original) 2. Copy of attested Hospital summary / Discharge Summary / Death Summary wherever applicable. 3. Final Hospital Bill with Bill break up and receipt (photocopy) 4. Copy of attested Death Certificate issued by Hospital and Local Authority, if ...",
+     "clause": "7.7, p. 22"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from the last necessary document; 45 days if investigated",
+     "quote": "We shall ordinarily settle a Claim including rejection within 15 days of the receipt of the last \"necessary\" documents. However, where the circumstances of a claim warrant an investigation it shall initiate and complete such investigation at the earliest, in any case not later than 15 days from the ...",
+     "clause": "7.10, p. 23",
+     "note": "Interest at 2% above the Bank Rate on delay."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Pre-existing diseases for 36 months, listed conditions for 12 months, first 30 days, maternity, diagnostic admissions, rest cure, cosmetic surgery, professional hazardous sports, substance abuse, infertility, OPD, treatment outside India, day care, babies below 91 days, self-inflicted injury",
+     "quote": "Pre-Existing Diseases (Code- Excl01) ... excluded until the expiry of 36 months of continuous coverage ... Specific Waiting Period: (Code- Excl02) ... excluded until the expiry of 12 months of continuous coverage ... First Thirty Days Waiting Period (Code- Excl03) ... Expenses related to the ...",
+     "clause": "4.1.1, p. 10; 4.1.1(a), p. 10; 4.1.2, p. 11; 4.1.2(a), p. 11",
+     "note": "The waiting periods (Excl01 to Excl03) and maternity can be waived for an additional premium; clause 2.2.5 is the ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer care (1800-102-7723, customercare@rahejaqbe.com), then complaintsofficer@rahejaqbe.com, then grievancehead@rahejaqbe.com",
+     "quote": "In case of any grievance the Insured Person may contact the company through Website: www.rahejaqbe.com Toll free: 1800-102- 7723 (9 am to 8 pm, Monday to Saturday) E-mail: customercare@rahejaqbe.com ... Insured person may also approach the grievance cell at any of the company's branches with the ...",
+     "clause": "p. 23; p. 24; Excl14, p. 3",
+     "note": "Senior citizens: seniorcitizencare@rahejaqbe.com. Escalation levels from the CIS. Then Bima Bharosa or the Insurance ..."
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered.",
+     "clause": "4.1.3, p. 11",
+     "note": "Not applied with continuous coverage of more than twelve months. Can be waived for an additional premium."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer. ... The Company shall not be liable to make any payment unless opted ...",
+     "clause": "4.1.1(a), p. 10; 4.1, p. 10",
+     "note": "Can be waived for an additional premium. The 36 months also apply to age-related osteoarthritis and osteoporosis, ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "12 months",
+     "quote": "Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be excluded until the expiry of 12 months of continuous coverage after the date of inception of the first policy with the Insurer. This exclusion shall not be applicable for claims arising due to an accident.",
+     "clause": "4.1.2(a), p. 11",
+     "note": "36 months for age-related osteoarthritis and osteoporosis, schizophrenia, psychosis and dissociative and conversion ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Pancreatitis and stones, cataract and eye disorders, prostate and hydrocele, gynaecological conditions, piles and fistula, hernia, joint and spine disorders, chronic kidney disease, varicose veins, benign tumours and cysts, GI ulcers, ENT surgery, genito-urinary surgery, spinal disorders",
+     "quote": "List of applicable disease for 12 months waiting period are: • Pancreatitis and stones in biliary and urinary system • Cataract, glaucoma and other disorders of lens, disorders of retina • Hyperplasia of prostate, hydrocele and spermatocele • Abnormal utero-vaginal bleeding, female genital ...",
+     "clause": "4.1.2(e), p. 11"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "60 months",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no claim shall be contestable by the insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud.",
+     "clause": "6.2.22, p. 20",
+     "note": "The CIS says five continuous years."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Yes, apply 45 to 60 days before the due date; waiting-period credit carried over",
+     "quote": "The insured person will have the option to port the policy to other insurers by applying to such insurer to port the entire policy along with all the members of the family, if any, at least 45 days before, but not earlier than 60 days from the premium due date of his/her existing policy as per ...",
+     "clause": "6.2.4, p. 16",
+     "note": "Members leaving the group can migrate to the insurer's individual plans with continuity benefits, subject to ..."
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Excl04 to Excl17 (investigation, rest cure, obesity, gender change, cosmetic, hazardous sports, breach of law, excluded providers, substance abuse, spas, supplements, refractive error, unproven treatment, infertility) plus OPD, circumcision, stem cell, treatment outside India, dental, war, external congenital anomaly, spectacles and hearing aids, home equipment, babies below 91 days, day care, organ donation, self-inflicted injury",
+     "quote": "Investigation & Evaluation (Code- Excl04) ... Rest Cure, rehabilitation and respite care (Code- Excl05) ... Obesity/ Weight Control(Code- Excl06) ... Change-of-Gender treatments: (Code- Excl07) ... Cosmetic or plastic Surgery: (Code- Excl08) ... Hazardous or Adventure sports: (Code- Excl09) ... ...",
+     "clause": "5.1, p. 12; 5.2, p. 12; 5.3, p. 12; 5.4, p. 12; 5.5, p. 12; ",
+     "note": "Maternity (Excl18) is in the list that can be waived for an additional premium (Maternity cover). The CIS adds venereal ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India, except International Emergency and Accidental Death benefits",
+     "quote": "This Policy covers for events within the territorial limits of India except for cover – International Emergency Benefit & Accidental Death Benefit. However, all payments under this Policy will only be made in Indian Rupees.",
+     "clause": "6.2.10, p. 17",
+     "note": "Both exceptions are optional covers. Cover is offered to residents of India and persons of Indian nationality."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days from receipt of the policy",
+     "quote": "The insured shall be allowed a period of thirty days from date of receipt of the Policy, whether received electronically or otherwise, to review the terms and conditions of the Policy.",
+     "clause": "6.2, p. 15",
+     "note": "At inception only, not on renewal or porting. The CIS says 'within 30 days from the beginning of the policy'."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days (15 days for monthly)",
+     "quote": "fifteen days where premium payment mode is monthly and thirty days in all other cases. ... Option 1 | Yearly | 30 Days ... Option 4 | Monthly | 15 Days",
+     "clause": "1.22, p. 3; 6.2.15(v), p. 19",
+     "note": "15 days for monthly instalments."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "91 days to 75 years",
+     "quote": "Age - A person shall be eligible to become an Insured Person if he/she is not younger ... than 91 days and not more than 75 years.",
+     "clause": "6.1.1, p. 14",
+     "note": "Dependent children from 3 months to 18 years; a male child up to 25 if a student and dependent; a female child until ..."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Accidental Death, Day Care Procedure Cash, Convalescence Benefit, Loss of Income, International Emergency Benefit, Maternity Cover, waiver of waiting periods",
+     "quote": "These Covers are optional and applicable only if opted for ... 2.2.1 ACCIDENTAL DEATH ... 2.2.2 DAY CARE PROCEDURE CASH ... 2.2.3 CONVALESCENCE BENEFIT ... 2.2.4 LOSS OF INCOME ... 2.2.5 INTERNATIONAL EMERGENCY BENEFIT ... 2.2.6 Maternity Cover ... EXCLUSIONS (Which Can be Waived off by Additional ...",
+     "clause": "2.2, p. 8; 2.2.1, p. 8; 2.2.2, p. 8; 2.2.3, p. 9; 2.2.4, p. ",
+     "note": "CIS limits: Accidental Death ten times the Daily Benefit up to Rs. 10,000; Day Care Procedure Cash three times up to ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Not covered unless the instalment is paid within the grace period",
+     "quote": "Coverage will not be available during the period for which no premium is received. ... Provided we the insurers shall offer coverage during the grace period, if the premium is paid in instalments during the policy period. ... We will not pay for any claim that occurs during the relaxation period ...",
+     "clause": "1.22, p. 3; 7.11(c), p. 23"
+    },
+    "daily_amount": {
+     "label": "Daily amount",
+     "say": "Daily Benefit as per schedule; twice for ICU and accident days",
+     "quote": "a) We will pay the Daily Benefit amount for the number of days Insured Person is Hospitalized; b) We will pay twice the Daily Benefit amount for each Day the Insured Person is admitted in an Intensive Care Unit, ... a) We will pay Twice the Daily Benefit amount for the number of days Insured Person ...",
+     "clause": "2.1.1, p. 8; 2.1.2, p. 8",
+     "note": "No rupee amounts are printed in this filing. A day partly in ICU is paid at twice the Daily Benefit. Accident ..."
+    },
+    "max_days": {
+     "label": "Maximum days",
+     "say": "ICU and accident cash: max 7 days, 15 days per policy period; others as per schedule",
+     "quote": "Incase ICU Hospitalization Twice the Daily Benefit limit, Per Day, Max for 7 Days and maximum for 15 days per policy period. ... Accidental Hospital Cash: Twice the Daily Benefit limit Per Day, Maximum for 7 Days and maximum for 15 days per policy period. ... Our maximum liability will be limited ...",
+     "clause": "Row 5, p. 1; 2.1.1, p. 8",
+     "note": "Limits for ICU and accident days are from the CIS; the number of days for ordinary sickness hospitalisation is in the ..."
+    },
+    "min_stay": {
+     "label": "Minimum stay",
+     "say": "Time deductible of 0, 1 or 2 days as chosen",
+     "quote": "Time Deductible: Option to select Zero Day, 1 Day or 2 Days' Time deductibles. Opted deductible shall apply on each and every admissible claim.",
+     "clause": "Row 5, p. 1",
+     "note": "A Day is 24 consecutive hours; the discharge day counts if more than 12 hours. The deductible does not apply to ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/hospital-daily-cash-group-rqbhlgp26045v032526/document/14719"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/hospital-daily-cash-group-rqbhlgp26045v032526/document/14715"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/hospital-daily-cash-group-rqbhlgp26045v032526/document/14677"
+    },
+    {
+     "kind": "proposal",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/hospital-daily-cash-group-rqbhlgp26045v032526/document/34262"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Hospital Daily Cash - Group is a group benefit policy that pays a fixed Daily Benefit for each day an insured person is in hospital, twice the Daily Benefit for each day in ICU or for accident hospitalisation. Entry is from 91 days to 75 years, with a 30-day initial waiting period, 12 months for listed illnesses and 36 months for pre-existing diseases, which can be waived for an additional premium.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "RQBHLGP26046V032526",
+   "name": "Group Loan Insurance",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "group-health",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-loan-insurance-rqbhlgp26046v032526",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Silver - 05 Critical Illness; Gold - 13 Critical Illness; Gold Plus- 15 Critical Illness; Diamond - 20 Critical Illness; Platinum - 25 Critical Illness",
+     "quote": "Critical Illnesses | Silver - 05 Critical Illness | Gold - 13 Critical Illness | Gold Plus- 15 Critical Illness | Diamond - 20 Critical Illness | Platinum - 25 Critical Illness",
+     "clause": "4, p. 6",
+     "note": "These named variants are for the Critical Illness benefit."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Minimum: 6 Months; Maximum: 5 Years; 1 year minimum if Critical Illness and/or Hospital Daily Cash is included",
+     "quote": "Minimum: 6 Months Maximum: 5 Years ... In case Scope of cover includes Section 2 - Critical Illness and/or Section 3 - Hospital Daily Cash minimum tenure of the policy will be 1 year.",
+     "clause": "p. 1; p. 1",
+     "note": "Policy wording defines Policy Period by the Policy Schedule; the printed term limits are in the prospectus."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Hospitalisation: within 48 hours, not later than discharge; diagnosis/procedure: within 10 days; claim event: within 30 days; written notice within 7 days and no later than 30 days",
+     "quote": "In case of Hospitalization, notify Us either at Our call center or in writing within 48 hours of the Hospitalization but not later than discharge from the Hospital. • In case of diagnosis or actual undergoing of procedure, notify Us either at the call center or in writing, within 10 days from the ...",
+     "clause": "p. 34; p. 35",
+     "note": "Section-specific claim clauses also state 30 days for Personal Accident, Critical Illness, Hospital Daily Cash and Loss ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, medical report/certificates, FIR/police report where applicable, policy schedule/certificate, death/postmortem/disability/discharge records, investigation reports and receipts, loan/amortization schedule, KYC/identity/age proof, NEFT/bank details, employer certificate for loss of job, and additional documents if required",
+     "quote": "1. Duly completed claim form; 2. Medical Practitioner’s Report; 3. First Information Report and Final Police report, wherever necessary; 4. Copy of Schedule/Certificate of Insurance 5. Death certificate, wherever applicable; 6. Investigation Reports like Laboratory test, X-rays and reports ...",
+     "clause": "1(c)(iv), p. 8; p. 19; 3, p. 26; 5, p. 26",
+     "note": "Documents differ by benefit section; the list combines the main documents required across Personal Accident, Critical ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; investigation cases settled within 45 days; delay interest at 2% above bank rate",
+     "quote": "I. The Company shall settle or reject a claim, as may be the case, within 15 days from the date of receipt of last necessary document. II. In the case of delay in the payment of a claim, the Company shall be liable to pay interest from the date of receipt of last necessary document to the date of ...",
+     "clause": "p. 36"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Main exclusions include the 90-day critical illness exclusion, PED exclusion, 30-day hospital cash sickness waiting period, specified disease/procedure waiting period, suicide/self-inflicted injury, war, breach of law, intoxicants, flying and adventure/racing activities, congenital external anomalies, childbirth-related critical illness, sterility/infertility, unproven treatment, and loss of job due to dishonesty/fraud/poor performance",
+     "quote": "Any claim with respect to any Critical Illness diagnosed prior to Policy start date or arising in the first 90 days of the Policy Period c) Any Pre-existing Disease; Injury or any complication arising therefrom. ... Waiting Period - An initial waiting period of 30 days from the commencement of the ...",
+     "clause": "p. 20; p. 24; 1(b), p. 9; 1(b), p. 10; 25(c)(iv), p. 21; 25(",
+     "note": "Exclusions vary by section; this list combines key waiting-period exclusions, standard exclusions and product-specific ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Contact Raheja QBE customer care/branch grievance cell first; if not satisfied, contact the grievance officer at complaintsofficer@rahejaqbe.com",
+     "quote": "In case of any grievance the Insured Person may contact the company through Website: | www.rahejaqbe.com Toll free: | 1800-102- 7723 (9 am to 8 pm, Monday to Saturday) E-mail: | customercare@rahejaqbe.com Telephone: 022 – 69155050 ... Insured person may also approach the grievance cell at any of ...",
+     "clause": "G, p. 37; p. 38"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days for Hospital Daily Cash sickness",
+     "quote": "Waiting Period - An initial waiting period of 30 days from the commencement of the Policy Period (or first Policy Period in case of renewal without break) is applicable for hospitalization due to Sickness only, under this Policy. ... Waiting Period: Insured event shall mean diagnosis of any ...",
+     "clause": "p. 24; 2, p. 12; p. 27",
+     "note": "Critical Illness has a more than 90 days waiting period. Involuntary Loss of Job has an initial waiting period of 90 ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Any Pre-existing Disease; Injury or any complication arising therefrom. Pre-existing Disease means any condition, aliment, injury or disease / critical illness / disability: 1. That is/are diagnosed by a physician within 36 months prior to the effective date of the policy issued by the insurer or ...",
+     "clause": "p. 20",
+     "note": "Coverage after 36 months is subject to the pre-existing disease being declared at application and accepted by the ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 Months; 36 months for listed joint replacement and osteoarthritis/osteoporosis",
+     "quote": "24 Months waiting period: ... 36 months waiting period applies for 1. Treatment for joint replacement unless arising from accident. 2. Age-related Osteoarthritis & Osteoporosis",
+     "clause": "p. 24",
+     "note": "The 24-month list applies to the specified diseases/procedures in the policy. 36 months applies for treatment for joint ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Benign ENT disorders, tonsillectomy, adenoidectomy, mastoidectomy, tympanoplasty, hysterectomy, benign tumours/cysts/polyps, benign prostate hypertrophy, cataract/age-related eye ailments, ulcers, gout/rheumatism, hernia, hydrocele, non-infective arthritis, piles/fissures/fistula, pilonidal sinus/sinusitis, spinal disc/diseases, urinary/gall bladder/bile duct calculi, varicose veins/ulcers, joint replacement, age-related osteoarthritis/osteoporosis",
+     "quote": "24 Months waiting period: 1. Benign ENT disorders 2. Tonsillectomy 3. Adenoidectomy 4. Mastoidectomy 5. Tympanoplasty 6. Hysterectomy 7. All internal and external benign tumors, cysts, polyps of any kind, including benign breast lumps 8. Benign prostate hypertrophy 9. Cataract and age-related eye ...",
+     "clause": "p. 24"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "sixty continuous months",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no claim shall be contestable by the insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud. This period of sixty continuous months is ...",
+     "clause": "16, p. 33",
+     "note": "For enhanced sum insured, sixty continuous months applies from the date of enhancement on the enhanced limits."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Porting allowed; apply at least 45 days before but not earlier than 60 days from premium due date; accrued waiting-period continuity if continuously covered without lapses",
+     "quote": "The insured person will have the option to port the policy to other insurers by applying to such insurer to port the entire policy along with all the members of the family, if any, at least 45 days before, but not earlier than 60 days from the premium due date of his/her existing policy as per ...",
+     "clause": "p. 34"
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience",
+     "quote": "No loading shall apply on renewals based on individual claims experience.",
+     "clause": "p. 33"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Section-wise permanent exclusions include the listed Critical Illness, Hospital Daily Cash and Loss of Job exclusions.",
+     "quote": "a) Any Illness, sickness or disease other than those specified as Critical Illnesses under this Policy ... e) Any Critical Illness arising out of use, abuse or consequence or influence of any substance, intoxicant, drug, alcohol or hallucinogen unless administered by / prescribed on the advice of a ...",
+     "clause": "p. 20; Row 6(b)(iv), p. 8",
+     "note": "Exclusions are section-specific; Critical Illness items are from the policy wording, while Hospital Daily Cash and Loss ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only for medical treatment",
+     "quote": "All medical treatment for the purpose of this insurance will have to be taken in India only.",
+     "clause": "p. 29"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "thirty days",
+     "quote": "The insured shall be allowed a period of thirty days from date of receipt of the Policy, whether received electronically or otherwise, to review the terms and conditions of the Policy.",
+     "clause": "9, p. 31",
+     "note": "Applicable at inception of the policy and not on renewals or at the time of porting."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 Days for Monthly instalment premium",
+     "quote": "Option | Instalment Premium Option | Grace Period Option 1 | Yearly | 30 days Option 2 | Half Yearly | 30 Days Option 3 | Quarterly | 30 Days Option 4 | Monthly | 15 Days",
+     "clause": "7, p. 30",
+     "note": "Monthly instalment premium has a 15 Days grace period; yearly, half yearly and quarterly have 30 days/30 Days."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "At least 18 years and not completed 65 years",
+     "quote": "the Insured Person should have attained the age of at least 18 years and shall not have completed the age of 65 years on the date of commencement of the Policy Period as applicable to such Insured Person unless it is renewal of Policy.",
+     "clause": "p. 28"
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Permanent Total Disability, Permanent Partial Disablement, Child Education Benefit, Utility Bill addon, Hospital Daily Cash Benefit, and Involuntary Loss of Job",
+     "quote": "OPTIONAL ADD-ON BENEFITS UNDER SECTION 1 ... a) Permanent Total Disability (PTD) ... b) Permanent Partial Disablement Benefit (PPD) ... c) Child Education Benefit ... 2.E Utility Bill (Addon Cover) ... Section 3 HOSPITAL DAILY CASH BENEFIT ... on payment of additional premium as applicable ... ...",
+     "clause": "p. 6; 1(a), p. 6; 1(b), p. 7; 1(c), p. 8; p. 22; Section 3, ",
+     "note": "The wording states Hospital Daily Cash Benefit and Involuntary Loss of Job are on payment of additional premium. ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "No cover while premium is unpaid; for instalments, claim is payable only if the instalment premium is paid within the grace/relaxation period",
+     "quote": "Coverage will not be available during the period for which no premium is received. ... Provided we shall offer coverage during the grace period, if the premium is paid in instalments during the policy period. ... If premium is payable in installments and not paid on or before the due date then We ...",
+     "clause": "19, p. 3; p. 35"
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "No maternity cover stated; childbirth-related PA/CI events excluded except ectopic pregnancy and accident miscarriages",
+     "quote": "Death or disablement resulting caused by Medical treatment traceable to childbirth (including complicated deliveries and caesarean sections incurred during hospitalization) except ectopic pregnancy. Any death or disablement resulting due to miscarriages (unless due to an accident) and lawful ...",
+     "clause": "1(b), p. 10; 25(c)(iv), p. 21",
+     "note": "The Hospital Daily Cash section does not print a separate maternity benefit or maternity waiting period."
+    },
+    "ped_cover_group": {
+     "label": "Pre-existing diseases",
+     "say": "No day-one PED cover; 36 months, subject to declaration and acceptance",
+     "quote": "Any Pre-existing Disease; Injury or any complication arising therefrom. Pre-existing Disease means any condition, aliment, injury or disease / critical illness / disability: 1. That is/are diagnosed by a physician within 36 months prior to the effective date of the policy issued by the insurer or ...",
+     "clause": "p. 20"
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Cashless service referenced; preauthorization TAT 1 Hours, final bill authorization TAT 3 Hours; network hospitals via hospital-locator",
+     "quote": "Details of procedure to be followed for cashless service as well as for reimbursement of claim including pre and post hospitalization. Turn Around Time (TAT) for claims settlement: TAT for preauthorization of cashless facility: 1 Hours TAT for cashless final bill authorization: 3 Hours Network ...",
+     "clause": "Row 6(b)(iv), p. 8",
+     "note": "From the Customer Information Sheet; the policy wording mainly describes fixed benefit claim payment rather than a ..."
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "No; Individual Sum Insured",
+     "quote": "4 | Sum Insured | Individual Sum Insured",
+     "clause": "Row 4, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-loan-insurance-rqbhlgp26046v032526/document/14710"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-loan-insurance-rqbhlgp26046v032526/document/28711"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-loan-insurance-rqbhlgp26046v032526/document/14708"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-loan-insurance-rqbhlgp26046v032526/document/14667"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2021-07-14",
+   "summary": "Group Loan Insurance is a group benefit product with accidental death and critical illness covers, and optional covers including hospital daily cash and involuntary loss of job. It covers medical treatment in India only, with entry age from 18 years to below 65 years and policy period from 6 months to 5 years.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "RQBHLIP26039V032526",
+   "name": "Health QuBE Super Top Up",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "health-topup",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/health-qube-super-top-up-rqbhlip26039v032526",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "one policy year/ two policy years/ three policy years",
+     "quote": "Policy period means period of one policy year/ two policy years/ three policy years as mentioned in the schedule for which the Policy is issued",
+     "clause": "3.43, p. 5"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Cashless: 48 hours before admission; emergency within 24 hours; reimbursement immediately on hospitalization/ injury/ death",
+     "quote": "The call must be made 48 hours before admission to Hospital and details of hospitalization like diagnosis, name of Hospital, duration of stay in Hospital should begiven. In case of emergency hospitalization the call should be made within 24 hours of admission. ... Notice of claim with particulars ...",
+     "clause": "11.1, p. 13; 11.2, p. 14"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, original hospital bills and discharge card, prescriptions and cash memos, test reports, surgeon and doctor bills/certificates, medical case history, ambulance bills, or attested photocopies if originals are with another insurer",
+     "quote": "I) Claim form duly completed in all respects II) Original Bills, Receipt and Discharge certificate / card from the Hospital. III) Original Cash Memos from Hospital(s)/Chemist(s), supported by proper prescriptions. IV) Original Receipt and Pathological test reports from a Pathologist supported by ...",
+     "clause": "11.2.1, p. 14"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; investigation cases 45 days; delay interest 2% above bank rate",
+     "quote": "The Company shall settle or reject a claim, as may be the case, within 15 days from the date of receipt of last necessary document. ... In the case of delay in the payment of a claim, the Company shall be liable to pay interest from the date of receipt of last necessary document to the date of ...",
+     "clause": "11.6(i), p. 15; 11.6(ii), p. 15; 11.6(iii), p. 15"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED, specific illness and first 30 days waiting exclusions, plus diagnostic admission, rest cure, obesity surgery outside conditions, gender change, cosmetic surgery, professional hazardous sports, criminal breach of law, substance abuse, OPD and treatment outside India",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months ... Expenses related to the treatment of the listed Conditions; surgeries/treatments shall be excluded until the expiry of 12/36 months ... Expenses related ...",
+     "clause": "8.1(a), p. 9; 8.2(a), p. 10; 8.3, p. 11; 9.1, p. 11; 9.2, p."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Contact Raheja QBE customer care or branch grievance cell first; then grievance officer complaintsofficer@rahejaqbe.com",
+     "quote": "In case of any grievance the Insured Person may contact the company through Website: | www.rahejaqbe.com Toll free: | 1800-102- 7723 (9 am to 8 pm, Monday to Saturday) E-mail: | customercare@rahejaqbe.com ... Insured person may also approach the grievance cell at any of the company’s branches with ...",
+     "clause": "13, p. 21; p. 21"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered.",
+     "clause": "8.3, p. 11"
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer.",
+     "clause": "8.1(a), p. 9"
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "12 months",
+     "quote": "Expenses related to the treatment of the listed Conditions; surgeries/treatments shall be excluded until the expiry of 12/36 months of continuous coverage after the date of inception of the first policy with the Insurer. This exclusion shall not be applicable for claims arising due to an accident. ...",
+     "clause": "8.2(a), p. 10; 8.2(c), p. 10",
+     "note": "Some listed conditions have a 36 months waiting period."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "12-month list includes benign ENT disorders, tonsillectomy, adenoidectomy, mastoidectomy, tympanoplasty, hysterectomy, benign tumors/cysts/sinus/polyps, BPH, cataract, ulcers, gout/rheumatism, hernia/hydrocele, non-infective arthritis, piles/fissures/fistula, pilonidal sinus/sinusitis, spinal disc/spinal diseases, calculi and varicose veins; 36-month list includes joint replacement, osteoarthritis/osteoporosis, PED, schizophrenia, psychosis and dissociative/conversion disorder",
+     "quote": "List of applicable disease for 12 months waiting period are: 1. Benign ENT disorders 2. Tonsillectomy 3. Adenoidectomy 4. Mastoidectomy 5. Tympanoplasty 6. Hysterectomy 7. All internal or external benign tumors, cyst, sinus, polyps of any kind including benign breast lump 8. Benign prostate ...",
+     "clause": "8.2(c), p. 10; 18, p. 3",
+     "note": "Policy wording list is shown in the answer. Prospectus additionally lists: '6. Bipolar Affective Disorders (ICD code: ..."
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "sixty continuous months",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no claim shall be contestable by the insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud. This period of sixty continuous months is ...",
+     "clause": "10, p. 13"
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Porting allowed; apply 45 to 60 days before premium due date, with accrued continuity benefits if continuously covered without lapses",
+     "quote": "The insured person will have the option to port the policy to the insurers by applying to such insurer to port the entire policy along with all the members of the family, if any, at least 45 days before, but not earlier than 60 days from the premium due date of his/her existing policy as per extant ...",
+     "clause": "12.17, p. 19"
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Life Long",
+     "quote": "Renewability | Life Long",
+     "clause": "p. 1"
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience",
+     "quote": "No loading shall apply on renewals based on individual claims experience",
+     "clause": "12.18, p. 19"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Investigation & Evaluation; Rest Cure, rehabilitation and respite care; Change-of-Gender treatments; Cosmetic or plastic Surgery; Hazardous or Adventure sports; Breach of law; Excluded Providers; Domiciliary hospitalization for listed diseases; Sanctions Limitation And Exclusion",
+     "quote": "Investigation & Evaluation: a) Expenses related to any admission primarily for diagnostics and evaluation purposes only are excluded. b) Any diagnostic expenses which are not related or not incidental to the current diagnosis and treatment are excluded. Exclusion Name: Rest Cure, rehabilitation and ...",
+     "clause": "Row 6, p. 5; p. 6; Row 5, p. 1; p. 17",
+     "note": "The domiciliary disease exclusion applies only to domiciliary hospitalization. For excluded providers, expenses up to ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "All medical treatment for the purpose of this insurance will have to be taken in India only.",
+     "clause": "12.8, p. 17"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "thirty days from date of receipt of the Policy",
+     "quote": "The insured shall be allowed a period of thirty days from date of receipt of the Policy, whether received electronically or otherwise, to review the terms and conditions of the Policy.",
+     "clause": "12.21, p. 20"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 Days for Yearly, Half Yearly and Quarterly",
+     "quote": "Options | Installment Premium Option | Grace Period Applicable Option 1 | Yearly | 30 Days Option 2 | Half Yearly | 30 Days Option 3 | Quarterly | 30 Days ... fifteen days where premium payment mode is monthly and thirty days in all other cases.",
+     "clause": "12.13, p. 18; 3.20, p. 3",
+     "note": "The product's listed premium modes are Yearly, Half Yearly and Quarterly, each with 30 Days. The definition clause also ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Proposer 18 years to 65 years; children 3 months to 25 years",
+     "quote": "Policy can be availed by persons between the age of 18 years and 65 years, as Proposer. Proposer with higher age can obtain policy for family, without covering self. ... Children between the age of 3 months to 25 years, Maximum Three, if either of the parents are covered with us.",
+     "clause": "p. 7; 21(c), p. 8"
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Restoration of Sum Insured",
+     "quote": "Restoration of Sum Insured: If insured has opted for this cover, We will restore up to 100% of the Sum insured once in a policy year ... These benefits are available w.r.t. the members, for whom these optional covers have been opted by You by paying additional premium",
+     "clause": "7.1, p. 9",
+     "note": "Available only if opted by paying additional premium."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "No coverage during grace period unless instalment premium grace-period coverage applies",
+     "quote": "Coverage will not be available during the period for which no premium is received. ... Provided we the insurers shall offer coverage during the grace period, if the premium is paid in instalments during the policy period. ... Coverage is not available during the grace period.",
+     "clause": "3.20, p. 3; 12.18, p. 19"
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "Aggregate deductible, minimum 1 Lakh to maximum 50 Lakh, per policy year",
+     "quote": "Aggregate Deductible: Aggregate deductible is a cost-sharing requirement under this Policy that provides that the Company will not be liable for a specified rupee amount of the covered expenses, which will apply before any benefits are payable by the Company. ... Deductible Options: Minimum:1 Lakh, ...",
+     "clause": "3.3, p. 1; 21(c), p. 8; 12.10, p. 17"
+    },
+    "deductible_basis": {
+     "label": "Per claim or aggregate",
+     "say": "Aggregate",
+     "quote": "The deductible is applicable in aggregate towards hospitalization expenses covered and admissible as per terms and conditions of this policy and incurred during the policy period by insured (individual policy) or insured family (in case of floater policy)",
+     "clause": "3.3, p. 1"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "Up to Single Private AC Room; ICU/ICCU without sublimit; proportionate deduction for higher room except medicines",
+     "quote": "Room Rent, Boarding Expenses, Nursing Expenses as provided by the Hospital/ nursing home upto Single Private AC Room and we shall pay additional allowance of Rs. 1000/- per day upto the chosen sum insured limits, if insured has opted for the shared accommodation. ... Intensive Care Unit (ICU) / ...",
+     "clause": "4(i), p. 6; 4(ii), p. 6; 4(vi), p. 6"
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "50% for Advance Treatment",
+     "quote": "We will pay the cost of the treatment listed below or part of the treatments (wherever medically indicated) either as in-patient or as part of domiciliary hospitalization or as day care treatment in a hospital. A co-payment of 50% will be applicable for all admissible claims under this benefit.",
+     "clause": "6, p. 8",
+     "note": "No general co-payment is stated in the cited policy wording excerpt."
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Available at Network Hospital by pre-authorization, directly or through TPA; not available in Non-network Hospital",
+     "quote": "The company may provide Cashless facility for Hospitalization expenses either directly or through the TPA if treatment is undergone at a Network Hospital by issuing Pre-Authorization letter to the health care service provider. ... Cashless facility will not be available in Non-network Hospital and ...",
+     "clause": "11.1(I), p. 13; 11.1(IV), p. 13"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "Company directly or through TPA; TPA does not settle or reject claims",
+     "quote": "The Company either directly or through the TPA shall issue Pre- Authorization to the Hospital concerned for cashless facility whereby hospitalization expenses shall be paid directly by the Company/ through the TPA as confirmed in the Pre-Authorization. ... Servicing of claims, i.e., claim ...",
+     "clause": "11.1(III), p. 13; 11.7, p. 16"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Floater basis - SI shall apply to the entire family",
+     "quote": "Floater basis - SI shall apply to the entire family (Maximum up to seven member)",
+     "clause": "21(c), p. 8"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/health-qube-super-top-up-rqbhlip26039v032526/document/14709"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/health-qube-super-top-up-rqbhlip26039v032526/document/14716"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/health-qube-super-top-up-rqbhlip26039v032526/document/28716"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/health-qube-super-top-up-rqbhlip26039v032526/document/14706"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2020-04-17",
+   "summary": "Health QuBE Super Top Up is an indemnity super top-up health policy with an aggregate deductible and individual or family floater sum insured. It covers treatment in India only, has 30 days initial waiting, 36 months PED waiting, and an optional restoration benefit.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "RQBPAGP26047V022526",
+   "name": "Group Premier Personal Accident Policy",
+   "insurer": "raheja-qbe-general-insurance",
+   "category": "personal-accident",
+   "page": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-premier-personal-accident-policy-rqbpagp26047v022526",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "One policy year",
+     "quote": "Policy period means period of one policy year as mentioned in the schedule for which the Policy is issued.",
+     "clause": "3.39, p. 5"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, within seven ( 30 ) days of occurrence; prospectus says seven ( 7 ) days",
+     "quote": "Upon the occurrence of any event, that may give rise to a claim under this Policy, the Policyholder / Insured Person or Nominee, must notify Us immediately at the call center or in writing within seven ( 30 ) days of occurrence of such event. ... Upon the occurrence of any event, that may give rise ...",
+     "clause": "7.4.6, p. 44; p. 33",
+     "note": "Policy wording prints \"seven ( 30 ) days\"; prospectus says: \"within seven ( 7 ) days\"."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, police/FIR papers, death or disability papers, hospital records, bills and KYC/bank documents as applicable",
+     "quote": "Documents required for Claims processing: a) Duly filled and signed claim form. b) Copy of FIR/ Panchanama /Police Inquest Report (if conducted) duly attested by the Police; Copy of Medico Legal Certificate duly attested by the concerned Hospital/ Police, Final police report attested by Police. c) ...",
+     "clause": "7.4.7, p. 44",
+     "note": "Requirement of documents depends on the nature of claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; 45 days if investigation is warranted",
+     "quote": "The Company shall settle or reject a claim, as may be the case, within 15 days from the date of receipt of last necessary document. ... However, where the circumstances of a claim warrant an investigation in the opinion of the Company, it shall initiate and complete such investigation at the ...",
+     "clause": "7.4.10(i), p. 46; 7.4.10(iii), p. 46"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "War, radiation/nuclear risks, aviation other than passenger travel, pre-existing condition/disability except accident-only liability, pregnancy, suicide/self-inflicted injury, illegal acts, drugs or alcohol, felony/riot/crime, aircraft crew, external congenital anomalies, non-medical expenses and adventure sports unless waived",
+     "quote": "Any claim for death or disablement (whether of a permanent nature or of a temporary nature), hospitalization of the insured person, directly or indirectly due to War (whether declared or not) and war like occurrence or invasion, acts of foreign enemies, hostilities, civil war, rebellion, ...",
+     "clause": "6.1.1, p. 34; 6.1.2, p. 34; 6.1.4, p. 34; 6.1.5, p. 34; 6.1.",
+     "note": "Adventure sports exclusion can be waived on payment of additional premium."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Contact the company first; then grievance officer at complaintsofficer@rahejaqbe.com",
+     "quote": "In case of any grievance the Insured Person may contact the company through Website: www.rahejaqbe.com ... Toll free: 1800-102- 7723 (9 am to 8 pm, Monday to Saturday) E-mail: | customercare@rahejaqbe.com Telephone: 022 – 69155050 ... Insured person may also approach the grievance cell at any of ...",
+     "clause": "p. 47; p. 48; p. 48; p. 48"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "5 continuous years",
+     "quote": "Moratorium Period: After completion of five continuous years under the policy no look back to be applied. This period of five years is called as moratorium period.",
+     "clause": "p. 4",
+     "note": "Stated in the Customer Information Sheet."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Porting allowed as per extant portability guidelines, with waiting-period continuity credit",
+     "quote": "The Insured Person will have the option to port the Policy to other insurers as per extant Guidelines related to portability. If such person is presently covered and has been continuously covered without any lapses under any health insurance plan with an Indian General/Health insurer as per ...",
+     "clause": "7.3.2, p. 41"
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience",
+     "quote": "vi) No loading shall apply on renewals based on individual claims experience.",
+     "clause": "7.3.6, p. 42"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Excl04 and Excl14 for accident medical covers, plus war, nuclear/radiation, aviation, pre-existing condition/disability except accident-only liability, pregnancy, suicide, intoxication, external congenital anomalies, non-medical expenses and adventure sports unless waived",
+     "quote": "Exclusion: i. Investigation & Evaluation (Code- Excl04) ... ii. Dietary supplements and substances that can be purchased without prescription, including but not limited to Vitamins, minerals and organic substances unless prescribed by a medical practitioner as part of hospitalization claim or day ...",
+     "clause": "5.2(v), p. 15; 5.2(b), p. 16; 6.1.1, p. 34; 6.1.2, p. 34; 6.",
+     "note": "Adventure sports exclusion is stated under exclusions specific to the policy which can be waived on payment of ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "Events worldwide unless limited; accident medical treatment outside India excluded",
+     "quote": "This Policy applies to events or occurrences taking place anywhere in the world unless limited under this Policy in a particular benefit or definition or by Us through an endorsement. ... vi. Treatment taken outside the geographical limits of India. ... X. Treatment taken outside the geographical ...",
+     "clause": "7.2.8, p. 38; 5.2(b), p. 16; 5.3(I), p. 16",
+     "note": "Medical expense add-on sections exclude treatment outside India."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days from date of receipt of the Policy",
+     "quote": "The insured shall be allowed a period of thirty days from date of receipt of the Policy, whether received electronically or otherwise, to review the terms and conditions of the Policy.",
+     "clause": "p. 39",
+     "note": "Applicable at inception of the policy and not on renewals or at porting."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days for monthly mode",
+     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where premium payment mode is monthly and thirty days in all other cases. ... Option 1 | Yearly | 30 Days Option 2 | Half Yearly | 30 Days Option 3 | Quarterly | 30 Days Option 4 | Monthly | 15 ...",
+     "clause": "3.15, p. 2; 7.2.11, p. 38",
+     "note": "Monthly mode has 15 days; yearly, half-yearly and quarterly modes have 30 days."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Minimum 91 days; maximum entry age not stated",
+     "quote": "Age - A person shall be eligible to become an Insured Person if he/she is not younger than 91 days.",
+     "clause": "7.1.1, p. 35",
+     "note": "No oldest entry age was found in the documents."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Accidental Death; Accidental Death - Common Carrier; Permanent Total Disablement; Permanent Total Disablement - Common Carrier; Permanent Partial Disablement; Permanent Partial Disablement - Common Carrier; Temporary Total Disablement; Funeral Expenses; In Patient Surgery Benefit; Ambulance Charges; Modification/Alteration Benefit (Home/ Vehicle); Assault; Spouse or Dependent Child Consolation Benefit; Dependent Child Wedding Benefit; Skill Development; Orphan Benefit; Repatriation of Mortal Rem",
+     "quote": "Your coverage(s) are mentioned in the Policy Schedule. We will provide the coverage as detailed below for an event that occurs during the Policy Period. Each coverage is subject to terms, conditions and exclusions of this Policy and up to the Sum Insured specified in the Policy Schedule/ ...",
+     "clause": "p. 7; Row 5, p. 1; p. 13; 5.12, p. 23; p. 19; Row 12(c), p. ",
+     "note": "Covers selected and sum insured limits are those in the Policy Schedule/Certificate of Insurance."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Renewal grace: no coverage; instalment grace: claim paid only if instalment premium is paid within grace/relaxation period",
+     "quote": "Coverage need not be available during the period for which no premium is received. ... Provided we shall offer coverage during the grace period, if the premium is paid in instalments during the policy period. ... Coverage is not available during the grace period. ... We will not pay for any claim ...",
+     "clause": "3.15, p. 2; 7.3.6, p. 42; 7.4.11(vi), p. 47",
+     "note": "The policy uses both grace period and relaxation period for instalment premium payment."
+    },
+    "accidental_death": {
+     "label": "Accidental death",
+     "say": "Pays the Sum Insured if accident injury causes death within 365 days",
+     "quote": "If an Insured has opted for this cover and If an Insured Person suffers an Injury due to an Accident during the Policy Period which is the sole and direct cause of his death within (365) days from the date of the Accident, then We will pay the Sum Insured as specified in the Policy Schedule/ ...",
+     "clause": "4.1, p. 7",
+     "note": "This cover is optional under the policy wording."
+    },
+    "permanent_total_disability": {
+     "label": "Permanent total disability",
+     "say": "100% of Sum Insured for listed Permanent Total Disablement within 365 days",
+     "quote": "If an Insured has opted for this cover and If an Insured Person suffers an Injury due to an Accident during the Policy Period, which is the sole and direct cause of “Permanent Total Disablement” within 365 days from the Date of accident, then We will pay 100% of Sum Insured, as opted by the insured ...",
+     "clause": "4.3, p. 8; Row 1, p. 9",
+     "note": "There is also a Permanent Total Disablement Common Carrier cover with the same 100% table."
+    },
+    "permanent_partial_disability": {
+     "label": "Permanent partial disability",
+     "say": "If opted: 50% for one entire hand, one entire foot or sight of one eye; toes 20%/5%/2%/1%; both ears 50%; one ear 20%; four fingers and thumb 40%; four fingers 35%; thumb 25%/10%; index 10%/8%/4%, middle 6%/4%/2%, ring 5%/4%/2%, little 4%/3%/2%; metacarpus 3%/2%; any other PPD as assessed by the independent Medical Practitioner.",
+     "quote": "If an Insured has opted for this cover and If an Insured Person suffers an Injury due to an Accident during the Policy Period which results into Permanent Partial Disability within (365) days from the date of the Accident, then We will pay the Sum Insured as stated in the below table of losses. We ...",
+     "clause": "4.5, p. 10; p. 4; 4.5(b), p. 12",
+     "note": "When more than one disability results from one accident, percentages are added, but the maximum is 100% of the Sum ..."
+    },
+    "temporary_total_disability": {
+     "label": "Temporary total disability",
+     "say": "Weekly benefit after elimination period/deductible; disability must commence within 30 days",
+     "quote": "If an Insured has opted for this cover and If an Insured Person suffers an Injury due to an Accident during the Policy Period and due to such injury is not able to perform any duty pertaining to his/her employment or occupation, then We will pay a weekly benefit after deduction of Elimination ...",
+     "clause": "4.7, p. 14",
+     "note": "Payment is made once at the end of the entire period of disability."
+    },
+    "accident_medical": {
+     "label": "Accident medical expenses",
+     "say": "Optional in-hospital expenses within 365 days up to schedule Sum Insured; optional outpatient expenses up to schedule Sum Insured",
+     "quote": "If an Insured has opted for this cover and If an Insured Person suffers an Injury due to an Accident during the Policy Period and is hospitalized as an in-patient for twenty-four (24) continuous hours or more, then the Company will reimburse the Insured Person the necessary Usual and Reasonable ...",
+     "clause": "5.2, p. 15; 5.3, p. 16",
+     "note": "These are add-on covers, not automatic base benefits."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-premier-personal-accident-policy-rqbpagp26047v022526/document/14714"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-premier-personal-accident-policy-rqbpagp26047v022526/document/28717"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-premier-personal-accident-policy-rqbpagp26047v022526/document/14711"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/raheja-qbe-general-insurance/group-premier-personal-accident-policy-rqbpagp26047v022526/document/14669"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2021-03-26",
+   "summary": "Group Premier Personal Accident Insurance Policy is a group personal accident benefit product with optional covers for accidental death, disablement and temporary total disablement. The policy period is one policy year and the policy applies to events anywhere in the world unless a benefit limits it.",
+   "checked": "2026-12-23"
+  }
+ ]
+}

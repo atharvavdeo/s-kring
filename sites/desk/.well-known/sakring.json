@@ -1,0 +1,18 @@
+{
+  "protocol": "sakring-link/v1",
+  "exports": [
+    {
+      "network": "sakring",
+      "front_man": "desk_assistant",
+      "aliases": [
+        "sakring",
+        "desk_assistant"
+      ],
+      "url": "sakring"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

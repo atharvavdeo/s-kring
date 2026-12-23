@@ -1,0 +1,34 @@
+{
+  "name": "sakring",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {
+    "test": "node --test \"tests/*.test.mjs\" \"sites/insurer/tests/*.test.mjs\" \"sites/desk/tests/*.test.mjs\"",
+    "docs": "node tools/make-mistakes-doc.mjs",
+    "sync": "node tools/sync-insurer.mjs && node tools/build-desk.mjs && node tools/sync-extension.mjs && node tools/make-hosting.mjs",
+    "pretest": "npm run sync",
+    "proxy": "node --env-file=.env proxy/dev.mjs",
+    "desk": "node tools/serve.mjs sites/desk 8081",
+    "hospitals": "node register/hospitals.mjs",
+    "transport": "node tools/serve.mjs sites/transport 8082",
+    "bank": "node tools/serve.mjs sites/bank 8083",
+    "insurer": "node tools/serve.mjs sites/insurer 8080",
+    "live": "node --env-file=.env tools/live-eval.mjs",
+    "words": "node tools/make-words.mjs",
+    "scout:install": "uv venv -q scout/.venv && uv pip install -q --python scout/.venv/bin/python -r scout/requirements.txt",
+    "scout": "node --env-file=.env scout/cli.mjs",
+    "register": "node register/update.mjs",
+    "sources": "node register/sources.mjs",
+    "policy": "node register/ask.mjs",
+    "live:desk": "node --env-file=.env tools/live-desk.mjs",
+    "test:extension": "node tools/test-extension.mjs",
+    "translate": "node --env-file=.env tools/translate-page.mjs && node tools/sync-extension.mjs",
+    "release": "npm run -s sync && node tools/release.mjs",
+    "live:languages": "node --env-file=.env tools/live-eval.mjs --languages"
+  },
+  "devDependencies": {
+    "shadcn": "^4.24.1"
+  }
+}

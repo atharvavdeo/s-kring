@@ -1,0 +1,181 @@
+{
+ "country": "Canada",
+ "cc": "CA",
+ "language": "en",
+ "made": "2026-12-23",
+ "rules": [],
+ "facts": {},
+ "listed": [
+  "bankofcanada.ca",
+  "banqueducanada.ca"
+ ],
+ "basis": {
+  "bankofcanada.ca": "Wikidata Q806703",
+  "banqueducanada.ca": "Wikidata Q806703"
+ },
+ "leads": [],
+ "report": {
+  "country": "Canada",
+  "cc": "CA",
+  "started": "2026-12-23T12:44:08.433Z",
+  "sites": [],
+  "refused": [
+   {
+    "url": "https://www.bankofcanada.ca/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.banqueducanada.ca/",
+    "why": "Ignoring non-200 response"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/multi-unit-insurance",
+    "title": "Mortgage Loan Insurance for Multi-Unit & Rental Housing | CMHC",
+    "kind": "government",
+    "dated": null,
+    "hash": "321379dfa89680ac",
+    "cut": true,
+    "sent": 6733,
+    "of": 40259,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/contact-mortgage-loan-insurance",
+    "title": "Contact Mortgage Loan Insurance | CMHC",
+    "kind": "government",
+    "dated": null,
+    "hash": "8f7561d951bdbd47",
+    "cut": false,
+    "sent": 3718,
+    "of": 3718,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/improvement",
+    "title": "CMHC Improvement | CMHC",
+    "kind": "government",
+    "dated": null,
+    "hash": "0aa0095047085579",
+    "cut": true,
+    "sent": 1395,
+    "of": 12385,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/purchase",
+    "title": "CMHC Purchase | CMHC",
+    "kind": "government",
+    "dated": null,
+    "hash": "93afcadf10cd54af",
+    "cut": false,
+    "sent": 8910,
+    "of": 8910,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/self-employed",
+    "title": "CMHC Self-Employed Mortgage Loan Insurance | CMHC",
+    "kind": "government",
+    "dated": null,
+    "hash": "4f189d9b260f451e",
+    "cut": true,
+    "sent": 1397,
+    "of": 10579,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/refinance",
+    "title": "CMHC Refinance for Building Secondary Suites |CMHC",
+    "kind": "government",
+    "dated": null,
+    "hash": "f3150f9dc5fd5ad3",
+    "cut": false,
+    "sent": 8587,
+    "of": 8587,
+    "schemes": 0
+   }
+  ],
+  "dropped": [],
+  "notes": [],
+  "forum": [
+   {
+    "title": "Estate with negative net worth",
+    "url": "https://money.stackexchange.com/questions/9898/estate-with-negative-net-worth"
+   },
+   {
+    "title": "When should I start thinking about a will?",
+    "url": "https://money.stackexchange.com/questions/4327/when-should-i-start-thinking-about-a-will"
+   },
+   {
+    "title": "What happens to a HELOC after a death?",
+    "url": "https://money.stackexchange.com/questions/51695/what-happens-to-a-heloc-after-a-death"
+   },
+   {
+    "title": "Bank account when owner dead",
+    "url": "https://money.stackexchange.com/questions/90642/bank-account-when-owner-dead"
+   },
+   {
+    "title": "Can&#39;t find my deceased mother&#39;s taxes BC Canada",
+    "url": "https://money.stackexchange.com/questions/95807/cant-find-my-deceased-mothers-taxes-bc-canada"
+   },
+   {
+    "title": "Is the timestamp of dash cam videos that important?",
+    "url": "https://law.stackexchange.com/questions/114537/is-the-timestamp-of-dash-cam-videos-that-important"
+   },
+   {
+    "title": "Would killing a human by accident (without any premeditation or intent) be considered homicide or manslaughter?",
+    "url": "https://law.stackexchange.com/questions/51072/would-killing-a-human-by-accident-without-any-premeditation-or-intent-be-consi"
+   },
+   {
+    "title": "Does Canada have a less litigious culture than the United States?",
+    "url": "https://law.stackexchange.com/questions/19479/does-canada-have-a-less-litigious-culture-than-the-united-states"
+   },
+   {
+    "title": "What are your legal responsibilities after the police have been called?",
+    "url": "https://law.stackexchange.com/questions/30847/what-are-your-legal-responsibilities-after-the-police-have-been-called"
+   },
+   {
+    "title": "When can someone be charged with theft in Canada?",
+    "url": "https://law.stackexchange.com/questions/11238/when-can-someone-be-charged-with-theft-in-canada"
+   },
+   {
+    "title": "Was my insurance technically cancelled?",
+    "url": "https://money.stackexchange.com/questions/81962/was-my-insurance-technically-cancelled"
+   },
+   {
+    "title": "What is the difference between an A+, A or A- Insurance Company?",
+    "url": "https://money.stackexchange.com/questions/22700/what-is-the-difference-between-an-a-a-or-a-insurance-company"
+   },
+   {
+    "title": "How can I argue for a higher motorcycle write-off value?",
+    "url": "https://money.stackexchange.com/questions/87843/how-can-i-argue-for-a-higher-motorcycle-write-off-value"
+   },
+   {
+    "title": "Insurance for expensive items in carry-on moving from US -&gt; Canada",
+    "url": "https://money.stackexchange.com/questions/134191/insurance-for-expensive-items-in-carry-on-moving-from-us-canada"
+   },
+   {
+    "title": "What is covered by CDIC savings deposit insurance?",
+    "url": "https://money.stackexchange.com/questions/421/what-is-covered-by-cdic-savings-deposit-insurance"
+   }
+  ],
+  "crawl": {
+   "by_curl": [],
+   "pages": 55,
+   "characters": 213101,
+   "sites": 1,
+   "seconds": 121,
+   "whole_page_used": 7,
+   "ended": "closespider_timeout"
+  },
+  "seconds": 142,
+  "model": {
+   "calls": 7,
+   "in": 12077,
+   "out": 871,
+   "failed": 0
+  }
+ }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>säkring</title>
+<script src="lib/theme.js"></script>
+<link rel="stylesheet" href="look.css"><link rel="stylesheet" href="panel.css">
+<script type="module" src="panel.js"></script>
+<script type="module" src="feel.js"></script>
+</head>
+<body>
+<canvas id="water" aria-hidden="true"></canvas>
+<header><svg class="fuse" viewBox="0 0 48 24" aria-hidden="true"><rect x="5" y="3" width="38" height="18" rx="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M0 12h9c4 0 4-5 8-5s5 10 9 10 4-5 8-5h14" fill="none" stroke="var(--wire)" stroke-width="2.8" stroke-linecap="round"/></svg><b>säkring</b><button type="button" id="theme" class="round" aria-label="Dark mode" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></svg></button><label><span class="sr">Language</span><select id="language"></select></label></header>
+<main>
+  <section id="home">
+    <button type="button" id="explain" class="big hero"><i class="dots radar"></i><b>Explain this page</b><span>What it wants, and what to watch for</span></button>
+    <button type="button" id="fill" class="big"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8.500 9h7M8.500 13h7M8.500 17h3"/></svg><b>Fill this form</b><span>You check first</span></button>
+    <button type="button" id="mine" class="big"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20c.8-3.700 3.800-5.500 7.500-5.500s6.700 1.800 7.500 5.500"/></svg><b>My details</b><span id="mine-count"></span></button>
+    <div id="next"></div>
+    <a id="site" class="owed" target="_blank" rel="noopener"><span>What may I be owed?</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+  </section>
+  <section id="work" hidden><button type="button" class="back" id="back"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span>Back</span></button><div id="out" aria-live="polite"></div></section>
+</main>
+</body>
+</html>

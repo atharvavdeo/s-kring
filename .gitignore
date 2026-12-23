@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+node_modules/
+# Third-party papers and rule documents: kept locally, not republished
+library/papers/
+library/rules/
+test-results/
+scout/.venv/
+__pycache__/
+release/
+.site/
+.vercel/
+.DS_Store
+.claude/

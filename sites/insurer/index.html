@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kestrel Motor: your car policy</title>
+<meta name="description" content="Read a sample car insurance policy, check what it covers and fill in a claim form with an assistant.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23134e4a'/%3E%3Cpath d='M6 11c7 0 11 3 20 0-4 8-9 9-12 9l-3 5v-6c-3-1-5-4-5-8z' fill='%23ffd84d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/page.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#assistant">Go to the assistant</a>
+<header class="top">
+  <p class="brand">Kestrel Motor</p>
+  <p class="sample">Sample insurer made for a demo. Nothing here is a real policy.</p>
+</header>
+<main class="desk">
+  <div class="papers">
+    <section aria-labelledby="policy-heading">
+      <h1 id="policy-heading">Your car policy</h1>
+      <p id="policy-lead" class="lead"></p>
+      <dl id="policy-facts" class="facts"></dl>
+      <div class="bought" id="policy-bought"></div>
+      <details class="paste">
+        <summary>Read my own policy instead</summary>
+        <p>Paste the text of your policy. It is read in this page. Phone numbers, emails, PAN, Aadhaar and car numbers are hidden first. When you ask the assistant about it, the parts it looks up go to the AI provider.</p>
+        <label for="own-text">Policy text</label>
+        <textarea id="own-text" rows="6"></textarea>
+        <p class="row"><button type="button" id="own-read">Read this text</button> <button type="button" id="own-sample" class="quiet">Use the sample policy</button></p>
+        <p id="own-status" role="status"></p>
+      </details>
+    </section>
+    <section aria-labelledby="clauses-heading">
+      <h2 id="clauses-heading">The clauses</h2>
+      <p id="clauses-note" class="note">A clause turns yellow when the assistant uses it, so you can check the answer yourself.</p>
+      <div id="clauses"></div>
+    </section>
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Claim form</h2>
+      <p class="note">Fill it in yourself, or tell the assistant what happened. Boxes it fills are marked. You can change any of them.</p>
+      <details class="mine">
+        <summary>My details</summary>
+        <p>Saved in this browser only. The assistant can copy them into the form, but it never sees them.</p>
+        <div class="grid">
+          <p><label for="my-name">Name</label><input id="my-name" autocomplete="name"></p>
+          <p><label for="my-phone">Mobile number</label><input id="my-phone" autocomplete="tel" inputmode="tel"></p>
+          <p><label for="my-email">Email</label><input id="my-email" autocomplete="email" inputmode="email"></p>
+        </div>
+        <p class="row"><button type="button" id="my-save">Save my details</button> <button type="button" id="my-sample" class="quiet">Use sample details</button> <button type="button" id="my-remove" class="quiet">Remove them</button></p>
+        <p id="my-status" role="status"></p>
+      </details>
+      <form id="claim-form" novalidate>
+        <div id="fields" class="grid"></div>
+        <ul id="warnings" class="warnings"></ul>
+        <p class="row"><button type="submit" id="claim-send">Check and send sample claim</button> <button type="button" id="claim-undo" class="quiet">Undo last change</button></p>
+        <p id="claim-status" role="status"></p>
+      </form>
+    </section>
+    <section aria-labelledby="trail-heading">
+      <h2 id="trail-heading">What was looked at</h2>
+      <p class="note">Every lookup and change on this page, newest first, with the clauses used.</p>
+      <ol id="trail" class="trail" reversed></ol>
+    </section>
+  </div>
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask about your policy</h2>
+    <p>Ask what a clause means, check if something is covered, or say what happened and it fills in the claim form.</p>
+    <p class="assistant-note">Your messages and the policy text it looks up go to the AI provider in the settings below. Your saved details do not. If you write in an Indian script and use the free model, some replies, but not your messages, also go to Sarvam to be translated. You confirm anything that cannot be undone before it happens.</p>
+    <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels">
+        <div data-ns-slot="chat"></div>
+        <div data-ns-slot="agents"></div>
+      </div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

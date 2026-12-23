@@ -1,0 +1,1700 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "163B001V01",
+   "name": "CreditAccess Life - Accidental Death Benefit Rider",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-accidental-death-benefit-rider-163b001v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year; one-year renewable group rider",
+     "quote": "CreditAccess Life – Accidental Death Benefit Rider is a Non-linked, Non-Participating, One-year renewable Group Rider. ... Policy term | 1 year",
+     "clause": "p. 1; p. 1"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide or attempted suicide and intentional self-injury; under influence of drugs or alcohol; war, commotion or wilful participation in violence; criminal or unlawful act with criminal intent",
+     "quote": "If death of the insured is involved in following: • Suicide or attempted suicide and Intentional self-injury. ... • Under influence of any type of Drugs or alcohol (unless taken in accordance with the lawful directions and prescription of a registered medical practitioner). ... • Any war, any type ...",
+     "clause": "p. 1"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum Rs.10,000; maximum Rs. 50,00,000; up to basic sum assured subject to maximum of Rs.50,00,000",
+     "quote": "Master Policy Holder can opt for Accidental Death Benefit Rider up to basic sum assured subject to maximum of Rs.50,00,000. ... Minimum sum assured | Rs.10,000 Maximum sum assured | Rs. 50,00,000",
+     "clause": "p. 1; p. 1"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Covers death due to accident; up to basic sum assured subject to maximum of Rs.50,00,000",
+     "quote": "This product covers death due to accident. ... Master Policy Holder can opt for Accidental Death Benefit Rider up to basic sum assured subject to maximum of Rs.50,00,000.",
+     "clause": "p. 1; p. 1"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Not applicable under this product",
+     "quote": "Maturity or Survival benefits: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "74 Years",
+     "quote": "Maximum age for insurance cover | 74 Years",
+     "clause": "p. 1"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Suicide or attempted suicide and Intentional self-injury excluded",
+     "quote": "If death of the insured is involved in following: • Suicide or attempted suicide and Intentional self-injury.",
+     "clause": "p. 1",
+     "note": "The rider exclusion is not limited to the first 12 months in the document."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Not applicable under this product",
+     "quote": "Surrender: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Not applicable under this product",
+     "quote": "Reduced paid up value: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Not applicable under this product",
+     "quote": "Revival of policy: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "Freelook period: A period of 30 days from the date of receipt of policy document to review the terms conditions of the policy and where the master policy holder/ member disagrees to any of these terms and conditions, has an option to return the policy stating the reasons of objection.",
+     "clause": "p. 1"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "Not applicable under this product",
+     "quote": "Grace period: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 74 Years",
+     "quote": "18 years Maximum age for insurance cover | 74 Years",
+     "clause": "p. 1",
+     "note": "The extracted eligibility clause labels only the maximum age; the label before “18 years” is not present."
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Up to basic sum assured subject to maximum of Rs.50,00,000",
+     "quote": "Master Policy Holder can opt for Accidental Death Benefit Rider up to basic sum assured subject to maximum of Rs.50,00,000.",
+     "clause": "p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "rider",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-accidental-death-benefit-rider-163b001v01/document/5332"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-10-19",
+   "summary": "CreditAccess Life – Accidental Death Benefit Rider is a non-linked, non-participating one-year renewable group rider that covers death due to accident. The rider can be opted up to the basic sum assured with a maximum of Rs.50,00,000 and has a 30 days free-look period.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163B002V01",
+   "name": "CreditAccess Life - Accidental Disability Rider",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-accidental-disability-rider-163b002v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year, one-year renewable",
+     "quote": "CreditAccess Life – Accidental Disability Benefit Rider is a Non-linked, Non-Participating, Oneyear renewable Group Rider. ... Policy term | 1 year",
+     "clause": "p. 1; p. 1"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Critical illness not applicable; disability due to listed causes is excluded",
+     "quote": "Exclusions: Alterations: No alterations/changes are allowed post-issuance except error corrections, if any. Critical illness: Not applicable under this product. Grace period: Not applicable under this product. If disability due to below: • Self-inflicted injuries, attempted suicide, insanity, ...",
+     "clause": "p. 1"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Rs.10,000 to Rs. 50,00,000; up to basic sum assured",
+     "quote": "Master Policy Holder can opt for Accidental Disability Benefit Rider up to basic sum assured subject to maximum of Rs.50,00,000. ... Minimum sum assured | Rs.10,000 Maximum sum assured | Rs. 50,00,000",
+     "clause": "p. 1; p. 1"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Not applicable",
+     "quote": "Maturity or Survival benefits: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "74 Years",
+     "quote": "Maximum age for insurance cover | 74 Years",
+     "clause": "p. 1"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Not applicable",
+     "quote": "Surrender: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Not applicable",
+     "quote": "Reduced paid up value: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Not applicable",
+     "quote": "Revival of policy: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days from the date of receipt of policy document",
+     "quote": "Freelook period: A period of 30 days from the date of receipt of policy document to review the terms conditions of the policy and where the master policy holder/ member disagrees to any of these terms and conditions, has an option to return the policy stating the reasons of objection.",
+     "clause": "p. 1"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "Not applicable under this product",
+     "quote": "Grace period: Not applicable under this product.",
+     "clause": "p. 1"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 74 Years",
+     "quote": "Minimum age for insurance cover | 18 years Maximum age for insurance cover | 74 Years",
+     "clause": "p. 1"
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Up to basic sum assured, maximum Rs.50,00,000",
+     "quote": "Master Policy Holder can opt for Accidental Disability Benefit Rider up to basic sum assured subject to maximum of Rs.50,00,000.",
+     "clause": "p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "rider",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-accidental-disability-rider-163b002v01/document/5336"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-10-20",
+   "summary": "CreditAccess Life – Accidental Disability Benefit Rider is a non-linked, non-participating one-year renewable group rider covering total permanent disability due to accident. The rider sum assured is Rs.10,000 to Rs. 50,00,000, can be up to the basic sum assured, and has a 30-day free-look period.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N001V02",
+   "name": "CreditAccess Raksha Kavach Sukshm (Micro Insurance Product)",
+   "insurer": "creditaccess-life-insurance",
+   "category": "micro-insurance",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-raksha-kavach-sukshm-micro-insurance-product-163n001v02",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23",
+   "approved": "2024-07-25",
+   "summary": "",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N002V02",
+   "name": "CreditAccess Life - Suraksha Sukshm",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-suraksha-sukshm-163n002v02",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year",
+     "quote": "• Policy Term: 1 year.",
+     "clause": "p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim forms; filled insurance claim form; death certificate copy; KYC of nominee; bank details of the nominee; original member application; KYC of insured member",
+     "quote": "In case of the death of the insured member, the nominee / beneficiary shall submit the following documents along with the claim forms provided by the Company to claim the death benefit. ... Filled-Insurance claim form. ... Death cerƟficate copy ... KYC of Nominee ... Bank details of the Nominee ... ...",
+     "clause": "Part D, p. 2; 1, p. 2; 2, p. 2; 3, p. 2; 4, p. 2; 5, p. 2; 6"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Within 3 days from receipt of all clear papers and required clarifications",
+     "quote": "All valid death claims will be paid within 3 days from the date of receipt of all clear papers and required clarificaƟons. ... For SeƩlement of Claims, if there is any delay for more than 15 days or 45 days (where the invesƟgaƟon is warranted) from the date of inƟmaƟon of claim, the Company shall ...",
+     "clause": "6, p. 2",
+     "note": "For delays beyond 15 days, or 45 days where investigation is warranted, interest is 2% above the bank rate from claim ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Follow the process at https://creditaccesslife.in/GRC_doc.php",
+     "quote": "In case of any Query, Complaint or Grievances, please follow the process as provided on https://creditaccesslife.in/GRC_doc.php",
+     "clause": "Part E, p. 3"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "₹5,000 to ₹2,00,000",
+     "quote": "• Death Benefit: As low as ₹5,000 to ₹2,00,000.",
+     "clause": "p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Basic Sum Assured paid to the nominee on death during the cover term",
+     "quote": "On the death of the insured member during the term of the cover the death benefit, which is Basic Sum Assured, will get paid to the nominee. The policy will terminate upon the insured's death, and no other benefit under the policy shall be payable.",
+     "clause": "Part C, p. 1"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Coverage up to 75 years",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 75 years",
+     "clause": "p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "90% of the unused premium for the remaining months",
+     "quote": "Surrender Benefit: 90% of the unused premium for the remaining months will be refunded to the member.",
+     "clause": "Part C, p. 1"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30days",
+     "quote": "Freelook period: In case the Insured doesn’t agree with any of the terms and conditions of the policy, insured can cancel the policy within 30days from the time receipt of policy document.",
+     "clause": "p. 2"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 74 years at entry",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 75 years",
+     "clause": "p. 2",
+     "note": "Coverage is up to 75 years."
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Basic Sum Assured",
+     "quote": "On the death of the insured member during the term of the cover the death benefit, which is Basic Sum Assured, will get paid to the nominee.",
+     "clause": "Part C, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-suraksha-sukshm-163n002v02/document/5344"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-suraksha-sukshm-163n002v02/document/5341"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-09-16",
+   "summary": "CreditAccess Life - Suraksha Sukshm is a non-linked non-participating one-year renewable group term micro-insurance product. It pays the Basic Sum Assured on death during the cover term, with stated cover from ₹5,000 to ₹2,00,000 and entry age 18 to 74 years with coverage up to 75 years.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N003V02",
+   "name": "CreditAccess Life - Suraksha",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-suraksha-163n003v02",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Employer-Employee Group; Non-Employer-Employee Group",
+     "quote": "“Employer-Employee Group” means group where Employer acts as the Master Policy Holder and Employees are covered under the policy as single contract. ... “Non-Employer-Employee Group\" means group other than employer-employee, where a clearly evident relationship between the member and the group ...",
+     "clause": "Part B(i), p. 1",
+     "note": "These are group types named in the policy, not named benefit plans."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year; one-year renewable",
+     "quote": "A Non-Linked Non-Participating One-year renewable Term Life Product UIN:163N003V02 ... • Policy Term: 1 year.",
+     "clause": "p. 1; p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Death claim: claim form, death certificate, nominee KYC, nominee bank details, original member application for Non-Employer-Employee groups and insured member KYC. Accidental death and disability claims need additional documents such as FIR copy, medical reports, postmortem report where applicable, driving licence where applicable, disability medical report and member KYC and bank details.",
+     "quote": "In case of the death of the insured member, the nominee / beneficiary shall submit the following documents along with the claim forms provided by the Company to claim the death benefit. ... Filled-Insurance claim form. ... Death certificate copy ... KYC of Nominee ... Bank details of the Nominee ...",
+     "clause": "Part D, p. 2; 1, p. 3; 2, p. 3; 3, p. 3; 4, p. 3; 5, p. 3; 6",
+     "note": "Original member application applies to Non-Employer-Employee groups. Extra documents apply to accidental death and ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "3 days from receipt of all clear papers and required clarifications; delay interest after 15 days or 45 days where investigation is warranted",
+     "quote": "All valid death claims will be paid within 3 days from the date of receipt of all clear papers and required clarifications. For Settlement of Claims, if there is any delay for more than 15 days or 45 days (where the investigation is warranted) from the date of intimation of claim, the Company shall ...",
+     "clause": "6, p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Accidental death and accidental disability rider claims exclude suicide or self-injury, drugs or alcohol, war or commotion, criminal acts, aviation except as a passenger on a scheduled commercial aircraft, and specified dangerous activities.",
+     "quote": "Claim exclusions: Accidental Death Claim: If death due to, 1. Suicide or attempted suicide and Intentional self-injury. 2. Under influence of any type of Drugs or alcohol (unless taken in accordance with the lawful directions and prescription of a registered medical practitioner). 3. Any war, any ...",
+     "clause": "6, p. 3",
+     "note": "These exclusions are printed under accidental death and accidental disability claims."
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "₹10,000 to ₹20,00,00,000",
+     "quote": "• Death Benefit: As low as ₹10,000 to ₹20,00,00,000.",
+     "clause": "p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Basic Sum Assured paid to the nominee on death during the term",
+     "quote": "On the death of the insured member during the term of the cover the death benefit, which is Basic Sum Assured, will get paid to the nominee. The policy will terminate upon the insured's death, and no other benefit under the policy shall be payable.",
+     "clause": "Part C, p. 1"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Maturity or Survival benefits: Not applicable under this policy",
+     "quote": "Maturity or Survival benefits: Not applicable under this policy.",
+     "clause": "p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium; lump sum at inception",
+     "quote": "“Single premium Policy\" where the premium payment is made in lump sum at the inception of the policy. ... Grace period: Not applicable under this policy as this is single premium product.",
+     "clause": "Part B(i), p. 1; p. 2"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "coverage up to 75 years",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 75 years",
+     "clause": "p. 2"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Non-Employer and Employee groups: higher of 100% of premium paid excluding taxes and rider premium within one year; Employer and Employee groups: Sum Assured",
+     "quote": "Suicide: For Non-Employer and Employee groups: If the member commits suicide for any reason, while sane or insane, within one year from the joining the scheme higher of 100% of the premium paid excluding taxes and rider premium in respect of the member will be paid to the nominee or beneficiary. ...",
+     "clause": "p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Non-Employer and Employee groups: 90% of premium for remaining months; Employer and Employee groups: refund of premium for remaining months",
+     "quote": "Surrender Benefit: • For Non-Employer and Employee groups: Insured will get back 90% of the premium for the remaining months as per policy term, excluding taxes and any rider premium. • For Employer and Employee groups: Master policy holder will get refund of the premium for the remaining months, ...",
+     "clause": "Part C, p. 1"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Revival of policy: Not applicable as this is single premium product",
+     "quote": "Revival of policy: Not applicable as this is single premium product.",
+     "clause": "p. 2"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Accidental Death Benefit Rider; Accidental Disability Benefit Rider",
+     "quote": "Additional Benefits: Below Riders are available under this product. • Accidental Death Benefit Rider • Accidental Disability Benefit Rider",
+     "clause": "p. 2"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days from the date of receipt of policy document",
+     "quote": "Freelook period: A period of 30 days from the date of receipt of policy document to review the terms conditions of the policy and where the master policy holder/ member disagrees to any of these terms and conditions, has an option to return the policy stating the reasons of objection.",
+     "clause": "p. 2"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 74 years at entry",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 75 years",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium",
+     "quote": "“Single premium Policy\" where the premium payment is made in lump sum at the inception of the policy. ... Grace period: Not applicable under this policy as this is single premium product.",
+     "clause": "Part B(i), p. 1; p. 2"
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Basic Sum Assured",
+     "quote": "On the death of the insured member during the term of the cover the death benefit, which is Basic Sum Assured, will get paid to the nominee.",
+     "clause": "Part C, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-suraksha-163n003v02/document/5339"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-suraksha-163n003v02/document/5338"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-10-18",
+   "summary": "CreditAccess Life - Suraksha is a group non-linked non-participating one-year renewable term life product. It pays the Basic Sum Assured on death during the cover term and has optional Accidental Death Benefit and Accidental Disability Benefit riders.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N004V02",
+   "name": "CreditAccess Raksha Chakra",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-raksha-chakra-163n004v02",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 month to 240 months, aligning with the loan tenure; shall not exceed the outstanding loan tenure at inception",
+     "quote": "• Policy Term: 1 month to 240 months, aligning with the loan tenure. ... The policy term shall not exceed the outstanding loan tenure at inception.",
+     "clause": "p. 2; 1(a), p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Duly filled claim form; Original Loan Application Form; Bank details of the claimant; Letter of Confirmation from MPH for Death Claim Details; Claim data submission format – Annexure 2; Deceased person KYC and Nominee KYC; Death certificate; Credit Outstanding statement",
+     "quote": "a) Duly filled claim form b) Original Loan Application Form c) Bank details of the claimant d) Letter of Confirmation from MPH for Death Claim Details e) Claim data submission format – Annexure 2 f) Deceased person KYC and Nominee KYC. g) Death certificate issued by authority. h) Credit Outstanding ...",
+     "clause": "2, p. 3"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Valid death claims paid within 3 days from receipt of all clear papers and required clarifications",
+     "quote": "All valid death claims will be paid within 3 days from the date of receipt of all clear papers and required clarifications. ... For Settlement of Claims, if there is any delay for more than 15 days or 45 days (where the investigation is warranted) from the date of intimation of claim, the Company ...",
+     "clause": "3, p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 12 months: no death sum assured; accrued loan interest during moratorium is not covered; no other benefit after death claim",
+     "quote": "No death sum assured will be payable in case of death due to suicide within 12 months from the risk commencement date as stated in the certificate of insurance. ... The accrued loan interest during the Moratorium Period is not covered in the death benefit. ... The policy will terminate upon the ...",
+     "clause": "4, p. 3; 5, p. 3; 1(a), p. 2"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "₹10,000 to ₹30,00,000, aligning with the loan amount; not greater than the outstanding loan amount at inception",
+     "quote": "• Death Benefit: As low as ₹10,000 to ₹30,00,000, aligning with the loan amount. ... The sum assured shall not be greater than the outstanding loan amount at the time of policy inception.",
+     "clause": "p. 2; 1(a), p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Sum Assured depending on Level Cover/Reducing Cover paid to nominee after settling outstanding loan to lender",
+     "quote": "Upon the insured's death during the policy term, the Sum Assured depending upon the cover option chosen [Level Cover/Reducing Cover], is paid to the nominee after settling any outstanding loan amount as on the date of death to the lender. ... Joint Life Cover: The benefits shall be payable on a ...",
+     "clause": "1(a), p. 2"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity or survival benefit",
+     "quote": "“Pure Risk Premium Products” means insurance products where the payment of agreed sum (without any savings element) is assured on the happening of a contingency dependent on human life within the term of the policy and does not provide any payment of benefits either before survival or on survival ...",
+     "clause": "Part B, p. 1"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium: one-time at inception; Annual premium: annually for the entire policy term",
+     "quote": "Single premium - Premium is paid one - time at the inception of the policy. Annual premium - Premium is paid annually for the entire policy term.",
+     "clause": "p. 2"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "coverage up to 74 years",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 74 years",
+     "clause": "p. 2"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months: no death sum assured; nominee gets Premium (excluding tax), provided policy is in force",
+     "quote": "No death sum assured will be payable in case of death due to suicide within 12 months from the risk commencement date as stated in the certificate of insurance. In such cases the nominee of the insured member shall only be entitled to the Premium (excluding tax), provided the policy is in force.",
+     "clause": "4, p. 3"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "After loan prepayment: Single premium Paid or Total premium paid * (1 – number of months elapsed /total policy term in months) * (Death Benefit as on date of surrender according to Benefit Schedule / Sum Assured at policy inception) * 90%",
+     "quote": "Surrenders: If the Loanee chooses to surrender the policy after the loan prepayment, the surrender benefit is paid. The surrender value for each member shall be payable as: Single premium Paid or Total premium paid * (1 – number of months elapsed /total policy term in months) * (Death Benefit as on ...",
+     "clause": "2, p. 2"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Annual premium: total period for which the premiums are paid/ Maximum period for which premiums were originally payable * Sum Assured",
+     "quote": "Applicable for annual premium, where paid up sum assured will be calculated as total period for which the premiums are paid/ Maximum period for which premiums were originally payable * Sum Assured.",
+     "clause": "2, p. 3"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Annual premium: five consecutive years or the policy term, whichever is earlier, from the date of first unpaid premium",
+     "quote": "Revival period: Annual premium: Period of five consecutive years or the policy term, whichever is earlier, from the date of first unpaid premium.",
+     "clause": "p. 2",
+     "note": "From the prospectus; the policy wording defines revival but does not print the revival period."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "Freelook period: The Insured has the option to cancel the policy within 30 days of receiving the policy document if they find the terms and conditions unsatisfactory and receive a full refund.",
+     "clause": "p. 2",
+     "note": "From the prospectus; the policy wording states only the payment timeline after a free-look cancellation request."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "30 days is applicable for annual premium cases under this policy from the last unpaid due date.",
+     "clause": "1, p. 3",
+     "note": "Applicable for annual premium cases."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 74 years at entry",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 74 years",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium and Annual premium",
+     "quote": "Single premium - Premium is paid one - time at the inception of the policy. Annual premium - Premium is paid annually for the entire policy term.",
+     "clause": "p. 2"
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Loan-linked cover: Initial Loan/Level Cover or Outstanding Loan/Reducing Cover",
+     "quote": "“Level Cover”/ “Initial Loan Cover”: the Sum assured, which is equal to the initial/outstanding loan amount, stays at the same level throughput the policy term. ... “Reducing Cover”/ “Outstanding Loan Cover” means the sum assured decreases as per the loan repayment schedule at the time of inception ...",
+     "clause": "Part B, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-raksha-chakra-163n004v02/document/5335"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-raksha-chakra-163n004v02/document/5333"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-12-31",
+   "summary": "CreditAccess Raksha Chakra is a group, non-linked, non-participating credit-linked life plan with single or annual premiums. It pays the loan-linked sum assured on death under Level Cover or Reducing Cover, with entry ages 18 to 74 years and policy term 1 month to 240 months.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N005V01",
+   "name": "CreditAccess Sanrakshan Sukshm (Micro-Insurance Product)",
+   "insurer": "creditaccess-life-insurance",
+   "category": "micro-insurance",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-sanrakshan-sukshm-micro-insurance-product-163n005v01",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23",
+   "approved": "2023-12-29",
+   "summary": "",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N006V01",
+   "name": "CreditAccess Group Sanrakshan Sukshm (Micro-Insurance)",
+   "insurer": "creditaccess-life-insurance",
+   "category": "micro-insurance",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-group-sanrakshan-sukshm-micro-insurance-163n006v01",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23",
+   "approved": "2024-01-24",
+   "summary": "",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N007V02",
+   "name": "CreditAccess Sarvochchah Nidhi",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-sarvochchah-nidhi-163n007v02",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Annually renewable",
+     "quote": "Policy Term: Annually renewable.",
+     "clause": "p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Filled-Insurance claim form from Nominee; Death certificate copy; KYC of Nominee; Bank details of the Nominee",
+     "quote": "Filled-Insurance claim form from Nominee. ... Death certificate copy ... KYC of Nominee ... Bank details of the Nominee",
+     "clause": "1, p. 3; 2, p. 3; 3, p. 3; 4, p. 3"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Within 5 working days from receipt of all relevant data and documents from MPH",
+     "quote": "The exit and death claims will be paid within 5 working days from the date of receipt of all relevant data and documents from MPH. ... If there is any delay on the part of the Company with the timelines mentioned above, the Company shall pay interest at a rate which is 2% above the bank rate from ...",
+     "clause": "4, p. 3",
+     "note": "Interest for delay is limited to payment of the Death Claim."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Gratuity liability limited to MPA; no risk coverage for non-compliance or insufficient premiums; life cover ends on exit, retirement or VRS, death claim, surrender of Master Policy, or lack of sufficient balance in MPA",
+     "quote": "The company’s total liability for gratuity benefit is limited to the total value in the Master Policy Account (MPA). ... The insurer will not be liable for risk coverage on the lives of the members due to non-compliance with any requirements or on account of lack of sufficient premiums to cover all ...",
+     "clause": "Part B, p. 2; 4(d), p. 4; 4(f), p. 4"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Rs.10000/- death benefit per insured member",
+     "quote": "On the death of the insured member due to any reason, a sum assured of Rs.10000/- is payable along with the Gratuity Benefit as per confirmation from MPH complying with the relevant Scheme Rules of the MPH.",
+     "clause": "Part B, p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Rs.10000/- plus Gratuity Benefit as per MPH confirmation and Scheme Rules",
+     "quote": "On the death of the insured member due to any reason, a sum assured of Rs.10000/- is payable along with the Gratuity Benefit as per confirmation from MPH complying with the relevant Scheme Rules of the MPH.",
+     "clause": "Part B, p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Premiums may be paid any time during the policy year; risk premium Rs.25/- per year per member",
+     "quote": "The Master Policyholder may pay premiums any time during the policy year. ... The Risk premium for the Death Benefit of Rs.10000/- is a flat rate of Rs.25/- per year per member, which will be deducted from the total contribution made at the time of issuance.",
+     "clause": "Part B, p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Surrender anytime; 0.05% of MPA capped at Rs 5,00,000 within first three years; no charge after three full years; payout in 5 working days",
+     "quote": "The MPH can surrender anytime during the term of the policy. ... If the Master Policy is being surrendered within the first three years from the initial inception date; then a surrender charge of 0.05% will be applied on the MPA with a maximum of Rs 5,00,000. The surrender payout will be done in 5 ...",
+     "clause": "Part B, p. 2; 1, p. 2; 2, p. 2; 3, p. 2",
+     "note": "The cover provided at a member level cannot be surrendered."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 74 years at entry",
+     "quote": "Age: 18 to 74 years at entry.",
+     "clause": "p. 2"
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Flat Rs.10000/- death cover plus gratuity benefit limited to MPA",
+     "quote": "On the death of the insured member due to any reason, a sum assured of Rs.10000/- is payable along with the Gratuity Benefit as per confirmation from MPH complying with the relevant Scheme Rules of the MPH. ... The amount of benefit payable will be guided by the details submitted by MPH and limited ...",
+     "clause": "Part B, p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-sarvochchah-nidhi-163n007v02/document/5355"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-sarvochchah-nidhi-163n007v02/document/5351"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-07-18",
+   "summary": "CreditAccess Sarvochchah Nidhi is a group-life gratuity solution with an annually renewable policy term. It provides a flat death benefit of Rs.10000/- along with gratuity benefit limited to the Master Policy Account.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N008V01",
+   "name": "CreditAccess Life - Samunnati Suraksha (Micro-Insurance Product)",
+   "insurer": "creditaccess-life-insurance",
+   "category": "micro-insurance",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-samunnati-suraksha-micro-insurance-product-163n008v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "2 years",
+     "quote": "• Policy Term: 2 years.",
+     "clause": "p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Insurance claim form; Death certificate copy; KYC of Nominee; Bank details of the Nominee; Original Member Application for as received by Master Policy Holder; KYC of insured member",
+     "quote": "In case of the death of the insured member, the nominee / beneficiary shall submit the following documents along with the claim forms provided by the Company to claim the death benefit. ... Filled-Insurance claim form. ... Death certificate copy ... KYC of Nominee ... Bank details of the Nominee ...",
+     "clause": "p. 2; 1, p. 2; 2, p. 2; 3, p. 2; 4, p. 2; 5, p. 2; 6, p. 2"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from receipt of all clear papers and required clarifications; 30 days if investigation is involved",
+     "quote": "All valid death claims will be paid within 15 days from the date of receipt of all clear papers and required clarifications and within 30 days in case where investigation is involved. If there is any delay for more than 30 days, from the receipt of clear papers and required clarifications, in ...",
+     "clause": "6, p. 2"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No other benefit after death; fraud or misrepresentation subject to Section 45; no risk cover for non-compliance or lack of sufficient premiums",
+     "quote": "The policy will terminate upon the insured's death, and no other benefit under the policy shall be payable. ... the policy monies payable shall be subject to the fraud or misrepresentation being established by CreditAccess Life Insurance Limited in accordance with the section 45 of the Insurance ...",
+     "clause": "Part B, p. 1; 6, p. 2; 6(d), p. 2"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "₹1,00,000 to ₹2,00,000",
+     "quote": "• Death Benefit: ₹1,00,000 to ₹2,00,000.",
+     "clause": "p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Death benefit chosen by the member, payable to the nominee",
+     "quote": "Death Benefit: On the death of the insured member during the policy term, the death benefit as chosen by the member is payable to the nominee. The policy will terminate upon the insured's death, and no other benefit under the policy shall be payable.",
+     "clause": "Part B, p. 1"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "60% of the premium",
+     "quote": "Maturity Benefit: Maturity benefit to the member will 60% of the premium, based on Master Policyholder (MPH) due diligence and such value will be applicable uniformly for all members under the MPH.",
+     "clause": "Part B, p. 1; p. 2",
+     "note": "Prospectus says: 'Maturity Benefit will be 50% to 60% of the premium, based on Master Policy Holder (MPH) due-diligence ..."
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Lump sum at inception",
+     "quote": "“Single premium Policy\" where the premium payment is made in lump sum at the inception of the policy.",
+     "clause": "Part A, p. 1"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Death Benefit payable for suicide within the policy term",
+     "quote": "Suicide of member: Death Benefit (Sum Assured on Death) will be payable in case of death due to suicide within the policy term.",
+     "clause": "p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Single premium * 90% * (Outstanding policy term in years / Policy term)",
+     "quote": "Surrender Benefit: The surrender benefit will be calculated as follows: -Single premium * 90% * (Outstanding policy term in years / Policy term)",
+     "clause": "Part B, p. 1"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30days",
+     "quote": "Freelook period: In case the Insured doesn’t agree with any of the terms and conditions of the policy, insured can cancel the policy within 30days from the time receipt of policy document.",
+     "clause": "p. 2"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 65 years",
+     "quote": "• Age: 18 to 65 years at entry.",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium",
+     "quote": "“Single premium Policy\" where the premium payment is made in lump sum at the inception of the policy.",
+     "clause": "Part A, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-samunnati-suraksha-micro-insurance-product-163n008v01/document/5345"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-samunnati-suraksha-micro-insurance-product-163n008v01/document/5342"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-07-31",
+   "summary": "CreditAccess Life - Samunnati Suraksha is a non-linked non-participating group term micro-insurance product with return of premium, with a 2-year policy term and entry age of 18 to 65 years. It offers death benefit of ₹1,00,000 to ₹2,00,000, and the wording says maturity benefit is 60% of premium while the prospectus says 50% to 60%.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N009V01",
+   "name": "CreditAccess Anantha Suraksha Sukshm",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-anantha-suraksha-sukshm-163n009v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 month to 120 months",
+     "quote": "• Policy Term: 1 month to 120 months.",
+     "clause": "p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Filled-Insurance claim form; Death certificate copy; KYC of Nominee; Bank details of the Nominee; Original Member Application for as received by Master Policy Holder; KYC of insured member",
+     "quote": "the nominee / beneficiary shall submit the following documents along with the claim forms provided by the Company to claim the death benefit. ... Filled-Insurance claim form. ... Death certificate copy ... KYC of Nominee ... Bank details of the Nominee ... Original Member Application for as ...",
+     "clause": "Part D, p. 2; 1, p. 2; 2, p. 2; 3, p. 2; 4, p. 2; 5, p. 2; 6"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Within 3 days from the date of receipt of all clear papers and required clarifications",
+     "quote": "All valid death claims will be paid within 3 days from the date of receipt of all clear papers and required clarifications.",
+     "clause": "6, p. 2",
+     "note": "If settlement is delayed beyond the specified regulatory timelines, the policy states interest applies."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Joint life simultaneous death claim on joint life is not eligible; no risk coverage for non-compliance or insufficient premiums",
+     "quote": "In case of simultaneous death of the insured and the joint life, only claim on the primary life will be paid, the claim on the joint life is not eligible. ... Insurer will not be liable for risk coverage on the lives of the members due to non-compliance of any requirements or on account of lack of ...",
+     "clause": "Part C, p. 1; 6(b), p. 3"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "₹5,000 to ₹2,00,000",
+     "quote": "• Death Benefit: As low as ₹5,000 to ₹2,00,000.",
+     "clause": "p. 2",
+     "note": "The prospectus states this as the death benefit amount."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Basic Sum Assured paid to nominee; joint life cover pays on first-claim basis",
+     "quote": "On the death of the insured member during the term of the cover the death benefit, which is Basic Sum Assured, will get paid to the nominee. The policy will terminate upon the insured's death, and no other benefit under the policy shall be payable. ... In case of a joint life cover, the death ...",
+     "clause": "Part C, p. 1"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium one-time at inception; annual premium for the entire policy term",
+     "quote": "Single premium - Premium is paid one - time at the inception of the policy. Annual premium - Premium is paid annually for the entire policy term.",
+     "clause": "p. 2"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Coverage up to 75 years",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 75 years",
+     "clause": "p. 2"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Sum assured on death is payable for suicide within one year from risk commencement",
+     "quote": "Suicide: If the member commits suicide for any reason, while sane or insane, within one year from the risk commencement date, the sum assured on death will be payable.",
+     "clause": "p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Single premium Paid * (1 – number of months elapsed / total policy term in months) *90%; Total premium Paid * (1 – number of months elapsed / total policy term in months) *90%",
+     "quote": "Single Premium: Surrender value will be calculated as below. Single premium Paid * (1 – number of months elapsed / total policy term in months) *90%. Annual Premium: Surrender value will be calculated as below. Total premium Paid * (1 – number of months elapsed / total policy term in months) *90%.",
+     "clause": "Part C, p. 1"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Annual premium: total period for which premiums are paid / maximum period originally payable * Sum Assured on death",
+     "quote": "Annual premium: Paid up sum assured will be calculated as total period for which the premiums are paid/ Maximum period for which premiums were originally payable * Sum Assured on death.",
+     "clause": "Part C, p. 1",
+     "note": "Stated for annual premium cases."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Annual premium: five consecutive years or policy term, whichever is earlier; single premium: not applicable",
+     "quote": "Single premium: Not applicable. Annual premium: Period of five consecutive years or the policy term, whichever is earlier, from the date of first unpaid premium.",
+     "clause": "Part C, p. 1"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "Freelook period: The Insured has the option to cancel the policy within 30 days of receiving the policy document if they find the terms and conditions unsatisfactory and receive a full refund.",
+     "clause": "p. 2"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "Single premium: Not applicable. Annual premium: 30 days is applicable for annual premium cases under this policy from the last unpaid due date.",
+     "clause": "Part C, p. 1",
+     "note": "Applicable for annual premium cases; not applicable for single premium."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 74 years at entry",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 75 years",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium; Annual premium",
+     "quote": "Single premium - Premium is paid one - time at the inception of the policy. Annual premium - Premium is paid annually for the entire policy term.",
+     "clause": "p. 2"
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Basic Sum Assured",
+     "quote": "the death benefit, which is Basic Sum Assured, will get paid to the nominee.",
+     "clause": "Part C, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-anantha-suraksha-sukshm-163n009v01/document/5349"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-anantha-suraksha-sukshm-163n009v01/document/5347"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-12-16",
+   "summary": "CreditAccess Anantha Suraksha Sukshm is a non-linked, non-participating group term micro-insurance product with single and annual premium options. It provides a basic sum assured death benefit of ₹5,000 to ₹2,00,000 for entry ages 18 to 74 years, with policy terms from 1 month to 120 months.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N010V01",
+   "name": "CreditAccess Life - Suraksha Bharosa (Micro-Insurance Product)",
+   "insurer": "creditaccess-life-insurance",
+   "category": "micro-insurance",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-suraksha-bharosa-micro-insurance-product-163n010v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "2 to 5 years",
+     "quote": "Policy Term: 2 to 5 years.",
+     "clause": "p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, death certificate copy, KYC of nominee, nominee bank details, original member application, and KYC of insured member",
+     "quote": "the nominee / beneficiary shall submit the following documents along with the claim forms provided by the Company to claim the death benefit. ... Filled-Insurance claim form. ... Death certificate copy ... KYC of Nominee ... Bank details of the Nominee ... Original Member Application for as ...",
+     "clause": "Part D, p. 2; 1, p. 2; 2, p. 2; 3, p. 2; 4, p. 2; 5, p. 2; 6"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Within 3 days from receipt of all clear papers and required clarifications",
+     "quote": "All valid death claims will be paid within 3 days from the date of receipt of all clear papers and required clarifications.",
+     "clause": "6, p. 2"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No risk coverage liability for non-compliance or lack of sufficient premiums to cover members",
+     "quote": "Insurer will not be liable for risk coverage on the lives of the members due to non-compliance of any requirements or on account of lack of sufficient premiums to cover all the members.",
+     "clause": "6(b), p. 2"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Up to ₹2,00,000",
+     "quote": "Death Benefit: Up to ₹2,00,000.",
+     "clause": "p. 2",
+     "note": "No minimum sum assured is stated."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Basic Sum Assured paid to nominee; policy terminates and no other benefit is payable",
+     "quote": "On the death of the insured member during the term of the cover the death benefit, which is Basic Sum Assured, will get paid to the nominee. The policy will terminate upon the insured's death, and no other benefit under the policy shall be payable.",
+     "clause": "Part C, p. 1"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Chosen percentage (%) of single premium paid",
+     "quote": "Maturity Benefit (Return of Premium): Member will get (%) of single premium paid as chosen by you.",
+     "clause": "Part C, p. 1"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Coverage up to 65 years",
+     "quote": "Age: 18 to 63 years at entry. with coverage up to 65 years",
+     "clause": "p. 2"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Sum assured on death is payable for suicide within one year",
+     "quote": "Suicide: If the member commits suicide for any reason, while sane or insane, within one year from the risk commencement date, the sum assured on death will be payable.",
+     "clause": "p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "90% of premium paid * remaining policy term in months / original policy term in months",
+     "quote": "Surrender Benefit: Surrender benefit will be calculated as, - 90% of premium paid * remaining policy term in months / original policy term in months.",
+     "clause": "Part C, p. 1"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "Freelook period: The Insured has the option to cancel the policy within 30 days of receiving the policy document if they find the terms and conditions unsatisfactory and receive a full refund.",
+     "clause": "p. 2"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 63 years at entry",
+     "quote": "Age: 18 to 63 years at entry. with coverage up to 65 years",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium and annual premium payments",
+     "quote": "This product offers both Single and Annual modes of Premium Payments ... “Single premium\" means the premium payment is made in lump sum at the inception of the policy.",
+     "clause": "p. 1; Part B, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-suraksha-bharosa-micro-insurance-product-163n010v01/document/5348"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-suraksha-bharosa-micro-insurance-product-163n010v01/document/5346"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2025-05-16",
+   "summary": "CreditAccess Life - Suraksha Bharosa Sukshm is a non-linked, non-participating group term micro-insurance product with return of premium as per agreement. It offers policy terms of 2 to 5 years, death benefit up to ₹2,00,000, entry ages 18 to 63 years and coverage up to 65 years.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N011V01",
+   "name": "CreditAccess Nitya Sanchay (Micro-Insurance Product)",
+   "insurer": "creditaccess-life-insurance",
+   "category": "micro-insurance",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-nitya-sanchay-micro-insurance-product-163n011v01",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23",
+   "approved": "2023-12-13",
+   "summary": "",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N012V01",
+   "name": "CreditAccess LIfe - Grameen Sanchay (Micro-Insurance Product)",
+   "insurer": "creditaccess-life-insurance",
+   "category": "micro-insurance",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-grameen-sanchay-micro-insurance-product-163n012v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "3 to 5 years",
+     "quote": "• Policy Term: 3 to 5 years.",
+     "clause": "p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim forms, insurance claim form, death certificate copy, nominee KYC, nominee bank details, original member application, and KYC of insured member",
+     "quote": "the nominee / beneficiary shall submit the following documents along with the claim forms provided by the Company to claim the death benefit. ... Filled-Insurance claim form. ... Death certificate copy ... KYC of Nominee ... Bank details of the Nominee ... Original Member Application for as ...",
+     "clause": "Part D, p. 2; 1, p. 2; 2, p. 2; 3, p. 2; 4, p. 2; 5, p. 2; 6"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Within 3 days from receipt of all clear papers and required clarifications",
+     "quote": "All valid death claims will be paid within 3 days from the date of receipt of all clear papers and required clarifications. ... if there is any delay for more than 15 days or 45 days (where the investigation is warranted) from the date of intimation of claim, the Company shall pay interest at a ...",
+     "clause": "6, p. 2"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No liability for risk coverage due to non-compliance of requirements or lack of sufficient premiums",
+     "quote": "Insurer will not be liable for risk coverage on the lives of the members due to non-compliance of any requirements or on account of lack of sufficient premiums to cover all the members.",
+     "clause": "6(b), p. 2"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Equivalent to the maturity benefit defined",
+     "quote": "Sum assured is payable to Member equivalent to the maturity benefit defined.",
+     "clause": "Part C, p. 1",
+     "note": "The minimum and maximum sum assured are not stated."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Sum assured payable before maturity, equivalent to the maturity benefit defined",
+     "quote": "On the death of the insured member, before the Maturity date, Sum assured is payable to Member equivalent to the maturity benefit defined.",
+     "clause": "Part C, p. 1"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Benefit payable on maturity date as per the COI if COI is in-force",
+     "quote": "On the Maturity date as per the COI, given the COI is in-force, benefit shall be payable.",
+     "clause": "Part C, p. 1"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Any time; 100% of total premiums paid less Rs 100",
+     "quote": "Members can surrender or exit any time. Request needs to be routed from Master Policy holder. The surrender value will be equal to 100% of the total premiums paid as on the date of surrender after deducting Rs 100 for expense. Master Policy Holder cannot surrender the master policy.",
+     "clause": "Part C, p. 1",
+     "note": "Request needs to be routed from the Master Policy holder; the Master Policy Holder cannot surrender the master policy."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Paid-up sum assured = Total premium paid * Maturity Sum Assured at inception / Total premiums payable",
+     "quote": "Policy shall not lapse by reason of the non-payment of further premiums but shall be kept in-force to the extent of the paid-up sum assured. This will be equal to Total premium paid * Maturity Sum Assured at inception / Total premiums payable",
+     "clause": "Part C, p. 1"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Five consecutive years or the policy term, whichever is earlier",
+     "quote": "It is the period of five consecutive years or the policy term, whichever is earlier, from the date of first unpaid premium, during which period the member is entitled to revive/reinstate the policy by paying all the due premiums.",
+     "clause": "Part C, p. 1"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days",
+     "quote": "A grace period of 15 days is applicable under this policy from the last unpaid due date for all payment premium mode. The policy will remain in force during this period.",
+     "clause": "Part C, p. 1"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 65 years",
+     "quote": "• Age: Members between the age of 18 to 65 years.",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Regular basis",
+     "quote": "The product allows the member to save a particular amount frequently for a desired number of years and enables the members to develop a habit of saving on a regular basis.",
+     "clause": "p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-grameen-sanchay-micro-insurance-product-163n012v01/document/5354"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-grameen-sanchay-micro-insurance-product-163n012v01/document/5353"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-08-29",
+   "summary": "CreditAccess Life - Grameen Sanchay is a group savings, non-linked, micro insurance plan for members aged 18 to 65 years. The policy term is 3 to 5 years, with a 15-day grace period and a surrender value of 100% of total premiums paid less Rs 100.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N013V01",
+   "name": "CreditAccess Life - Raksha Chakra Poorna",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-raksha-chakra-poorna-163n013v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year to 240 months, aligning with the loan tenure; not exceeding outstanding loan tenure at inception",
+     "quote": "• Policy Term: 1 year to 240 months, aligning with the loan tenure. ... The policy term shall not exceed the outstanding loan tenure at inception.",
+     "clause": "p. 2; 1(a), p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Duly filled claim form; Original Loan Application Form; bank details; MPH confirmation; claim data submission format; deceased and nominee KYC; death certificate; credit outstanding statement",
+     "quote": "In case of the death of the insured member, the nominee /beneficiary shall submit the following documents along with the claim forms provided by the Company to claim the death benefit. ... a) Duly filled claim form b) Original Loan Application Form c) Bank details of the claimant d) Letter of ...",
+     "clause": "2, p. 3"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Valid death claims paid within 3 days from receipt of all clear papers and required clarifications; interest if delayed beyond 15 days or 45 days where investigation is warranted",
+     "quote": "All valid death claims will be paid within 3 days from the date of receipt of all clear papers and required clarifications. For Settlement of Claims, if there is any delay for more than 15 days or 45 days (where the investigation is warranted) from the date of intimation of claim, the Company shall ...",
+     "clause": "3, p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 12 months; accrued loan interest during moratorium period; sum assured above outstanding loan at inception; no other benefit after death; no risk coverage for non-compliance or insufficient premiums",
+     "quote": "No death sum assured will be payable in case of death due to suicide within 12 months from the risk commencement date ... The accrued loan interest during the Moratorium Period is not covered in the death benefit. ... The sum assured shall not be greater than the outstanding loan amount at the time ...",
+     "clause": "5, p. 3; 6, p. 3; 1(a), p. 2; 4, p. 4"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "₹10,000 to ₹30,00,000, aligned with the loan amount; not greater than outstanding loan amount at policy inception",
+     "quote": "• Death Benefit: As low as ₹10,000 to ₹30,00,000, aligning with the loan amount. ... The sum assured shall not be greater than the outstanding loan amount at the time of policy inception.",
+     "clause": "p. 2; 1(a), p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Sum Assured depending on Level Cover/Reducing Cover, paid after settling outstanding loan; based on benefit schedule at inception; joint life first-claim basis",
+     "quote": "Upon the insured's death during the policy term, the Sum Assured depending upon the cover option chosen [Level Cover/Reducing Cover], is paid to the nominee after settling any outstanding loan amount as on the date of death to the lender. ... The death benefit is paid based on the benefit schedule ...",
+     "clause": "1(a), p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium at inception; annual premium for the entire policy term",
+     "quote": "Single premium – Premium is paid one - time at the inception of the policy. Annual premium – Premium is paid annually for the entire policy term.",
+     "clause": "p. 2"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Coverage up to 75 years",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 75 years",
+     "clause": "p. 2"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months: no death sum assured; nominee gets premium excluding tax if policy is in force",
+     "quote": "No death sum assured will be payable in case of death due to suicide within 12 months from the risk commencement date as stated in the certificate of insurance. In such cases the nominee of the insured member shall only be entitled to the Premium (excluding tax), provided the policy is in force.",
+     "clause": "5, p. 3"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "After loan prepayment: Single premium Paid * (1 – number of months elapsed /total policy term in months) * Death Benefit as on date of surrender according to Benefit Schedule / Sum Assured at policy inception * 90%; Annual premium paid x (1 – number of months elapsed / 12) x Death Benefit as on date of surrender according to Benefit Schedule / Death Benefit at start of the policy period x 90%",
+     "quote": "If the Loanee chooses to surrender the policy after the loan prepayment, the surrender benefit is paid. The surrender value for each member shall be payable as : For Single premium: Single premium Paid * (1 – number of months elapsed /total policy term in months) * Death Benefit as on date of ...",
+     "clause": "2, p. 2"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Annual premium: paid-up sum assured = total period for which premiums are paid / maximum period for which premiums were originally payable * Sum Assured; not applicable on lapsed policies",
+     "quote": "Applicable for Annual premium, where paid up sum assured will be calculated as total period for which the premiums are paid/ Maximum period for which premiums were originally payable * Sum Assured (Not applicable on lapsed policies).",
+     "clause": "3, p. 3"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Annual premium: five consecutive years or the policy term, whichever is earlier, from first unpaid premium",
+     "quote": "Revival period: Annual premium: Period of five consecutive years or the policy term, whichever is earlier, from the date of first unpaid premium.",
+     "clause": "p. 2"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "Freelook period: The Insured has the option to cancel the policy within 30 days of receiving the policy document if they find the terms and conditions unsatisfactory and receive a full refund.",
+     "clause": "p. 2"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days for annual premium cases from the last unpaid due date",
+     "quote": "30 days is applicable for annual premium cases under this policy from the last unpaid due date.",
+     "clause": "1, p. 3",
+     "note": "Applicable for annual premium cases."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 74 years at entry",
+     "quote": "• Age: 18 to 74 years at entry. with coverage up to 75 years",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single premium and Annual premium",
+     "quote": "Single premium – Premium is paid one - time at the inception of the policy. Annual premium – Premium is paid annually for the entire policy term.",
+     "clause": "p. 2"
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Loan outstanding cover; Level Cover or Reducing Cover, with sum assured not greater than outstanding loan amount at inception",
+     "quote": "Upon the insured's death during the policy term, the Sum Assured depending upon the cover option chosen [Level Cover/Reducing Cover], is paid to the nominee after settling any outstanding loan amount as on the date of death to the lender. The sum assured shall not be greater than the outstanding ...",
+     "clause": "1(a), p. 2; Part B(w), p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-raksha-chakra-poorna-163n013v01/document/5337"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-raksha-chakra-poorna-163n013v01/document/5334"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2025-06-06",
+   "summary": "CreditAccess Life - Raksha Chakra Poorna is a group credit-linked life insurance product for borrowers with single or annual premium payment. The death benefit is the sum assured under the chosen Level Cover or Reducing Cover after settling outstanding loan amount, with the prospectus stating cover from ₹10,000 to ₹30,00,000.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N014V01",
+   "name": "CreditAccess Life – Anantha Suraksha",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-anantha-suraksha-163n014v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 month to 10 years; for annual premium mode, minimum policy term is 2 years",
+     "quote": "Policy Term: 1 month to 10 years. (For Annual premium mode, minimum policy term is 2 years)",
+     "clause": "p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Filled-Insurance claim form; Death certificate copy; KYC of Nominee; Bank details of the Nominee; Original Member Application for as received by Master Policy Holder; KYC of insured member",
+     "quote": "In case of the death of the insured member, the nominee / beneficiary shall submit the following documents along with the claim forms provided by the Company to claim the death benefit. ... Filled-Insurance claim form. ... Death certificate copy ... KYC of Nominee ... Bank details of the Nominee ...",
+     "clause": "Part D, p. 3; 1, p. 3; 2, p. 3; 3, p. 3; 4, p. 3; 5, p. 3; 6"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Within 3 days from receipt of all clear papers and required clarifications; interest for delay beyond 15 days or 45 days where investigation is warranted",
+     "quote": "All valid death claims will be paid within 3 days from the date of receipt of all clear papers and required clarifications. ... if there is any delay for more than 15 days or 45 days (where the investigation is warranted) from the date of intimation of claim, the Company shall pay interest at a ...",
+     "clause": "6, p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within one year pays 100% of premium paid excluding tax; simultaneous joint-life death pays only primary life; no other benefit after death benefit; no surrender for 1 month term; no paid-up value; no maturity benefit",
+     "quote": "If the member commits suicide for any reason, while sane or insane, within one year from the risk commencement date, 100% of premium paid (excluding tax) will be paid to nominee. In case of joint life, if either member commits suicide for any reason within one year the risk commencement date, above ...",
+     "clause": "Part C, p. 2; p. 2"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "₹10,000 to ₹30,00,000",
+     "quote": "Death Benefit: ₹10,000 to ₹30,00,000.",
+     "clause": "p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Basic Sum Assured paid to nominee on death during the term of cover",
+     "quote": "On the death of the insured member during the term of the cover the death benefit, which is Basic Sum Assured, will get paid to the nominee. The policy will terminate upon the insured's death, and no other benefit under the policy shall be payable. ... Under joint life cover, the death benefit ...",
+     "clause": "Part C, p. 2",
+     "note": "Joint life cover and spouse cover apply only if chosen."
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Not applicable",
+     "quote": "Maturity Benefit: Not applicable.",
+     "clause": "p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium one time at inception; annual premium for entire policy term",
+     "quote": "Single Premium: Premium is paid one time at the inception of the policy. ... Annual Premium: Premium is paid annually for the entire policy term.",
+     "clause": "p. 2"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within one year from risk commencement date, 100% of premium paid excluding tax is paid",
+     "quote": "If the member commits suicide for any reason, while sane or insane, within one year from the risk commencement date, 100% of premium paid (excluding tax) will be paid to nominee. In case of joint life, if either member commits suicide for any reason within one year the risk commencement date, above ...",
+     "clause": "Part C, p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Single Premium: Single premium Paid * (1 – number of months elapsed / total policy term in months) * 90%; Annual Premium: Annualized premium Paid * (1 – number of months elapsed / 12) * 90%; not applicable on 1 month policy term",
+     "quote": "Single Premium: Surrender value will be calculated as below. Single premium Paid * (1 – number of months elapsed / total policy term in months) * 90%. ... Annual Premium: Surrender value will be calculated as below. Annualized premium Paid * (1 – number of months elapsed# / 12) * 90%. ... Surrender ...",
+     "clause": "Part C, p. 2",
+     "note": "# ”Number of months elapsed” means number of months completed after the last premium payment."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Not applicable",
+     "quote": "Paid up value: Not applicable.",
+     "clause": "Part C, p. 2"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Five consecutive years or the policy term, whichever is earlier, from the date of first unpaid premium",
+     "quote": "Revival period: Period of five consecutive years or the policy term, whichever is earlier, from the date of first unpaid premium. In case of non-payment of unpaid premiums within the revival period, a lapsed policy will be terminated on expiry of the revival period.",
+     "clause": "Part C, p. 2"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Joint Life Cover; Spouse Cover; co-borrower cover option",
+     "quote": "Joint Life Cover: Option available for Master policy holder to have joint life cover of their members. ... Spouse Cover: If a spouse cover is chosen, then the spouse of the insured member can be covered too. ... co-borrower cover option will be made available.",
+     "clause": "Part C, p. 2",
+     "note": "The document describes these as cover options."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Insured has the option to cancel the policy within 30 days of receiving the policy document if they find the terms and conditions unsatisfactory and receive a full refund. Freelook cancellation is not applicable on policies with 1 month policy term.",
+     "clause": "p. 2",
+     "note": "Freelook cancellation is not applicable on policies with 1 month policy term."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "Grace period: 30 days is applicable for annual premium cases under this policy from the last unpaid due date.",
+     "clause": "Part C, p. 2",
+     "note": "Applicable for annual premium cases from the last unpaid due date."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 to 74 years at entry",
+     "quote": "Age: 18 to 74 years at entry.",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium; Annual Premium",
+     "quote": "Single Premium: Premium is paid one time at the inception of the policy. ... Annual Premium: Premium is paid annually for the entire policy term.",
+     "clause": "p. 2",
+     "note": "Annual Premium is paid annually for the entire policy term."
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Basic Sum Assured",
+     "quote": "On the death of the insured member during the term of the cover the death benefit, which is Basic Sum Assured, will get paid to the nominee.",
+     "clause": "Part C, p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-anantha-suraksha-163n014v01/document/5352"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-anantha-suraksha-163n014v01/document/5350"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2025-07-14",
+   "summary": "CreditAccess Life \u0013 Anantha Suraksha is a non-linked non-participating group term product with policy term of 1 month to 10 years and entry age of 18 to 74 years. It pays the Basic Sum Assured on death during the cover term, with death benefit from ₹10,000 to ₹30,00,000 and no maturity or paid-up value.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N015V01",
+   "name": "CreditAccess Life - Raksha Kavach Plus",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-raksha-kavach-plus-163n015v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Single Premium Mode: 1 Month to 120 Months; Yearly Premium Mode: 2 Years to 10 Years; Monthly Premium Mode: 1 Year to 10 Years",
+     "quote": "Policy Term Single Premium Mode | 1 Month | 120 Months Yearly Premium Mode | 2 Years | 10 Years Monthly Premium Mode | 1 Year | 10 Years",
+     "clause": "p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Credit account statement from the master policy holder, Filled-Insurance Claim form, Death certificate copy, Member / Loan Application Form, KYC of the deceased, KYC and Bank details of Nominee, and Outstanding Loan schedule",
+     "quote": "At the time of claim settlement, CreditAccess Life will call for a credit account statement from the master policy holder apart from the list of documents listed below. ... Filled-Insurance Claim form, can be downloaded from our website https://creditaccesslife.in/ ... Death certificate copy ... ...",
+     "clause": "p. 2; 1, p. 2; 2, p. 2; 3, p. 2; 4, p. 2; 5, p. 2; 6, p. 2"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No exclusions other than suicide within 12 months",
+     "quote": "There are no exclusions in this product other than suicide clause. ... The Sum Assured on Death will not be payable in case of death due to suicide within 12 months from the risk commencement of risk under the policy / joining he scheme, as applicable.",
+     "clause": "Part D, p. 3; Part F, p. 6"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "₹ 5,000 to ₹ 2,00,000",
+     "quote": "Sum Assured | ₹ 5,000 | ₹ 2,00,000",
+     "clause": "p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Level cover: Sum Assured; reducing cover: as per Schedule, floored at 5,000; outstanding loan balance to Master Policyholder and balance, if any, to nominee / beneficiary",
+     "quote": "The amount payable to the nominee on death of the member will be the Sum Assured for LEVEL cover or will be as per the SCHEDULE for REDUCING cover. On payment of this amount, the respective cover of insurance will be closed. For Reducing cover option, the Death Benefit is floored at 5,000, even if ...",
+     "clause": "Part C, p. 2"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity benefit payable",
+     "quote": "There is no maturity benefit payable.",
+     "clause": "6, p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single upfront; monthly each month; yearly each year",
+     "quote": "In case of single premium, the premiums will be collected upfront for all members covered under the policy at the time of inception o In case of monthly premium, the premiums will be collected each month separately for each member, based on that member's Certificate of Insurance (COI) o In case of ...",
+     "clause": "Part D, p. 3"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "75 years",
+     "quote": "Maturity Age | 18 years | 75 years",
+     "clause": "p. 2"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months, Sum Assured on Death not payable; 80% of Single Premium or first year premium paid excluding tax, or Refund Value if higher",
+     "quote": "The Sum Assured on Death will not be payable in case of death due to suicide within 12 months from the risk commencement of risk under the policy / joining he scheme, as applicable. In such cases the nominee or beneficiary of the insured member shall only be entitled to 80% of the Single Premium or ...",
+     "clause": "Part F, p. 6",
+     "note": "The wording states separate Single Life, Joint Life Option A and Joint Life Option B effects on cessation of cover."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "No surrender benefit for regular premium modes; single premium has refund value using 60% formula",
+     "quote": "No surrender benefit is payable for regular premium payment modes. ... In case of a surrender of a COI, a refund value as mentioned below will be paid for the single premium option. Refund value is calculated as follows. a) For Level Cover: Refund value = 60% * Single premium Paid * (Unexpired ...",
+     "clause": "p. 4",
+     "note": "The surrender option is available to both the Master Policyholder and the insured members of the group."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No paid-up value",
+     "quote": "The policy does not acquire Paid-up value.",
+     "clause": "p. 4"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Five consecutive years or the policy/cover term, whichever is earlier; not applicable for Single Premium Policy",
+     "quote": "It is the period of five consecutive years or the policy term/cover term, whichever is earlier, from the date of first unpaid premium, during which period the policyholder is entitled to revive/reinstate the Certificate of Insurance which was treated as lapsed due to the nonpayment of premium. ... ...",
+     "clause": "6, p. 2"
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "No questioning after three years; within three years for fraud or material misstatement/suppression",
+     "quote": "No policy of life insurance shall be called in question on any ground whatsoever after the expiry of three years from the date of the policy, i.e. from the date of issuance of the policy or the date of commencement of risk or the date of revival of the policy or the date of the rider to the policy, ...",
+     "clause": "1, p. 6; 2, p. 6; 4, p. 6"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "MPH shall have a free look period of 30 days beginning from the date of receipt of the Master Policy Document (whether received electronically or otherwise), to review the terms and conditions of the policy. ... The insured member is entitled to a free look period of 30 days beginning from the date ...",
+     "clause": "p. 4; p. 4",
+     "note": "Applies from receipt of the Master Policy Document for the MPH and from receipt of the Certificate of Insurance for the ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly; 30 days in all other cases",
+     "quote": "The grace period for payment of the premium for all types of life insurance policies shall be fifteen days, where the policyholder pays the premium on a monthly basis and 30 days in all other cases.",
+     "clause": "12, p. 1",
+     "note": "30 days applies in all cases other than monthly premium payment."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 74 years",
+     "quote": "Entry Age | 18 years | 74 years",
+     "clause": "p. 2"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "single premium and regular premium",
+     "quote": "The policyholder shall have the option to pay premiums in any of the following modes, as selected at inception - single premium, monthly premium and yearly premium mode. ... The Certificate of Insurance (COI) will be treated as lapsed COI on account of non-payment of the due premiums within the ...",
+     "clause": "Part D, p. 3; p. 5",
+     "note": "Regular premium modes are monthly premium and yearly premium mode."
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Loan-linked level cover or reducing cover",
+     "quote": "Level Cover – where death benefit shall be consistent with the loan amount for the tenure of loan or policy term as chosen during the loan process • Reducing Cover – where death benefit will reduce monthly starting from the beginning of the second policy month.",
+     "clause": "Part C, p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-raksha-kavach-plus-163n015v01/document/5343"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-raksha-kavach-plus-163n015v01/document/5340"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "CreditAccess Life - Raksha Kavach Plus is a non-linked, non-participating group credit life micro-insurance product with level or reducing death benefit options. It has no maturity benefit, no paid-up value, no policy loan and no riders/add-on benefits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "163N016V01",
+   "name": "CreditAccess Life - Raksha Chakra Plus",
+   "insurer": "creditaccess-life-insurance",
+   "category": "group-life",
+   "page": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-raksha-chakra-plus-163n016v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Single premium level: 1 Month to 240 Months; single premium reducing: 1 Month (Option A) or 1 Year (Option B) to 240 Months; yearly: 2 Years to 20 Years; monthly: 1 Year to 20 Years; fortnightly/weekly: 1 Year to 5 Years",
+     "quote": "Policy Term Single Premium Mode – Level cover | 1 Month | 240 Months Single Premium Mode – Reducing cover | 1 Month – Option A 1 Year – Option B | 240 Months Yearly Premium Mode | 2 Years | 20 Years Monthly Premium Mode | 1 Year | 20 Years Fortnightly Premium Mode | 1 Year | 5 Years Weekly Premium ...",
+     "clause": "p. 3",
+     "note": "From the prospectus."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Credit account statement from master policyholder, filled insurance claim form, death certificate copy, member/loan application form, KYC of deceased, KYC and bank details of nominee, and outstanding loan schedule",
+     "quote": "At the time of claim settlement, CreditAccess Life will call for a credit account statement from the master policy holder apart from the list of documents listed below. ... Filled-Insurance Claim form, can be downloaded from our website https://creditaccesslife.in/ ... Death certificate copy ... ...",
+     "clause": "p. 4; 1, p. 4; 2, p. 4; 3, p. 4; 4, p. 4; 5, p. 4; 6, p. 9"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No exclusions other than suicide clause: Sum Assured on Death is not payable for suicide within 12 months for Single Life or Joint Life.",
+     "quote": "There are no exclusions in this product other than suicide clause. ... In case of Single Life - The Sum Assured on Death will not be payable in case of death due to suicide within 12 months from the date of commencement of risk under the policy / joining the scheme, as applicable. ... In case of ...",
+     "clause": "Part D, p. 5; Part F, p. 8"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First complain to CreditAccess Life Insurance; GRO: gro@calife.in, 1800-569-0801; escalation to Manager- Customer Relations and Chief Operating Officer before Ombudsman",
+     "quote": "Can raise the complaint with CreditAccess Life Insurance – https://creditaccesslife.in/ ... • Website: https://www.creditaccesslife.in/. o https://creditaccesslife.in/GRC_doc.php • Write to us on grievance@calife.in from your registered mail id. • Call us on 1800-569-0801. • Visit nearest Branch - ...",
+     "clause": "1, p. 10; 6, p. 10; p. 11"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "₹ 10,000 to ₹ 30,00,000",
+     "quote": "Sum Assured | ₹ 10,000 | ₹ 30,00,000",
+     "clause": "p. 3",
+     "note": "From the prospectus."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Lump-sum death benefit during the cover term: level cover remains constant; reducing cover reduces monthly from the second policy month and pays the Benefit Schedule amount issued at outset; outstanding loan balance is paid first to the master policyholder, balance to the beneficiary.",
+     "quote": "On death of the Insured member during the Cover Term, provided the cover is in force and all due premiums have been paid, death benefit shall be payable in Lumpsum as per the chosen Death Benefit option – Sum Assured Option (Death Benefit Option): ... The death benefit remains constant throughout ...",
+     "clause": "Part C, p. 2; Part C(a), p. 2; Part C(b), p. 2; 6, p. 4"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity benefit payable",
+     "quote": "Maturity benefit: There is no maturity benefit payable.",
+     "clause": "6, p. 4"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium upfront, or regular weekly, fortnightly, monthly or yearly payments as selected at inception",
+     "quote": "The policyholder shall have the option to pay premiums in any of the following modes, as selected at inception - single premium, weekly, fortnightly, monthly premium and yearly premium mode. o In case of single premium, the premiums will be collected upfront for all members covered under the policy ...",
+     "clause": "Part D, p. 5",
+     "note": "The same clause also states fortnightly, monthly and yearly collections separately for each member."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "75 years",
+     "quote": "Maturity age | 18 years | 75 years",
+     "clause": "p. 3",
+     "note": "From the prospectus."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Suicide within 12 months: no Sum Assured on Death; 80% of total premiums paid excluding tax or refund value, whichever is higher, if in force",
+     "quote": "In case of Single Life - The Sum Assured on Death will not be payable in case of death due to suicide within 12 months from the date of commencement of risk under the policy / joining the scheme, as applicable. In such cases the nominee or beneficiary of the insured member shall only be entitled to ...",
+     "clause": "Part F, p. 8"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Regular premium: no surrender benefit. Single premium: refund value using x% formula; x = 0% up to 12 months, 30% for 13 to 35 months, 50% for 36 months or more",
+     "quote": "No surrender benefit is payable for regular premium payment modes. The Surrender option is available to both the Master Policyholder and the insured members of the group. In case of a surrender of a COI, a refund value as mentioned below will be paid for the single premium option. ... Refund value ...",
+     "clause": "Part D(b), p. 7",
+     "note": "For reducing cover, the policy multiplies the level-cover formula by the benefit-schedule ratio."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No paid-up value",
+     "quote": "Paid-up: The policy does not acquire Paid-up value. ... Not applicable as there is no paid up value available under this product.",
+     "clause": "p. 6; Part D(b), p. 7"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Five consecutive years or the policy term/cover term, whichever is earlier, from the date of first unpaid premium; not applicable for Single Premium Policy",
+     "quote": "It is the period of five consecutive years or the policy term/cover term, whichever is earlier, from the date of first unpaid premium, during which period the policyholder is entitled to revive/reinstate the Certificate of Insurance which was treated as lapsed due to the nonpayment of premium. ... ...",
+     "clause": "6, p. 4"
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After 3 years, no policy can be called in question on any ground; within 3 years it may be questioned for fraud or material misstatement/suppression with written grounds",
+     "quote": "No policy of life insurance shall be called in question on any ground whatsoever after the expiry of three years from the date of the policy, i.e. from the date of issuance of the policy or the date of commencement of risk or the date of revival of the policy or the date of the rider to the policy, ...",
+     "clause": "1, p. 20; 2, p. 20; 4, p. 20"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The insured member is entitled to a free look period of 30 days beginning from the date of receipt of the Certificate of Insurance (COI) (whether received electronically or otherwise), to review the terms and conditions of the COI.",
+     "clause": "p. 6",
+     "note": "The master policyholder also has 30 days from receipt of the Master Policy Document."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for weekly, fortnightly and monthly; 30 days for yearly premium mode",
+     "quote": "The grace period for payment of the premium for all types of life insurance policies shall be fifteen days, where the policyholder pays the premium on a weekly, fortnightly and monthly basis and 30 days for yearly premium mode. The Certificate of Insurance will remain in-force during this period.",
+     "clause": "6, p. 4",
+     "note": "Applies to non-single premium policies; not applicable for single premium policies."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Single premium: 18 years to 74 years; regular premium: 18 years to 65 years",
+     "quote": "Entry Age For single premium | 18 years | 74 years For regular premium | 18 years | 65 years",
+     "clause": "p. 3",
+     "note": "From the prospectus."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium Mode and Regular Premium Mode",
+     "quote": "Product Provide following premium paying options o Single Premium Mode o Regular Premium Mode",
+     "clause": "p. 2",
+     "note": "From the prospectus."
+    },
+    "cover_basis": {
+     "label": "Cover basis",
+     "say": "Loan-linked credit life: level fixed cover or reducing cover per benefit schedule, irrespective of actual outstanding loan amount",
+     "quote": "CreditAccess Life - Raksha Chakra Plus is a Non-Linked, Non-Participating, Group, Pure Risk, Credit Life Insurance Product available at the time of taking a loan from any lending institution. ... The death benefit remains constant throughout the cover term for the insured member. ... In case of ...",
+     "clause": "p. 1; Part C(a), p. 2; Part C(b), p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-raksha-chakra-plus-163n016v01/document/5357"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/creditaccess-life-insurance/creditaccess-life-raksha-chakra-plus-163n016v01/document/5356"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "CreditAccess Life - Raksha Chakra Plus is a non-linked non-participating group pure risk credit life product for borrowers. It offers level and reducing death benefit options, single or joint life cover, no maturity benefit and no riders.",
+   "checked": "2026-12-23"
+  }
+ ]
+}

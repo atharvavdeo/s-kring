@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "sakring"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}

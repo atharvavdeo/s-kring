@@ -1,0 +1,15 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "rewrites": [
+    {
+      "source": "/v1/(.*)",
+      "destination": "/api/model"
+    }
+  ],
+  "functions": {
+    "api/model.mjs": {
+      "maxDuration": 120
+    }
+  }
+}

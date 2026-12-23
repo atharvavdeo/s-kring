@@ -1,0 +1,811 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "IRDAN155RP0002V02201718",
+   "name": "Navi Two Wheeler Liability Only Insurance",
+   "insurer": "navi-general-insurance",
+   "category": "motor-two-wheeler",
+   "page": "https://indiainsurances.com/policy/navi-general-insurance/navi-two-wheeler-liability-only-insurance-irdan155rp0002v02201718",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, in writing",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accident and in the event of any claim and thereafter the insured shall give all such information and assistance as the Company shall require. Every letter claims writ summons and/or process shall be forwarded to ...",
+     "clause": "p. 3",
+     "note": "The CIS adds that a third party should lodge a FIR at the local police station and that third-party claims are settled ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, policy copy, registration book, driving licence of the driver, police panchanama or FIR; medical and death papers for personal accident claims",
+     "quote": "Insured/Claimant shall submit following documents in support of the claim notified to us in addition to Claim Form. ... The Company may ask additional relevant documents basis nature, complexity and circumstances of the loss. ... Documents for Liability claims • Policy Copy • Copy of Registration ...",
+     "clause": "p. 3; p. 4; p. 4",
+     "note": "The Company may ask for additional documents depending on the loss."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Personal accident claims: within 30 days of the last required document",
+     "quote": "In case of a Personal Accident Claim on receipt of all required information/documents that are relevant and necessary for the claim, the Company shall offer a settlement of the claim to the insured/claimant within a period of 30 days. ... In the event the claim is not settled within 30 days as ...",
+     "clause": "p. 4; p. 3",
+     "note": "Third-party liability claims are settled by the Motor Accident Claims Tribunal (CIS)."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Use outside the Limitations as to Use, unauthorised driver, contractual liability, employee and passenger injury beyond the Motor Vehicles Act, war, nuclear weapons material; for PA, self-injury and intoxication",
+     "quote": "a) being used otherwise than in accordance with the ‘Limitations as to Use’ or ... b) being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver’s Clause. 2. The Company shall not be liable for any claim arising out of ...",
+     "clause": "5(a), p. 2; 5(b), p. 2; p. 3; p. 2",
+     "note": "The CIS also lists situations where a claim might be rejected: claim filed too late, violating traffic rules, drunk ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Navi General Insurance first (toll free, e-mail, website, branch or letter), then the Customer Experience team, then the Head Customer Experience and Redressal Manager, then the Insurance Ombudsman",
+     "quote": "a) Call us on our Toll Free 1800 123 0004 for any queries that you may have! ... b) Email your queries to insurance.help@navi.com . ... Level 1: While we attempt to give you best-in-class and prompt resolution for any concerns—sometimes it may not be perfect. If you felt that you weren’t offered a ...",
+     "clause": "5(II)(a), p. 21; 5(II)(b), p. 21; p. 22",
+     "note": "The wording promises acknowledgement within 3 working days and resolution within 15 working days. The CIS gives a ..."
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third-party death or bodily injury, third-party property damage, costs with written consent, and owner-driver personal accident if opted",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ii) damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured up to the limit specified in the schedule. ... ...",
+     "clause": "1, p. 1; 2, p. 1; Row 4, p. 1"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "Anywhere in India",
+     "quote": "arising out of the use of the Motor Vehicle anywhere in India ... IMT.1. Extension of Geographical Area ... *Insert Nepal, Sri Lanka, Maldives, Bhutan, Pakistan, Bangladesh as the case may be",
+     "clause": "1, p. 1; p. 7",
+     "note": "Extension of Geographical Area (IMT.1) for an additional premium excludes sea voyage and air passage."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Liability only (third party)",
+     "quote": "NAVI TWO-WHEELER LIABILITY ONLY INSURANCE POLICY WORDINGS ... LIABILITY TO THIRD PARTIES",
+     "clause": "p. 1; p. 1",
+     "note": "No own-damage section."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death or injury: no limit (as required by the Motor Vehicles Act); property damage: up to INR 1 lakh",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ii) damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured up to the limit specified in the schedule. ... ...",
+     "clause": "1, p. 1; Row 5, p. 1",
+     "note": "Inside the CIS the sample claim calculation says: 'Third-party Property damage is capped at RS. 7.5 lakh'. The property ..."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Rs. 15 lakhs, at additional premium (100% death or total disablement, 50% one limb or eye)",
+     "quote": "Provides compulsory personal accident cover ... at additional premium to owners of the vehicle for Rs. 15 lakhs; provided owner holds valid driving license. This is not applicable for a company owned vehicle. ... i) Death | 100% (ii) Loss of two limbs or sight of two eyes or one limb and sight of ...",
+     "clause": "1, p. 1",
+     "note": "The policy wording leaves the sum blank ('Rs. -----'); the CIS says up to INR 15 lakhs, if opted. The owner-driver must ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Occupant personal accident, legal liability to paid driver, employees and non-fare paying passengers, geographical extension (endorsements at additional premium)",
+     "quote": "Occupants of vehicles can also be covered for Personal Accident for a maximum Capital Sum Insured of Rs. 1 lakh per person in case of two-wheelers ... You may also opt to protect yourself from following additional legal liabilities at an additional premium • Wider Legal Liability for Paid ...",
+     "clause": "1, p. 1; 2, p. 2; p. 7",
+     "note": "These are IMT endorsements bought for an additional premium. The CIS lists Add-On Covers as Not Applicable (no add-on ..."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Use outside the Limitations as to Use, driver not allowed by the Driver's Clause, contractual liability, employee and passenger injury beyond the Motor Vehicles Act, war, nuclear weapons material, intoxication (PA)",
+     "quote": "a) being used otherwise than in accordance with the ‘Limitations as to Use’ or ... b) being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver’s Clause. 2. The Company shall not be liable for any claim arising out of ...",
+     "clause": "5(a), p. 2; 5(b), p. 2; p. 3; p. 2",
+     "note": "The CIS adds: driving without a valid driving license, drunk driving, violating traffic rules and late claims as ..."
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "Liability limits: no limit for third-party death or injury, up to INR 1 lakh property damage",
+     "quote": "For Third Party Property Damage- Up to INR 1 lakh • For Third Party Death / bodily injury – No Limit (Motor Accidents Claim Tribunal decides the third-party insurance death claim amount based on the available documentation) Personal Accident Cover for Owner-Driver (If opted) – Up to INR 15 lakhs",
+     "clause": "Row 5, p. 1",
+     "note": "From the CIS; the wording points to the limit in the schedule."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-two-wheeler-liability-only-insurance-irdan155rp0002v02201718/document/13323"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-two-wheeler-liability-only-insurance-irdan155rp0002v02201718/document/25880"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-two-wheeler-liability-only-insurance-irdan155rp0002v02201718/document/13304"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-two-wheeler-liability-only-insurance-irdan155rp0002v02201718/document/13302"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2021-08-10",
+   "summary": "Navi Two Wheeler Liability Only Insurance covers the insured's legal liability for death of or bodily injury to third parties as required by the Motor Vehicles Act and for third-party property damage up to the schedule limit, anywhere in India. Personal accident cover for the owner-driver of up to INR 15 lakhs can be added, and the policy has no own-damage cover.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN155RP0003V02201718",
+   "name": "Navi Commercial Vehicle Liability Only Insurance",
+   "insurer": "navi-general-insurance",
+   "category": "motor-commercial",
+   "page": "https://indiainsurances.com/policy/navi-general-insurance/navi-commercial-vehicle-liability-only-insurance-irdan155rp0003v02201718",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, in writing",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accident and in the event of any claim and thereafter the insured shall give all such information and assistance as the Company shall require. Every letter claims writ summons and/or process shall be forwarded to ...",
+     "clause": "p. 3",
+     "note": "The CIS lists the toll free number, e-mail, the customer portal and a notice from court as ways to register a claim."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, policy copy, registration book, driving licence of the driver, police panchanama or FIR; medical and death papers for personal accident claims",
+     "quote": "Insured/Claimant shall submit following documents in support of the claim notified to us in addition to Claim Form. ... The Company may ask additional relevant documents basis nature, complexity and circumstances of the loss. ... Documents for Liability claims • Policy Copy • Copy of Registration ...",
+     "clause": "p. 3; p. 4; p. 4",
+     "note": "The Company may ask for additional documents depending on the loss."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Personal accident claims: within 30 days of the last required document; liability claims as awarded by court",
+     "quote": "In case of a Personal Accident Claim on receipt of all required information/documents that are relevant and necessary for the claim, the Company shall offer a settlement of the claim to the insured/claimant within a period of 30 days. ... In the event the claim is not settled within 30 days as ...",
+     "clause": "p. 4; 5, p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Use outside the Limitations as to Use, unauthorised driver, contractual liability, employee and passenger injury beyond the Motor Vehicles Act, war, nuclear weapons material; for PA, self-injury and intoxication",
+     "quote": "a) being used otherwise than in accordance with the ‘Limitations as to Use’ or ... b) being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver’s Clause. 2. The Company shall not be liable for any claim arising out of ...",
+     "clause": "5(a), p. 2; 5(b), p. 2; p. 3; p. 2"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Navi General Insurance first (toll free, e-mail, website, branch or letter), then the Customer Experience team, then the Head Customer Experience and Redressal Manager, then the Insurance Ombudsman",
+     "quote": "a) Call us on our Toll Free 1800 123 0004 for any queries that you may have! ... b) Email your queries to insurance.help@navi.com . ... Level 1: While we attempt to give you best-in-class and prompt resolution for any concerns—sometimes it may not be perfect. If you felt that you weren’t offered a ...",
+     "clause": "5(II)(a), p. 21; 5(II)(b), p. 21; p. 22",
+     "note": "The wording promises acknowledgement within 3 working days and resolution within 15 working days. The CIS names the ..."
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third-party death or bodily injury, third-party property damage, costs with written consent, and optional owner-driver personal accident",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ii) damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured up to the limit specified in the schedule. ... ...",
+     "clause": "1, p. 1; 2, p. 1; 2, p. 2"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "Anywhere in India",
+     "quote": "arising out of the use of the Motor Vehicle anywhere in India ... IMT.1. Extension of Geographical Area ... *Insert Nepal, Sri Lanka, Maldives, Bhutan, Pakistan, Bangladesh as the case may be",
+     "clause": "1, p. 1; p. 7",
+     "note": "Extension of Geographical Area (IMT.1) for an additional premium excludes sea voyage and air passage."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Liability only (third party)",
+     "quote": "NAVI COMMERCIAL VEHICLE LIABILITY ONLY INSURANCE POLICY WORDINGS ... LIABILITY TO THIRD PARTIES",
+     "clause": "p. 1; p. 1",
+     "note": "No own-damage section."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death or injury as required by the Motor Vehicles Act (CIS: unlimited); property damage up to the schedule limit",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ii) damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured up to the limit specified in the schedule. ... 1. ...",
+     "clause": "1, p. 1; Row 5, p. 1",
+     "note": "No property damage figure is printed in this filing. The property damage limit can be reduced to Rs. 6000 for a lower ..."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Rs. 15 lakhs, at additional premium (100% death or total disablement, 50% one limb or eye)",
+     "quote": "Provides compulsory personal accident cover ... at additional premium to owners of the vehicle for Rs. 15 lakhs; provided owner holds valid driving license. This is not applicable for a company owned vehicle. ... i) Death | 100% (ii) Loss of two limbs or sight of two eyes or one limb and sight of ...",
+     "clause": "1, p. 1",
+     "note": "The policy wording leaves the sum blank ('Rs. -----'); the CIS lists it as an optional cover for Rs. 15 lakhs. The ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Occupant personal accident, legal liability to paid driver, employees and non-fare paying passengers, geographical extension (endorsements at additional premium)",
+     "quote": "Occupants of vehicles can also be covered for Personal Accident for a maximum Capital Sum Insured of Rs. 1 lakh per person in case of two-wheelers and Rs 2 lakh per person for other classes of vehicles ... You may also opt to protect yourself from following additional legal liabilities at an ...",
+     "clause": "1, p. 1; 2, p. 2; p. 7",
+     "note": "These are IMT endorsements bought for an additional premium. The CIS lists Add on Cover as NA (no add-on products)."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Use outside the Limitations as to Use, driver not allowed by the Driver's Clause, contractual liability, employee and passenger injury beyond the Motor Vehicles Act, war, nuclear weapons material, intoxication (PA)",
+     "quote": "a) being used otherwise than in accordance with the ‘Limitations as to Use’ or ... b) being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver’s Clause. 2. The Company shall not be liable for any claim arising out of ...",
+     "clause": "5(a), p. 2; 5(b), p. 2; p. 3; p. 2"
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "Liability limits, not a vehicle value: third party unlimited (CIS), owner-driver PA Rs. 15 lakhs",
+     "quote": "1. Third Party Liability - unlimited ... Bodily injury/death sustained by the owner-driver of the vehicle, in direct connection with the vehicle insured for Rs. 15 lakhs",
+     "clause": "Row 5, p. 1; 2, p. 2",
+     "note": "From the CIS; the wording points to the limits in the schedule."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-commercial-vehicle-liability-only-insurance-irdan155rp0003v02201718/document/13377"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-commercial-vehicle-liability-only-insurance-irdan155rp0003v02201718/document/25904"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-commercial-vehicle-liability-only-insurance-irdan155rp0003v02201718/document/13381"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-commercial-vehicle-liability-only-insurance-irdan155rp0003v02201718/document/13382"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2021-08-10",
+   "summary": "Navi Commercial Vehicle Liability Only Insurance covers the insured's legal liability for death of or bodily injury to third parties as required by the Motor Vehicles Act and for third-party property damage up to the schedule limit, anywhere in India. Personal accident cover for the owner-driver for Rs. 15 lakhs and extra legal liability covers can be added, and the policy has no own-damage cover.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN155RP0047V03201819",
+   "name": "Navi Private Car Liability Only Insurance 3 Years",
+   "insurer": "navi-general-insurance",
+   "category": "motor-car",
+   "page": "https://indiainsurances.com/policy/navi-general-insurance/navi-private-car-liability-only-insurance-3-years-irdan155rp0047v03201819",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "3 years",
+     "quote": "NAVI PRIVATE CAR LIABILITY ONLY INSURANCE - 3 YEARS POLICY WORDINGS",
+     "clause": "p. 1",
+     "note": "From the title of the policy wording; the cancellation clause refers to completed and remaining policy years."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately, in writing",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accident and in the event of any claim and thereafter the insured shall give all such information and assistance as the Company shall require. Every letter claims writ summons and/or process shall be forwarded to ...",
+     "clause": "p. 3"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, policy copy, registration book, driving licence of the driver, police panchanama or FIR; medical and death papers for personal accident claims",
+     "quote": "Insured/Claimant shall submit following documents in support of the claim notified to us in addition to Claim Form. ... The Company may ask additional relevant documents basis nature, complexity and circumstances of the loss. ... Documents for Liability claims • Policy Copy • Copy of Registration ...",
+     "clause": "p. 3; p. 4; p. 4",
+     "note": "The Company may ask for additional documents depending on the loss."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Personal accident claims: within 30 days of the last required document",
+     "quote": "In case of a Personal Accident Claim on receipt of all required information/documents that are relevant and necessary for the claim, the Company shall offer a settlement of the claim to the insured/claimant within a period of 30 days. ... In the event the claim is not settled within 30 days as ...",
+     "clause": "p. 4",
+     "note": "No settlement time is printed for third-party liability claims."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Use outside the Limitations as to Use, unauthorised driver, contractual liability, employee and passenger injury beyond the Motor Vehicles Act, war, nuclear weapons material; for PA, self-injury and intoxication",
+     "quote": "a) being used otherwise than in accordance with the ‘Limitations as to Use’ or ... b) being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver’s Clause. 2. The Company shall not be liable for any claim arising out of ...",
+     "clause": "5(a), p. 2; 5(b), p. 2; p. 3; p. 2"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Navi General Insurance first, then Manager Customer Experience, then Head Customer Experience and Grievance Redressal Officer, then IRDAI, then the Insurance Ombudsman",
+     "quote": "a) Call us on our Toll Free 1800 123 0004 for any queries that you may have! ... b) Email your queries to insurance.help@navi.com. ... Level 1: While we attempt to give you best-in-class and prompt resolution for any concerns, sometimes it may not be perfect. If you feel that you weren’t offered a ...",
+     "clause": "5(II)(a), p. 22; 5(II)(b), p. 22; p. 23",
+     "note": "The wording promises acknowledgement within 3 working days and resolution within 15 working days."
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Third-party death or bodily injury, third-party property damage, costs with written consent, and owner-driver personal accident",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ii) damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured up to the limit specified in the schedule. ... ...",
+     "clause": "1, p. 1; 2, p. 1; p. 2"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "Anywhere in India",
+     "quote": "arising out of the use of the Motor Vehicle anywhere in India ... IMT.1. Extension of Geographical Area ... *Insert Nepal, Sri Lanka, Maldives, Bhutan, Pakistan, Bangladesh as the case may be",
+     "clause": "1, p. 1; p. 8",
+     "note": "Extension of Geographical Area (IMT.1) for an additional premium excludes sea voyage and air passage."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Liability only (third party)",
+     "quote": "NAVI PRIVATE CAR LIABILITY ONLY INSURANCE - 3 YEARS POLICY WORDINGS ... LIABILITY TO THIRD PARTIES",
+     "clause": "p. 1; p. 1",
+     "note": "No own-damage section."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death or injury as required by the Motor Vehicles Act; property damage up to the limit in the schedule",
+     "quote": "i) death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act. ii) damage to property other than property belonging to the insured or held in trust or in the custody or control of the insured up to the limit specified in the schedule.",
+     "clause": "1, p. 1",
+     "note": "No property damage figure is printed in the wording. The property damage limit can be reduced to Rs. 6000 for a lower ..."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Included: 100% for death or total disablement, 50% for one limb or eye; sum not printed",
+     "quote": "PERSONAL ACCIDENT COVER FOR OWNER-DRIVER ... the Company undertakes to pay compensation as per the following scale for bodily injury/ death sustained by the owner-driver of the vehicle ... i) | Death | 100% ii) | Loss of two limbs or sight of two eyes or one limb and sight of one eye. | 100% iii) | ...",
+     "clause": "p. 2",
+     "note": "The owner-driver must be the registered owner, the named insured and hold an effective driving license. This filing has ..."
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Endorsements at additional premium: geographical extension, personal accident for named persons, unnamed passengers and paid drivers, legal liability to paid driver and employees",
+     "quote": "IMT.1. Extension of Geographical Area ... IMT.15. Personal Accident Cover to the Insured or any Named Person other than Paid Driver or Cleaner In consideration of the payment of an additional premium ... IMT.16. Personal Accident to Unnamed Passengers other than Insured and the Paid Driver or ...",
+     "clause": "p. 8; p. 9; p. 11; p. 13",
+     "note": "The wording carries the standard list of IMT endorsements; which ones are offered on a private car policy is not stated."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Use outside the Limitations as to Use, driver not allowed by the Driver's Clause, contractual liability, employee and passenger injury beyond the Motor Vehicles Act, war, nuclear weapons material, intoxication (PA)",
+     "quote": "a) being used otherwise than in accordance with the ‘Limitations as to Use’ or ... b) being driven by or is for the purpose of being driven by him/her in the charge of any person other than a Driver as stated in the Driver’s Clause. 2. The Company shall not be liable for any claim arising out of ...",
+     "clause": "5(a), p. 2; 5(b), p. 2; p. 3; p. 2"
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "Liability indemnity up to the limit of liability in the schedule, not a vehicle value",
+     "quote": "Subject to the Limit of liability as laid down in the schedule hereto, the Company will indemnify the insured ... death of or bodily injury to any person so far as it is necessary to meet the requirements of the Motor Vehicles Act.",
+     "clause": "1, p. 1",
+     "note": "The wording prints no figures for the limits."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-private-car-liability-only-insurance-3-years-irdan155rp0047v03201819/document/13361"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-private-car-liability-only-insurance-3-years-irdan155rp0047v03201819/document/25930"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-private-car-liability-only-insurance-3-years-irdan155rp0047v03201819/document/13369"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-private-car-liability-only-insurance-3-years-irdan155rp0047v03201819/document/13368"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2021-08-10",
+   "summary": "Navi Private Car Liability Only Insurance 3 Years covers the insured's legal liability for death of or bodily injury to third parties as required by the Motor Vehicles Act and for third-party property damage up to the schedule limit, anywhere in India, for 3 years. It includes personal accident cover for the owner-driver, and on cancellation the premium for remaining full policy years is refunded pro rata.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN155RP0070V01202021",
+   "name": "Navi Bharat Laghu Udyam Suraksha Policy",
+   "insurer": "navi-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/navi-general-insurance/navi-bharat-laghu-udyam-suraksha-policy-irdan155rp0070v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN155RP0071V01202021",
+   "name": "Navi Bharat Sookshma Udyam Suraksha Policy",
+   "insurer": "navi-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/navi-general-insurance/navi-bharat-sookshma-udyam-suraksha-policy-irdan155rp0071v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN155RP0072V01202021",
+   "name": "Navi Bharat Griha Raksha Policy",
+   "insurer": "navi-general-insurance",
+   "category": "home",
+   "page": "https://indiainsurances.com/policy/navi-general-insurance/navi-bharat-griha-raksha-policy-irdan155rp0072v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN155RPMT0004V01202526",
+   "name": "Navi Pay-As-You-Drive Two Wheeler Package Insurance",
+   "insurer": "navi-general-insurance",
+   "category": "motor-two-wheeler",
+   "page": "https://indiainsurances.com/policy/navi-general-insurance/navi-pay-as-you-drive-two-wheeler-package-insurance-irdan155rpmt0004v01202526",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Plan 1: Up to 5,000 km per annum; Plan 2: 5,001 km to 7,500 km per annum; Plan 3: 7,501 km to 10,000 km per annum; Plan 4: 10,001 km to 15,000 km per annum",
+     "quote": "The discount on Own Damage premium is calculated based on the following Kilometer Plans: Plan 1: Up to 5,000 km per annum Plan 2: 5,001 km to 7,500 km per annum Plan 3: 7,501 km to 10,000 km per annum Plan 4: 10,001 km to 15,000 km per annum",
+     "clause": "3, p. 7",
+     "note": "The specific discount rates for each plan are stated to be in the Policy Schedule."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Twelve months; no policy longer than twelve months",
+     "quote": "Unless specifically stated otherwise, premiums quoted in the Schedules under various Sections of the India Motor Tariff are the premiums payable on policies issued or renewed for a period of twelve months. No policy is permitted to be issued or renewed for any period longer than twelve months. It ...",
+     "clause": "4(ii), p. 36"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately upon occurrence; theft or criminal act also to police immediately",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental or loss or Navi Pay as you Drive Two Wheeler Package Insurance | UIN: IRDAN155RPMT0004V01202526 | CIN: U66000KA2016PlC148551 damage in the event of any claim ... In case of theft or other criminal act ...",
+     "clause": "12(c), p. 10"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Accident, theft, liability and personal accident claim documents are listed separately",
+     "quote": "• Proof of insurance – Policy copy • Copy of Registration Book, Tax Receipt [original required for verification] • Copy of Motor Driving License of the person driving the vehicle at the time of accident (original required for verification) • Police Panchanama /FIR (In case of Third Party property ...",
+     "clause": "p. 7; p. 8; p. 8; p. 8",
+     "note": "The prospectus says the Company may ask additional relevant documents based on the nature, complexity and circumstances ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Settlement offer or rejection within 30 days from final survey/additional report and all required documents",
+     "quote": "On receipt of the final survey report or the additional survey report, as the case may be, and on receipt of all required information/documents that are relevant and necessary for the claim, the Company shall offer a settlement of the claim to the insured/claimant within a period of 30 days. If the ...",
+     "clause": "p. 8; p. 7",
+     "note": "The CIS also says for own-damage claims: “We will release claim payment within 7 working days after receipt of al claim ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PAYD-specific exclusions plus standard motor exclusions including wear and tear, drunk driving, outside geographical area, contractual liability, prohibited use, war and nuclear risks",
+     "quote": "Claims under the Own Damage section shall not be payable: a) If any claim is reported after the exhaustion of the Kilometer Limit without a valid Top-up; b) If the odometer reading cannot be verified due to tampering or non-functionality; c) If the Insured refuses to provide odometer verification ...",
+     "clause": "11, p. 10; 4(a), p. 2; 4(b), p. 2; 1, p. 5; 2, p. 5; 3, p. 5"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Call 1800 123 0004, email insurance.help@navi.com, website/branch/letter; escalate to Manager Customer Experience, then GRO and Head Customer Experience",
+     "quote": "a) Call us on our Toll Free 1800 123 0004 for any queries that you may have! ... b) Email your queries to insurance.help@navi.com ... c) Visit our website www.naviinsurance.com to register & track your queries. ... d) Please walk in to any of our branches or partner locations. ... Escalation Matrix ...",
+     "clause": "12(a), p. 25; 12(b), p. 25; 12(c), p. 25; 12(d), p. 25; 12(e"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Fire, theft, riot/strike, earthquake, flood/storm/cyclone and similar perils, accident, malicious act, terrorism, transit, landslide/rockslide",
+     "quote": "The Company will indemnify the insured against loss or damage to the vehicle insured hereunder and / or its accessories whilst thereon i) by fire explosion self-ignition or lightning; ii) by burglary housebreaking or theft; iii) by riot and strike; iv) by earthquake (fire and shock damage); v) by ...",
+     "clause": "1, p. 1",
+     "note": "Own Damage coverage is subject to the PAYD kilometre limit unless topped up."
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Package Policy and Standalone Own Damage Policy",
+     "quote": "NAVI PAY-AS-YOU-DRIVE TWO WHEELER PACKAGE POLICY ... NAVI PAY-AS-YOU-DRIVE TWO WHEELER STANDALONE OWN DAMAGE POLICY",
+     "clause": "p. 1; p. 1",
+     "note": "The documents supplied include both package and standalone own-damage wordings under the same UIN."
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Covers death/bodily injury to any person and third-party property damage; TPPD for Two Wheelers is Rs 7.50 lakhs unless restricted to Rs. 6000/-",
+     "quote": "Subject to the Limit of liability as laid down in the schedule hereto, the Company will indemnify the insured in the event of accident caused by or arising out of the use of the Insured Vehicle against all sums which the insured shall become legally liable to pay in respect of ... i) death of or ...",
+     "clause": "4(a), p. 2; 4(a)(i), p. 3; 4(a)(ii), p. 3; 4(II)(b)(iii), p.",
+     "note": "The wording says liability is subject to the limit of liability in the schedule; it does not print an unlimited ..."
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "IDV is the Sum Insured, fixed at policy commencement from manufacturer listed selling price adjusted for depreciation",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the insured vehicle. ... The IDV of the vehicle (and side car accessories, if any, fitted to the vehicle) is to be ...",
+     "clause": "4(a), p. 2",
+     "note": "For vehicles beyond 5 years of age and obsolete models, IDV is determined by understanding between insurer and insured."
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Parts depreciation: 50% rubber/nylon/plastic/tyres/tubes/batteries; 30% fibre glass; nil glass; other parts nil to 50% by age; painting 50% on material cost",
+     "quote": "Subject to a deduction for depreciation at the rates mentioned below in respect of parts replaced: 1. For all Rubber/ Nylon / Plastic parts, tyres and tubes, batteries - 50% ... For fibre glass components - 30% ... For all parts made of glass - Nil ... AGE OF VEHICLE | % OF DEPRECIATION Not ...",
+     "clause": "1, p. 1; 2, p. 1; 3, p. 1; 4, p. 1"
+    },
+    "ncb": {
+     "label": "No-claim bonus",
+     "say": "20% to 50% on own-damage premium for claim-free years",
+     "quote": "No Claim Bonus (NCB) can be earned only in the Own Damage section of Policies covering all classes of vehicles ... An insured becomes entitled to NCB only at the Navi Pay as you Drive Two Wheeler Package Insurance | UIN: IRDAN155RPMT0004V01202526 | CIN: U66000KA2016PlC148551 renewal of a policy ...",
+     "clause": "4(a), p. 41; 4(b), p. 42"
+    },
+    "compulsory_deductible": {
+     "label": "Compulsory deductible",
+     "say": "Rs. 100 for Motorized Two Wheelers; Rs. 1,000 or Rs. 2,000 for Two Wheelers by cc",
+     "quote": "GR.40. Compulsory Deductibles. Claims under Own Damage section of policies covering all classes of vehicles are subject to a compulsory deductible as per the under noted table: - ... Two Wheelers including three wheelers rated as Two Wheelers (Not exceeding 1500cc) | 1000/- ... Two Wheelers ...",
+     "clause": "4(II)(b)(iii), p. 47",
+     "note": "The CIS says the compulsory deductible is listed in the policy schedule and gives ₹100 for all Motorized Two Wheelers."
+    },
+    "deductible": {
+     "label": "Voluntary deductible",
+     "say": "Available if opted; amount not printed in the wording",
+     "quote": "Voluntary Deductible It is by declared and agreed that the insured having opted a voluntary deductible of Rs. ............ a reduction in premium of Rs. ....... under Section 1 of the policy is hereby allowed. In consideration of the above, it is hereby understood and agreed that the insured shall ...",
+     "clause": "12(b), p. 21",
+     "note": "The wording leaves the rupee amount blank; it would be as opted/endorsed."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Rs.15,00,000 owner-driver PA cover, subject to registered owner/named insured/effective driving licence",
+     "quote": "Subject otherwise to the terms exceptions conditions and limitations of this Policy, the Company undertakes to pay compensation as per the following scale for bodily injury/ death sustained by the owner-driver of the vehicle in direct connection with the vehicle insured ... Provided always that A) ...",
+     "clause": "Section III, p. 4"
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Enhanced Pillion Rider Personal Accident; Consumable Expenses; Roadside Assistance",
+     "quote": "Following add-on covers are available under the product. Please check your Policy Schedule for the add-on covers as opted and applicable to your policy, only the add-on covers opted by You and mentioned in the Policy Schedule will be applicable to your Policy: ... 1 | Enhanced Pillion Rider ...",
+     "clause": "p. 2; Row 1, p. 3; Row 2, p. 3; Row 3, p. 3",
+     "note": "Add-ons apply only if opted and mentioned in the Policy Schedule."
+    },
+    "cashless_garages": {
+     "label": "Cashless garages",
+     "say": "Yes, cashless at network garages; reimbursement at any garage of choice",
+     "quote": "Own Damage Claims: You are advised to shift your vehicle to any of our network garage to avail “cashless” facility. Alternatively, you may shift your vehicle to any garage of your choice to avail claim as “Reimbursement”.",
+     "clause": "p. 7"
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "No drunk driving, no valid licence, non-accident damage, wilful negligence, fraud, PAYD kilometre/odometer exclusions, commercial/hire use, racing/pace-making/reliability trials, wear and tear/breakdown, and outside geographical area",
+     "quote": "• Damage due to drunk driving • Driving without a valid driving license • Damage which is not a direct result of an accident • Damage due to wilful negligence • If a claim is in any respect fraudulent, or if any false declaration is made or used in support thereof, or if any fraudulent means. ... ...",
+     "clause": "p. 6; 11, p. 10; 4(a), p. 2; 1, p. 5"
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV basis: manufacturer listed selling price adjusted for depreciation",
+     "quote": "SUM INSURED – INSURED’S DECLARED VALUE (IDV) The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period for the insured vehicle. ... The IDV of the vehicle (and side car ...",
+     "clause": "4(a), p. 2",
+     "note": "IDV for vehicles beyond 5 years of age and obsolete models is determined by understanding between the insurer and the ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-pay-as-you-drive-two-wheeler-package-insurance-irdan155rpmt0004v01202526/document/13251"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-pay-as-you-drive-two-wheeler-package-insurance-irdan155rpmt0004v01202526/document/13257"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-pay-as-you-drive-two-wheeler-package-insurance-irdan155rpmt0004v01202526/document/13245"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-pay-as-you-drive-two-wheeler-package-insurance-irdan155rpmt0004v01202526/document/13254"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "This is a pay-as-you-drive two-wheeler motor policy with package and standalone own-damage wordings, where own-damage cover is linked to committed kilometre plans. It covers listed own-damage perils, third-party liability under the package cover, and owner-driver personal accident cover of Rs.15,00,000 subject to conditions.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "NAVHLGP27037V042627",
+   "name": "Navi Health Group Insurance",
+   "insurer": "navi-general-insurance",
+   "category": "group-health",
+   "page": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-group-insurance-navhlgp27037v042627",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year; loan-linked: up to the loan period, at most 5 years",
+     "quote": "For loan linked Policies – Upto loan period subject to maximum upto 5 years. For non-loan linked Policies – 1 Year",
+     "clause": "1, p. 1",
+     "note": "From the prospectus; the wording refers to the policy period in the schedule."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, original bills and reports, discharge card, FIR/MLC and death certificate where relevant, photo ID, cancelled cheque",
+     "quote": "a) Duly filled and signed claim form. b) Copy of FIR/ Panchnama /Police Inquest Report (if conducted) duly attested by the Police; Copy of Medico Legal Certificate duly attested by the concerned Hospital/ Police,Final police report attested by Police. c) Copy of Death Certificate (issued by the ...",
+     "clause": "p. 38; p. 38",
+     "note": "For cashless claims the hospital sends the claim form, pre-authorisation papers, discharge summary, bills, reports, ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from claim submission",
+     "quote": "a) The Company shall settle or reject a claim, as the case may be, within 15 days from submission of claim b) In case of delay beyond stipulated 15 days, the Company shall be liable to pay interest to the Policy Holder at a rate 2% above the bank rate after 15 days from the claim submission date to ...",
+     "clause": "p. 38"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Waiting periods (30 days, 2 years named ailments, 36 months pre-existing), diagnostics-only admissions, cosmetic surgery, addiction, infertility, maternity, non-allopathic and dental treatment, war and nuclear risks",
+     "quote": "3.3.1 Pre-Existing Diseases – Code – Excl01 ... Reduction of Waiting Period – 36 months Waiting Period for \"Pre-existing Conditions\" (3.3.1) ... 3.3.2 Specified Disease / procedure waiting period – Code – Excl02 ... This exclusion shall not be applicable for claims arising due to an accident. ... ...",
+     "clause": "3.3.1, p. 20; p. 45; 3.3.2, p. 20; p. 45; 3.3.3, p. 23; 3.3.",
+     "note": "The exclusions in section 3.3 (waiting periods, congenital, dental, eyesight and hearing aids, non-medical, refractive ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Navi (8147544555, insurance.help@navi.com), then Customer Experience team, then the Grievance Redressal Officer, then the Insurance Ombudsman",
+     "quote": "a) Phone: Call us at 8147544555 for assistance with your queries and service requests. b) Email: Write to us at insurance.help@navi.com. c) Website: Visit www.navi.com/insurance. d) Branch: Visit any of our branches for assistance. ... Level 1 – Customer Experience Team ... ...",
+     "clause": "p. 41; p. 42; p. 42; p. 42",
+     "note": "The Grievance Redressal Officer's address is printed as 'gro@navicom' (a dot appears to be missing). Senior citizens ..."
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "a) Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered. b) This exclusion shall not, however, apply if the Insured Person has Continuous Coverage for more ...",
+     "clause": "3.3.3, p. 23",
+     "note": "The group can delete it, or replace it with a co-pay (up to 50%), through Optional Cover No. 13."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months (can be reduced or deleted by the group)",
+     "quote": "Reduction of Waiting Period – 36 months Waiting Period for \"Pre-existing Conditions\" (3.3.1) under Section 3 stands reduced to the duration as specified in the Policy Schedule ... Flexibilityonstandard36 -month pre-existing condition exclusions .",
+     "clause": "p. 45; p. 76",
+     "note": "Exclusion 3.3.1 itself says 'until the expiry of number of months (as specified in the Policy Schedule/ Certificate of ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "2 years (can be reduced or deleted by the group)",
+     "quote": "Deletion – 2 Years Waiting Period for \"Named Ailments\" (3.3.2) under Section 3 stands deleted as specified in the Policy Schedule ... Modificationstothestandard 2 -yearspecificillnesswaiting period .",
+     "clause": "p. 45; p. 77",
+     "note": "Exclusion 3.3.2 itself refers to the number of months in the schedule; the optional covers and benefit chart call 2 ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "ENT surgeries, cataract and glaucoma, hernia, piles, gall and kidney stones, gynaecological conditions and hysterectomy, arthritis, spine and joint replacement, prostate, varicose veins, cysts and benign growths",
+     "quote": "| EarNoseThroat | a Sinusitis . b ChronicSuppurativeOtitisMedia(CSOM) . c Tonsillectomy . d Adenoidectomy . e Mastoidectomy . f Tympanoplasty . g SurgeryforDeviatedNasalSeptum . h Surgeryforturbinate/Concha . i Anyotherbenignear noseandthroatdisorderor . , Surgery ... | Eye | a Cataract . b ...",
+     "clause": "p. 21; p. 22",
+     "note": "The table is printed with the spaces squeezed out of most words."
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "5 years",
+     "quote": "Moratorium Period – After completion of Five continuous years under the policy no look back to be applied. This period of Five years is called as moratorium period. ... After the expiry of Moratorium Period no health insurance claim shall be contestable except for proven fraud specified in the ...",
+     "clause": "4.2.12, p. 30; p. 30",
+     "note": "For an enhanced sum insured, the 5 years run from the enhancement, on the enhanced amount."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Yes; apply 30 to 60 days before renewal; waiting-period credit kept",
+     "quote": "The Insured Person will have the option to port the Policy to other Insurers by applying to such Insurer to port the entire Policy along with all the members of the Family, if any, at least 30 days before, but not earlier than 60 days from the Policy Renewal date as per IRDAI guidelines related to ...",
+     "clause": "4.3.2, p. 31",
+     "note": "A member leaving the group, or a discontinued group policy, can migrate to Navi's individual health plans with ..."
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Yes",
+     "quote": "Renewal: Lifetime",
+     "clause": "1, p. 1",
+     "note": "From the prospectus. The wording says the policy is ordinarily renewable except on grounds of fraud or ..."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading based on individual claims",
+     "quote": "ii) Renewal shall not be denied on the ground that the insured person had made a claim or claims in the preceding policy years. ... v) No loading shall apply on renewals based on individual claims experience.",
+     "clause": "4.3.5, p. 32; p. 32"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Standard exclusions Excl04 to Excl17 that cannot be waived, plus war, nuclear risks, circumcision, preventive vaccination, self-inflicted injury",
+     "quote": "Breach of Law – Code – Excl10 ... Chemical & Nuclear Exposure - We will not pay for the treatment costs ... War - We will not pay for the treatment related to any condition resulting from, or as a consequence of War ... EXCLUSIONS SPECIFIC TO THE POLICY WHICH CANNOT BE WAIVED ... Code- Excl12 ... ...",
+     "clause": "3.1.1, p. 17; 3.1.2, p. 17; 3.1.3, p. 17; 3.2, p. 17; 3.2.1,",
+     "note": "Refractive error (Excl15), maternity (Excl18), non-allopathic, dental, external congenital, eyesight and hearing aids, ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "Geography - This Policy only covers medical treatment taken within India. All payments under this Policy will only be made in Indian Rupees within India.",
+     "clause": "4.2.4, p. 28"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Insured shall be allowed a free look period of 30 days from date of receipt of the Policy document to review the terms and conditions of the Policy, and to return the same if not acceptable.",
+     "clause": "4.3.4, p. 32",
+     "note": "The wording applies it to new individual health insurance policies, not renewals or porting."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days for renewal (15 days for instalment premiums)",
+     "quote": "At the end of the policy period, the policy shall terminate and can be renewed within the Grace Period of thirty (30) days to maintain continuity of benefits without break in policy. ... i) Grace Period of 15 days would be given to pay the installment premium due for the policy.",
+     "clause": "4.3.5, p. 32; 4.2.7(i), p. 29",
+     "note": "For ECS instalments an additional 15-day relaxation period is mentioned."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "91 days, no maximum entry age",
+     "quote": "Age - A person shall be eligible to become an Insured Person if he/she is not younger than 91 days. However, there is no maximum age limit. ... Age Eligibility Criteria: Adult =18 Yrs & above. Child = 91 days & above. No limitation of maximum entry age",
+     "clause": "4.1.1, p. 26; 1, p. 1",
+     "note": "The prospectus lists the family as self, spouse, children, siblings, parents and parents-in-law, with adults 18 and ..."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Waiting-period waivers, maternity, newborn, daily cash, corporate floater, critical illness, OPD and dental, health check-up, AYUSH, top-up, air ambulance, accident and loan protection covers, and more",
+     "quote": "Optional Cover No. 2 Family Floater Sum Insured ... Optional Cover No. 5 Pre-Hospitalisation (Extension / Deletion) ... Optional Cover No. 6 Post Hospitalisation (Extension / Deletion) ... Optional Cover No. 11 Waiting Period for Pre-existing Conditions (Reduction / Deletion / Sum Insured ...",
+     "clause": "p. 43; p. 44; p. 44; p. 45; p. 46; p. 48; p. 49; p. 50; p. 5",
+     "note": "Pre and post hospitalisation can be extended up to 180 days. The other optional covers limit or remove cover: room rent ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Renewal: no cover in the grace period; instalments: covered",
+     "quote": "Coverage is not available during the grace period. ... ii) During such grace period, coverage will be available from the due date of installment premium till the date of receipt of premium by Company.",
+     "clause": "4.3.5, p. 32; 4.2.7(ii), p. 29"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "No cap in the base; optional cap up to 5% of SI (ICU 10%)",
+     "quote": "i) Room Rent & Nursing charges; ii) Intensive Care Unit (ICU) charges; ... Room, Boarding & Nursing expenses under the Policy shall be subject to the limits as specified in the Policy schedule ... •NormalRoom:Upto5%of SI (Min 0 .5% Max 5% of – PrincipalSI) •ICU:Upto10%ofSI(Min 1% ...",
+     "clause": "2.1, p. 13; p. 44; p. 74",
+     "note": "Section 2 covers the benefits 'up to the Sum Insured specified in the Policy Schedule/ Certificate of Insurance'."
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Optional only; normal up to Rs 1,00,000, caesarean up to Rs 2,00,000; 9-month or 2-year wait, or waived",
+     "quote": "3.3.11 Maternity - Code – Excl18 ... a) Medical Expenses are covered for the delivery of first two living children of the Insured Person ... b) A waiting period as mentioned in the Policy Schedule shall apply to the Primary Insured and his/her Spouse ... c) A waiting period shall not apply to the ...",
+     "clause": "3.3.11, p. 25; p. 48; p. 82",
+     "note": "The newborn's treatment until discharge is paid within the maternity limit. Post-natal means 60 days after birth."
+    },
+    "ped_cover_group": {
+     "label": "Pre-existing diseases",
+     "say": "No, 36 months wait unless the group's optional cover reduces or deletes it",
+     "quote": "Reduction of Waiting Period – 36 months Waiting Period for “Pre-existing Conditions” (3.3.1) under Section 3 stands reduced to the duration as specified in the Policy Schedule for all Insured Persons covered under this Policy. Deletion of Waiting Period – 36 months Waiting Period for “Pre-existing ...",
+     "clause": "p. 45",
+     "note": "Optional Cover No. 11 (Reduction / Deletion / Sum Insured Restriction / Co-pay). It can also delete the wait subject to ..."
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Yes, at network hospitals",
+     "quote": "Cashless facility is available for Hospitalization only at our Network Provider. The Insured Person can avail Cashless facility at Network Provider, by presenting the health card as provided by Us with this Policy, along with a valid photo identification proof",
+     "clause": "4.3.11, p. 34"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "In-house claims team or TPA",
+     "quote": "Cashless and Reimbursement Claim processing is through Our in house claims team or service partner TPA, details of the same will be available on the Health Card issued by Us.",
+     "clause": "4.3.11, p. 34",
+     "note": "Members may contact the insurer directly for claims; the group administrator also helps."
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, individual or family floater",
+     "quote": "Type of Policy: Individual / Family Floater ... This Policy covers the Primary Insured and his Dependents (defined in section 1.19) on a Family Floater basis",
+     "clause": "1, p. 1; p. 43"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-group-insurance-navhlgp27037v042627/document/13291"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-group-insurance-navhlgp27037v042627/document/28533"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-group-insurance-navhlgp27037v042627/document/39395"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-group-insurance-navhlgp27037v042627/document/39393"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2021-06-18",
+   "summary": "Navi Health Group Insurance is a group indemnity health policy, in India only, with a sum insured from Rs 50,000 to Rs 1 crore on an individual or family floater basis, covering hospitalisation, 30 days before and 60 days after, day care, domiciliary treatment, organ donor costs and emergency ambulance. The standard waiting periods are 30 days initially, 2 years for named ailments and 36 months for pre-existing diseases, each of which the group can reduce or delete, and the group can add over 40 optional covers such as maternity, out-patient, critical illness and accident benefits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "NAVHLIP27036V032627",
+   "name": "Navi Health",
+   "insurer": "navi-general-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-navhlip27036v032627",
+   "read": "once",
+   "facts": {},
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-navhlip27036v032627/document/13258"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-navhlip27036v032627/document/13266"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-navhlip27036v032627/document/13274"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/navi-general-insurance/navi-health-navhlip27036v032627/document/28555"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2021-07-28",
+   "summary": "Navi Health is a one-year indemnity health policy in three plans (Standard, Gold and Select) with Base Sum Insured from 10 Lakhs to 3 Crores on an individual or family floater basis. It has no room rent limit up to a Single Private A/C Room, a 30-day initial waiting period, 2 years for listed illnesses and 3 years for pre-existing diseases (shorter options in the Select plan).",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+# säkring
+
+> A free web page that finds who may owe a person money after a road crash, a hospital stay or a death, with last dates, papers and letters. Covers India, the United States and Canada. The page speaks English and 11 Indian languages.
+
+Rules are written as code with a link to an official source. An AI model only reads, explains and proposes. The person confirms every detail. It is general information, not legal advice, and no lawyer has checked it yet.
+
+## For agents
+
+- [Agent manifest](http://localhost:8081/agent-manifest.json): the actions this page offers to other agents
+- [Agent network](http://localhost:8081/sakring.network.json): the assistants inside the page
+- [MCP description](http://localhost:8081/agent-mcp.json): the same actions as tools
+
+## For people
+
+- [Find what you may be owed](http://localhost:8081/)
+- [First steps after a road crash](http://localhost:8081/#now): works offline after the first visit

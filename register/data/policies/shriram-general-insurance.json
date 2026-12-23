@@ -1,0 +1,1697 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "IRDAN137CP0001V01201112",
+   "name": "Product Liability",
+   "insurer": "shriram-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/product-liability-irdan137cp0001v01201112",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137CP0003V01201617",
+   "name": "Restructured Weather Based Crop Insurance Scheme(RWBCIS)",
+   "insurer": "shriram-general-insurance",
+   "category": "rural",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/restructured-weather-based-crop-insurance-scheme-rwbcis-irdan137cp0003v01201617",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137CP0017V01201819",
+   "name": "Fire Loss Of Profit Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/fire-loss-of-profit-policy-irdan137cp0017v01201819",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137CP0019V01201819",
+   "name": "Add on Clauses for Industrial All Risk",
+   "insurer": "shriram-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/add-on-clauses-for-industrial-all-risk-irdan137cp0019v01201819",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0001V01201011",
+   "name": "Neon-Sign-Glow-Sign-Hoardings",
+   "insurer": "shriram-general-insurance",
+   "category": "other-general",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/neon-sign-glow-sign-hoardings-irdan137rp0001v01201011",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0001V01201718",
+   "name": "Shri Home Care Insurance Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "home",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/shri-home-care-insurance-policy-irdan137rp0001v01201718",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0001V02201011",
+   "name": "Burglary Insurance",
+   "insurer": "shriram-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/burglary-insurance-irdan137rp0001v02201011",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0002V01200809",
+   "name": "Motor Trade Internal Risk Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "motor-commercial",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/motor-trade-internal-risk-policy-irdan137rp0002v01200809",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "As soon as possible; claim papers immediately on receipt",
+     "quote": "In the event of any occurrence which may give rise to a claim under this Policy the insured shall as soon as possible give notice thereof to the Company with full particulars. Every letter claim writ summons and/or process shall be forwarded to the Company immediately on receipt. Notice shall also ...",
+     "clause": "3, p. 4"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Full particulars; every letter, claim, writ, summons and/or process; notice of any impending prosecution, inquest or fatal inquiry",
+     "quote": "the insured shall as soon as possible give notice thereof to the Company with full particulars. Every letter claim writ summons and/or process shall be forwarded to the Company immediately on receipt. Notice shall also be given to the Company immediately the insured shall have knowledge of any ...",
+     "clause": "3, p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Loss of use, depreciation, wear and tear or breakdown; tyre damage by brakes, punctures, cuts or bursts; flood and other convulsions of nature; war, riot and similar events; fire or explosion; burglary, housebreaking or theft; work damage and defective workmanship; structural alteration or equipment installation; cranes, elevators, lifts or hoists; contractual liability; driving away from the premises; weather damage; ionising radiation or radioactivity; nuclear weapons material",
+     "quote": "The Company shall not be liable to pay a) for loss of use, depreciation, wear and tear, mechanical or electrical breakdown, failures or breakages. b) for damage to tyres by application of brakes or by punctures, cuts or bursts. ... flood typhoon hurricane volcanic eruption earthquake or other ...",
+     "clause": "Section I, p. 2; Section II(a), p. 3; Section II(a), p. 3; S"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First contact Branch Manager / Regional Manager of the local office; then Grievance Cell, HO",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local office which has issued the Policy. The address and telephone number will be available in the Policy. Second Step Naturally, We hope the issue can be resolved to your satisfaction at the earlier stage ...",
+     "clause": "p. 7"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Accidental external and visible damage to insured vehicles on the premises; public liability for accidental death or bodily injury; accidental damage to insured vehicles held in trust or custody; accidental damage to other property in or about the premises",
+     "quote": "the Company will indemnify the insured against damage to any insured vehicle (including its accessories whilst thereon) the property of the insured or any member of the insured's family or household caused by accidental, external and visible means and occurring in or on the premises. ... accidental ...",
+     "clause": "Section I, p. 2; Section II, p. 2; Section II(a), p. 2; Sect"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death or bodily injury: amount necessary to meet Motor Vehicles Act, 1988; third-party property damage: Rs 6000/-",
+     "quote": "the Company will indemnify the insured against all sums including claimant's costs and expenses which the insured shall become legally liable to pay in respect of 1) accidental death of or bodily injury to any person other than a person in the insured's service or a member of the insured's family ...",
+     "clause": "Section II, p. 2; p. 6"
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Depreciation is excluded",
+     "quote": "The Company shall not be liable to pay a) for loss of use, depreciation, wear and tear, mechanical or electrical breakdown, failures or breakages.",
+     "clause": "Section I, p. 2"
+    },
+    "compulsory_deductible": {
+     "label": "Compulsory deductible",
+     "say": "Section I deductible per claim; Rs 50/- or Rs500/- as applicable",
+     "quote": "The Company shall not be liable under Section -I of this Policy in respect of the deductible stated in the schedule in respect of each and every claim. ... Under Section –1 (loss of or damage to the vehicle insured) a) The Company shall not be liable to pay the first Rs ------* in respect of any ...",
+     "clause": "Section II(a)(ii), p. 3; p. 6",
+     "note": "The actual deductible is to be inserted in the schedule."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Loss of use, depreciation, wear and tear or breakdown; tyre damage by brakes, punctures, cuts or bursts; fire or explosion; burglary, housebreaking or theft; work damage and defective workmanship; driving away from the premises; weather damage; consequential loss; flood and other convulsions of nature; war, riot and similar events; radiation or radioactivity; nuclear weapons material",
+     "quote": "The Company shall not be liable to pay a) for loss of use, depreciation, wear and tear, mechanical or electrical breakdown, failures or breakages. b) for damage to tyres by application of brakes or by punctures, cuts or bursts. ... a) damage to property caused directly or indirectly by fire or ...",
+     "clause": "Section I, p. 2; Section II(a), p. 3; Section II(a)(i), p. 3"
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "Limits of liability: Section I Rs 50,000/- per event; bodily injury as required by Motor Vehicles Act, 1988; third-party property damage Rs 6000/-",
+     "quote": "b) Limits of the amount of Company’s liability under section –1 in respect of any one accident arising from an event- Rs 50,000/- c) Limits of the amount of the company’s liability Under Section II-1 (i) of the policy Death of or bodily injury - Such amount as is necessary to meet the requirements ...",
+     "clause": "p. 6"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/motor-trade-internal-risk-policy-irdan137rp0002v01200809/document/15624"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/motor-trade-internal-risk-policy-irdan137rp0002v01200809/document/15640"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2008-07-04",
+   "summary": "Motor Trade Internal Risk Policy covers accidental damage to insured vehicles on the premises and liability to public risks arising in or about the premises. Section I has a per-accident/event liability limit of Rs 50,000 and a deductible of Rs 50/- or Rs500/- as applicable; third-party property damage is limited to Rs 6000.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0002V01201718",
+   "name": "Cattle (Livestock) Insurance Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "rural",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/cattle-livestock-insurance-policy-irdan137rp0002v01201718",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0002V02200910",
+   "name": "Money Insurance Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/money-insurance-policy-irdan137rp0002v02200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0003V01200910",
+   "name": "Marine Cargo Insurance",
+   "insurer": "shriram-general-insurance",
+   "category": "marine",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/marine-cargo-insurance-irdan137rp0003v01200910",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0003V01201011",
+   "name": "Jewellers Block",
+   "insurer": "shriram-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/jewellers-block-irdan137rp0003v01201011",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0003V01201415",
+   "name": "Public Liability (Industrial Risk) Insurance Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/public-liability-industrial-risk-insurance-policy-irdan137rp0003v01201415",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0004V01201011",
+   "name": "Business Protector Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/business-protector-policy-irdan137rp0004v01201011",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0004V01201718",
+   "name": "Shri Shopkeeper Package Insurance Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/shri-shopkeeper-package-insurance-policy-irdan137rp0004v01201718",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0006V01201011",
+   "name": "Commercial General Liability",
+   "insurer": "shriram-general-insurance",
+   "category": "liability",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/commercial-general-liability-irdan137rp0006v01201011",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0008V01200809",
+   "name": "Erection All Risks Insurance Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "engineering",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/erection-all-risks-insurance-policy-irdan137rp0008v01200809",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0009V01202021",
+   "name": "Compulsory Personal Accident(Owner Driver) Under Motor Insurance Policies",
+   "insurer": "shriram-general-insurance",
+   "category": "personal-accident",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/compulsory-personal-accident-owner-driver-under-motor-insurance-policies-irdan137rp0009v01202021",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately upon occurrence of any accidental or loss or damage and in the event of any claim",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental or loss or damage and in the event of any claim and thereafter the insured/nominee shall give all such information and assistance as the Company shall require.",
+     "clause": "4, p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Death Certificate, proof of title to the vehicle, and original policy",
+     "quote": "The nominee of the insured should make an application to the Company for settlement of claims and all such applications should be accompanied by:- a) Death Certificate in respect of the insured b) Proof of title to the vehicle c) Original Policy.",
+     "clause": "4, p. 2",
+     "note": "These documents are stated for settlement of claims in the event of death of the insured."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Self-injury/suicide, intoxication, use outside limitations, unauthorised driver, contractual liability, employment death/injury, war and nuclear weapons material",
+     "quote": "No compensation shall be payable in respect of death or bodily injury directly or indirectly wholly or in part arising or resulting from or traceable to (1) intentional self-injury suicide or attempted suicide physical defect or infirmity or (2) An accident happening whilst such person is under the ...",
+     "clause": "2, p. 1; 3(a), p. 2; 3(b), p. 2"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First Branch Manager / Regional Manager of the issuing local office; then Grievance Cell, HO / Chief Compliance and Grievance Officer",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local office which has issued the Policy. The address and telephone number will be available in the Policy. Second Step Naturally, We hope the issue can be resolved to your satisfaction at the earlier stage ...",
+     "clause": "5, p. 3"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Accidental death and specified permanent disablement of the owner-driver",
+     "quote": "the Company undertakes to pay compensation as per the following scale for bodily injury/ death sustained by the owner-driver of the vehicle in direct connection with the vehicle whilst mounting into/dismounting from or travelling in the vehicle as a co-driver, caused by violent accidental external ...",
+     "clause": "2, p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/compulsory-personal-accident-owner-driver-under-motor-insurance-policies-irdan137rp0009v01202021/document/15644"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/compulsory-personal-accident-owner-driver-under-motor-insurance-policies-irdan137rp0009v01202021/document/24567"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/compulsory-personal-accident-owner-driver-under-motor-insurance-policies-irdan137rp0009v01202021/document/27000"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/compulsory-personal-accident-owner-driver-under-motor-insurance-policies-irdan137rp0009v01202021/document/15669"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2018-12-28",
+   "summary": "This is a compulsory personal accident cover for the owner-driver under motor insurance policies. It pays a scale of compensation for accidental death or permanent disablement, with aggregate liability capped at Rs. 15 lakh during any one period of insurance.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0010V01201011",
+   "name": "Industrial All Risk",
+   "insurer": "shriram-general-insurance",
+   "category": "business",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/industrial-all-risk-irdan137rp0010v01201011",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0011V01201011",
+   "name": "All Risk Insurance Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "other-general",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/all-risk-insurance-policy-irdan137rp0011v01201011",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0012V01201011",
+   "name": "Baggage",
+   "insurer": "shriram-general-insurance",
+   "category": "other-general",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/baggage-irdan137rp0012v01201011",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0018V01200809",
+   "name": "Motor Commercial Vehicle (Package Policy)",
+   "insurer": "shriram-general-insurance",
+   "category": "motor-commercial",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/motor-commercial-vehicle-package-policy-irdan137rp0018v01200809",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately; theft or criminal act must also be reported to police immediately",
+     "quote": "Notice shall be given in writing to the Company immediately upon the occurrence of any accidental loss or damage and in the event of any claim ... In case of theft or criminal act which may be the subject of a claim under this policy the insured shall give immediate notice to the police",
+     "clause": "p. 7; p. 8",
+     "note": "The higher-authority policy wording says immediately. Prospectus says: \"immediately within 48 hours\"."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Information and assistance required by the Company; every letter, claim, writ, summons or process; police notice for theft or criminal act",
+     "quote": "the insured shall give all such information and assistance as the Company shall require. Every letter claim writ summons and/or process or copy thereof shall be forwarded to the Company immediately on receipt by the insured. ... In case of theft or criminal act which may be the subject of a claim ...",
+     "clause": "p. 7"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "30 days from the receipt of last document",
+     "quote": "Turn around time TAT for claim settlement: 30 days from the receipt of last document",
+     "clause": "Row 12, p. 1",
+     "note": "Stated in the Customer Information Sheet; the policy wording does not print a claim settlement TAT."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Consequential loss, depreciation, wear and tear, breakdown, overloading, tyre/tube damage, intoxication, outside geographical area, contractual liability, use/driver breaches, nuclear risks and war risks",
+     "quote": "Consequential loss, depreciation, wear and tear, mechanical or electrical breakdown, failures or breakages nor for damage caused by overloading or strain of the insured vehicle ... Damage to Tyres and Tubes unless the vehicle insured is damaged at the same time ... under the influence of ...",
+     "clause": "2(a), p. 2; 2(b), p. 3; 2(c), p. 3; p. 6; 3(a), p. 6; 3(b), "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First Branch Manager / Regional Manager; then Grievance Cell, HO, Chief Compliance and Grievance Officer",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local office which has issued the Policy. ... Second Step ... please e-mail or write to Grievance Cell, HO, headed by a senior executive which will be directly under the control of the MD at the below ...",
+     "clause": "p. 13"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Fire, explosion, self ignition, lightning, burglary, housebreaking, theft, riot, strike, earthquake, flood and storm perils, accidental external means, malicious act, terrorist activity, transit, landslide and rockslide",
+     "quote": "i) by fire explosion self ignition or lightning; ii) by burglary housebreaking or theft; iii) by riot and strike; iv) by earthquake (fire and shock damage); v) by flood typhoon hurricane storm tempest inundation cyclone hailstorm frost; vi) by accidental external means; vii) by malicious act; viii) ...",
+     "clause": "1, p. 2"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Package Policy covering Own Damage and Third Party",
+     "quote": "MOTOR COMMERCIAL VEHICLE (PACKAGE POLICY) ... 1. Own Damage: Loss or Damage to the vehicle insured 2. Third Party: Legal liability in respect of death or bodily injury to any third party and third party property damage",
+     "clause": "Row 1, p. 1; Row 6, p. 1"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Death or bodily injury to any person and damage to property, subject to Schedule limits",
+     "quote": "Subject to the limits of liability as laid down in the Schedule hereto the Company will ... indemnify the insured in the event of an accident caused by or arising out of the use of the vehicle ... Death of or bodily injury to any person caused by or arising out of the use ... Damage to property ...",
+     "clause": "1, p. 4; 1(i), p. 4; 1(ii), p. 4"
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "IDV is the Sum Insured, based on manufacturer’s listed selling price adjusted for depreciation; market value for TL/CTL",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy which is fixed at the commencement of each policy period ... fixed on the basis of the manufacturer’s listed selling price ... adjusted for depreciation ... IDV of vehicles beyond ...",
+     "clause": "p. 3; p. 3",
+     "note": "The vehicle is treated as CTL if retrieval and/or repair cost exceeds 75% of IDV."
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "50% for rubber/nylon/plastic, tyres, tubes, batteries and air bags; 30% for fibre glass; Nil for glass; other parts Nil to 50% by vehicle age",
+     "quote": "Subject to a deduction for depreciation at the rates mentioned below in respect of parts replaced: 1. For all rubber/nylon/plastic parts, tyres, tubes, batteries and air bags - 50% 2. For fibre glass components - 30% 3. For all parts made of glass - Nil ... Not exceeding 6 months ...",
+     "clause": "1, p. 2; p. 2; 3, p. 1; 4.3, p. 1",
+     "note": "Optional Nil Depreciation cover, if taken, pays the amount deducted towards depreciation on parts, subject to the ..."
+    },
+    "pa_owner_driver": {
+     "label": "Personal accident cover for owner-driver",
+     "say": "Rs. 15 lakh owner-driver PA cover",
+     "quote": "the Company undertakes to pay compensation as per the following scale for bodily injury/ death sustained by the owner-driver of the vehicle in direct connection with the vehicle insured ... the total liability of the insurer shall not in the aggregate exceed the sum of Rs. 15 lakh during any one ...",
+     "clause": "Section IV, p. 5; 1, p. 5; 3(a), p. 6; 3(b), p. 6; 3(c), p. ",
+     "note": "The higher-authority policy wording says Rs. 15 lakh. Prospectus says: \"Rs. 1 lakh during any one period of insurance.\""
+    },
+    "addons": {
+     "label": "Add-ons offered",
+     "say": "Transporter's Benefit, Nil Depreciation, Road Side Assistance, Shri Motor Protection, Return to Invoice and Consumables add-ons",
+     "quote": "Transporter's Benefit Cover : ... Nil Depreciation Cover for Commercial Vehicle Package Policy (Taxi/Maxi Cab) – Policy Wording ... \"Road Side Assistance” for Commercial Vehicle (Package Policy) - Policy Wording ... Nil Depreciation for Motor Commercial Vehicle (Goods Carrying) Package ...",
+     "clause": "p. 1; p. 1; p. 1; p. 1; 7, p. 1; p. 1; p. 1; p. 1",
+     "note": "Add-ons apply only when shown on the policy schedule or on payment of additional or extra premium, as applicable."
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Wear and tear, breakdown, overloading, tyre/tube damage, intoxication, outside geographical area, use and driver breaches, contractual liability, nuclear risks and war risks",
+     "quote": "Consequential loss, depreciation, wear and tear, mechanical or electrical breakdown, failures or breakages nor for damage caused by overloading or strain of the insured vehicle ... Damage to Tyres and Tubes unless the vehicle insured is damaged at the same time ... under the influence of ...",
+     "clause": "2(a), p. 2; 2(b), p. 3; 2(c), p. 3; p. 6; 3(a), p. 6; 3(b), "
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV, treated as Market Value for TL/CTL",
+     "quote": "The Insured’s Declared Value (IDV) of the vehicle will be deemed to be the ‘SUM INSURED’ for the purpose of this policy ... fixed on the basis of the manufacturer’s listed selling price ... adjusted for depreciation ... IDV will be treated as the ‘Market Value’ throughout the policy period without ...",
+     "clause": "p. 3; p. 3"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/motor-commercial-vehicle-package-policy-irdan137rp0018v01200809/document/15621"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/motor-commercial-vehicle-package-policy-irdan137rp0018v01200809/document/15638"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/motor-commercial-vehicle-package-policy-irdan137rp0018v01200809/document/15777"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/motor-commercial-vehicle-package-policy-irdan137rp0018v01200809/document/15791"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2008-07-04",
+   "summary": "This is a commercial vehicle package policy with own-damage, third-party liability, towing disabled vehicles and owner-driver personal accident cover. The sum insured is the IDV, claims must be notified immediately, and add-ons include nil depreciation, roadside assistance, return to invoice, consumables, transporter’s benefit and Shri Motor Protection.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0019V01200809",
+   "name": "Motor Trade Package policy",
+   "insurer": "shriram-general-insurance",
+   "category": "motor-commercial",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/motor-trade-package-policy-irdan137rp0019v01200809",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately on accidental loss, damage or claim; theft or other criminal acts must also be notified immediately to the Police.",
+     "quote": "Notice shall be given in writing to the company immediately upon the occurrence of any accidental loss or damage and in the event of any claim ... Every letter claim writ summons and/or process shall be forwarded to the Company immediately on receipt by the insured. ... In case of theft or other ...",
+     "clause": "1, p. 6"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "All information and assistance required by the Company, and every letter, claim, writ, summons and/or process.",
+     "quote": "the insured shall give all such information and assistance as the Company shall require. Every letter claim writ summons and/or process shall be forwarded to the Company immediately on receipt by the insured.",
+     "clause": "1, p. 6"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Main exclusions include consequential loss, wear and tear, mechanical or electrical breakdown, overloading or strain, tyre/tube damage unless the vehicle is also damaged, intoxication, use outside the geographical area, contractual liability, use outside limitations, nuclear risks and war risks.",
+     "quote": "consequential loss, depreciation, wear and tear, mechanical or electrical breakdown, failures or breakage's nor for damage caused by overloading or strain ... damage to tyres and tubes unless the vehicle insured is damaged at the same time ... under the influence of intoxicating liquor or drugs. ...",
+     "clause": "1, p. 2; Section III(c), p. 5; Section III(a), p. 6; Section"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First contact the Branch Manager / Regional Manager of the issuing local office; then e-mail or write to the Grievance Cell, HO, headed by the Chief Compliance and Grievance Officer.",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local office which has issued the Policy. ... Second Step Naturally, We hope the issue can be resolved to your satisfaction at the earlier stage itself. But if you feel dissatisfied with the suggested ...",
+     "clause": "p. 10"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Own-damage perils include fire, theft, riot/strike, earthquake, flood/storm, accidental external means, malicious act, terrorist activity, transit and landslide/rockslide; liability covers death or bodily injury and property damage.",
+     "quote": "i) by fire explosion self ignition or lightning ; ii) by burglary housebreaking or theft ; iii) by riot and strike; iv) by earthquake (fire and shock damage) v) by flood typhoon hurricane storm tempest inundation cyclone hailstorm frost vi) by accidental external means vii) by malicious act viii) ...",
+     "clause": "1, p. 2; 1(i), p. 4; 1(ii), p. 4"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "Section II - 1 (i): INDIA; all other Sections: INDIA, but subject to a radius of 160 kms from the insured's address.",
+     "quote": "a) Under Section II - 1 (i) INDIA ... b) Under all other Sections --- INDIA, but subject to a radius of 160 kms from the insured's address mentioned on the Policy.",
+     "clause": "Schedule(a), p. 8; Schedule(b), p. 8"
+    },
+    "cover_types": {
+     "label": "Cover types",
+     "say": "Motor Trade Package Policy.",
+     "quote": "STANDARD FORM FOR MOTOR TRADE PACKAGE POLICY",
+     "clause": "p. 2"
+    },
+    "third_party": {
+     "label": "Third-party liability",
+     "say": "Covers death of or bodily injury to any person and property damage; death/bodily injury limit is the amount necessary to meet Motor Vehicles Act, 1988 requirements, and third-party property damage is Rs.6000/-Rs.7.5 lakhs as the case may be.",
+     "quote": "indemnify the insured in the event of an accident caused by or arising out of the use of the vehicle against all sums including claimant's costs and expenses which the insured shall become legally liable to pay ... death of or bodily injury to any person caused by or arising out of the use ... ...",
+     "clause": "1, p. 4; 1(i), p. 4; 1(ii), p. 4; Schedule(b), p. 8"
+    },
+    "idv": {
+     "label": "Insured declared value (IDV)",
+     "say": "IDV is the sum insured; fixed at the start of each policy period from manufacturer's listed selling price adjusted for depreciation; for TL/CTL liability shall not exceed IDV less wreck value.",
+     "quote": "The Insured's Declared Value (IDV) of the vehicle will be deemed to be the 'SUM INSURED' for the purpose of this tariff and it will be fixed at the commencement of each policy period for each insured vehicle. The IDV of the vehicle is to be fixed on the basis of manufacturers' listed selling price ...",
+     "clause": "p. 3; Schedule OF, p. 3"
+    },
+    "depreciation": {
+     "label": "Depreciation on parts",
+     "say": "Parts depreciation: rubber/nylon/plastic, tyres and tubes, batteries and air bags 50%; fibre glass 30%; glass Nil; other parts Nil to 50% by vehicle age.",
+     "quote": "Subject to a deduction for depreciation at the rates mentioned below in respect of parts replaced : 1. For all rubber/ nylon / plastic parts, tyres and tubes, batteries and air bags - 50% 2. For fibre glass components - 30% 3. For all parts made of glass - Nil 4. Rate of depreciation for all other ...",
+     "clause": "1, p. 2"
+    },
+    "motor_exclusions": {
+     "label": "Main motor exclusions",
+     "say": "Main motor exclusions include use outside the geographical area, contractual liability, use outside limitations, non-driver use, intoxication, consequential loss/wear and tear/breakdown, overloading or strain, tyre/tube damage unless the vehicle is also damaged, hire or reward, racing/trials/speed testing and steam driven vehicles.",
+     "quote": "GENERAL EXCEPTIONS The Company shall not be liable under this policy in respect of (1) any accidental loss damage and/or liability caused sustained or incurred outside the geographical area (2) any claim arising out of any contractual liability ... being used otherwise than in accordance with the ...",
+     "clause": "Section III(c), p. 5; Section III(a), p. 6; Section III(b), "
+    },
+    "sum_insured_basis": {
+     "label": "Sum insured basis",
+     "say": "IDV basis: the IDV is the sum insured and is treated as the Market Value for TL/CTL claims.",
+     "quote": "The Insured's Declared Value (IDV) of the vehicle will be deemed to be the 'SUM INSURED' ... The IDV of the vehicle is to be fixed on the basis of manufacturers' listed selling price of the brand and model as the vehicle proposed for insurance at the commencement of insurance /renewal, and adjusted ...",
+     "clause": "p. 3; Schedule OF, p. 3"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/motor-trade-package-policy-irdan137rp0019v01200809/document/15623"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2008-07-04",
+   "summary": "This is a Motor Trade Package policy covering accidental loss or damage to insured vehicles and third-party liability while used for motor trade purposes. Its geographical cover is India for third-party death or injury and India within a radius of 160 kms from the insured's address for other sections.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "IRDAN137RP0027V01202021",
+   "name": "Shri Bharat Griha Raksha Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "home",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/shri-bharat-griha-raksha-policy-irdan137rp0027v01202021",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23"
+  },
+  {
+   "uin": "SGLHLGP24003V022324",
+   "name": "Shri Group Hospital Daily Cash Benefit Insurance",
+   "insurer": "shriram-general-insurance",
+   "category": "hospital-cash",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/shri-group-hospital-daily-cash-benefit-insurance-sglhlgp24003v022324",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Basic Plan; Advance Plan",
+     "quote": "A. Basic Plan ... B. Advance Plan | This is an addition to basic plan as specified in 4.A",
+     "clause": "4, p. 6"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "One year; 1/ 2 / 3 / 4 / 5 yrs for bank/FI loan borrowers, subject to maximum loan period",
+     "quote": "i) Cover Period will be for one year. ii) In case if Master Policy is offered to Banks and/or Financial Institutions to cover their loan borrowers, Cover Period can be opted for 1/ 2 / 3 / 4 / 5 yrs subject to maximum of loan period.",
+     "clause": "37, p. 18"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 48 hours of emergency hospitalization; 48 hours prior for planned hospitalization",
+     "quote": "You or someone claiming on Your behalf must inform Us in writing immediately within 48 hours of hospitalization in case of emergency hospitalization and 48 hours prior to hospitalization in case of planned hospitalization.",
+     "clause": "p. 14"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, discharge summary, hospital main bill with breakup, Aadhaar and PAN copies, original supporting documents and other information asked for",
+     "quote": "give Us the necessary documents along with all original supporting documentation, including but not limited to the following, and other information We ask for ... i) Duly completed claim form, and ii) Discharge Summary from the hospital iii) Hospital Main bill with breakup details. iv) Aadhar card ...",
+     "clause": "p. 14"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary documents; investigated claims within 45 days from last necessary document",
+     "quote": "a) Our Medical Practitioners will scrutinize the claims and flag the claim as settled/ rejected/ pending within the period of 15 days of the receipt of the last necessary documents. ... d) In the circumstances where a claim warrant an investigation in Our opinion, We shall initiate and complete ...",
+     "clause": "p. 15",
+     "note": "For delay in payment of a settled claim, the policy states interest at 2% above the bank rate."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED, 24-month specified disease/procedure waiting period, first 30 days illness waiting period, investigation/evaluation, rest cure, change of gender, cosmetic surgery, adventure sports, breach of law, alcoholism/drug abuse, maternity, intentional self-injury, war/terrorism, nuclear risks",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months ... Expenses related to the treatment of the below listed Conditions, surgeries/treatments shall be excluded until the expiry of 24 months ... Expenses ...",
+     "clause": "Excl01, p. 8; Excl02, p. 8; Excl03, p. 9; Excl04, p. 9; Excl",
+     "note": "Maternity is excluded generally, but the Advance Plan also has Child Birth Hospital Cash subject to its special ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First Branch Manager / Regional Manager; then Grievance Cell, HO",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local office which has issued the Policy. ... Second Step Naturally, We hope the issue can be resolved to your satisfaction at the earlier stage itself. But if you feel dissatisfied with the suggested ...",
+     "clause": "p. 18"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered.",
+     "clause": "Excl03, p. 9",
+     "note": "Applies to illness; accident claims are excepted if covered."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer.",
+     "clause": "Excl01, p. 8",
+     "note": "For enhanced sum insured, the exclusion applies afresh to the increase; portability credit may reduce the waiting ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of the below listed Conditions, surgeries/treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy with us. This exclusion shall not be applicable for claims arising due to an accident.",
+     "clause": "Excl02, p. 8",
+     "note": "If a listed condition also falls under the PED waiting period, the longer waiting period applies."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Cataract; hysterectomy/fibroids/prolapse; knee/joint replacement and arthritis/vertebrae disorders; varicose veins; stones; BPH/hydrocele/congenital internal anomaly; fissure/fistula/piles/hernia; ENT disorders; ulcers/cysts/tumours/breast lumps/PCOD; genito-urinary surgery",
+     "quote": "List of specific disease/procedures - i) Cataract, ii) Hysterectomy for Menorrhagia or Fibromyoma or prolapse of Uterus unless necessitated by malignancy myomectomy for fibroids, iii) Knee Replacement Surgery (other than caused by an Accident), Non-infectious Arthritis, Gout, Rheumatism, ...",
+     "clause": "Excl02, p. 8"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "60(sixty) continuous months",
+     "quote": "After completion of 60(sixty) continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the company on grounds of non-disclosure, misrepresentation, except on grounds of established fraud. This period of 60(sixty) ...",
+     "clause": "31, p. 17",
+     "note": "For enhanced sums insured, 60(sixty) continuous months applies from the date of enhancement on the enhanced limits."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Portability is not available under the benefit-based health insurance policy",
+     "quote": "The insured person will have the option to port the policy to other insurers by applying to such insurer to port the entire policy along with all the members of the family, if any, at least 30 days before, but not earlier than 60 days from the policy renewal date as per IRDAI guidelines related to ...",
+     "clause": "p. 12",
+     "note": "The same clause first describes a porting process and accrued continuity benefits, but ends by stating portability is ..."
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Renewal Life long",
+     "quote": "Renewal Life long",
+     "clause": "p. 2",
+     "note": "From the prospectus."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience",
+     "quote": "No loading shall apply on renewals based on individual claims experience. ... Claim Ratio Discount | Incurred | Discount (%) | Loading (%) Claim Ratio 0-20 | 40% | - 20-30 | 30% | - 30-40 | 20% | - 40-50 | 10% | - 50-55 | 0% | - 55-65 | - | 5% 65-75 | - | 15% 75-85 | - | 25% 85-95 | - | 35% 95-105 ...",
+     "clause": "p. 12; p. 14",
+     "note": "The prospectus premium chart separately shows claim ratio loading up to 55% based on incurred claim ratio."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "All treatments under this policy shall have to be taken in India.",
+     "clause": "p. 15"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "At the time of inception of the policy, the Insured will be allowed a period of 30 days from the date of receipt of the policy to review the terms and conditions of the policy and to return the policy if not acceptable.",
+     "clause": "p. 12",
+     "note": "Not applicable at renewal; available if policy period is one year or more."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "At the end of the policy period, the policy shall terminate and can be renewed within the Grace Period of 30 days to maintain continuity of benefits without break in policy.",
+     "clause": "p. 12"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Proposer 18 Year – 65 years; dependent children 91 Day to 25 Years",
+     "quote": "• Proposer Age - 18 Year – 65 years • Dependent Children Age – 91 Day to 25 Years Coverage for child (91 days – 18 years) is not allowed without any family member (more than 18 years) being the proposer or covered in the policy",
+     "clause": "p. 1",
+     "note": "From the prospectus."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Day Care Treatment Benefit",
+     "quote": "Day Care Treatment Benefit | If the Insured Person requires and avails a Medically Necessary Day Care Treatment (as defined under Annexure I below) during the Policy Period, We will pay a lump sum benefit amount which is the lower of 5 times the Daily Cash Benefit specified in the Policy Schedule ...",
+     "clause": "C, p. 8",
+     "note": "The benefit is available for a maximum of 1 Day Care Treatments per Policy Year; cataract is limited to 1 surgery in a ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Coverage is not available during the grace period",
+     "quote": "At the end of the policy period, the policy shall terminate and can be renewed within the Grace Period of 30 days to maintain continuity of benefits without break in policy. Coverage is not available during the grace period.",
+     "clause": "p. 12"
+    },
+    "daily_amount": {
+     "label": "Daily amount",
+     "say": "500/1000/2000/3000/4000/5000 per day; accident 2 times; ICU 2.5 times",
+     "quote": "Per Day Benefit Limit(₹) | 500/1000/2000/3000/4000/5000 | 500/1000/2000/3000/4000/5000 ... the Company will pay to the Insured Person, Daily Hospital Cash amount mentioned in the Schedule /Certificate of Insurance for each consecutive 24 hours of hospitalization ... then the Company will pay to the ...",
+     "clause": "4, p. 2; 4, p. 6"
+    },
+    "max_days": {
+     "label": "Maximum days",
+     "say": "Basic 15/30/60/90/120/180 days; Advance 90/120/180 days; ICU maximum 15 days per Policy Year",
+     "quote": "Plan Available in days | 15/30/60/90/120/180 | 90/120/180 ... subject to maximum number of days stated in the Schedule /Certificate of Insurance. ... subject to maximum of 15 days per Policy Year.",
+     "clause": "4, p. 2; 4, p. 6",
+     "note": "The wording points to the Schedule/Certificate of Insurance for the maximum number of days and does not print a ..."
+    },
+    "min_stay": {
+     "label": "Minimum stay",
+     "say": "Minimum 24 consecutive hours; sickness has 1-day deductible, accident deductible not applicable",
+     "quote": "Hospitalization: means admission in a hospital for a minimum period of 24 consecutive ‘In-patient care’ hours except for specified procedures/ treatments, where such admission could be for a period of less than 24 consecutive hours. ... Daily Hospital Cash amount mentioned in the Schedule ...",
+     "clause": "3(c)(v), p. 4; 4, p. 6"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-group-hospital-daily-cash-benefit-insurance-sglhlgp24003v022324/document/15755"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-group-hospital-daily-cash-benefit-insurance-sglhlgp24003v022324/document/28779"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-group-hospital-daily-cash-benefit-insurance-sglhlgp24003v022324/document/15773"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-group-hospital-daily-cash-benefit-insurance-sglhlgp24003v022324/document/34754"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2022-04-13",
+   "summary": "Shri Group Hospital Daily Cash Benefit Insurance is a group health benefit product that pays fixed hospital daily cash under Basic and Advance plans. Per day benefit limits are 500/1000/2000/3000/4000/5000 with plan day options from 15 to 180 days, and Day Care Treatment Benefit is optional.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "SGLHLIP23138V022223",
+   "name": "Shri Hospital Daily Cash Benefit Insurance",
+   "insurer": "shriram-general-insurance",
+   "category": "hospital-cash",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/shri-hospital-daily-cash-benefit-insurance-sglhlip23138v022223",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Basic Plan and Advance Plan",
+     "quote": "The Policy will provide coverage under two Plan options, namely, the Basic Plan and the Advance Plan.",
+     "clause": "4, p. 2"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 Year, 2 Year or 3 Year",
+     "quote": "a) 1 Year b) 2 Year c) 3 Year",
+     "clause": "5, p. 4",
+     "note": "From the prospectus."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 48 hours of emergency hospitalisation; 48 hours prior for planned hospitalisation",
+     "quote": "You or someone claiming on Your behalf must inform Us in writing immediately within 48 hours of hospitalization in case of emergency hospitalization and 48 hours prior to hospitalization in case of planned hospitalization.",
+     "clause": "8.15(a), p. 13",
+     "note": "Intimation can be through E-mail, Fax, Telephone or the insurer's website."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, discharge summary, hospital main bill with breakup, Aadhar and PAN copies",
+     "quote": "a) Duly completed claim form, and ... b) Discharge Summary from the hospital ... c) Hospital Main bill with breakup details. ... d) Aadhar card & PAN card Copies (Not mandatory if the same is linked with the policy while issuance or in previous claim)",
+     "clause": "8.15(a), p. 14; 8.15(b), p. 14; 8.15(c), p. 14; 8.15(d), p. "
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary documents; investigation cases within 45 days, with investigation completed within 30 days",
+     "quote": "Our Medical Practitioners will scrutinize the claims and flag the claim as settled/ rejected/ pending within the period of 15 days of the receipt of the last necessary documents. ... We shall initiate and complete such investigation at the earliest, in any case not later than 30 days from the date ...",
+     "clause": "8.19(a), p. 14; 8.19(d), p. 14; 8.19(e), p. 14"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Waiting periods, investigation/evaluation, rest cure, obesity surgery not meeting conditions, gender change, cosmetic surgery, hazardous sports, breach of law, substance abuse, self-injury, war/terrorism and nuclear risks",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer. ... Expenses related to the treatment of the below listed Conditions, ...",
+     "clause": "6.1, p. 7; 6.2, p. 7; 6.3, p. 8; 7.1, p. 8; 7.2, p. 8; 7.3, "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First Branch Manager / Regional Manager; then Grievance Cell, HO, Chief Compliance and Grievance Officer",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local office which has issued the Policy. ... Second Step Naturally, We hope the issue can be resolved to your satisfaction at the earlier stage itself. But if you feel dissatisfied with the suggested ...",
+     "clause": "9, p. 17; p. 17"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered.",
+     "clause": "6.3, p. 8",
+     "note": "Does not apply to claims arising due to an accident, provided the claim is covered."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer.",
+     "clause": "6.1, p. 7",
+     "note": "For sum insured enhancement, the exclusion applies afresh to the increased amount."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of the below listed Conditions, surgeries/treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy with us. This exclusion shall not be applicable for claims arising due to an accident.",
+     "clause": "6.2, p. 7",
+     "note": "If a listed disease or procedure also falls under the pre-existing disease waiting period, the longer waiting period ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Cataract; hysterectomy/fibroids; knee/joint/vertebrae disorders; varicose veins; stones; BPH/hydrocele/internal congenital anomaly; fissure/fistula/piles/hernia; ENT disorders; ulcers/cysts/tumours/breast lumps/PCOD; genito-urinary surgery",
+     "quote": "f) List of specific disease/procedures - i) Cataract, ii) Hysterectomy for Menorrhagia or Fibromyoma or prolapse of Uterus unless necessitated by malignancy myomectomy for fibroids, iii) Knee Replacement Surgery (other than caused by an Accident), Non-infectious Arthritis, Gout, Rheumatism, ...",
+     "clause": "6.2, p. 7"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "60 months",
+     "quote": "After completion of 60(sixty) continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the company on grounds of non-disclosure, misrepresentation, except on grounds of established fraud. This period of 60(sixty) ...",
+     "clause": "8.29, p. 16",
+     "note": "For enhanced sums insured, 60 continuous months applies from the date of enhancement only on the enhanced limits."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "General porting process stated, but portability not available for benefit-based health insurance policy",
+     "quote": "Shri Hospital Cash Insurance policy is the health insurance benefit product. ... The insured person will have the option to port the policy to other insurers by applying to such insurer to port the entire policy along with all the members of the family, if any, at least 45 days before, but not ...",
+     "clause": "p. 1; 8.6, p. 11",
+     "note": "The portability wording is internally inconsistent for this benefit product; the specific sentence denying portability ..."
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Renewal Life long",
+     "quote": "Renewal Life long",
+     "clause": "p. 2",
+     "note": "From the prospectus."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No individual claim-based renewal loading",
+     "quote": "For individual products, the loadings on renewal premium shall be at portfolio and not based upon any individual policy claim experience. ... No loading shall apply on renewals based on individual claims experience.",
+     "clause": "8.8, p. 12"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "All treatments under this policy shall have to be taken in India.",
+     "clause": "8.21, p. 14"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "At the time of inception of the policy, the Insured will be allowed a period of 30 days from the date of receipt of the policy to review the terms and conditions of the policy and to return the policy if not acceptable.",
+     "clause": "8.4, p. 11",
+     "note": "Not applicable at renewal; available if the policy period is one year or more."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days if premium payment mode is monthly",
+     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where premium payment mode is monthly and thirty days in all other cases. ... At the end of the policy period, the policy shall terminate and can be renewed within the Grace Period of 30 days to ...",
+     "clause": "3.11(b)(iv), p. 2; 8.8, p. 12",
+     "note": "The renewal clause specifically states 30 days to maintain continuity."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Proposer: 18 Year–65 years; dependent children: 91 Day to 25 Years",
+     "quote": "• Proposer Age - 18 Year – 65 years • Dependent Children Age – 91 Day to 25 Years Coverage for child (91 days – 18 years) is not allowed without any family member (more than 18 years) being the proposer or covered in the policy",
+     "clause": "p. 1",
+     "note": "From the prospectus."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Day Care Treatment Benefit",
+     "quote": "Optional Cover ... If the Insured Person requires and avails a Medically Necessary Day Care Treatment (as defined under Annexure I below) during the Policy Period, We will pay a lump sum benefit amount which is the lower of 5 times the Daily Cash Benefit specified in the Policy Schedule or ...",
+     "clause": "5, p. 7; p. 7",
+     "note": "Available for a maximum of 1 Day Care Treatments per Policy Year; cataract coverage is limited to 1 surgery in a Policy ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Coverage is not available during the grace period",
+     "quote": "Coverage need not be available during the period for which no premium is received. ... Provided the insurers shall offer coverage during the grace period, if the premium is paid in instalments during the policy period. ... Coverage is not available during the grace period.",
+     "clause": "3.11(b)(iv), p. 2; 8.8, p. 12"
+    },
+    "daily_amount": {
+     "label": "Daily amount",
+     "say": "₹500/1000/2000/3000/4000/5000 per day; accident 2 times; ICU 2.5 times",
+     "quote": "Per Day Benefit Limit(₹) | 500/1000/2000/3000/4000/5000 | 500/1000/2000/3000/4000/5000 ... then the Company will pay to the Insured Person, 2 times of Daily Hospital Cash amount mentioned in the schedule for each consecutive 24 hours of hospitalization ... We will pay 2.5 times of the Daily ...",
+     "clause": "4, p. 2; 4.1(II), p. 6; 4.1(III), p. 6",
+     "note": "Daily amount options are from the prospectus plan chart."
+    },
+    "max_days": {
+     "label": "Maximum days",
+     "say": "Basic: 15/30/60/90/120/180 days; Advance: 90/120/180 days; ICU max 15 days per Policy Year",
+     "quote": "Plan Available in days | 15/30/60/90/120/180 | 90/120/180 ... subject to maximum of 15 days per Policy Year. ... Upon exhaustion of the Maximum number of days per year chosen.",
+     "clause": "4, p. 2; 4.1(III), p. 6; 8.7, p. 12",
+     "note": "Plan available days are from the prospectus."
+    },
+    "min_stay": {
+     "label": "Minimum stay",
+     "say": "Minimum 24 consecutive hours; 1-day deductible for sickness and ICU except accidental hospitalisation",
+     "quote": "Hospitalization: means admission in a hospital for a minimum period of 24 consecutive ‘In-patient care’ hours except for specified procedures/ treatments, where such admission could be for a period of less than 24 consecutive hours. ... Deductible - 1- day deductible is applicable on every ...",
+     "clause": "3.11(b)(v), p. 3; 4.1(I), p. 6; 4.1(II), p. 6; 4.1(III), p. "
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-hospital-daily-cash-benefit-insurance-sglhlip23138v022223/document/15871"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-hospital-daily-cash-benefit-insurance-sglhlip23138v022223/document/28786"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-hospital-daily-cash-benefit-insurance-sglhlip23138v022223/document/15772"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-hospital-daily-cash-benefit-insurance-sglhlip23138v022223/document/34752"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2022-03-28",
+   "summary": "Shri Hospital Daily Cash Benefit Insurance is a health insurance benefit product that pays fixed daily hospital cash amounts for hospitalisation in India. It has Basic and Advance plan options, per-day benefit limits of ₹500 to ₹5,000, and policy periods of 1, 2 or 3 years.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "SGLHLIP23183V022223",
+   "name": "Shri Sarv-Care Health Benefit Package Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "hospital-cash",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/shri-sarv-care-health-benefit-package-policy-sglhlip23183v022223",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Hospital cash: Basic Plan and Advance Plan; Criticare: Standard, Superior and Advanced; Vector Care: with or without restoration; Personal Accident: Basic, Basic Plus, Advance and Comprehensive.",
+     "quote": "COVER DETAILS Basic Plan ... Advance Plan ... Standard | Superior | Advanced ... OPTION 1- COVERAGE WITHOUT RESTORATION ... OPTION 2- COVERAGE WITH RESTORATION ... Basic Plan ... Basic Plus Plan ... Advance Plan ... Comprehensive Cover",
+     "clause": "1, p. 6; p. 7; 1, p. 17; 2, p. 29; p. 30; 21, p. 41; 22, p. ",
+     "note": "The prospectus says it is mandatory to choose any two main sections I to IV."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 Year, 2 Year or 3 Year",
+     "quote": "i) 1 Year ii) 2 Year iii) 3 Year",
+     "clause": "2, p. 1"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Hospital cash: 48 hours for emergency and 48 hours before planned hospitalisation; Vector: within 48 hours; Critical illness: within 7 days and not later than 30 days; PA: immediately, with one calendar month for death/loss of sight/amputation.",
+     "quote": "You or someone claiming on Your behalf must inform Us in writing immediately within 48 hours of hospitalization in case of emergency hospitalization and 48 hours prior to hospitalization in case of planned hospitalization. ... written notice of claim must be given by You to Us within 7 days after ...",
+     "clause": "Excl18(a), p. 13; 9, p. 25; 9(a), p. 34; 24(i), p. 44",
+     "note": "Deadlines differ by section."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, discharge summary, hospital bill, Aadhaar/PAN, diagnosis, doctor’s certificate, KYC and lab reports; PA claims may need FIR, death certificate, post-mortem report, disability certificate and hospital records.",
+     "quote": "Duly completed claim form, and ... Discharge Summary from the hospital ... Hospital Main bill with breakup details. ... Aadhar card & PAN card Copies ... Our claim form duly completed (along with captioned documents) and signed by/ on behalf of the Insured Person. ii) Original Discharge Summary or ...",
+     "clause": "Excl18(a), p. 13; Excl18(b), p. 13; Excl18(c), p. 13; Excl18",
+     "note": "Documents differ by section and claim type."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary documents; investigation cases 30 days to investigate and 45 days to settle. PA: interest if not settled within 30 days from last relevant and necessary document.",
+     "quote": "Our Medical Practitioners will scrutinize the claims and flag the claim as settled/ rejected/ pending within the period of 15 days of the receipt of the last necessary documents. ... not later than 30 days from the date of receipt of last ‘necessary’ document. In such cases, We shall settle the ...",
+     "clause": "Excl18(a), p. 14; Excl18(d), p. 14; 24(I)(b)(ii), p. 47",
+     "note": "Critical illness wording says benefits are paid within a reasonable time upon due written evidence, without a fixed ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED treatment is excluded for 36 months; specified diseases/procedures are excluded for 24 months; main general exclusions include non-specified critical illness, undisclosed prior physical or mental conditions, self-inflicted injury or illness, war, nuclear risks, hazardous sports, pregnancy/childbirth, family or non-traditional diagnosis, cosmetic/obesity treatment, special nursing/custodial care and unrelated investigations.",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer. ... Expenses related to the treatment of the below listed Conditions, ...",
+     "clause": "Excl01, p. 8; Excl02, p. 8; 5, p. 22"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First local Branch Manager / Regional Manager; then Grievance Cell, HO / Chief Compliance and Grievance Officer.",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local office which has issued the Policy. ... Second Step Naturally, We hope the issue can be resolved to your satisfaction at the earlier stage itself. But if you feel dissatisfied with the suggested ...",
+     "clause": "4, p. 48; p. 49"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered. ... The signs or symptoms of the Critical Illness experienced by the Insured Person commenced more than ...",
+     "clause": "3, p. 8; 2.1(c), p. 18; 4(II), p. 31",
+     "note": "Hospital cash has a 30-day initial illness waiting period. Critical illness uses Ninety (90) days, and Vector Care uses ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer.",
+     "clause": "Excl01, p. 8"
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of the below listed Conditions, surgeries/treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy with us. ... The benefit under this cover is payable after waiting period of 2 years from ...",
+     "clause": "Excl02, p. 8; p. 7",
+     "note": "The Child Birth Hospital Cash benefit in the Advance Plan has a separate 2 years waiting period from addition of spouse."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Cataract, hysterectomy/fibroids, knee/joint replacement and arthritis, spine disorders, varicose veins, stones, BPH/hydrocele/congenital internal anomaly, anal-region disorders, ENT disorders, ulcers/cysts/tumours/breast lumps/PCOD and genito-urinary surgery.",
+     "quote": "i) Cataract, ii) Hysterectomy for Menorrhagia or Fibromyoma or prolapse of Uterus unless necessitated by malignancy myomectomy for fibroids, iii) Knee Replacement Surgery (other than caused by an Accident), Non-infectious Arthritis, Gout, Rheumatism, Osteoarthritis and Osteoporosis, Joint ...",
+     "clause": "Excl02, p. 8"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "sixty continuous months",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the company on grounds of non-disclosure, misrepresentation, except on grounds of established fraud. This period of sixty continuous ...",
+     "clause": "Excl18(d)(ii), p. 15",
+     "note": "For enhanced sum insured, the sixty continuous months run from the date of enhancement for the enhanced limits."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Yes; apply at least 30 days before and not earlier than 60 days from renewal date, with waiting-period continuity credit.",
+     "quote": "The insured person will have the option to port the policy to other insurers by applying to such insurer to port the entire policy along with all the members of the family, if any, at least 30 days before, but not earlier than 60 days from the policy renewal date ... the proposed insured person ...",
+     "clause": "Excl18(e), p. 11; 29(e), p. 7",
+     "note": "The prospectus says: \"at least 45 days before, but not earlier than 60 days from the policy renewal date\"."
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Yes for hospital cash and vector care; critical illness has maximum renewal age 70 years.",
+     "quote": "Renewal Life long ... Lifelong renewability is applicable ... The general maximum age of entry is 65 years. The requirement of medical reports will depend on the entry age and maximum renewal age is 70 years.",
+     "clause": "p. 2; 1.2, p. 22; 3.2, p. 22",
+     "note": "This varies by section: hospital cash and vector care state lifelong renewal; critical illness states maximum renewal ..."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No individual claim-based renewal loading.",
+     "quote": "For individual products, the loadings on renewal premium shall be at portfolio and not based upon any individual policy claim experience. ... No loading shall apply on renewals based on individual claims experience.",
+     "clause": "Excl18(c)(iv), p. 12; Excl18(c)(x), p. 12"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Permanent exclusions stated include non-specified critical illness, undisclosed prior physical or mental conditions, self-inflicted injury or illness, war, nuclear risks, hazardous sports, pregnancy/childbirth, family or non-traditional diagnosis, cosmetic/obesity treatment, special nursing/custodial care, unrelated investigations and treatment outside India.",
+     "quote": "Any Illness, sickness or disease, other than specified as Critical Illness, as mentioned in the policy schedule, or ... Any Critical Illness resulting from a physical or mental condition which existed before the Policy Issue Date or the last Commencement Date which was not disclosed , or ... ...",
+     "clause": "5, p. 22; Excl18(e), p. 14"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "Section-wise: hospital cash India; critical illness worldwide unless endorsed; vector care India plus listed countries for diagnosis/treatment; PA worldwide for injury but hospitalization expenses India only.",
+     "quote": "All treatments under this policy shall have to be taken in India. ... This Policy applies to incidents anywhere in the world unless limited by Us through endorsement. ... We cover sickness sustained by the Insured Person during the Policy Period anywhere in India. ... however if diagnosis and ...",
+     "clause": "Excl18(e), p. 14; 7, p. 25; 12, p. 35; 24(I)(b)(i), p. 47; 2",
+     "note": "Territory is not uniform across the package sections."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "At the time of inception of the policy, the Insured will be allowed a period of 30 days from the date of receipt of the policy to review the terms and conditions of the policy and to return the policy if not acceptable.",
+     "clause": "p. 11",
+     "note": "Not applicable at renewal and available if policy period is one year or more."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly mode and 30 days in all other cases",
+     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where premium payment mode is monthly and thirty days in all other cases.",
+     "clause": "p. 3",
+     "note": "The value uses 30 days as the non-monthly grace period; monthly mode has fifteen days."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Optional Day Care Treatment Benefit; PA optional riders for hospital confinement, accidental hospitalisation, medical expense reimbursement, modification of accommodation/vehicle and terrorism; optional loss of employment/job and loss of earning.",
+     "quote": "Optional Cover Day Care Treatment Benefit ... The benefit under the section VI - Hospital Confinement Allowance, VII Accidental Hospitalisation Cover, VIII Medical Expense Reimbursement, and IX Modification of Residential Accommodation and Vehicle and X Terrorism are optional riders cover ... ...",
+     "clause": "p. 7; p. 39; Section V, p. 47; 2, p. 48",
+     "note": "These covers change benefits only if opted and the required premium is paid."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Coverage is not available during the grace period; instalment-premium coverage is stated separately.",
+     "quote": "At the end of the policy period, the policy shall terminate and can be renewed within the Grace Period of 30 days to maintain continuity of benefits without break in policy. Coverage is not available during the grace period. ... Provided the insurers shall offer coverage during the grace period, if ...",
+     "clause": "Excl18(c)(ix), p. 12; p. 3",
+     "note": "The wording distinguishes renewal grace-period coverage from instalment-premium grace-period coverage."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-sarv-care-health-benefit-package-policy-sglhlip23183v022223/document/15762"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-sarv-care-health-benefit-package-policy-sglhlip23183v022223/document/28789"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-sarv-care-health-benefit-package-policy-sglhlip23183v022223/document/15779"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-sarv-care-health-benefit-package-policy-sglhlip23183v022223/document/34753"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2022-04-26",
+   "summary": "This is a health benefit package where the proposer must choose any two of hospital cash, critical illness, vector care and personal accident sections. The hospital cash section has Basic and Advance plans, a 30-day initial illness waiting period, a 36-month pre-existing disease waiting period and a 30-day free-look period.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "SGLHLIP26035V032627",
+   "name": "Shri Health Suraksha Insurance Policy",
+   "insurer": "shriram-general-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/shri-health-suraksha-insurance-policy-sglhlip26035v032627",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Individual / Floater",
+     "quote": "Product Type | Individual/ Floater",
+     "clause": "p. 26"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1, 2 and 3 Year",
+     "quote": "Policy Period | 1,2,3 Year",
+     "clause": "p. 26"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission.",
+     "quote": "Notice with full particulars shall be sent to the Company /TPA (if applicable) as under i) Within ...",
+     "clause": "9.3, p. 12"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, ID proof, admission prescription, itemised bills, receipts, discharge summary, investigation reports, OT notes, implant invoice, MLR/FIR where applicable, NEFT/cancelled cheque, KYC where claim liability is above Rs 1 Lakh, legal heir/succession certificate where applicable, and other relevant documents.",
+     "quote": "i) Duly completed claim form ii) Photo Identity proof of the patient iii) Medical practitioner's ...",
+     "clause": "9.4, p. 13"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from receipt of last necessary document; 45 days if investigation is warranted.",
+     "quote": "i) The Company shall settle or reject a claim, as may be the case, within 15 days from the date of ...",
+     "clause": "9.6(i), p. 13; 9.6(iii), p. 13",
+     "note": "Delay attracts interest at a rate 2% above the bank rate."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Waiting period exclusions for PED, first 30 days and specified diseases, plus investigation/evaluation, rest cure, obesity surgery not meeting conditions, change of gender, cosmetic surgery, hazardous sports, breach of law, excluded providers, alcohol/drug abuse, infertility/birth control, maternity, outside-India treatment and OPD unless covered.",
+     "quote": "Pre-Existing Diseases (Code- Excl01) ... First Thirty Days Waiting Period (Code- Excl03) ... ...",
+     "clause": "6.1, p. 9; 6.2, p. 9; 6.3, p. 9; 7.1, p. 10; 7.2, p. 10; 7.3"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First: Branch Manager / Regional Manager of the local office. Second: Grievance Cell, HO / Chief Grievance Officer.",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local ...",
+     "clause": "p. 25; p. 25"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "i) Expenses related to the treatment of any illness within 30 days from the first policy ...",
+     "clause": "6.2, p. 9",
+     "note": "Does not apply to covered accident claims; also does not apply if the insured ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "a) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications ...",
+     "clause": "6.1, p. 9",
+     "note": "Coverage after 36 months is subject to the PED being declared at application ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months; 36 months for joint replacement and age-related osteoarthritis/osteoporosis.",
+     "quote": "a) Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be ...",
+     "clause": "6.3, p. 9; 6.3(e)(i), p. 9; 6.3(e)(ii), p. 10",
+     "note": "Not applicable for claims arising due to an accident; if the disease/procedure ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Listed 24-month conditions include benign ENT disorders, cataract, hernia, piles/fissures/fistula, calculi, varicose veins and others; 36-month conditions are joint replacement and age-related osteoarthritis/osteoporosis.",
+     "quote": "i) 24 Months Waiting Period: 1. Benign ENT disorders 2. Tonsillectomy 3. Adenoidectomy 4. ...",
+     "clause": "6.3(e)(i), p. 9; 6.3(e)(ii), p. 10"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "sixty continuous months",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in ...",
+     "clause": "8, p. 12",
+     "note": "For enhanced sum insured, sixty continuous months applies from the date of ..."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Yes, to other insurers with accrued continuity benefits; apply 30 to 60 days before renewal.",
+     "quote": "The insured person will have the option to port the policy to other insurers by applying to such ...",
+     "clause": "10.14, p. 16",
+     "note": "The policyholder is entitled to transfer credits for Sum Insured, No Claim ..."
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Yes, renewable except on stated grounds.",
+     "quote": "i) The health insurance policy shall be renewable except on grounds of established fraud, or ...",
+     "clause": "10.15(i), p. 16",
+     "note": "The wording states renewal cannot be denied except on the printed grounds, but ..."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No individual claim-based renewal loading.",
+     "quote": "iv) For individual products, the loadings on renewal premium shall be at portfolio and not based ...",
+     "clause": "10.15(iv), p. 16; 10.15(vii), p. 16"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Obesity/ Weight Control (unless stated conditions are met), Change-of-Gender treatments, heath hydros/nature cure clinics/spas, Unproven Treatments, Birth control/Sterility/Infertility, and Nuclear/chemical/biological attack or weapons",
+     "quote": "7.3 Obesity/ Weight Control (Code- Excl06) ... Expenses related to the surgical treatment of ...",
+     "clause": "7.3, p. 10; 7.4, p. 10; 7.10, p. 11; 7.13, p. 11; 7.14, p. 1"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "All medical treatment for the purpose of this insurance will have to be taken in India only.",
+     "clause": "10.7, p. 14"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "At the time of inception of the policy, the Insured will be allowed a period of 30 days from the ...",
+     "clause": "10.18, p. 17",
+     "note": "Not applicable at renewal; available if the policy period is one year or more."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days where premium payment mode is monthly and 30 days in all other cases.",
+     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen ...",
+     "clause": "3(c)(iv), p. 2",
+     "note": "30 days applies in all cases other than monthly premium payment mode."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Proposer: 18 years or above; dependent children: 3 month to 25 years.",
+     "quote": "Policy can be availed by persons age 18 years and above, as Proposer. Proposer with higher age can ...",
+     "clause": "p. 26"
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Value Pack add-ons: Pre/Post Hospitalization, Room Capping, ICU Capping, Co-Pay Waiver, Single AC Room, ICU No Limit, Restoration Benefit, Bonus Boost, Consumable Waiver, Ambulance Plus, Zone Based Discount, and Pre-existing disease waiting period reduction.",
+     "quote": "Optional Cover | If opted by the insured Revised Limits Add-ons Coverages 1. Pre /Post ...",
+     "clause": "p. 26",
+     "note": "The wording says these covers are available only if additional premium has been ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Available during grace period for instalment premiums during the policy period; otherwise coverage need not be available.",
+     "quote": "Coverage need not be available during the period for which no premium is received. The grace period ...",
+     "clause": "3(c)(iv), p. 2"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "Up to 2% of sum insured, maximum Rs.5000/- per day.",
+     "quote": "i) Room Rent, Boarding, Nursing Expenses all-inclusive as provided by the Hospital / Nursing Home ...",
+     "clause": "4.1, p. 7; 11(i), p. 19; p. 20",
+     "note": "Optional add-ons can revise this limit to Rs.10000/- per day or to Single ..."
+    },
+    "room_category": {
+     "label": "Room category allowed",
+     "say": "Base: no room category limit; optional Single Private AC Room add-on.",
+     "quote": "i) Room Rent, Boarding, Nursing Expenses all-inclusive as provided by the Hospital / Nursing Home ...",
+     "clause": "4.1, p. 7; p. 20",
+     "note": "The Single AC Room limit applies only if the add-on is opted."
+    },
+    "icu_limit": {
+     "label": "ICU limit",
+     "say": "Up to 5% of sum insured, maximum Rs.10,000/- per day.",
+     "quote": "ii) Intensive Care Unit (ICU) charges/ Intensive Cardiac Care Unit (ICCU) charges all-inclusive as ...",
+     "clause": "4.1, p. 7; p. 19; p. 20",
+     "note": "Optional ICU Capping and ICU No Limit apply only if opted."
+    },
+    "proportionate_deduction": {
+     "label": "Proportionate deduction",
+     "say": "Yes, proportionate deduction applies except cost of medicines.",
+     "quote": "2. In case of admission to a room/ICU/ICCU at rates exceeding the aforesaid limits, the ...",
+     "clause": "4.1.1, p. 7"
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "5% co-pay on every admissible claim; optional Co-Pay Waiver.",
+     "quote": "Each and every claim under the Policy shall be subject to a Copayment of 5% applicable to claim ...",
+     "clause": "9.5, p. 13; p. 20",
+     "note": "Co-Pay Waiver applies only if the add-on is opted."
+    },
+    "disease_sublimits": {
+     "label": "Disease or procedure sub-limits",
+     "say": "Cataract: 25% of Sum Insured or Rs.40,000/- per eye, whichever is lower; specified modern procedures: up to 50% of sum insured.",
+     "quote": "The Company shall indemnify Medical Expenses incurred for treatment of Cataract, subject to a limit ...",
+     "clause": "4.3, p. 7; 4.6, p. 7; 4.6(I), p. 8"
+    },
+    "pre_hospitalisation": {
+     "label": "Pre-hospitalisation cover",
+     "say": "30 days",
+     "quote": "The Company shall indemnify Pre-Hospitalization Medical Expenses incurred, related to an admissible ...",
+     "clause": "4.4, p. 7; p. 19",
+     "note": "Optional Pre and Post Hospitalization Medical Expenses add-on extends ..."
+    },
+    "post_hospitalisation": {
+     "label": "Post-hospitalisation cover",
+     "say": "60 days",
+     "quote": "The Company shall indemnify Post Hospitalization Medical Expenses incurred, related to an ...",
+     "clause": "4.5, p. 7; p. 19",
+     "note": "Optional Pre and Post Hospitalization Medical Expenses add-on extends ..."
+    },
+    "day_care": {
+     "label": "Day-care treatments",
+     "say": "All day care treatment covered; 24-hour minimum does not apply.",
+     "quote": "iv) All day care treatment ... Expenses of Hospitalization for a minimum period of 24 consecutive ...",
+     "clause": "4.1.1, p. 7"
+    },
+    "domiciliary": {
+     "label": "Treatment at home",
+     "say": "Excluded.",
+     "quote": "Any expenses incurred on Domiciliary Hospitalization and Outpatient treatment (OPD treatment)",
+     "clause": "21, p. 7",
+     "note": "This exclusion appears in the prospectus; the policy wording exclusion clause ..."
+    },
+    "ayush": {
+     "label": "AYUSH treatment",
+     "say": "Covered up to the sum insured in any AYUSH hospital.",
+     "quote": "The Company shall indemnify Medical Expenses incurred for Inpatient Care treatment under Ayurveda, ...",
+     "clause": "4.2, p. 7"
+    },
+    "modern_treatments": {
+     "label": "Modern treatments",
+     "say": "Covered up to 50% of sum insured for listed procedures.",
+     "quote": "Following procedure will be covered (wherever medically indicate) either as in patient or as part ...",
+     "clause": "4.6, p. 7; 4.6(I), p. 8"
+    },
+    "ambulance": {
+     "label": "Ambulance cover",
+     "say": "Road ambulance up to 2000/- per hospitalization; optional Ambulance Plus for road or air ambulance up to sum insured.",
+     "quote": "v) Expenses incurred for road ambulance subject to a maximum of 2000/- per hospitalization ... In ...",
+     "clause": "4.1.1, p. 7; p. 23; p. 23; p. 23",
+     "note": "Air ambulance is only under the optional Ambulance Plus add-on and has ..."
+    },
+    "restoration": {
+     "label": "Restoration of sum insured",
+     "say": "Optional only: unlimited restorations up to 100% of sum insured each time, for unrelated disease after complete exhaustion.",
+     "quote": "In consideration of the payment of additional premium, the policy is extended to cover Restoration ...",
+     "clause": "p. 20",
+     "note": "Optional cover sold for additional premium."
+    },
+    "consumables": {
+     "label": "Consumables and non-medical items",
+     "say": "Excluded in base; optional Consumables Waiver covers Annexure I – List I consumables.",
+     "quote": "The expenses that are not covered in the policy are placed under the List -I,II,III and IV of ...",
+     "clause": "7.21, p. 12; 11(xii), p. 22",
+     "note": "Consumables Waiver is optional and requires the main claim to be admissible ..."
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Excluded, except ectopic pregnancy and miscarriage due to accident.",
+     "quote": "i) Medical treatment expenses traceable to childbirth (including complicated deliveries and ...",
+     "clause": "7.15, p. 11"
+    },
+    "opd": {
+     "label": "Out-patient (OPD) cover",
+     "say": "OPD excluded unless covered.",
+     "quote": "Any expenses incurred on Outpatient treatment (OPD treatment) unless covered",
+     "clause": "7.18, p. 12",
+     "note": "No OPD cover is listed among the base covers."
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Available at network providers subject to pre-authorization by the Company or TPA.",
+     "quote": "i) Treatment may be taken in a network provider and is subject to pre-authorization by the Company ...",
+     "clause": "9.1, p. 12"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "Company or authorized TPA; TPA services do not include claim settlement or rejection.",
+     "quote": "Treatment may be taken in a network provider and is subject to pre-authorization by the Company or ...",
+     "clause": "9.1, p. 12; 9.7, p. 13"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, family floater basis available.",
+     "quote": "Individual as well as Family Floater Basis.",
+     "clause": "p. 4",
+     "note": "The benefits table says on floater basis the sum insured applies to the entire ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-health-suraksha-insurance-policy-sglhlip26035v032627/document/15770"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-health-suraksha-insurance-policy-sglhlip26035v032627/document/15918"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-health-suraksha-insurance-policy-sglhlip26035v032627/document/15787"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/shri-health-suraksha-insurance-policy-sglhlip26035v032627/document/15917"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Shri Health Suraksha Insurance Policy is an indemnity health product available on individual or family floater basis for 1, 2 or 3 years. It has 30-day initial, 36-month PED and 24/36-month specific waiting periods, with 5% co-pay, room rent limit 2% of sum insured capped at Rs.5000/- per day, and optional add-ons including restoration, bonus boost and co-pay waiver.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "SGLPAGP11001V011011",
+   "name": "Janta Personal Accident Insurance (Group)",
+   "insurer": "shriram-general-insurance",
+   "category": "personal-accident",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/janta-personal-accident-insurance-group-sglpagp11001v011011",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Period stated in the Schedule; renewable every year by mutual consent",
+     "quote": "for the period stated in the Schedule or for any further period for which the Company may accept payment for the renewal of this policy ... This Policy may be renewed by mutual consent every year",
+     "clause": "p. 1; p. 3"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Immediately; death and loss of sight or amputation within one calendar month",
+     "quote": "Upon the happening of any event which may give rise to a claim under this Policy, written notice with full particulars must be given to the Company immediately. ... In any case, within one calendar month after the death, and in the event of loss of sight or amputation of limbs, written notice ...",
+     "clause": "p. 3"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Proof satisfactory to the Company; evidence required by the Company; post-mortem report if necessary; medical attendant’s detailed account for the medical expenses add-on",
+     "quote": "Proof satisfactory to the Company shall be furnished of all matters upon which a claim is based. ... Such evidence as the Company may from time to time require shall be furnished and a post-mortem examination report, if necessary, be furnished within the space of fourteen days after demand in ...",
+     "clause": "p. 3",
+     "note": "The medical attendant’s detailed account applies to the optional medical expenses add-on."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No multiple compensation for the same disablement period; no further payment after admitted death/PTD claims; exclusions include self-injury/suicide, intoxicants, aviation/ballooning, venereal disease/AIDS/insanity, criminal breach of law, war, nuclear radiation or material, and pregnancy/child-birth",
+     "quote": "1. Compensation under more than one of the foregoing Sub-Clauses in respect of the same period of disablement. 2. Any other payment after a claim under one of the Sub-Clauses (a), (b) or (d) has been admitted and become payable. This would not apply to payments made under medical expenses extension ...",
+     "clause": "p. 2; 1(a), p. 2; 1(b), p. 2"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First Branch Manager / Regional Manager of the issuing local office; then Grievance Cell, HO",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local office which has issued the Policy. The address and telephone number will be available in the Policy. Second Step Naturally, We hope the issue can be resolved to your satisfaction at the earlier stage ...",
+     "clause": "p. 5"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Permanent exclusions include self-injury/suicide, intoxicants, aviation/ballooning, venereal disease/AIDS/insanity, criminal breach of law, war, disease or illness, nuclear radiation or material, and pregnancy/child-birth",
+     "quote": "Payment of compensation in respect of Death, Injury or Disablement of the Insured (a) from intentional self-injury, suicide, (b) whilst under the influence of intoxicating liquor or drugs (c) whilst engaging in Aviation or Ballooning ... directly or indirectly caused by venereal disease/s, AIDS or ...",
+     "clause": "p. 2; 1(a), p. 2; 1(b), p. 2",
+     "note": "The policy wording does not print standard IRDAI exclusion codes Excl04 to Excl18."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "Worldwide",
+     "quote": "The cover is worldwide.",
+     "clause": "p. 1",
+     "note": "From the prospectus; the policy wording does not state the geographic territory."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Medical Expenses add-on for Group only",
+     "quote": "“ADD ON” COVER - MEDICAL EXPENSES (For Group Only) In consideration of the payment of an additional premium as shown in the policy schedule",
+     "clause": "p. 3"
+    },
+    "accidental_death": {
+     "label": "Accidental death",
+     "say": "Capital Sum Insured; plus Rs. 500/- carriage of dead body if accidental death occurs outside residence",
+     "quote": "If such injury shall within Twelve calendar months of its occurrence be the sole and direct cause of the death of the Insured Person, the Capital Sum Insured (CSI) stated in the Schedule hereto. ... in the event of the death of the Insured Person due to accident, as defined in the Policy, outside ...",
+     "clause": "1(a), p. 1; p. 2"
+    },
+    "permanent_total_disability": {
+     "label": "Permanent total disability",
+     "say": "Capital Sum Insured, including 100% of CSI for permanent absolute disablement from any employment",
+     "quote": "sight of both eyes or the actual loss by physical separation of two entire hands or two entire feet or one entire hand and one entire foot, or of such loss of sight of one eye and such loss of one entire hand or one entire foot, the Capital Sum Insured in the Schedule hereto. ... Use of two hands ...",
+     "clause": "1(b)(i), p. 1; 1(b)(ii), p. 1; 1(d), p. 1"
+    },
+    "permanent_partial_disability": {
+     "label": "Permanent partial disability",
+     "say": "50% of CSI for one eye, one hand or one foot, including loss of use of a hand or foot",
+     "quote": "The sight of one eye, or of the actual loss by physical separation of one entire hand or of one entire foot, fifty percent (50%) of the Capital Sum Insured stated in the schedule hereto : ... Total and irrecoverable loss of use of hand or a foot without physical separation, fifty percent (50%) of ...",
+     "clause": "1(c)(i), p. 1; 1(c)(ii), p. 1",
+     "note": "For these clauses, physical separation of a hand means separation at or above the wrist and of the foot at or above the ..."
+    },
+    "accident_medical": {
+     "label": "Accident medical expenses",
+     "say": "None unless opted; add-on reimburses up to 40% of compensation or 10% of CSI, not more than Rs.10,000/-, whichever is less",
+     "quote": "In consideration of the payment of an additional premium as shown in the policy schedule it is hereby agreed and declared that notwithstanding anything in the within written policy contained to the contrary, this insurance is extended to cover the medical expenses necessarily incurred and expended ...",
+     "clause": "p. 3",
+     "note": "Optional add-on for Group only; applies only if shown in the policy schedule and additional premium is paid."
+    },
+    "occupation_classes": {
+     "label": "Occupation rules",
+     "say": "Risk Groups I, II and III; discount depends on age, occupation, size and type of group",
+     "quote": "RISK GROUP | I | II | III Discount (in case of group) | Upto 40% depending upon age, occupation size and type of group.",
+     "clause": "p. 1",
+     "note": "The documents do not define the occupations within each risk group."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/janta-personal-accident-insurance-group-sglpagp11001v011011/document/15729"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/janta-personal-accident-insurance-group-sglpagp11001v011011/document/28159"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/janta-personal-accident-insurance-group-sglpagp11001v011011/document/15748"
+    },
+    {
+     "kind": "proposal",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/janta-personal-accident-insurance-group-sglpagp11001v011011/document/34733"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2013-11-01",
+   "summary": "Janta Personal Accident Insurance (Group) covers a group of people for accidental death and permanent disablement, with worldwide cover stated in the prospectus. Accidental death pays the Capital Sum Insured, and accident medical expenses are available only as an additional-premium add-on capped at 40% of compensation or 10% of the Capital Sum Insured, not more than Rs.10,000/-.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "SGLTIOP12001V011112",
+   "name": "Overseas Travel Insurance",
+   "insurer": "shriram-general-insurance",
+   "category": "travel",
+   "page": "https://indiainsurances.com/policy/shriram-general-insurance/overseas-travel-insurance-sgltiop12001v011112",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Shri Travel; Shri Travel Plus; Shri Travel Elite",
+     "quote": "Section | Coverage Details | Coverage Amount | Shri Travel | Shri | Shri Travel Elite Travel Plus Age 90 | Age 90 | Age 90 days to 65 years days to 65 | days to 65 | Age 90 days years | years | to 65 years",
+     "clause": "p. 20",
+     "note": "The policy table prints the middle plan as 'Shri' followed by 'Travel Plus' on the next line."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Single Trip: commencement to end of cover or actual trip duration, whichever is less; Multi Trip: commencement to end of cover or full utilisation of insured travel days, whichever earlier; maximum 180 days, extendable once by additional 180 days",
+     "quote": "“Period of Insurance” with reference to the Single Trip policy shall mean the period from Commencement of Insurance cover to the End of the insurance cover or actual trip duration, whichever is less. With reference to the Multi Trip policy shall mean the period from Commencement of Insurance cover ...",
+     "clause": "Part II, p. 2; p. 13",
+     "note": "The total trip duration including extension shall not exceed 360 days for an insured up to age 65 years and 180 days ..."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Forthwith file/submit a claim form; insurance benefit claims not later than one (1) month after completion of treatment or transportation home, or after transportation/burial in case of death.",
+     "quote": "a) Forthwith file/submit a Claim Form in accordance with 'Claim Procedure' Clause as provided in Part II of the Schedule. ... a) Claims for insurance benefits must be submitted to the Third Party Administrator not later than one (1) month after the completion of the treatment or transportation ...",
+     "clause": "15(a), p. 18; 15(a), p. 16"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form plus documents by claim type, including police/FIR reports, medical papers, prescriptions, bills, PIR, boarding pass/ticket/baggage tags, passport travel pages, travel itinerary/payment proof/tickets, airline confirmation letters and court orders where applicable.",
+     "quote": "Complete the claim form relevant to the nature of loss as indicated below • Attach the documents mentioned against the claim type ... Personal Accident- Injury Claims Only | 1 | claim form 2 | police report, if accident is reported to police 3 | medical papers, pathology report, X-ray reports, as ...",
+     "clause": "15(b), p. 14",
+     "note": "Documents vary by claim type; the policy also says additional documents may be called for depending on the nature of ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Main exclusions include events before cover/outside the period, travel against medical advice, specified treatment/waiting list or terminal prognosis, military operations, intentional/criminal/drunkenness/drug-related claims, mental disorder/HIV, war, terrorism, nuclear/radiation, professional sports unless declared and premium paid, pre-existing conditions, medical travel as the reason for stay abroad, and treatment that could wait until return to India.",
+     "quote": "1) Any claim relating to events occurring before the commencement of the cover or otherwise outside of the Period of Insurance. ... a) Is traveling against the advice of a physician. ... b) Is receiving, or is on a waiting list to receive, specified medical treatment declared in a physician's ...",
+     "clause": "p. 13; 15(a), p. 13; 15(b), p. 13; 15(c), p. 13; 15(d), p. 1"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First: Branch Manager / Regional Manager of the local office. Second: Grievance Cell, HO, Chief Compliance and Grievance Officer.",
+     "quote": "First Step Initially, We suggest you to contact the Branch Manager / Regional Manager of the local office which has issued the Policy. The address and telephone number will be available in the Policy. Second Step Naturally, We hope the issue can be resolved to your satisfaction at the earlier stage ...",
+     "clause": "p. 22; p. 22"
+    },
+    "perils": {
+     "label": "What is covered",
+     "say": "Covers include medical expenses, cashless hospitalisation worldwide, repatriation of remains, hospital daily allowance, dental treatment, checked baggage loss/delay, passport loss, personal liability, personal accident, hijack distress, financial emergency, trip cancellation/interruption, missed connection, travel delay, golfers hole in one, bail bond and trip curtailment, subject to plan.",
+     "quote": "A | Medical Expenses Cover@ | US$ 50,000 to 200,000 ... Cashless hospitalisation worldwide | Yes | Yes | Yes Repatriation of Remains | Sublimit of US$ 1000-2000 ... Daily allowance in case of hospitalisation$ | US$ 25 (for 5 days) ... B | Dental Treatment@ | US$ 250 ... C | Total Loss of Checked in ...",
+     "clause": "p. 20",
+     "note": "Some benefits are not available under all plans: the plan table shows 'No' for Trip Cancellation & Interruption, Travel ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "Trips out of India and back; all countries stated in the Policy Schedule except countries where the insured has a permanent place of residence.",
+     "quote": "“Trip” means journey out of the Republic of India and back. Single Trip shall mean one Trip to a destination outside of the Republic of India during the policy period, the details of which are specified in Part I of the Schedule to this Policy. Multi Trip shall mean two or more Trips to a ...",
+     "clause": "Part II, p. 2; 15(c), p. 17"
+    },
+    "medical_cover": {
+     "label": "Medical cover abroad",
+     "say": "Immediate medical assistance for illness or injury on a trip abroad, up to US$ 50000, US$ 100000 or US$ 200000 by plan; cashless hospitalisation worldwide: Yes.",
+     "quote": "The Company shall compensate the Insured for expenses incurred for availing immediate medical assistance required on account of any illness or injury sustained or contracted whilst on a Trip abroad but not exceeding the Sum Insured for the coverage as mentioned in Part I of the Schedule hereto. ... ...",
+     "clause": "p. 3; p. 20",
+     "note": "The medical expenses cover is marked @ in the plan table, which carries a US$ 100 deductible on per illness (complete ..."
+    },
+    "ped_cover": {
+     "label": "Pre-existing conditions",
+     "say": "Emergency PED measures covered only to save life or relieve acute pain until medically stable or pain relieved; further PED costs excluded.",
+     "quote": "Life saving unforeseen emergency measures, or measures solely designed to relieve acute pain, provided to the Insured by the Physician for Disease/accident arising out of a pre-existing condition. The treatment for these emergency measures would be paid till the insured becomes medically stable or ...",
+     "clause": "8, p. 4; p. 5; 15(b), p. 14",
+     "note": "The same wording also lists 'Any Pre-existing Condition' under medical exclusions and 'Pre-existing conditions' under ..."
+    },
+    "trip_cancellation": {
+     "label": "Trip cancellation and curtailment",
+     "say": "Trip Cancellation & Interruption reimburses forfeited, non-refundable prepaid payments up to US$ 250 in Shri Travel Plus and Shri Travel Elite; not available in Shri Travel. Trip Curtailment up to US$ 250 in Shri Travel Plus and Elite; not available in Shri Travel.",
+     "quote": "Trip Cancellation Benefits: The Insurer will pay this benefit up to the Maximum Limit as specified in Part I of the Schedule for Trips that are delayed or cancelled before the scheduled Departure Date. The Company will reimburse for the forfeited, non-refundable prepaid payments, made prior to the ...",
+     "clause": "p. 10; p. 20",
+     "note": "Covered reasons for cancellation/interruption are listed in the wording and include illness, injury or death, ..."
+    },
+    "baggage": {
+     "label": "Baggage loss and delay",
+     "say": "Total loss of checked-in baggage: US$ 500. Delay of checked-in baggage: US$ 100 for necessary emergency purchases if baggage is delayed more than 12 hours.",
+     "quote": "The Company shall compensate the Insured for the total loss of checked-in baggage on the trip abroad. ... C | Total Loss of Checked in Baggage | US$ 500 | US$ 500 | US$ 500 | US$ 500 ... The Company will pay for costs of necessary emergency purchases of toiletries, medication and clothing in the ...",
+     "clause": "p. 5; p. 20; p. 6; 15(a), p. 6"
+    },
+    "passport_loss": {
+     "label": "Passport loss",
+     "say": "Loss of passport: actual expenses for duplicate or fresh passport, up to US$ 200; deductible US$ 50.",
+     "quote": "The Company shall compensate the Insured for the loss of passport during a Trip abroad but not exceeding the Sum Insured for the coverage as mentioned in Part I of the Schedule hereto. In the event that the passport belonging to the Insured is lost, the Company will reimburse the Insured for actual ...",
+     "clause": "p. 7; p. 20"
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "Per separate incident. US$ 100 for @ benefits, US$ 50 for ** benefits, and US$ 100 for Personal Liability ($$); other deductibles as specified in the schedule.",
+     "quote": "Deductible will be charged for each separate incident reported for claims payment, even though the claim may be registered under the same benefit more than once. ... @ | Deductible of US$ 100. This deductible is applicable on per illness (complete treatment) basis. Deductible of US$ 100. This ...",
+     "clause": "p. 13; p. 20",
+     "note": "In the plan table, @ appears against Medical Expenses Cover, Dental Treatment and Delay of Checked in Baggage; ** ..."
+    },
+    "max_trip_days": {
+     "label": "Trip length",
+     "say": "Maximum 180 travel days; extendable once by up to additional 180 days, total maximum 360 days up to age 65.",
+     "quote": "The maximum number of travel days that may be insured, under the policy, shall be 180 days. Provided that the policy may be extended only once beyond the initial period of 180 days during the trip duration by a maximum of additional 180 days at the sole discretion of the Company. Provided further ...",
+     "clause": "p. 13",
+     "note": "Entry age elsewhere is stated up to 65 years, although this trip-duration clause also mentions insureds more than 65 ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "90 days / 3 months to 65 years.",
+     "quote": "Minimum age of the insured shall be 3 months and maximum age shall be 65 years. ... Age 90 | Age 90 | Age 90 days to 65 years days to 65 | days to 65 | Age 90 days years | years | to 65 years",
+     "clause": "p. 13; p. 20"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/overseas-travel-insurance-sgltiop12001v011112/document/15735"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/overseas-travel-insurance-sgltiop12001v011112/document/22965"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/shriram-general-insurance/overseas-travel-insurance-sgltiop12001v011112/document/15751"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2011-05-11",
+   "summary": "Overseas Travel Insurance is a travel policy for trips outside India with Shri Travel, Shri Travel Plus and Shri Travel Elite variants. It covers medical expenses abroad up to US$ 50000, US$ 100000 or US$ 200000 by plan and includes baggage, passport loss, personal liability, personal accident, hijack, travel delay and some trip disruption benefits.",
+   "checked": "2026-12-23"
+  }
+ ]
+}

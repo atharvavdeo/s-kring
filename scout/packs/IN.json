@@ -1,0 +1,2411 @@
+{
+ "country": "India",
+ "cc": "IN",
+ "language": "en",
+ "made": "2026-12-23",
+ "rules": [
+  {
+   "id": "IN-e29e951a",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind financialservices.gov.in",
+   "title": "Benefits under Extraordinary Pension Rules, 2023 where death is attributable to government service",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-e29e951a_1",
+      "is": true
+     },
+     "no": "The official page says: \"if the death is attributable to government service\"",
+     "quotes": [
+      "if the death is attributable to government service"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-e29e951a_2",
+      "is": true
+     },
+     "no": "The official page says: \"subject to fulfillment of all the conditions for grant of benefits under those rules\"",
+     "quotes": [
+      "subject to fulfillment of all the conditions for grant of benefits under those rules"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "UPS_Notification_Sept-2_2025.pdf",
+    "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+    "para": "if the death is attributable to government service, further action will be taken by the Head of Office for disbursement of benefits in accordance with the Central Civil Services (Extraordinary Pension) Rules, 2023",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+      "hash": "154287f33a663846"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "154287f33a663846"
+   }
+  },
+  {
+   "id": "IN-52a9cc64",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind financialservices.gov.in",
+   "title": "Continuation of APY account and pension by spouse",
+   "status": "draft",
+   "flags": [
+    "The second reader also found these amounts: 1000, 2000, 3000, 4000, 5000.",
+    "This may also matter: \"continue contribution in the APY account of the subscriber, which can be maintained in the spouse’s name, for the remaining vesting period, till the original subscriber would have attained the age of 60 years\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-52a9cc64_1",
+      "is": true
+     },
+     "no": "The official page says: \"In case of death of the subscriber before 60 years\"",
+     "quotes": [
+      "In case of death of the subscriber before 60 years"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-52a9cc64_2",
+      "is": true
+     },
+     "no": "The official page says: \"option will be available to the spouse of the subscriber\"",
+     "quotes": [
+      "option will be available to the spouse of the subscriber"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Atal Pension Yojana | Department of Financial Services | Minsitry of Finance | Government of India",
+    "url": "https://financialservices.gov.in/atal-pension-yojana",
+    "para": "option will be available to the spouse of the subscriber to continue contribution in the APY account of the subscriber, which can be maintained in the spouse’s name",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://financialservices.gov.in/atal-pension-yojana",
+      "hash": "47c6968fdab1ff84"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "47c6968fdab1ff84"
+   }
+  },
+  {
+   "id": "IN-428ab657",
+   "version": 1,
+   "event": "death",
+   "payer": "employer",
+   "title": "EDLI assurance benefit",
+   "status": "draft",
+   "flags": [
+    "A deadline starts from something other than the event.",
+    "The page also has this figure, but the readers do not agree that it is paid to you: \"35 × average monthly wages (max ₹15,000) + 50% of average balance, capped at ₹1.75 lakh.\"",
+    "The page also has this figure, but the readers do not agree that it is paid to you: \"Maximum benefit: ₹7 lakh (including 20% enhancement).\"",
+    "The two readers disagree on deadlines: 20 days from other against none.",
+    "This may also matter: \"Payment of Assurance Benefit under EDLI Scheme 1976 is only available on the member’s death while in service to the nominees/legal heirs.\"",
+    "This may also matter: \"Benefit = average PF balance of last 12 months (with conditions).\"",
+    "This may also matter: \"Employees must maintain consistent contributions to ensure eligibility for higher assurance benefits\"",
+    "A time limit applies: \"Claims are processed within 20 days, ensuring quick financial support to the family.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-428ab657_1",
+      "is": true
+     },
+     "no": "The official page says: \"Admissible only in case of death while in service.\"",
+     "quotes": [
+      "Admissible only in case of death while in service."
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-428ab657_2",
+      "is": true
+     },
+     "no": "The official page says: \"All employees of factories and establishments\"",
+     "quotes": [
+      "All employees of factories and establishments"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-428ab657_3",
+      "is": true
+     },
+     "no": "The official page says: \"Automatic membership for EPF employees\"",
+     "quotes": [
+      "Automatic membership for EPF employees"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-428ab657_4",
+      "is": false
+     },
+     "no": "The official page says: \"Not applicable to tea factories (Assam)\"",
+     "quotes": [
+      "Not applicable to tea factories (Assam)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-428ab657_5",
+      "is": true
+     },
+     "no": "The official page says: \"EDLI benefit is payable to the persons eligible to receive the EPF dues.\"",
+     "quotes": [
+      "EDLI benefit is payable to the persons eligible to receive the EPF dues."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "minimum benefit to nominee or legal heirs: INR 250,000; maximum assurance benefit: up to INR 700,000; cap on the alternative calculation: up to INR 175,000",
+    "parts": [
+     {
+      "value": 250000,
+      "currency": "INR",
+      "kind": "fixed",
+      "for": "minimum benefit to nominee or legal heirs",
+      "quote": "Minimum benefit: ₹2.5 lakh."
+     },
+     {
+      "value": 700000,
+      "currency": "INR",
+      "kind": "upto",
+      "for": "maximum assurance benefit",
+      "quote": "Maximum benefit: ₹7 lakh"
+     },
+     {
+      "value": 175000,
+      "currency": "INR",
+      "kind": "upto",
+      "for": "cap on the alternative calculation",
+      "quote": "35 × average monthly wages (max ₹15,000) + 50% of average balance, capped at ₹1.75 lakh."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Employees' Provident Fund Organisation",
+    "url": "https://www.epfo.gov.in/insurance-scheme-edli/",
+    "para": "The Employees’ Deposit Linked Insurance (EDLI) Scheme provides life insurance benefits to EPF members.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.epfo.gov.in/insurance-scheme-edli/",
+      "hash": "3da0a3cd48dc221d"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "3da0a3cd48dc221d"
+   }
+  },
+  {
+   "id": "IN-01a52c73",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind epfo.gov.in",
+   "title": "Family pension for ex-serviceman's family",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-01a52c73_1",
+      "is": true
+     },
+     "no": "The official page says: \"In case of death of a member, who was an Ex-serviceman whether family pension is payable or not?\"",
+     "quotes": [
+      "In case of death of a member, who was an Ex-serviceman whether family pension is payable or not?"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-01a52c73_2",
+      "is": true
+     },
+     "no": "The official page says: \"family pension under Rule 54 of the CCS Pension Rules, 1972\"",
+     "quotes": [
+      "family pension under Rule 54 of the CCS Pension Rules, 1972"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Employees' Provident Fund Organisation",
+    "url": "https://www.epfo.gov.in/faq-epfo/",
+    "para": "Family pension is payable i.e. in addition to the Military Pension, i.e. family pension under Rule 54 of the CCS Pension Rules, 1972. Effective from 27-07-2001 only",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.epfo.gov.in/faq-epfo/",
+      "hash": "a7af67077b33fdcf"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "a7af67077b33fdcf"
+   }
+  },
+  {
+   "id": "IN-b2201be0",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind epfo.gov.in",
+   "title": "Family pension payable to dependent parents",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-b2201be0_1",
+      "is": true
+     },
+     "no": "The official page says: \"on the date of the death of the member before eligibility for member pension\"",
+     "quotes": [
+      "on the date of the death of the member before eligibility for member pension"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-b2201be0_2",
+      "is": true
+     },
+     "no": "The official page says: \"in the absence of a valid nomination it is payable to dependent father followed by dependent mother\"",
+     "quotes": [
+      "in the absence of a valid nomination it is payable to dependent father followed by dependent mother"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-b2201be0_3",
+      "is": true
+     },
+     "no": "The official page says: \"payable to dependent father followed by dependent mother\"",
+     "quotes": [
+      "payable to dependent father followed by dependent mother"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Employees' Provident Fund Organisation",
+    "url": "https://www.epfo.gov.in/faq-epfo/",
+    "para": "In the absence of family member on the date of the death of the member before eligibility for member pension, the family pension is payable to nominee and in the absence of a valid nomination it is payable to dependent father followed by dependent mother.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.epfo.gov.in/faq-epfo/",
+      "hash": "a7af67077b33fdcf"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "a7af67077b33fdcf"
+   }
+  },
+  {
+   "id": "IN-0f4bbf9e",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind financialservices.gov.in",
+   "title": "Invalid pension or disability pension as default option",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-0f4bbf9e_1",
+      "is": true
+     },
+     "no": "The official page says: \"service of fifteen years without exercising an option under sub-rule (1)\"",
+     "quotes": [
+      "service of fifteen years without exercising an option under sub-rule (1)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-0f4bbf9e_2",
+      "is": true
+     },
+     "no": "The official page says: \"is also not in a position to exercise an option at the time of discharge\"",
+     "quotes": [
+      "is also not in a position to exercise an option at the time of discharge"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "UPS_Notification_Sept-2_2025.pdf",
+    "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+    "para": "he shall be granted invalid pension or disability pension in accordance with the provisions of the Central Civil Services (Pension) Rules, 2021 or the Central Civil Services (Extraordinary Pension) Rules, 2023, as the case may be, as default option",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+      "hash": "154287f33a663846"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "154287f33a663846"
+   }
+  },
+  {
+   "id": "IN-e78a0462",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind financialservices.gov.in",
+   "title": "Lump sum payment of remaining individual corpus to spouse or legal heirs",
+   "status": "draft",
+   "flags": [
+    "The second reader also found these amounts: 100.",
+    "The second reader read the opposite for: Did the subscriber have no legally wedded spouse, so that the remaining amount goes to the legal heir(s)?",
+    "This may also matter: \"the government contribution and returns thereon in the individual corpus under the Unified Pension Scheme of the subscriber shall be transferred to government account\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-e78a0462_1",
+      "is": true
+     },
+     "no": "The official page says: \"If on death of the subscriber, benefits are payable to the family under the Central Civil Services (Extraordinary Pension) Rules, 2023 or the Central Civil Services (Pension) Rules, 2021\"",
+     "quotes": [
+      "If on death of the subscriber, benefits are payable to the family under the Central Civil Services (Extraordinary Pension) Rules, 2023 or the Central Civil Services (Pension) Rules, 2021"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "IN-e78a0462_2",
+         "is": true
+        },
+        {
+         "fact": "IN-e78a0462_3",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"paid in lump sum to the legally wedded spouse as on the date of death of the subscriber\" or \"If the subscriber has no legally wedded spouse, the remaining amount in the individual corpus shall be paid to the legal heir(s) of the subscriber\"",
+     "quotes": [
+      "paid in lump sum to the legally wedded spouse as on the date of death of the subscriber",
+      "If the subscriber has no legally wedded spouse, the remaining amount in the individual corpus shall be paid to the legal heir(s) of the subscriber"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "UPS_Notification_Sept-2_2025.pdf",
+    "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+    "para": "The remaining amount in the individual corpus shall be paid in lump sum to the legally wedded spouse as on the date of death of the subscriber.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+      "hash": "154287f33a663846"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "154287f33a663846"
+   }
+  },
+  {
+   "id": "IN-3f57ccd3",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind epfo.gov.in",
+   "title": "Pension payable to nominee when member dies before receiving pension",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"in the absence of a valid nomination it is payable to dependent father followed by dependent mother\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-3f57ccd3_1",
+      "is": true
+     },
+     "no": "The official page says: \"On the death of a Pension member before receiving the pension\"",
+     "quotes": [
+      "On the death of a Pension member before receiving the pension"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-3f57ccd3_2",
+      "is": true
+     },
+     "no": "The official page says: \"if there is no eligible family member, pension is payable to the nominee\"",
+     "quotes": [
+      "if there is no eligible family member, pension is payable to the nominee"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-3f57ccd3_3",
+      "is": true
+     },
+     "no": "The official page says: \"pension is payable to the nominee\"",
+     "quotes": [
+      "pension is payable to the nominee"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Employees' Provident Fund Organisation",
+    "url": "https://www.epfo.gov.in/faq-epfo/",
+    "para": "On the death of a Pension member before receiving the pension, if there is no eligible family member, pension is payable to the nominee.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.epfo.gov.in/faq-epfo/",
+      "hash": "a7af67077b33fdcf"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "a7af67077b33fdcf"
+   }
+  },
+  {
+   "id": "IN-b6e17c65",
+   "version": 1,
+   "event": "death",
+   "payer": "EPFO",
+   "title": "Pension to dependant parents",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-b6e17c65_1",
+      "is": true
+     },
+     "no": "The official page says: \"Who can claim pension if no nominee exists?\"",
+     "quotes": [
+      "Who can claim pension if no nominee exists?"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-b6e17c65_2",
+      "is": true
+     },
+     "no": "The official page says: \"It is payable to the dependant parents.\"",
+     "quotes": [
+      "It is payable to the dependant parents."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Employees' Provident Fund Organisation",
+    "url": "https://www.epfo.gov.in/pension-scheme-eps/",
+    "para": "It is payable to the dependant parents.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.epfo.gov.in/pension-scheme-eps/",
+      "hash": "e27affba37057091"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "e27affba37057091"
+   }
+  },
+  {
+   "id": "IN-11d01faa",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind financialservices.gov.in",
+   "title": "Return of accumulated corpus to spouse or nominee",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-11d01faa_1",
+      "is": true
+     },
+     "no": "The official page says: \"In case of death of the subscriber before 60 years\"",
+     "quotes": [
+      "In case of death of the subscriber before 60 years"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-11d01faa_2",
+      "is": true
+     },
+     "no": "The official page says: \"will be returned to the spouse / nominee\"",
+     "quotes": [
+      "will be returned to the spouse / nominee"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Atal Pension Yojana | Department of Financial Services | Minsitry of Finance | Government of India",
+    "url": "https://financialservices.gov.in/atal-pension-yojana",
+    "para": "The entire accumulated corpus till date under APY will be returned to the spouse / nominee.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://financialservices.gov.in/atal-pension-yojana",
+      "hash": "47c6968fdab1ff84"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "47c6968fdab1ff84"
+   }
+  },
+  {
+   "id": "IN-faa50293",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind financialservices.gov.in",
+   "title": "Return of pension wealth to nominee",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-faa50293_1",
+      "is": true
+     },
+     "no": "The official page says: \"In case of death of the subscriber before 60 years\"",
+     "quotes": [
+      "In case of death of the subscriber before 60 years"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-faa50293_2",
+      "is": true
+     },
+     "no": "The official page says: \"upon death of both the subscriber andspouse\"",
+     "quotes": [
+      "upon death of both the subscriber andspouse"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-faa50293_3",
+      "is": true
+     },
+     "no": "The official page says: \"the nominee of the subscriber shall be entitled to receive the pension wealth\"",
+     "quotes": [
+      "the nominee of the subscriber shall be entitled to receive the pension wealth"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Atal Pension Yojana | Department of Financial Services | Minsitry of Finance | Government of India",
+    "url": "https://financialservices.gov.in/atal-pension-yojana",
+    "para": "Nominee will be eligible for return of pension wealth accumulated till age 60 years of the subscriber, upon death of both the subscriber andspouse.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://financialservices.gov.in/atal-pension-yojana",
+      "hash": "47c6968fdab1ff84"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "47c6968fdab1ff84"
+   }
+  },
+  {
+   "id": "IN-1010daae",
+   "version": 1,
+   "event": "hospital",
+   "payer": "ESIC",
+   "title": "Disablement Benefit",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "IN-1010daae_1",
+        "is": true
+       },
+       {
+        "fact": "IN-1010daae_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"till injury lasts for temporary disablement\" or \"for whole life for permanent disablement\"",
+     "quotes": [
+      "till injury lasts for temporary disablement",
+      "for whole life for permanent disablement"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Benefits | Employee's State Insurance Corporation, Ministry of Labour & Employment, Government of India",
+    "url": "https://esic.gov.in/benefits",
+    "para": "ESIC provides continuous monthly payment till injury lasts for temporary disablement and for whole life for permanent disablement.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://esic.gov.in/benefits",
+      "hash": "c48204f1a8f40325"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "c48204f1a8f40325"
+   }
+  },
+  {
+   "id": "IN-4e99ac4a",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind epfo.gov.in",
+   "title": "Disablement pension",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-4e99ac4a_1",
+      "is": true
+     },
+     "no": "The official page says: \"EPS-95 member irrespective of age and service\"",
+     "quotes": [
+      "EPS-95 member irrespective of age and service"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-4e99ac4a_2",
+      "is": true
+     },
+     "no": "The official page says: \"who is permanently and totally disabled during the employment shall be entitled to Pension\"",
+     "quotes": [
+      "who is permanently and totally disabled during the employment shall be entitled to Pension"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-4e99ac4a_3",
+      "is": true
+     },
+     "no": "The official page says: \"A member applying for benefits under this provision shall be required to undergo such medical examination prescribed by the Central Board\"",
+     "quotes": [
+      "A member applying for benefits under this provision shall be required to undergo such medical examination prescribed by the Central Board"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Employees' Provident Fund Organisation",
+    "url": "https://www.epfo.gov.in/faq-epfo/",
+    "para": "EPS-95 member irrespective of age and service who is permanently and totally disabled during the employment shall be entitled to Pension.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.epfo.gov.in/faq-epfo/",
+      "hash": "a7af67077b33fdcf"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "a7af67077b33fdcf"
+   }
+  },
+  {
+   "id": "IN-ba3c2c31",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind esic.gov.in",
+   "title": "Extended Sickness Benefit (ESB)",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"A medical officer of the Corporation, or a medical practitioner authorised by it, must certify the illness and the inability to work.\"",
+    "This may also matter: \"The Insured Person must have contributed for 78 days in corresponding contribution period.\"",
+    "This may also matter: \"An Insured Worker cannot draw sickness benefit together with maternity benefit, or together with temporary disablement benefit, for the same period.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-ba3c2c31_1",
+      "is": true
+     },
+     "no": "The official page says: \"34 specified malignant and long-term diseases\"",
+     "quotes": [
+      "34 specified malignant and long-term diseases"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-ba3c2c31_2",
+      "is": true
+     },
+     "no": "The official page says: \"who would otherwise exhaust the ordinary 91-day entitlement during treatment\"",
+     "quotes": [
+      "who would otherwise exhaust the ordinary 91-day entitlement during treatment"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "wages during the extended period: 80%",
+    "parts": [
+     {
+      "value": 80,
+      "currency": "",
+      "kind": "percent",
+      "for": "wages during the extended period",
+      "quote": "During the extended period the rate is enhanced to 80 per cent of wages."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Sickness Benefits",
+    "url": "https://esic.gov.in/sickness-benefits",
+    "para": "For these, Sickness Benefit can be extended up to two years in the case of 34 specified malignant and long-term diseases.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://esic.gov.in/sickness-benefits",
+      "hash": "6159588955731f7d"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "6159588955731f7d"
+   }
+  },
+  {
+   "id": "IN-c5d04924",
+   "version": 1,
+   "event": "hospital",
+   "payer": "insurance company",
+   "title": "Paripoorna Mediclaim Ayush Bima health insurance cover",
+   "status": "draft",
+   "flags": [
+    "An amount could not be confirmed on the page.",
+    "A deadline starts from something other than the event.",
+    "The second reader also found these amounts: 10.",
+    "The two readers disagree on deadlines: 30 days from other; 60 days from other against 30 days from other; 60 days from other; 90 days from other; 24 months from other.",
+    "This may also matter: \"Co-Payment Component – options of 70:30 or 50:50 co-sharing between insurance company and the subscribers\"",
+    "This may also matter: \"Sum Insured Options - ₹10 Lakh or ₹20 Lakh\"",
+    "This may also matter: \"Cashless facility at Network hospitals\"",
+    "A time limit applies: \"Covered upto 30 Days\"",
+    "A time limit applies: \"Covered upto 60 Days\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-c5d04924_1",
+      "is": true
+     },
+     "no": "The official page says: \"exclusively for CGHS Beneficiaries\"",
+     "quotes": [
+      "exclusively for CGHS Beneficiaries"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-c5d04924_2",
+      "is": true
+     },
+     "no": "The official page says: \"with a maximum of six members per policy\"",
+     "quotes": [
+      "with a maximum of six members per policy"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-c5d04924_3",
+      "is": true
+     },
+     "no": "The official page says: \"30 days: General Waiting Period\"",
+     "quotes": [
+      "30 days: General Waiting Period"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-c5d04924_4",
+      "is": true
+     },
+     "no": "The official page says: \"90 Days: For Diabetes/Hypertension\"",
+     "quotes": [
+      "90 Days: For Diabetes/Hypertension"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-c5d04924_5",
+      "is": true
+     },
+     "no": "The official page says: \"Up to 24 Months: For Specific Diseases and PEDs\"",
+     "quotes": [
+      "Up to 24 Months: For Specific Diseases and PEDs"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-c5d04924_6",
+      "is": true
+     },
+     "no": "The official page says: \"In-Patient Hospitalization (Pan India)\"",
+     "quotes": [
+      "In-Patient Hospitalization (Pan India)"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "AYUSH in-patient hospitalization, of sum insured: 100%; modern treatments, of sum insured: 25%; room rent per day, of sum insured: 1%; ICU per day, of sum insured: 2%",
+    "parts": [
+     {
+      "value": 100,
+      "currency": "",
+      "kind": "percent",
+      "for": "AYUSH in-patient hospitalization, of sum insured",
+      "quote": "AYUSH treatments covered up to 100% of the sum insured for in-patient hospitalization"
+     },
+     {
+      "value": 25,
+      "currency": "",
+      "kind": "percent",
+      "for": "modern treatments, of sum insured",
+      "quote": "Modern treatments covered up to 25% of the sum insured, with an optional rider for 100% coverage"
+     },
+     {
+      "value": 1,
+      "currency": "",
+      "kind": "percent",
+      "for": "room rent per day, of sum insured",
+      "quote": "1% of Sum Insured per day"
+     },
+     {
+      "value": 2,
+      "currency": "",
+      "kind": "percent",
+      "for": "ICU per day, of sum insured",
+      "quote": "2% of Sum Insured per day"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [
+    "Good Health Certificate from Employer/CGHS or the existing insurer"
+   ],
+   "steps": [],
+   "source": {
+    "name": "Paripoorna Mediclaim Ayush Bima (offered by NIACL) | Department of Financial Services | Minsitry of Finance | Government of India",
+    "url": "https://financialservices.gov.in/paripoorna-mediclaim-ayush-bima-offered-niacl",
+    "para": "The Paripoorna Mediclaim Ayush Bima provides health insurance cover exclusively for CGHS Beneficiaries, with a maximum of six members per policy",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://financialservices.gov.in/paripoorna-mediclaim-ayush-bima-offered-niacl",
+      "hash": "d2bf987248e64566"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "d2bf987248e64566"
+   }
+  },
+  {
+   "id": "IN-299a0a31",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind esic.gov.in",
+   "title": "Permanent Disablement Benefit",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-299a0a31_1",
+      "is": true
+     },
+     "no": "The official page says: \"an injury arising out of and in the course of employment (an \"employment injury\")\"",
+     "quotes": [
+      "an injury arising out of and in the course of employment (an \"employment injury\")"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-299a0a31_2",
+      "is": true
+     },
+     "no": "The official page says: \"Permanent Disablement Benefit is paid when an employment injury leaves the Insured Person with a lasting loss of earning capacity.\"",
+     "quotes": [
+      "Permanent Disablement Benefit is paid when an employment injury leaves the Insured Person with a lasting loss of earning capacity."
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-299a0a31_3",
+      "is": true
+     },
+     "no": "The official page says: \"The amount depends on the extent of loss of earning capacity, as certified by a Medical Board.\"",
+     "quotes": [
+      "The amount depends on the extent of loss of earning capacity, as certified by a Medical Board."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "wage: 90%",
+    "parts": [
+     {
+      "value": 90,
+      "currency": "",
+      "kind": "percent",
+      "for": "wage",
+      "quote": "Rate: The benefit is paid at the rate of 90 per cent of wage."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Disablement Benefit",
+    "url": "https://esic.gov.in/disablement-benefit",
+    "para": "Permanent Disablement Benefit is paid when an employment injury leaves the Insured Person with a lasting loss of earning capacity.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://esic.gov.in/disablement-benefit",
+      "hash": "4307494302fdf1c0"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "4307494302fdf1c0"
+   }
+  },
+  {
+   "id": "IN-091e40fb",
+   "version": 1,
+   "event": "hospital",
+   "payer": "ESIC",
+   "title": "Reimbursement for OPD, secondary, super speciality treatment and diagnostic services at empanelled tie-up hospitals",
+   "status": "draft",
+   "flags": [
+    "A deadline could not be confirmed on the page.",
+    "An amount could not be confirmed on the page.",
+    "A condition could not be confirmed on the page.",
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "This may also matter: \"reimbursement shall be restricted to the ceiling of CGHS / CS (MA) Rules or actual expenditure, whichever is less\"",
+    "This may also matter: \"the hospital concerned has certied the Medical emergency and Nodal Oﬃcer in consultation with MR / SMO / MS of ESI Corporation is satised of the emergent condition\"",
+    "This may also matter: \"The reference letter will only be provided to Sta / Oﬃcers / Pensioners for those services entered with the respective empanelled / tie-up hospitals\"",
+    "This may also matter: \"this clause will be used sparingly, only in exceptional cases\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-091e40fb_1",
+      "is": true
+     },
+     "no": "The official page says: \"to ESIC Employees, Pensioners and their beneficiaries\"",
+     "quotes": [
+      "to ESIC Employees, Pensioners and their beneficiaries"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-091e40fb_2",
+      "is": true
+     },
+     "no": "The official page says: \"will visit their respective Authorized Medical Attendant / Government Institutions of their respective areas on the first instance and obtain OPD / Secondary treatment there\"",
+     "quotes": [
+      "will visit their respective Authorized Medical Attendant / Government Institutions of their respective areas on the first instance and obtain OPD / Secondary treatment there"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-091e40fb_3",
+      "is": true
+     },
+     "no": "The official page says: \"If any medical treatment facility is not available with AMA / Government Hospital as mentioned in (a) above\"",
+     "quotes": [
+      "If any medical treatment facility is not available with AMA / Government Hospital as mentioned in (a) above"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-091e40fb_4",
+      "is": true
+     },
+     "no": "The official page says: \"will obtain a reference letter from such AMA / ESIC hospital addressed to the empanelled hospital\"",
+     "quotes": [
+      "will obtain a reference letter from such AMA / ESIC hospital addressed to the empanelled hospital"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-091e40fb_5",
+      "is": true
+     },
+     "no": "The official page says: \"will have to intimate in advance to this office in writing for obtaining permission letter\"",
+     "quotes": [
+      "will have to intimate in advance to this office in writing for obtaining permission letter"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-091e40fb_6",
+      "is": true
+     },
+     "no": "The official page says: \"will produce the said reference letter in the above-cited tie-up hospitals\"",
+     "quotes": [
+      "will produce the said reference letter in the above-cited tie-up hospitals"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-091e40fb_7",
+      "is": true
+     },
+     "no": "The official page says: \"for those services entered with the respective empanelled / tie-up hospitals and available with them\"",
+     "quotes": [
+      "for those services entered with the respective empanelled / tie-up hospitals and available with them"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "obtain a reference letter from such AMA / ESIC hospital addressed to the empanelled hospital",
+    "on production of Medical / ID cards"
+   ],
+   "steps": [
+    "will visit their respective Authorized Medical Attendant / Government Institutions of their respective areas on the first instance and obtain OPD / Secondary treatment there",
+    "will have to intimate in advance to this office in writing for obtaining permission letter",
+    "intimation should be sent to this office through email on same day"
+   ],
+   "source": {
+    "name": "Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+    "url": "https://esic.gov.in/attachments/sstfile/Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+    "para": "empanelled the below mentioned health care organization / tie-up hospitals for provision of OPD / Secondary / Super Speciality treatment / Diagnostic Services to ESIC Employees, Pensioners and their beneficiaries at CGHS rates on reimbursement basis",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://esic.gov.in/attachments/sstfile/Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+      "hash": "5896dd44e73a8a57"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "5896dd44e73a8a57"
+   }
+  },
+  {
+   "id": "IN-03d53972",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the Corporation",
+   "title": "Sickness Benefit",
+   "status": "draft",
+   "flags": [
+    "The second reader also found these amounts: 80.",
+    "This may also matter: \"It is payable for periods of certified sickness, for a maximum of 91 days in a year.\"",
+    "This may also matter: \"Sickness Benefit can be extended up to two years in the case of 34 specified malignant and long-term diseases.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-03d53972_1",
+      "is": true
+     },
+     "no": "The official page says: \"every employee in a covered establishment is insured\"",
+     "quotes": [
+      "every employee in a covered establishment is insured"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-03d53972_2",
+      "is": true
+     },
+     "no": "The official page says: \"The Insured Person must have contributed for 78 days in corresponding contribution period.\"",
+     "quotes": [
+      "The Insured Person must have contributed for 78 days in corresponding contribution period."
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-03d53972_3",
+      "is": true
+     },
+     "no": "The official page says: \"A medical officer of the Corporation, or a medical practitioner authorised by it, must certify the illness and the inability to work.\"",
+     "quotes": [
+      "A medical officer of the Corporation, or a medical practitioner authorised by it, must certify the illness and the inability to work."
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-03d53972_4",
+      "is": false
+     },
+     "no": "The official page says: \"An Insured Worker cannot draw sickness benefit together with maternity benefit, or together with temporary disablement benefit, for the same period.\"",
+     "quotes": [
+      "An Insured Worker cannot draw sickness benefit together with maternity benefit, or together with temporary disablement benefit, for the same period."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "wages: 70%",
+    "parts": [
+     {
+      "value": 70,
+      "currency": "",
+      "kind": "percent",
+      "for": "wages",
+      "quote": "Sickness Benefit is paid as cash compensation at the rate of 70 per cent of wages."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Sickness Benefits",
+    "url": "https://esic.gov.in/sickness-benefits",
+    "para": "When an Insured Person falls ill and cannot work, Sickness Benefit replaces part of the lost wages.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://esic.gov.in/sickness-benefits",
+      "hash": "6159588955731f7d"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "6159588955731f7d"
+   }
+  },
+  {
+   "id": "IN-5197bcfd",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind esic.gov.in",
+   "title": "Temporary Disablement Benefit",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"The Insured Person is entitled from the very first day of entering insurable employment. There is no waiting period.\"",
+    "This may also matter: \"The benefit is payable irrespective of whether the Insured Person has paid any contribution.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "IN-5197bcfd_1",
+      "is": true
+     },
+     "no": "The official page says: \"an injury arising out of and in the course of employment (an \"employment injury\")\"",
+     "quotes": [
+      "an injury arising out of and in the course of employment (an \"employment injury\")"
+     ]
+    },
+    {
+     "if": {
+      "fact": "IN-5197bcfd_2",
+      "is": true
+     },
+     "no": "The official page says: \"Temporary Disablement Benefit is paid when an employment injury temporarily prevents the Insured Person from working.\"",
+     "quotes": [
+      "Temporary Disablement Benefit is paid when an employment injury temporarily prevents the Insured Person from working."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "wage: 90%",
+    "parts": [
+     {
+      "value": 90,
+      "currency": "",
+      "kind": "percent",
+      "for": "wage",
+      "quote": "Rate: 90 per cent of wage."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Disablement Benefit",
+    "url": "https://esic.gov.in/disablement-benefit",
+    "para": "Temporary Disablement Benefit is paid when an employment injury temporarily prevents the Insured Person from working.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://esic.gov.in/disablement-benefit",
+      "hash": "4307494302fdf1c0"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "4307494302fdf1c0"
+   }
+  }
+ ],
+ "facts": {
+  "death": {
+   "type": "yesno",
+   "label": "death",
+   "ask": "Has someone died?"
+  },
+  "IN-e29e951a_1": {
+   "type": "yesno",
+   "label": "Is the death attributable to government service",
+   "ask": "Is the death attributable to government service?",
+   "find": "The official page says: \"if the death is attributable to government service\""
+  },
+  "IN-e29e951a_2": {
+   "type": "yesno",
+   "label": "Are all the conditions for grant of benefits under those rules fulfilled",
+   "ask": "Are all the conditions for grant of benefits under those rules fulfilled?",
+   "find": "The official page says: \"subject to fulfillment of all the conditions for grant of benefits under those rules\""
+  },
+  "IN-52a9cc64_1": {
+   "type": "yesno",
+   "label": "Did the subscriber die before age 60",
+   "ask": "Did the subscriber die before age 60?",
+   "find": "The official page says: \"In case of death of the subscriber before 60 years\""
+  },
+  "IN-52a9cc64_2": {
+   "type": "yesno",
+   "label": "Is the claimant the subscriber's spouse",
+   "ask": "Is the claimant the subscriber's spouse?",
+   "find": "The official page says: \"option will be available to the spouse of the subscriber\""
+  },
+  "IN-428ab657_1": {
+   "type": "yesno",
+   "label": "Did the member die while in service",
+   "ask": "Did the member die while in service?",
+   "find": "The official page says: \"Admissible only in case of death while in service.\""
+  },
+  "IN-428ab657_2": {
+   "type": "yesno",
+   "label": "Was the deceased an employee of a factory or establishment covered by the scheme",
+   "ask": "Was the deceased an employee of a factory or establishment covered by the scheme?",
+   "find": "The official page says: \"All employees of factories and establishments\""
+  },
+  "IN-428ab657_3": {
+   "type": "yesno",
+   "label": "Was the deceased an EPF member with automatic EDLI membership",
+   "ask": "Was the deceased an EPF member with automatic EDLI membership?",
+   "find": "The official page says: \"Automatic membership for EPF employees\""
+  },
+  "IN-428ab657_4": {
+   "type": "yesno",
+   "label": "Was the deceased employed in a tea factory in Assam",
+   "ask": "Was the deceased employed in a tea factory in Assam?",
+   "find": "The official page says: \"Not applicable to tea factories (Assam)\""
+  },
+  "IN-428ab657_5": {
+   "type": "yesno",
+   "label": "Is the claimant a nominee or legal heir eligible to receive the EPF dues",
+   "ask": "Is the claimant a nominee or legal heir eligible to receive the EPF dues?",
+   "find": "The official page says: \"EDLI benefit is payable to the persons eligible to receive the EPF dues.\""
+  },
+  "IN-01a52c73_1": {
+   "type": "yesno",
+   "label": "Was the deceased member an ex-serviceman",
+   "ask": "Was the deceased member an ex-serviceman?",
+   "find": "The official page says: \"In case of death of a member, who was an Ex-serviceman whether family pension is payable or not?\""
+  },
+  "IN-01a52c73_2": {
+   "type": "yesno",
+   "label": "Is the claimant a family member eligible for family pension under Rule 54 of the CCS Pension Rules, 1972",
+   "ask": "Is the claimant a family member eligible for family pension under Rule 54 of the CCS Pension Rules, 1972?",
+   "find": "The official page says: \"family pension under Rule 54 of the CCS Pension Rules, 1972\""
+  },
+  "IN-b2201be0_1": {
+   "type": "yesno",
+   "label": "Did the member die before becoming eligible for member pension",
+   "ask": "Did the member die before becoming eligible for member pension?",
+   "find": "The official page says: \"on the date of the death of the member before eligibility for member pension\""
+  },
+  "IN-b2201be0_2": {
+   "type": "yesno",
+   "label": "Is there no family member and no valid nomination",
+   "ask": "Is there no family member and no valid nomination?",
+   "find": "The official page says: \"in the absence of a valid nomination it is payable to dependent father followed by dependent mother\""
+  },
+  "IN-b2201be0_3": {
+   "type": "yesno",
+   "label": "Is the claimant the dependent father or, if he is not there, the dependent mother",
+   "ask": "Is the claimant the dependent father or, if he is not there, the dependent mother?",
+   "find": "The official page says: \"payable to dependent father followed by dependent mother\""
+  },
+  "IN-0f4bbf9e_1": {
+   "type": "yesno",
+   "label": "Did the subscriber have at least fifteen years of service without exercising an option under sub-rule (1)",
+   "ask": "Did the subscriber have at least fifteen years of service without exercising an option under sub-rule (1)?",
+   "find": "The official page says: \"service of fifteen years without exercising an option under sub-rule (1)\""
+  },
+  "IN-0f4bbf9e_2": {
+   "type": "yesno",
+   "label": "Was the subscriber unable to exercise an option at the time of discharge",
+   "ask": "Was the subscriber unable to exercise an option at the time of discharge?",
+   "find": "The official page says: \"is also not in a position to exercise an option at the time of discharge\""
+  },
+  "IN-e78a0462_1": {
+   "type": "yesno",
+   "label": "Are family benefits payable under the Extraordinary Pension Rules, 2023 or the Pension Rules, 2021 on the subscriber's death",
+   "ask": "Are family benefits payable under the Extraordinary Pension Rules, 2023 or the Pension Rules, 2021 on the subscriber's death?",
+   "find": "The official page says: \"If on death of the subscriber, benefits are payable to the family under the Central Civil Services (Extraordinary Pension) Rules, 2023 or the Central Civil Services (Pension) Rules, 2021\""
+  },
+  "IN-e78a0462_2": {
+   "type": "yesno",
+   "label": "Did the subscriber have a legally wedded spouse on the date of death",
+   "ask": "Did the subscriber have a legally wedded spouse on the date of death?",
+   "find": "The official page says: \"paid in lump sum to the legally wedded spouse as on the date of death of the subscriber\""
+  },
+  "IN-e78a0462_3": {
+   "type": "yesno",
+   "label": "Did the subscriber have no legally wedded spouse, so that the remaining amount goes to the legal heir(s)",
+   "ask": "Did the subscriber have no legally wedded spouse, so that the remaining amount goes to the legal heir(s)?",
+   "find": "The official page says: \"If the subscriber has no legally wedded spouse, the remaining amount in the individual corpus shall be paid to the legal heir(s) of the subscriber\""
+  },
+  "IN-3f57ccd3_1": {
+   "type": "yesno",
+   "label": "Did the member die before receiving the pension",
+   "ask": "Did the member die before receiving the pension?",
+   "find": "The official page says: \"On the death of a Pension member before receiving the pension\""
+  },
+  "IN-3f57ccd3_2": {
+   "type": "yesno",
+   "label": "Is there no eligible family member",
+   "ask": "Is there no eligible family member?",
+   "find": "The official page says: \"if there is no eligible family member, pension is payable to the nominee\""
+  },
+  "IN-3f57ccd3_3": {
+   "type": "yesno",
+   "label": "Is the claimant the nominee named by the member",
+   "ask": "Is the claimant the nominee named by the member?",
+   "find": "The official page says: \"pension is payable to the nominee\""
+  },
+  "IN-b6e17c65_1": {
+   "type": "yesno",
+   "label": "Does the deceased member have no nominee",
+   "ask": "Does the deceased member have no nominee?",
+   "find": "The official page says: \"Who can claim pension if no nominee exists?\""
+  },
+  "IN-b6e17c65_2": {
+   "type": "yesno",
+   "label": "Are the claimants the dependant parents of the deceased member",
+   "ask": "Are the claimants the dependant parents of the deceased member?",
+   "find": "The official page says: \"It is payable to the dependant parents.\""
+  },
+  "IN-11d01faa_1": {
+   "type": "yesno",
+   "label": "Did the subscriber die before age 60",
+   "ask": "Did the subscriber die before age 60?",
+   "find": "The official page says: \"In case of death of the subscriber before 60 years\""
+  },
+  "IN-11d01faa_2": {
+   "type": "yesno",
+   "label": "Is the claimant the subscriber's spouse or the nominee",
+   "ask": "Is the claimant the subscriber's spouse or the nominee?",
+   "find": "The official page says: \"will be returned to the spouse / nominee\""
+  },
+  "IN-faa50293_1": {
+   "type": "yesno",
+   "label": "Has the subscriber died",
+   "ask": "Has the subscriber died?",
+   "find": "The official page says: \"In case of death of the subscriber before 60 years\""
+  },
+  "IN-faa50293_2": {
+   "type": "yesno",
+   "label": "Has the subscriber's spouse also died",
+   "ask": "Has the subscriber's spouse also died?",
+   "find": "The official page says: \"upon death of both the subscriber andspouse\""
+  },
+  "IN-faa50293_3": {
+   "type": "yesno",
+   "label": "Is the claimant the nominee named in the APY account",
+   "ask": "Is the claimant the nominee named in the APY account?",
+   "find": "The official page says: \"the nominee of the subscriber shall be entitled to receive the pension wealth\""
+  },
+  "hospital": {
+   "type": "yesno",
+   "label": "hospital",
+   "ask": "Is or was someone ill, hurt or in hospital?"
+  },
+  "IN-1010daae_1": {
+   "type": "yesno",
+   "label": "Is the disablement temporary",
+   "ask": "Is the disablement temporary?",
+   "find": "The official page says: \"till injury lasts for temporary disablement\""
+  },
+  "IN-1010daae_2": {
+   "type": "yesno",
+   "label": "Is the disablement permanent",
+   "ask": "Is the disablement permanent?",
+   "find": "The official page says: \"for whole life for permanent disablement\""
+  },
+  "IN-4e99ac4a_1": {
+   "type": "yesno",
+   "label": "Was the claimant an EPS-95 member",
+   "ask": "Was the claimant an EPS-95 member?",
+   "find": "The official page says: \"EPS-95 member irrespective of age and service\""
+  },
+  "IN-4e99ac4a_2": {
+   "type": "yesno",
+   "label": "Did the permanent and total disablement happen during employment",
+   "ask": "Did the permanent and total disablement happen during employment?",
+   "find": "The official page says: \"who is permanently and totally disabled during the employment shall be entitled to Pension\""
+  },
+  "IN-4e99ac4a_3": {
+   "type": "yesno",
+   "label": "Has the claimant undergone the medical examination prescribed by the Central Board",
+   "ask": "Has the claimant undergone the medical examination prescribed by the Central Board?",
+   "find": "The official page says: \"A member applying for benefits under this provision shall be required to undergo such medical examination prescribed by the Central Board\""
+  },
+  "IN-ba3c2c31_1": {
+   "type": "yesno",
+   "label": "Is the illness one of the 34 specified malignant and long-term diseases on the notified list",
+   "ask": "Is the illness one of the 34 specified malignant and long-term diseases on the notified list?",
+   "find": "The official page says: \"34 specified malignant and long-term diseases\""
+  },
+  "IN-ba3c2c31_2": {
+   "type": "yesno",
+   "label": "Is the person claiming for a period beyond the ordinary 91-day entitlement",
+   "ask": "Is the person claiming for a period beyond the ordinary 91-day entitlement?",
+   "find": "The official page says: \"who would otherwise exhaust the ordinary 91-day entitlement during treatment\""
+  },
+  "IN-c5d04924_1": {
+   "type": "yesno",
+   "label": "Is the person a CGHS Beneficiary",
+   "ask": "Is the person a CGHS Beneficiary?",
+   "find": "The official page says: \"exclusively for CGHS Beneficiaries\""
+  },
+  "IN-c5d04924_2": {
+   "type": "yesno",
+   "label": "Does the policy have no more than six members",
+   "ask": "Does the policy have no more than six members?",
+   "find": "The official page says: \"with a maximum of six members per policy\""
+  },
+  "IN-c5d04924_3": {
+   "type": "yesno",
+   "label": "Has the person completed the 30-day general waiting period",
+   "ask": "Has the person completed the 30-day general waiting period?",
+   "find": "The official page says: \"30 days: General Waiting Period\""
+  },
+  "IN-c5d04924_4": {
+   "type": "yesno",
+   "label": "If the claim is for diabetes or hypertension, has the 90-day waiting period been completed",
+   "ask": "If the claim is for diabetes or hypertension, has the 90-day waiting period been completed?",
+   "find": "The official page says: \"90 Days: For Diabetes/Hypertension\""
+  },
+  "IN-c5d04924_5": {
+   "type": "yesno",
+   "label": "If the claim is for a specific disease or PED, has the waiting period of up to 24 months been completed",
+   "ask": "If the claim is for a specific disease or PED, has the waiting period of up to 24 months been completed?",
+   "find": "The official page says: \"Up to 24 Months: For Specific Diseases and PEDs\""
+  },
+  "IN-c5d04924_6": {
+   "type": "yesno",
+   "label": "Is the treatment an in-patient hospitalization",
+   "ask": "Is the treatment an in-patient hospitalization?",
+   "find": "The official page says: \"In-Patient Hospitalization (Pan India)\""
+  },
+  "IN-299a0a31_1": {
+   "type": "yesno",
+   "label": "Did the injury arise out of and in the course of employment",
+   "ask": "Did the injury arise out of and in the course of employment?",
+   "find": "The official page says: \"an injury arising out of and in the course of employment (an \"employment injury\")\""
+  },
+  "IN-299a0a31_2": {
+   "type": "yesno",
+   "label": "Did the employment injury leave the person with a lasting loss of earning capacity",
+   "ask": "Did the employment injury leave the person with a lasting loss of earning capacity?",
+   "find": "The official page says: \"Permanent Disablement Benefit is paid when an employment injury leaves the Insured Person with a lasting loss of earning capacity.\""
+  },
+  "IN-299a0a31_3": {
+   "type": "yesno",
+   "label": "Has a Medical Board certified the extent of loss of earning capacity",
+   "ask": "Has a Medical Board certified the extent of loss of earning capacity?",
+   "find": "The official page says: \"The amount depends on the extent of loss of earning capacity, as certified by a Medical Board.\""
+  },
+  "IN-091e40fb_1": {
+   "type": "yesno",
+   "label": "Are you an ESIC employee, pensioner or a beneficiary of one",
+   "ask": "Are you an ESIC employee, pensioner or a beneficiary of one?",
+   "find": "The official page says: \"to ESIC Employees, Pensioners and their beneficiaries\""
+  },
+  "IN-091e40fb_2": {
+   "type": "yesno",
+   "label": "Did you first visit your Authorized Medical Attendant or Government Institution for the treatment",
+   "ask": "Did you first visit your Authorized Medical Attendant or Government Institution for the treatment?",
+   "find": "The official page says: \"will visit their respective Authorized Medical Attendant / Government Institutions of their respective areas on the first instance and obtain OPD / Secondary treatment there\""
+  },
+  "IN-091e40fb_3": {
+   "type": "yesno",
+   "label": "Was the treatment facility unavailable at the AMA or Government Hospital",
+   "ask": "Was the treatment facility unavailable at the AMA or Government Hospital?",
+   "find": "The official page says: \"If any medical treatment facility is not available with AMA / Government Hospital as mentioned in (a) above\""
+  },
+  "IN-091e40fb_4": {
+   "type": "yesno",
+   "label": "Did you obtain a reference letter from the AMA or ESIC hospital addressed to the empanelled hospital",
+   "ask": "Did you obtain a reference letter from the AMA or ESIC hospital addressed to the empanelled hospital?",
+   "find": "The official page says: \"will obtain a reference letter from such AMA / ESIC hospital addressed to the empanelled hospital\""
+  },
+  "IN-091e40fb_5": {
+   "type": "yesno",
+   "label": "Did you intimate this office in advance in writing to obtain a permission letter",
+   "ask": "Did you intimate this office in advance in writing to obtain a permission letter?",
+   "find": "The official page says: \"will have to intimate in advance to this office in writing for obtaining permission letter\""
+  },
+  "IN-091e40fb_6": {
+   "type": "yesno",
+   "label": "Did you produce the reference letter at the tie-up hospital",
+   "ask": "Did you produce the reference letter at the tie-up hospital?",
+   "find": "The official page says: \"will produce the said reference letter in the above-cited tie-up hospitals\""
+  },
+  "IN-091e40fb_7": {
+   "type": "yesno",
+   "label": "Is the service you need one that is entered with that empanelled hospital",
+   "ask": "Is the service you need one that is entered with that empanelled hospital?",
+   "find": "The official page says: \"for those services entered with the respective empanelled / tie-up hospitals and available with them\""
+  },
+  "IN-03d53972_1": {
+   "type": "yesno",
+   "label": "Is the person an employee in a covered establishment and insured under the ESI Scheme",
+   "ask": "Is the person an employee in a covered establishment and insured under the ESI Scheme?",
+   "find": "The official page says: \"every employee in a covered establishment is insured\""
+  },
+  "IN-03d53972_2": {
+   "type": "yesno",
+   "label": "Has the person contributed for 78 days in the corresponding contribution period",
+   "ask": "Has the person contributed for 78 days in the corresponding contribution period?",
+   "find": "The official page says: \"The Insured Person must have contributed for 78 days in corresponding contribution period.\""
+  },
+  "IN-03d53972_3": {
+   "type": "yesno",
+   "label": "Has a medical officer of the Corporation, or a medical practitioner authorised by it, certified the illness and the inability to work",
+   "ask": "Has a medical officer of the Corporation, or a medical practitioner authorised by it, certified the illness and the inability to work?",
+   "find": "The official page says: \"A medical officer of the Corporation, or a medical practitioner authorised by it, must certify the illness and the inability to work.\""
+  },
+  "IN-03d53972_4": {
+   "type": "yesno",
+   "label": "Is the person claiming sickness benefit for the same period as maternity benefit or temporary disablement benefit",
+   "ask": "Is the person claiming sickness benefit for the same period as maternity benefit or temporary disablement benefit?",
+   "find": "The official page says: \"An Insured Worker cannot draw sickness benefit together with maternity benefit, or together with temporary disablement benefit, for the same period.\""
+  },
+  "IN-5197bcfd_1": {
+   "type": "yesno",
+   "label": "Did the injury arise out of and in the course of employment",
+   "ask": "Did the injury arise out of and in the course of employment?",
+   "find": "The official page says: \"an injury arising out of and in the course of employment (an \"employment injury\")\""
+  },
+  "IN-5197bcfd_2": {
+   "type": "yesno",
+   "label": "Does the employment injury temporarily prevent the person from working",
+   "ask": "Does the employment injury temporarily prevent the person from working?",
+   "find": "The official page says: \"Temporary Disablement Benefit is paid when an employment injury temporarily prevents the Insured Person from working.\""
+  }
+ },
+ "listed": [],
+ "basis": {},
+ "leads": [
+  {
+   "title": "Dependants' Benefit",
+   "event": "death",
+   "url": "https://esic.gov.in/benefits",
+   "quote": "ESIC provides monthly payment apportioned among dependants in case of death due to employment injury."
+  },
+  {
+   "title": "Medical Benefits",
+   "event": "hospital",
+   "url": "https://esic.gov.in/benefits",
+   "quote": "ESIC provides reasonable Medical Care for self and family from day one of entering into insurable employment."
+  },
+  {
+   "title": "Enhanced Sickness Benefit",
+   "event": "hospital",
+   "url": "https://esic.gov.in/sickness-benefits",
+   "quote": "Enhanced Sickness Benefit supports family planning by protecting the wages of Insured Persons who undergo sterilisation."
+  },
+  {
+   "title": "Children pension",
+   "event": "death",
+   "url": "https://www.epfo.gov.in/pension-scheme-eps/",
+   "quote": "Widow/widower pension, children pension, disablement pension, and survivor benefits are available."
+  },
+  {
+   "title": "Widow/widower pension",
+   "event": "death",
+   "url": "https://www.epfo.gov.in/pension-scheme-eps/",
+   "quote": "Widow/widower pension, children pension, disablement pension, and survivor benefits are available."
+  },
+  {
+   "title": "Family pension under Scheme Certificate",
+   "event": "death",
+   "url": "https://www.epfo.gov.in/pension-scheme-eps/",
+   "quote": "If the Holder of Scheme Certificate dies the family will get family pension."
+  },
+  {
+   "title": "Family Pension",
+   "event": "death",
+   "url": "https://www.epfo.gov.in/pension-scheme-eps/",
+   "quote": "offers family pension in case of member’s demise"
+  },
+  {
+   "title": "Orphan/widow pension",
+   "event": "death",
+   "url": "https://www.epfo.gov.in/pension-scheme-eps/",
+   "quote": "Includes superannuation pension, early pension, family pension, orphan/widow pension, and disablement pension."
+  },
+  {
+   "title": "Family pension and children pension",
+   "event": "death",
+   "url": "https://www.epfo.gov.in/faq-epfo/",
+   "quote": "In case of death of a member, The family pension and children pension is payable even after receiving one month’s contribution including part of the month for Pension Fund."
+  },
+  {
+   "title": "EDLI assurance benefit",
+   "event": "death",
+   "url": "https://www.epfo.gov.in/faq-epfo/",
+   "quote": "Whether Assurance benefit under EDLI Scheme is payable for death occurring after leaving the service? No. Admissible only in case of death while in service."
+  },
+  {
+   "title": "Family benefits under CCS (Pension) Rules, 2021 or Extraordinary Pension Rules, 2023",
+   "event": "death",
+   "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+   "quote": "further action will be taken by the Head of Office for disbursement of benefits in accordance with the Central Civil Services (Pension) Rules, 2021"
+  },
+  {
+   "title": "Unified Pension Scheme benefits on death of a subscriber who opted for or defaulted to UPS",
+   "event": "death",
+   "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+   "quote": "such benefits may be granted in accordance with the Pension Fund Regulatory and Development Authority (Operationalisation of Unified Pension Scheme under National Pension System) Regulations, 2025"
+  },
+  {
+   "title": "Lump sum payment of individual corpus to legal heirs",
+   "event": "death",
+   "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+   "quote": "the amount in the individual corpus under the Unified Pension Scheme System shall be granted to the legal heir(s) of the subscriber in lump sum, in accordance with the regulations"
+  }
+ ],
+ "report": {
+  "country": "India",
+  "cc": "IN",
+  "started": "2026-12-23T12:44:08.431Z",
+  "sites": [],
+  "refused": [
+   {
+    "url": "https://www.npci.org.in",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://www.mygov.in/campaigns",
+    "why": "not a confirmed official site",
+    "from": "model"
+   },
+   {
+    "url": "https://nha.gov.in/",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://irdai.gov.in/",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://irdai.gov.in/consumer-education",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://nha.gov.in/PM-JAY",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://morth.gov.in/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.mohfw.gov.in/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://morth.gov.in/motor-vehicles-act",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://financialservices.gov.in/insurance-divisions/government-sponsored-social-security-schemes",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.labour.gov.in/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.mohfw.gov.in/schemes",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.labour.gov.in/schemes",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.epfo.gov.in:443/site_en/For_Employees.php",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://nsap.nic.in/",
+    "why": "the address does not exist"
+   },
+   {
+    "url": "https://nsap.nic.in/schemes.html",
+    "why": "the address does not exist"
+   },
+   {
+    "url": "https://www.ux4g.gov.in/components/category/utility",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.ux4g.gov.in/components/category/nav",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.ux4g.gov.in/components/category/data",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.ux4g.gov.in/components/category/feedback",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.ux4g.gov.in/components/category/form",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.epfo.gov.in:443/employees-provident-funds-scheme/SpecialProvisionsInRespectOfInternationalWorkers",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.epfo.gov.in:443/employees-provident-funds-scheme/SpecialProvisionsInRespectOfCertainEmployees",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.epfo.gov.in:443/employees-provident-funds-scheme/SpecialProvisionsInTheCaseOfNewspaperEstablishmentsAndNewspaperEmployees",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.epfo.gov.in:443/employees-provident-funds-scheme/SpecialProvisionsInTheCaseOfCineWorkers",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.epfo.gov.in/employees-provident-funds-scheme/SpecialProvisionsInRespectOfInternationalWorkers",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.epfo.gov.in/employees-provident-funds-scheme/SpecialProvisionsInRespectOfCertainEmployees",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.epfo.gov.in/employees-provident-funds-scheme/SpecialProvisionsInTheCaseOfCineWorkers",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.epfo.gov.in/employees-provident-funds-scheme/SpecialProvisionsInTheCaseOfNewspaperEstablishmentsAndNewspaperEmployees",
+    "why": "Ignoring non-200 response"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://www.epfo.gov.in/insurance-scheme-edli/",
+    "title": "Employees' Provident Fund Organisation",
+    "kind": "government",
+    "dated": null,
+    "hash": "3da0a3cd48dc221d",
+    "cut": false,
+    "sent": 3709,
+    "of": 3709,
+    "schemes": 1
+   },
+   {
+    "url": "https://financialservices.gov.in/sites/default/files/Act-Policies/2026-12/IRDAI--Third-Party-Administrators--Health-Services--Regulations--2016--amended-up-to-30.07.2026-.pdf",
+    "title": "IRDAI--Third-Party-Administrators--Health-Services--Regulations--2016--amended-up-to-30.07.2026-.pdf",
+    "kind": "government",
+    "dated": "2026-10-29",
+    "hash": "a18dc0001a1dd3a4",
+    "cut": true,
+    "sent": 8684,
+    "of": 92904,
+    "schemes": 0
+   },
+   {
+    "url": "https://esic.gov.in/sickness-benefits",
+    "title": "Sickness Benefits",
+    "kind": "government",
+    "dated": null,
+    "hash": "6159588955731f7d",
+    "cut": false,
+    "sent": 2254,
+    "of": 2254,
+    "schemes": 2
+   },
+   {
+    "url": "https://financialservices.gov.in/atal-pension-yojana",
+    "title": "Atal Pension Yojana | Department of Financial Services | Minsitry of Finance | Government of India",
+    "kind": "government",
+    "dated": null,
+    "hash": "47c6968fdab1ff84",
+    "cut": true,
+    "sent": 7529,
+    "of": 22693,
+    "schemes": 3
+   },
+   {
+    "url": "https://esic.gov.in/benefits",
+    "title": "Benefits | Employee's State Insurance Corporation, Ministry of Labour & Employment, Government of India",
+    "kind": "government",
+    "dated": null,
+    "hash": "c48204f1a8f40325",
+    "cut": false,
+    "sent": 1288,
+    "of": 1288,
+    "schemes": 2
+   },
+   {
+    "url": "https://www.epfo.gov.in/faq-epfo/",
+    "title": "Employees' Provident Fund Organisation",
+    "kind": "government",
+    "dated": null,
+    "hash": "a7af67077b33fdcf",
+    "cut": true,
+    "sent": 9019,
+    "of": 40861,
+    "schemes": 4
+   },
+   {
+    "url": "https://financialservices.gov.in/sites/default/files/Act-Policies/2026-12/IRDAI--Insurance-Brokers--Regulations--2018--amended-up-to-30.07.2026-.pdf",
+    "title": "IRDAI--Insurance-Brokers--Regulations--2018--amended-up-to-30.07.2026-.pdf",
+    "kind": "government",
+    "dated": "2026-11-10",
+    "hash": "a131b8bc54528b17",
+    "cut": true,
+    "sent": 8480,
+    "of": 135211,
+    "schemes": 0
+   },
+   {
+    "url": "https://financialservices.gov.in/paripoorna-mediclaim-ayush-bima-offered-niacl",
+    "title": "Paripoorna Mediclaim Ayush Bima (offered by NIACL) | Department of Financial Services | Minsitry of Finance | Government of India",
+    "kind": "government",
+    "dated": null,
+    "hash": "d2bf987248e64566",
+    "cut": false,
+    "sent": 1416,
+    "of": 1416,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.epfo.gov.in/pension-scheme-eps/",
+    "title": "Employees' Provident Fund Organisation",
+    "kind": "government",
+    "dated": null,
+    "hash": "e27affba37057091",
+    "cut": false,
+    "sent": 4188,
+    "of": 4188,
+    "schemes": 1
+   },
+   {
+    "url": "https://financialservices.gov.in/sites/default/files/2026-07/Draft-Rules-pursuant-to-SBSR-amendments.pdf",
+    "title": "Draft-Rules-pursuant-to-SBSR-amendments.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "d8a9c1842137d416",
+    "cut": true,
+    "sent": 8604,
+    "of": 80844,
+    "schemes": 0
+   },
+   {
+    "url": "https://esic.gov.in/ssts/index/page:6",
+    "title": "ESIC Tie-up Hospitals | List of Empaneled Healthcare Providers",
+    "kind": "government",
+    "dated": null,
+    "hash": "550a2e5ca3508f74",
+    "cut": false,
+    "sent": 7798,
+    "of": 7798,
+    "schemes": 0
+   },
+   {
+    "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+    "title": "UPS_Notification_Sept-2_2025.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "154287f33a663846",
+    "cut": true,
+    "sent": 9031,
+    "of": 161629,
+    "schemes": 3
+   },
+   {
+    "url": "https://financialservices.gov.in/sites/default/files/2026-10/RFP_RTA.pdf",
+    "title": "RFP_RTA.pdf",
+    "kind": "government",
+    "dated": "2026-10-13",
+    "hash": "3892afe24ba1e139",
+    "cut": true,
+    "sent": 3329,
+    "of": 49221,
+    "schemes": 0
+   },
+   {
+    "url": "https://esic.gov.in/attachments/sstfile/Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+    "title": "Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+    "kind": "government",
+    "dated": null,
+    "hash": "5896dd44e73a8a57",
+    "cut": false,
+    "sent": 8985,
+    "of": 8985,
+    "schemes": 1
+   },
+   {
+    "url": "https://esic.gov.in/ssts",
+    "title": "ESIC Tie-up Hospitals | List of Empaneled Healthcare Providers",
+    "kind": "government",
+    "dated": null,
+    "hash": "40f4649bc66a276c",
+    "cut": false,
+    "sent": 6947,
+    "of": 6947,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.epfo.gov.in:443/",
+    "title": "Employees' Provident Fund Organisation",
+    "kind": "government",
+    "dated": null,
+    "hash": "c57ab515654a22ad",
+    "cut": false,
+    "sent": 4647,
+    "of": 4647,
+    "schemes": 0
+   },
+   {
+    "url": "https://esic.gov.in/disablement-benefit",
+    "title": "Disablement Benefit",
+    "kind": "government",
+    "dated": null,
+    "hash": "4307494302fdf1c0",
+    "cut": false,
+    "sent": 1987,
+    "of": 1987,
+    "schemes": 2
+   },
+   {
+    "url": "https://www.ux4g.gov.in/terms-of-use",
+    "title": "Terms of Use | UX4G Design System 3.0",
+    "kind": "government",
+    "dated": null,
+    "hash": "7ad21eacedce7b8e",
+    "cut": false,
+    "sent": 8309,
+    "of": 8309,
+    "schemes": 0
+   }
+  ],
+  "dropped": [
+   {
+    "url": "https://financialservices.gov.in/paripoorna-mediclaim-ayush-bima-offered-niacl",
+    "title": "Paripoorna Mediclaim Ayush Bima health insurance cover",
+    "why": "the number is not in the quote",
+    "what": "amount",
+    "quote": "Sum Insured Options - ₹10 Lakh or ₹20 Lakh"
+   },
+   {
+    "url": "https://financialservices.gov.in/paripoorna-mediclaim-ayush-bima-offered-niacl",
+    "title": "Paripoorna Mediclaim Ayush Bima health insurance cover",
+    "why": "the number is not in the quote",
+    "what": "amount",
+    "quote": "Sum Insured Options - ₹10 Lakh or ₹20 Lakh"
+   },
+   {
+    "url": "https://esic.gov.in/sickness-benefits",
+    "title": "Enhanced Sickness Benefit",
+    "why": "no currency",
+    "what": "amount",
+    "quote": "Up to 7 days in the case of vasectomy"
+   },
+   {
+    "url": "https://esic.gov.in/sickness-benefits",
+    "title": "Enhanced Sickness Benefit",
+    "why": "no currency",
+    "what": "amount",
+    "quote": "Up to 14 days in the case of tubectomy"
+   },
+   {
+    "url": "https://www.epfo.gov.in/pension-scheme-eps/",
+    "title": "Family Pension",
+    "why": "the question has a number that the quote lacks",
+    "what": "condition",
+    "quote": "provides pensionary benefits to eligible employees of establishments covered under the Act"
+   },
+   {
+    "url": "https://esic.gov.in/attachments/sstfile/Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+    "title": "Reimbursement for OPD, secondary, super speciality treatment and diagnostic services at empanelled tie-up hospitals",
+    "why": "no number",
+    "what": "amount",
+    "quote": "reimbursement shall be restricted to the ceiling of CGHS / CS (MA) Rules or actual expenditure, whichever is less"
+   },
+   {
+    "url": "https://esic.gov.in/attachments/sstfile/Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+    "title": "Reimbursement for OPD, secondary, super speciality treatment and diagnostic services at empanelled tie-up hospitals",
+    "why": "the number is not in the quote",
+    "what": "deadline",
+    "quote": "intimation should be sent to this office through email on same day"
+   },
+   {
+    "url": "https://esic.gov.in/attachments/sstfile/Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+    "title": "Reimbursement for OPD, secondary, super speciality treatment and diagnostic services at empanelled tie-up hospitals",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "the hospital concerned has certified the Medical emergency and Nodal Officer in consultation with MR / SMO / MS of ESI Corporation is satisfied of the emergent condition"
+   },
+   {
+    "url": "https://esic.gov.in/attachments/sstfile/Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+    "title": "Reimbursement for OPD, secondary, super speciality treatment and diagnostic services at empanelled tie-up hospitals",
+    "why": "the quote is not on the page",
+    "what": "step",
+    "quote": "The Regional Office will confirm the reference to the said tie-up hospital by e-mail / post, on the basis of which treatment will be provided at the aforesaid hospital"
+   },
+   {
+    "url": "https://esic.gov.in/attachments/sstfile/Tie_up_Hospitals_for_providing_medical_services_on_Cash_Reimbursement_basis_to_ESIC_Beneficiaries_1777019628.pdf",
+    "title": "Reimbursement for OPD, secondary, super speciality treatment and diagnostic services at empanelled tie-up hospitals",
+    "why": "the quote is not on the page",
+    "what": "paper",
+    "quote": "the hospital concerned has certified the Medical emergency"
+   },
+   {
+    "url": "https://financialservices.gov.in/sites/default/files/ups/2026-01/UPS_Notification_Sept-2_2025.pdf",
+    "title": "Lump sum payment of individual corpus to legal heirs",
+    "why": "the question has a number that the quote lacks",
+    "what": "condition",
+    "quote": "becomes infructuous on account of non-availability of an eligible member of the family for grant of family pension"
+   },
+   {
+    "url": "https://esic.gov.in/benefits",
+    "title": "Sickness Benefit",
+    "why": "same payment as IN-03d53972"
+   }
+  ],
+  "notes": [],
+  "forum": [
+   {
+    "title": "What kind of insurance would cover death/disability for organ donors?",
+    "url": "https://money.stackexchange.com/questions/15516/what-kind-of-insurance-would-cover-death-disability-for-organ-donors"
+   },
+   {
+    "title": "Life cover until death means?",
+    "url": "https://money.stackexchange.com/questions/26471/life-cover-until-death-means"
+   },
+   {
+    "title": "After my father&#39;s death, how can I transfer 50% of an account to my sister in the most tax efficient way?",
+    "url": "https://money.stackexchange.com/questions/37057/after-my-fathers-death-how-can-i-transfer-50-of-an-account-to-my-sister-in-th"
+   },
+   {
+    "title": "Term Life Insurance premium vs Interest/Inflation rate",
+    "url": "https://money.stackexchange.com/questions/124922/term-life-insurance-premium-vs-interest-inflation-rate"
+   },
+   {
+    "title": "How does motor vehicle insurance cover third parties in India?",
+    "url": "https://law.stackexchange.com/questions/11237/how-does-motor-vehicle-insurance-cover-third-parties-in-india"
+   },
+   {
+    "title": "Lift laws and maintanance in a residential flat",
+    "url": "https://law.stackexchange.com/questions/19316/lift-laws-and-maintanance-in-a-residential-flat"
+   },
+   {
+    "title": "Buying life insurance at the age of 25",
+    "url": "https://money.stackexchange.com/questions/23258/buying-life-insurance-at-the-age-of-25"
+   },
+   {
+    "title": "What is the difference between Health, Medical and Life Insurance (India) and Which one I should take my self and which one for my wife?",
+    "url": "https://money.stackexchange.com/questions/9443/what-is-the-difference-between-health-medical-and-life-insurance-india-and-wh"
+   },
+   {
+    "title": "What kind of insurance would cover death/disability for organ donors?",
+    "url": "https://money.stackexchange.com/questions/15516/what-kind-of-insurance-would-cover-death-disability-for-organ-donors"
+   },
+   {
+    "title": "Life cover until death means?",
+    "url": "https://money.stackexchange.com/questions/26471/life-cover-until-death-means"
+   },
+   {
+    "title": "Is travel insurance only for when we go to outside country by Air or it can be also in within country?",
+    "url": "https://money.stackexchange.com/questions/9444/is-travel-insurance-only-for-when-we-go-to-outside-country-by-air-or-it-can-be-a"
+   }
+  ],
+  "crawl": {
+   "by_curl": [
+    "epfigms.gov.in",
+    "financialservices.gov.in"
+   ],
+   "pages": 288,
+   "characters": 3389268,
+   "sites": 12,
+   "seconds": 62,
+   "whole_page_used": 50,
+   "ended": "closespider_pagecount"
+  },
+  "seconds": 112,
+  "model": {
+   "calls": 52,
+   "in": 100954,
+   "out": 12493,
+   "failed": 0
+  }
+ }
+}

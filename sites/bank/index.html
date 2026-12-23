@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neem Tree Bank: after an account holder dies</title>
+<meta name="description" content="See which papers the bank needs after an account holder dies, and where a claim stands. A sample site made for a demo.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d5136'/%3E%3Cpath d='M16 5c8 5 8 14 0 18-8-4-8-13 0-18z' fill='%23d8f0a8'/%3E%3Cpath d='M15 14h2v14h-2z' fill='%23d8f0a8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/page.js"></script>
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#assistant">Go to the assistant</a>
+<header class="top"><p class="brand">Neem Tree Bank</p><p class="sample">Sample office made for a demo. Everything here is invented.</p></header>
+<main class="desk">
+  <div class="papers"><section>
+      <h1>After an account holder dies</h1>
+      <p class="lead">See which papers we need, or check a claim with its reference number.</p>
+      <form id="papers" class="ask"><p><label for="nominee">Is a nominee or survivor registered?</label><select id="nominee"><option value="yes">Yes</option><option value="no">No</option></select></p><button type="submit">Show the papers</button></form>
+      <div id="paper-answer" role="status"></div>
+      <h2>Where is my claim?</h2>
+      <form id="check" class="ask"><p><label for="reference">Claim reference</label><input id="reference" autocomplete="off" placeholder="NT-1001"></p><button type="submit">Check</button></form>
+      <div id="answer" role="status"></div><h2>Sample claims</h2><ul id="samples"></ul>
+  </section></div>
+  <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+    <h2 id="assistant-heading">Ask the assistant</h2>
+    <p class="assistant-note">Your messages go to the AI provider in the settings below. If you write in an Indian script and use the free model, some replies also go to Sarvam to be translated.</p>
+    <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+    <div id="agent-app">
+      <div data-ns-slot="header"></div>
+      <div class="assistant-panels"><div data-ns-slot="chat"></div><div data-ns-slot="agents"></div></div>
+      <div data-ns-slot="settings"></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

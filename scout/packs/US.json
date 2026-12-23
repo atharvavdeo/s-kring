@@ -1,0 +1,2316 @@
+{
+ "country": "United States",
+ "cc": "US",
+ "language": "en",
+ "made": "2026-12-23",
+ "rules": [
+  {
+   "id": "US-cafe1091",
+   "version": 1,
+   "event": "death",
+   "payer": "Department of Veterans Affairs",
+   "title": "Accrued benefits",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"The person who should apply for this benefit depends on who paid for the expenses:\"",
+    "This may also matter: \"All unpaid creditors must sign the application, as well.\"",
+    "This may also matter: \"Lump sum accrued benefits include benefits that were withheld from a competent Veteran during hospital, institutional, or home care.\"",
+    "This may also matter: \"We require certain documents to support all applications for accrued benefits.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-cafe1091_1",
+      "is": true
+     },
+     "no": "The official page says: \"If we owed a beneficiary benefits at the time of their death\"",
+     "quotes": [
+      "If we owed a beneficiary benefits at the time of their death"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "apply for accrued benefits",
+     "from": "death_date",
+     "months": 12,
+     "quote": "You must apply for accrued benefits within 1 year of the beneficiary’s death."
+    },
+    {
+     "who": "you",
+     "say": "apply for lump sum accrued benefits",
+     "from": "death_date",
+     "months": 60,
+     "quote": "If you’re applying for lump sum accrued benefits, you must do so within 5 years of the Veteran’s death."
+    }
+   ],
+   "papers": [
+    "Application for D.I.C., Survivors Pension, and/or Accrued Benefits (VA Form 21P-534EZ)",
+    "Application for Dependency and Indemnity Compensation by Parent(s) (VA Form 21P-535)",
+    "Application for Accrued Amounts Due a Deceased Beneficiary (VA Form 21P-601)"
+   ],
+   "steps": [],
+   "source": {
+    "name": "Survivors Pension And D.I.C. | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+    "para": "If we owed a beneficiary benefits at the time of their death, you may be eligible to receive those benefits.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+      "hash": "a75af0ba8ad8ca4b"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/",
+      "hash": "fa876bd2f5fa546a"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/survivors-pension/",
+      "hash": "fa28d9b9e0d03ff4"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/medal-of-honor-pension-for-surviving-spouses/",
+      "hash": "45d129c130ad621f"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/accrued-benefits/",
+      "hash": "5900dbbf0359820b"
+     }
+    ],
+    "page_date": "2026-12-02",
+    "read_on": "2026-12-23",
+    "page_hash": "a75af0ba8ad8ca4b"
+   }
+  },
+  {
+   "id": "US-f9b5bad2",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind va.gov",
+   "title": "CHAMPVA benefits",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "US-f9b5bad2_1",
+        "is": true
+       },
+       {
+        "fact": "US-f9b5bad2_2",
+        "is": true
+       },
+       {
+        "fact": "US-f9b5bad2_3",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"You’re the surviving spouse or dependent child of a Veteran who died from a service-connected disability\" or \"You’re the surviving spouse or dependent child of a Veteran who was at the time of their death rated permanently and totally disabled from a service-connected disability\" or \"In certain cases, you’re the surviving spouse or dependent child of a service member who died in the line of duty, not due to misconduct\"",
+     "quotes": [
+      "You’re the surviving spouse or dependent child of a Veteran who died from a service-connected disability",
+      "You’re the surviving spouse or dependent child of a Veteran who was at the time of their death rated permanently and totally disabled from a service-connected disability",
+      "In certain cases, you’re the surviving spouse or dependent child of a service member who died in the line of duty, not due to misconduct"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-f9b5bad2_4",
+      "is": false
+     },
+     "no": "The official page says: \"If you’re eligible for or enrolled in TRICARE, you can’t get CHAMPVA benefits.\"",
+     "quotes": [
+      "If you’re eligible for or enrolled in TRICARE, you can’t get CHAMPVA benefits."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "To get more information, you can call us at 800-733-8387 (TTY: 711)."
+   ],
+   "source": {
+    "name": "Survivor Support And Benefits | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivors/",
+    "para": "You’re the surviving spouse or dependent child of a Veteran who died from a service-connected disability",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivors/",
+      "hash": "b1361cfd21cfe9fa"
+     }
+    ],
+    "page_date": "2026-12-14",
+    "read_on": "2026-12-23",
+    "page_hash": "b1361cfd21cfe9fa"
+   }
+  },
+  {
+   "id": "US-687a8af2",
+   "version": 1,
+   "event": "death",
+   "payer": "Department of Veterans Affairs",
+   "title": "Dependency and Indemnity Compensation (D.I.C.)",
+   "status": "draft",
+   "flags": [
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "This may also matter: \"You may be eligible for a higher monthly payment if you have 1 of these dependents:\"",
+    "This may also matter: \"A surviving spouse entitled to Dependency and Indemnity Compensation isn’t entitled to additional benefits for a child over age 18 who is receiving Dependency and Indemnity Compensation themself.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "US-687a8af2_1",
+        "is": true
+       },
+       {
+        "fact": "US-687a8af2_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"If you’re the surviving spouse, child, or parent of a service member who died in the line of duty\" or \"or the survivor of a Veteran who died from a service-related injury or illness\"",
+     "quotes": [
+      "If you’re the surviving spouse, child, or parent of a service member who died in the line of duty",
+      "or the survivor of a Veteran who died from a service-related injury or illness"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "Application for Dependency and Indemnity Compensation by a Surviving Spouse or Child (VA Form 21P-534a)",
+    "Application for D.I.C., Survivors Pension, and/or Accrued Benefits (VA Form 21P-534EZ)",
+    "Application for Dependency and Indemnity Compensation by Parent(s) (VA Form 21P-535)"
+   ],
+   "steps": [
+    "Use the QuickSubmit tool to upload your form online",
+    "Mail your form to this address",
+    "Go to a VA regional office and get help from a VA employee"
+   ],
+   "source": {
+    "name": "Survivors Pension And D.I.C. | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+    "para": "you may be able to get a tax-free monetary benefit called Dependency and Indemnity Compensation (D.I.C.)",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+      "hash": "a75af0ba8ad8ca4b"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/",
+      "hash": "fa876bd2f5fa546a"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/survivors-pension/",
+      "hash": "fa28d9b9e0d03ff4"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/medal-of-honor-pension-for-surviving-spouses/",
+      "hash": "45d129c130ad621f"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/accrued-benefits/",
+      "hash": "5900dbbf0359820b"
+     }
+    ],
+    "page_date": "2026-12-02",
+    "read_on": "2026-12-23",
+    "page_hash": "a75af0ba8ad8ca4b"
+   }
+  },
+  {
+   "id": "US-2e330980",
+   "version": 1,
+   "event": "death",
+   "payer": "Veterans Affairs",
+   "title": "Dependency and Indemnity Compensation (D.I.C.) for surviving eligible child",
+   "status": "draft",
+   "flags": [
+    "The second reader also found these amounts: 534.66, 970.81.",
+    "The second reader did not find: Are you under 18?",
+    "The second reader did not find: Are you between 18 and 23 and in a VA-approved school program?",
+    "The second reader did not find: Are you permanently unable to support yourself due to a disability that happened before age 18?",
+    "This may also matter: \"You’re an eligible child if you meet at least 1 of these requirements.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-2e330980_1",
+      "is": true
+     },
+     "no": "The official page says: \"when the Veteran doesn’t have a surviving spouse who’s eligible for Dependency and Indemnity Compensation\"",
+     "quotes": [
+      "when the Veteran doesn’t have a surviving spouse who’s eligible for Dependency and Indemnity Compensation"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "US-2e330980_2",
+         "is": true
+        },
+        {
+         "fact": "US-2e330980_3",
+         "is": true
+        },
+        {
+         "fact": "US-2e330980_4",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"You’re under 18\" or \"You’re between 18 and 23 and in a VA-approved school program\" or \"You’re permanently unable to support yourself due to a disability that happened before age 18 (we use the term “helpless child”)\"",
+     "quotes": [
+      "You’re under 18",
+      "You’re between 18 and 23 and in a VA-approved school program",
+      "You’re permanently unable to support yourself due to a disability that happened before age 18 (we use the term “helpless child”)"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "each additional eligible child in a family of 10 or more children, monthly: USD 265.16; each helpless child over 18, added monthly: USD 436.15",
+    "parts": [
+     {
+      "value": 265.16,
+      "currency": "USD",
+      "kind": "fixed",
+      "for": "each additional eligible child in a family of 10 or more children, monthly",
+      "quote": "For each additional eligible child in a family of 10 or more children, add $265.16."
+     },
+     {
+      "value": 436.15,
+      "currency": "USD",
+      "kind": "fixed",
+      "for": "each helpless child over 18, added monthly",
+      "quote": "For each helpless child over 18, add $436.15 to your monthly rate above."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Current D.I.C. Rates For Spouses And Dependents | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/",
+    "para": "Surviving eligible child of a Veteran, when the Veteran doesn’t have a surviving spouse who’s eligible for Dependency and Indemnity Compensation",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/",
+      "hash": "ee4c0f3176541cd4"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/past-rates-2025/",
+      "hash": "63855254a3730b7b"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/past-rates-2026/",
+      "hash": "6ebdd08e5bf3eb74"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/past-rates-2024/",
+      "hash": "14b3c30f6b5385b5"
+     }
+    ],
+    "page_date": "2026-12-15",
+    "read_on": "2026-12-23",
+    "page_hash": "ee4c0f3176541cd4"
+   }
+  },
+  {
+   "id": "US-d2170158",
+   "version": 1,
+   "event": "death",
+   "payer": "Veterans Affairs",
+   "title": "Dependency and Indemnity Compensation (D.I.C.) for surviving spouse",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-d2170158_1",
+      "is": true
+     },
+     "no": "The official page says: \"If you’re the surviving spouse of a Veteran\"",
+     "quotes": [
+      "If you’re the surviving spouse of a Veteran"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-d2170158_2",
+      "is": true
+     },
+     "no": "The official page says: \"Surviving spouse rates if the Veteran died on or after January 1, 1993\"",
+     "quotes": [
+      "Surviving spouse rates if the Veteran died on or after January 1, 1993"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "surviving spouse, monthly: USD 1,760.53",
+    "parts": [
+     {
+      "value": 1760.53,
+      "currency": "USD",
+      "kind": "fixed",
+      "for": "surviving spouse, monthly",
+      "quote": "Your monthly payment rate is: $1,760.53"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Current D.I.C. Rates For Spouses And Dependents | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/",
+    "para": "If you’re the surviving spouse of a Veteran",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/",
+      "hash": "ee4c0f3176541cd4"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/past-rates-2025/",
+      "hash": "63855254a3730b7b"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/past-rates-2026/",
+      "hash": "6ebdd08e5bf3eb74"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/past-rates-2024/",
+      "hash": "14b3c30f6b5385b5"
+     }
+    ],
+    "page_date": "2026-12-15",
+    "read_on": "2026-12-23",
+    "page_hash": "ee4c0f3176541cd4"
+   }
+  },
+  {
+   "id": "US-6d049446",
+   "version": 1,
+   "event": "death",
+   "payer": "Department of Veterans Affairs",
+   "title": "Higher Dependency and Indemnity Compensation payments for a surviving spouse with children",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-6d049446_1",
+      "is": true
+     },
+     "no": "The official page says: \"You’re the surviving spouse of a Veteran, and\"",
+     "quotes": [
+      "You’re the surviving spouse of a Veteran, and"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-6d049446_2",
+      "is": true
+     },
+     "no": "The official page says: \"You have 1 or more unmarried children (biological or adopted) under the age of 18, or under the age of 23 if attending school\"",
+     "quotes": [
+      "You have 1 or more unmarried children (biological or adopted) under the age of 18, or under the age of 23 if attending school"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Manage Dependents For Disability, Pension, Or D.I.C. Benefits | Veterans Affairs",
+    "url": "https://www.va.gov/manage-dependents/",
+    "para": "You may qualify for higher Dependency and Indemnity Compensation payments if both of these are true for you:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/manage-dependents/",
+      "hash": "62376eb672a9dd70"
+     }
+    ],
+    "page_date": "2026-11-30",
+    "read_on": "2026-12-23",
+    "page_hash": "62376eb672a9dd70"
+   }
+  },
+  {
+   "id": "US-1cf281dc",
+   "version": 1,
+   "event": "death",
+   "payer": "Social Security",
+   "title": "Social Security survivors benefits",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "The second reader did not find: Are you the widow or widower of the person who died?",
+    "The second reader did not find: Are you the widow or widower and age 60 or older?",
+    "The second reader did not find: Are you the widow or widower, age 50 or older, and disabled?",
+    "The second reader did not find: Are you the widow or widower of any age and caring for a child under age 16 or disabled before age 22?",
+    "The second reader did not find: Are you a child of the person who died?",
+    "The second reader did not find: Are you unmarried and under age 18?",
+    "The second reader did not find: Are you unmarried, under age 19, and still in school?",
+    "The second reader did not find: Are you unmarried, age 18 or older, and disabled before age 22?",
+    "The second reader did not find: Are you a parent of the person who died and did they provide at least one-half of your support?"
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "US-1cf281dc_1",
+         "is": true
+        },
+        {
+         "fact": "US-1cf281dc_2",
+         "is": true
+        },
+        {
+         "fact": "US-1cf281dc_3",
+         "is": true
+        },
+        {
+         "fact": "US-1cf281dc_4",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22\" or \"Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22\" or \"Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22\" or \"Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22\"",
+     "quotes": [
+      "Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22",
+      "Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22",
+      "Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22",
+      "Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "US-1cf281dc_5",
+         "is": true
+        },
+        {
+         "fact": "US-1cf281dc_6",
+         "is": true
+        },
+        {
+         "fact": "US-1cf281dc_7",
+         "is": true
+        },
+        {
+         "fact": "US-1cf281dc_8",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and\" or \"Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and\" or \"Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and\" or \"Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and\"",
+     "quotes": [
+      "Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and",
+      "Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and",
+      "Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and",
+      "Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "US-1cf281dc_9",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"Parents if you provided at least one-half of their support.\"",
+     "quotes": [
+      "Parents if you provided at least one-half of their support."
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "spouse or minor children, one-time lump sum: USD 255",
+    "parts": [
+     {
+      "value": 255,
+      "currency": "USD",
+      "kind": "fixed",
+      "for": "spouse or minor children, one-time lump sum",
+      "quote": "A special one-time lump sum payment of $255 may be made to your spouse or minor children."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Social Security survivors benefits - Glossary | HealthCare.gov",
+    "url": "https://www.healthcare.gov/glossary/social-security-survivors-benefits/",
+    "para": "Social Security benefits based on your record (if you should die) that are paid to your:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.healthcare.gov/glossary/social-security-survivors-benefits/",
+      "hash": "a17b3989ca6886c4"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "a17b3989ca6886c4"
+   }
+  },
+  {
+   "id": "US-9919e4eb",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind va.gov",
+   "title": "VA Survivors Pension",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-9919e4eb_1",
+      "is": true
+     },
+     "no": "The official page says: \"You may qualify if you’re the surviving spouse or unmarried dependent child of a wartime Veteran who meets certain income and net worth limits set by Congress.\"",
+     "quotes": [
+      "You may qualify if you’re the surviving spouse or unmarried dependent child of a wartime Veteran who meets certain income and net worth limits set by Congress."
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-9919e4eb_2",
+      "is": true
+     },
+     "no": "The official page says: \"who meets certain income and net worth limits set by Congress\"",
+     "quotes": [
+      "who meets certain income and net worth limits set by Congress"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Survivor Support And Benefits | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivors/",
+    "para": "You may qualify if you’re the surviving spouse or unmarried dependent child of a wartime Veteran who meets certain income and net worth limits set by Congress.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivors/",
+      "hash": "b1361cfd21cfe9fa"
+     }
+    ],
+    "page_date": "2026-12-14",
+    "read_on": "2026-12-23",
+    "page_hash": "b1361cfd21cfe9fa"
+   }
+  },
+  {
+   "id": "US-71a5f74b",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Department of Veterans Affairs",
+   "title": "Benefits for birth defects linked to Vietnam service",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"Note: This is not a complete list of covered birth defects.\"",
+    "This may also matter: \"And we don’t cover these birth defects if we determine they have a different cause, such as a family history of the condition.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-71a5f74b_1",
+      "is": true
+     },
+     "no": "The official page says: \"If your biological mother served in Vietnam\"",
+     "quotes": [
+      "If your biological mother served in Vietnam"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-71a5f74b_2",
+      "is": true
+     },
+     "no": "The official page says: \"and you have certain birth defects, you may be able to get compensation (payments), healthcare, and job training benefits\"",
+     "quotes": [
+      "and you have certain birth defects, you may be able to get compensation (payments), healthcare, and job training benefits"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Health And Disability Benefits For Family And Caregivers | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+    "para": "If your biological mother served in Vietnam and you have certain birth defects, you may be able to get compensation (payments), healthcare, and job training benefits.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+      "hash": "a24a238d14c25e2f"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/",
+      "hash": "3635fbd7f863f8fe"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/spina-bifida-agent-orange/",
+      "hash": "77ce4ee64d973ca3"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/children-of-women-vietnam-veterans/",
+      "hash": "5760da81f70165cf"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/champva/",
+      "hash": "cc60fdf02977f14a"
+     }
+    ],
+    "page_date": "2026-11-10",
+    "read_on": "2026-12-23",
+    "page_hash": "a24a238d14c25e2f"
+   }
+  },
+  {
+   "id": "US-174c64dc",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Department of Veterans Affairs",
+   "title": "CHAMPVA healthcare benefits",
+   "status": "draft",
+   "flags": [
+    "A condition could not be confirmed on the page.",
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "This may also matter: \"If you’re eligible for Medicare, you must have Medicare Part A and Part B in order to get or keep CHAMPVA benefits.\"",
+    "This may also matter: \"You don’t have other health insurance\"",
+    "This may also matter: \"If you get married before age 23, your benefits will end on the date of your marriage.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "US-174c64dc_1",
+        "is": true
+       },
+       {
+        "fact": "US-174c64dc_2",
+        "is": true
+       },
+       {
+        "fact": "US-174c64dc_3",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"You’re the spouse or dependent child of a Veteran who’s been rated permanently and totally disabled from a service-connected disability\" or \"You’re the surviving spouse or dependent child of a Veteran who died from a service-connected disability\" or \"You’re the surviving spouse or dependent child of a Veteran who was at the time of their death rated permanently and totally disabled from a service-connected disability\"",
+     "quotes": [
+      "You’re the spouse or dependent child of a Veteran who’s been rated permanently and totally disabled from a service-connected disability",
+      "You’re the surviving spouse or dependent child of a Veteran who died from a service-connected disability",
+      "You’re the surviving spouse or dependent child of a Veteran who was at the time of their death rated permanently and totally disabled from a service-connected disability"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-174c64dc_4",
+      "is": false
+     },
+     "no": "The official page says: \"If you’re eligible for or enrolled in TRICARE, you can’t get CHAMPVA benefits.\"",
+     "quotes": [
+      "If you’re eligible for or enrolled in TRICARE, you can’t get CHAMPVA benefits."
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-174c64dc_5",
+      "is": false
+     },
+     "no": "The official page says: \"If you’re the stepchild of a Veteran and you leave the Veteran’s household because of a divorce or remarriage, you no longer qualify for CHAMPVA.\"",
+     "quotes": [
+      "If you’re the stepchild of a Veteran and you leave the Veteran’s household because of a divorce or remarriage, you no longer qualify for CHAMPVA."
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-174c64dc_6",
+      "is": true
+     },
+     "no": "The official page says: \"If you’re enrolled in high school, college, or another educational institution, you can keep CHAMPVA benefits between ages 18 and 23.\"",
+     "quotes": [
+      "If you’re enrolled in high school, college, or another educational institution, you can keep CHAMPVA benefits between ages 18 and 23."
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-174c64dc_7",
+      "is": true
+     },
+     "no": "The official page says: \"If you’re permanently unable to support yourself due to a disability that happened before age 18, you can keep CHAMPVA benefits after age 18.\"",
+     "quotes": [
+      "If you’re permanently unable to support yourself due to a disability that happened before age 18, you can keep CHAMPVA benefits after age 18."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "You’ll need to fill out an Application for CHAMPVA Benefits (VA Form 10-10d).",
+    "A copy of the front and back of your health insurance card or Medicare card",
+    "Proof of Medicare ineligibility (if you’re age 65 or older and haven’t enrolled in Medicare)",
+    "a document called a “notice of disallowance” from the Social Security Administration",
+    "submit a copy of the child’s birth certificate"
+   ],
+   "steps": [
+    "You can apply online now.",
+    "Mail your completed application and supporting documents to this address:",
+    "Fax your completed application and supporting documents to ."
+   ],
+   "source": {
+    "name": "Health And Disability Benefits For Family And Caregivers | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+    "para": "CHAMPVA is a cost-sharing program. When you enroll in CHAMPVA, we share the cost of certain healthcare services and supplies with you.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+      "hash": "a24a238d14c25e2f"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/",
+      "hash": "3635fbd7f863f8fe"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/spina-bifida-agent-orange/",
+      "hash": "77ce4ee64d973ca3"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/children-of-women-vietnam-veterans/",
+      "hash": "5760da81f70165cf"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/champva/",
+      "hash": "cc60fdf02977f14a"
+     }
+    ],
+    "page_date": "2026-11-10",
+    "read_on": "2026-12-23",
+    "page_hash": "a24a238d14c25e2f"
+   }
+  },
+  {
+   "id": "US-d7cdd2ab",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind usa.gov",
+   "title": "FMLA leave",
+   "status": "draft",
+   "flags": [
+    "An amount could not be confirmed on the page.",
+    "This may also matter: \"You must work for a covered organization to take FMLA leave.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-d7cdd2ab_1",
+      "is": true
+     },
+     "no": "The official page says: \"Private organizations with at least 50 employees\"",
+     "quotes": [
+      "Private organizations with at least 50 employees"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-d7cdd2ab_2",
+      "is": true
+     },
+     "no": "The official page says: \"You've worked for your employer for at least 12 months.\"",
+     "quotes": [
+      "You've worked for your employer for at least 12 months."
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-d7cdd2ab_3",
+      "is": true
+     },
+     "no": "The official page says: \"You've worked at least 1250 hours for your employer in the last 12 months.\"",
+     "quotes": [
+      "You've worked at least 1250 hours for your employer in the last 12 months."
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-d7cdd2ab_4",
+      "is": true
+     },
+     "no": "The official page says: \"Your employer has 50 employees within 75 miles of your worksite.\"",
+     "quotes": [
+      "Your employer has 50 employees within 75 miles of your worksite."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "you may need to complete a certification and submit it to your employer to verify your reason for taking leave"
+   ],
+   "steps": [
+    "The first step in taking FMLA leave is notifying your employer.",
+    "They will let you know if you are eligible."
+   ],
+   "source": {
+    "name": "The Family and Medical Leave Act (FMLA) | USAGov",
+    "url": "https://www.usa.gov/family-leave-act",
+    "para": "FMLA allows up to 12 weeks of unpaid leave in a 12-month period for qualifying life events.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.usa.gov/family-leave-act",
+      "hash": "14e8d8334f8245fd"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "14e8d8334f8245fd"
+   }
+  },
+  {
+   "id": "US-82b0f982",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Department of Veterans Affairs",
+   "title": "Higher disability compensation payments for dependents",
+   "status": "draft",
+   "flags": [
+    "A deadline starts from something other than the event.",
+    "The two readers disagree on deadlines: 8 years from other against none.",
+    "This may also matter: \"After you get divorced, you’re not eligible for higher VA benefit payments anymore.\"",
+    "This may also matter: \"If your dependent child is 18 to 23 years old and stops attending school, we no longer consider them to be a dependent.\"",
+    "This may also matter: \"When your child turns 18, we’ll stop paying you higher VA benefit payments for a dependent child unless you tell us they’re attending school.\"",
+    "This may also matter: \"When your child graduates, we’ll stop paying you higher VA benefit payments for a dependent child.\"",
+    "This may also matter: \"If you don’t submit this form by the deadline, we’ll remove your dependents from your benefits.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions.",
+    "A time limit applies: \"You must confirm the status of your dependents every 8 years.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-82b0f982_1",
+      "is": true
+     },
+     "no": "The official page says: \"You’re eligible for VA disability compensation, and\"",
+     "quotes": [
+      "You’re eligible for VA disability compensation, and"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-82b0f982_2",
+      "is": true
+     },
+     "no": "The official page says: \"You have a combined disability rating of at least 30%\"",
+     "quotes": [
+      "You have a combined disability rating of at least 30%"
+     ]
+    },
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "US-82b0f982_3",
+        "is": true
+       },
+       {
+        "fact": "US-82b0f982_4",
+        "is": true
+       },
+       {
+        "fact": "US-82b0f982_5",
+        "is": true
+       },
+       {
+        "fact": "US-82b0f982_6",
+        "is": true
+       },
+       {
+        "fact": "US-82b0f982_7",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"A spouse (we recognize same-sex and common-law marriages)\" or \"A parent, if you’re directly caring for them and their income and net worth are below a certain amount\" or \"They’re under 18 years old, or\" or \"They’re between the ages of 18 and 23 years old and enrolled in school either full time or part time, or\" or \"They became permanently disabled before they turned 18\"",
+     "quotes": [
+      "A spouse (we recognize same-sex and common-law marriages)",
+      "A parent, if you’re directly caring for them and their income and net worth are below a certain amount",
+      "They’re under 18 years old, or",
+      "They’re between the ages of 18 and 23 years old and enrolled in school either full time or part time, or",
+      "They became permanently disabled before they turned 18"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "Use VA Form 21-0538 to confirm the status of your dependents (spouse or children) for your VA disability benefits.",
+    "First, fill out a Statement of Dependency of Parent(s) (VA Form 21P-509)."
+   ],
+   "steps": [
+    "You can file a claim for additional disability compensation for a dependent now if you have a combined disability rating of at least 30%.",
+    "Notify us right away by submitting a dependency claim",
+    "Then, mail your completed form to us at this address:"
+   ],
+   "source": {
+    "name": "Manage Dependents For Disability, Pension, Or D.I.C. Benefits | Veterans Affairs",
+    "url": "https://www.va.gov/manage-dependents/",
+    "para": "You may qualify for higher disability compensation payments if both of these are true for you:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/manage-dependents/",
+      "hash": "62376eb672a9dd70"
+     }
+    ],
+    "page_date": "2026-11-30",
+    "read_on": "2026-12-23",
+    "page_hash": "62376eb672a9dd70"
+   }
+  },
+  {
+   "id": "US-cd0206ac",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Department of Veterans Affairs",
+   "title": "Higher pension payments for dependents",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "US-cd0206ac_1",
+        "is": true
+       },
+       {
+        "fact": "US-cd0206ac_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"If you have a dependent child, their income and assets are within the limits to be eligible for pension benefits, or\" or \"If you’re married, you and your dependent spouse’s combined income and assets are within the limits to be eligible for pension benefits (you must report your spouse’s income and assets when you apply for pension benefits)\"",
+     "quotes": [
+      "If you have a dependent child, their income and assets are within the limits to be eligible for pension benefits, or",
+      "If you’re married, you and your dependent spouse’s combined income and assets are within the limits to be eligible for pension benefits (you must report your spouse’s income and assets when you apply for pension benefits)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-cd0206ac_3",
+      "is": false
+     },
+     "no": "The official page says: \"Note: You can’t add a parent as a dependent for pension benefits.\"",
+     "quotes": [
+      "Note: You can’t add a parent as a dependent for pension benefits."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Manage Dependents For Disability, Pension, Or D.I.C. Benefits | Veterans Affairs",
+    "url": "https://www.va.gov/manage-dependents/",
+    "para": "You may qualify for higher pension payments if 1 of these is true for you:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/manage-dependents/",
+      "hash": "62376eb672a9dd70"
+     }
+    ],
+    "page_date": "2026-11-30",
+    "read_on": "2026-12-23",
+    "page_hash": "62376eb672a9dd70"
+   }
+  },
+  {
+   "id": "US-6b755dbb",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Department of Veterans Affairs",
+   "title": "Program of Comprehensive Assistance for Family Caregivers",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-6b755dbb_1",
+      "is": true
+     },
+     "no": "The official page says: \"You’re the primary family caregiver for a Veteran with disabilities\"",
+     "quotes": [
+      "You’re the primary family caregiver for a Veteran with disabilities"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-6b755dbb_2",
+      "is": false
+     },
+     "no": "The official page says: \"You don’t have other health insurance\"",
+     "quotes": [
+      "You don’t have other health insurance"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "To find out if you qualify for CHAMPVA, you’ll need to apply for the Program of Comprehensive Assistance for Family Caregivers."
+   ],
+   "source": {
+    "name": "Health And Disability Benefits For Family And Caregivers | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+    "para": "Find out if you qualify for support and services as the family caregiver of a Veteran with a service-connected disability.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+      "hash": "a24a238d14c25e2f"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/",
+      "hash": "3635fbd7f863f8fe"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/spina-bifida-agent-orange/",
+      "hash": "77ce4ee64d973ca3"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/children-of-women-vietnam-veterans/",
+      "hash": "5760da81f70165cf"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/champva/",
+      "hash": "cc60fdf02977f14a"
+     }
+    ],
+    "page_date": "2026-11-10",
+    "read_on": "2026-12-23",
+    "page_hash": "a24a238d14c25e2f"
+   }
+  },
+  {
+   "id": "US-039ae1af",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Department of Veterans Affairs",
+   "title": "Spina bifida benefits for children of Veterans",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-039ae1af_1",
+      "is": true
+     },
+     "no": "The official page says: \"If you’re the child of a Veteran who served in Vietnam, Thailand, or in or near the Korean Demilitarized Zone (DMZ)\"",
+     "quotes": [
+      "If you’re the child of a Veteran who served in Vietnam, Thailand, or in or near the Korean Demilitarized Zone (DMZ)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "US-039ae1af_2",
+      "is": true
+     },
+     "no": "The official page says: \"and you have spina bifida, you may be able to get VA benefits\"",
+     "quotes": [
+      "and you have spina bifida, you may be able to get VA benefits"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Health And Disability Benefits For Family And Caregivers | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+    "para": "If you’re the child of a Veteran who served in Vietnam, Thailand, or in or near the Korean Demilitarized Zone (DMZ) and you have spina bifida, you may be able to get VA benefits.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+      "hash": "a24a238d14c25e2f"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/",
+      "hash": "3635fbd7f863f8fe"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/spina-bifida-agent-orange/",
+      "hash": "77ce4ee64d973ca3"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/children-of-women-vietnam-veterans/",
+      "hash": "5760da81f70165cf"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/champva/",
+      "hash": "cc60fdf02977f14a"
+     }
+    ],
+    "page_date": "2026-11-10",
+    "read_on": "2026-12-23",
+    "page_hash": "a24a238d14c25e2f"
+   }
+  },
+  {
+   "id": "US-6e157fa6",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Department of Veterans Affairs",
+   "title": "VA Aid and Attendance or Housebound benefits",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"If you qualify for 1 of these, we’ll add to the amount of your monthly Survivors Pension payment.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "US-6e157fa6_1",
+      "is": true
+     },
+     "no": "The official page says: \"If you get a VA Survivors Pension and you need help with daily activities or you’re housebound\"",
+     "quotes": [
+      "If you get a VA Survivors Pension and you need help with daily activities or you’re housebound"
+     ]
+    },
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "US-6e157fa6_2",
+        "is": true
+       },
+       {
+        "fact": "US-6e157fa6_3",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"If you get a VA Survivors Pension and you need help with daily activities or you’re housebound\" or \"If you get a VA Survivors Pension and you need help with daily activities or you’re housebound\"",
+     "quotes": [
+      "If you get a VA Survivors Pension and you need help with daily activities or you’re housebound",
+      "If you get a VA Survivors Pension and you need help with daily activities or you’re housebound"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "find out how to apply for extra VA pension benefits"
+   ],
+   "source": {
+    "name": "Survivors Pension And D.I.C. | Veterans Affairs",
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+    "para": "If you need help with daily activities or you’re housebound, you may also be eligible for VA Aid and Attendance or Housebound benefits.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+      "hash": "a75af0ba8ad8ca4b"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/",
+      "hash": "fa876bd2f5fa546a"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/survivors-pension/",
+      "hash": "fa28d9b9e0d03ff4"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/medal-of-honor-pension-for-surviving-spouses/",
+      "hash": "45d129c130ad621f"
+     },
+     {
+      "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/accrued-benefits/",
+      "hash": "5900dbbf0359820b"
+     }
+    ],
+    "page_date": "2026-12-02",
+    "read_on": "2026-12-23",
+    "page_hash": "a75af0ba8ad8ca4b"
+   }
+  }
+ ],
+ "facts": {
+  "death": {
+   "type": "yesno",
+   "label": "death",
+   "ask": "Has someone died?"
+  },
+  "US-cafe1091_1": {
+   "type": "yesno",
+   "label": "Did VA owe the beneficiary benefits at the time of their death",
+   "ask": "Did VA owe the beneficiary benefits at the time of their death?",
+   "find": "The official page says: \"If we owed a beneficiary benefits at the time of their death\""
+  },
+  "death_date": {
+   "type": "date",
+   "label": "Date of death",
+   "ask": "What date is on the death certificate?"
+  },
+  "US-f9b5bad2_1": {
+   "type": "yesno",
+   "label": "Are you the surviving spouse or dependent child of a Veteran who died from a service-connected disability",
+   "ask": "Are you the surviving spouse or dependent child of a Veteran who died from a service-connected disability?",
+   "find": "The official page says: \"You’re the surviving spouse or dependent child of a Veteran who died from a service-connected disability\""
+  },
+  "US-f9b5bad2_2": {
+   "type": "yesno",
+   "label": "Are you the surviving spouse or dependent child of a Veteran who was at the time of their death rated permanently and totally disabled from a service-connected disability",
+   "ask": "Are you the surviving spouse or dependent child of a Veteran who was at the time of their death rated permanently and totally disabled from a service-connected disability?",
+   "find": "The official page says: \"You’re the surviving spouse or dependent child of a Veteran who was at the time of their death rated permanently and totally disabled from a service-connected disability\""
+  },
+  "US-f9b5bad2_3": {
+   "type": "yesno",
+   "label": "In certain cases, are you the surviving spouse or dependent child of a service member who died in the line of duty, not due to misconduct",
+   "ask": "In certain cases, are you the surviving spouse or dependent child of a service member who died in the line of duty, not due to misconduct?",
+   "find": "The official page says: \"In certain cases, you’re the surviving spouse or dependent child of a service member who died in the line of duty, not due to misconduct\""
+  },
+  "US-f9b5bad2_4": {
+   "type": "yesno",
+   "label": "Are you eligible for or enrolled in TRICARE",
+   "ask": "Are you eligible for or enrolled in TRICARE?",
+   "find": "The official page says: \"If you’re eligible for or enrolled in TRICARE, you can’t get CHAMPVA benefits.\""
+  },
+  "US-687a8af2_1": {
+   "type": "yesno",
+   "label": "Are you the surviving spouse, child, or parent of a service member who died in the line of duty",
+   "ask": "Are you the surviving spouse, child, or parent of a service member who died in the line of duty?",
+   "find": "The official page says: \"If you’re the surviving spouse, child, or parent of a service member who died in the line of duty\""
+  },
+  "US-687a8af2_2": {
+   "type": "yesno",
+   "label": "Are you the survivor of a Veteran who died from a service-related injury or illness",
+   "ask": "Are you the survivor of a Veteran who died from a service-related injury or illness?",
+   "find": "The official page says: \"or the survivor of a Veteran who died from a service-related injury or illness\""
+  },
+  "US-2e330980_1": {
+   "type": "yesno",
+   "label": "Is the Veteran without a surviving spouse who is eligible for Dependency and Indemnity Compensation",
+   "ask": "Is the Veteran without a surviving spouse who is eligible for Dependency and Indemnity Compensation?",
+   "find": "The official page says: \"when the Veteran doesn’t have a surviving spouse who’s eligible for Dependency and Indemnity Compensation\""
+  },
+  "US-2e330980_2": {
+   "type": "yesno",
+   "label": "Are you under 18",
+   "ask": "Are you under 18?",
+   "find": "The official page says: \"You’re under 18\""
+  },
+  "US-2e330980_3": {
+   "type": "yesno",
+   "label": "Are you between 18 and 23 and in a VA-approved school program",
+   "ask": "Are you between 18 and 23 and in a VA-approved school program?",
+   "find": "The official page says: \"You’re between 18 and 23 and in a VA-approved school program\""
+  },
+  "US-2e330980_4": {
+   "type": "yesno",
+   "label": "Are you permanently unable to support yourself due to a disability that happened before age 18",
+   "ask": "Are you permanently unable to support yourself due to a disability that happened before age 18?",
+   "find": "The official page says: \"You’re permanently unable to support yourself due to a disability that happened before age 18 (we use the term “helpless child”)\""
+  },
+  "US-d2170158_1": {
+   "type": "yesno",
+   "label": "Are you the surviving spouse of the Veteran",
+   "ask": "Are you the surviving spouse of the Veteran?",
+   "find": "The official page says: \"If you’re the surviving spouse of a Veteran\""
+  },
+  "US-d2170158_2": {
+   "type": "yesno",
+   "label": "Did the Veteran die on or after January 1, 1993",
+   "ask": "Did the Veteran die on or after January 1, 1993?",
+   "find": "The official page says: \"Surviving spouse rates if the Veteran died on or after January 1, 1993\""
+  },
+  "US-6d049446_1": {
+   "type": "yesno",
+   "label": "Are you the surviving spouse of a Veteran",
+   "ask": "Are you the surviving spouse of a Veteran?",
+   "find": "The official page says: \"You’re the surviving spouse of a Veteran, and\""
+  },
+  "US-6d049446_2": {
+   "type": "yesno",
+   "label": "Do you have one or more unmarried children (biological or adopted) under the age of 18, or under the age of 23 if attending school",
+   "ask": "Do you have one or more unmarried children (biological or adopted) under the age of 18, or under the age of 23 if attending school?",
+   "find": "The official page says: \"You have 1 or more unmarried children (biological or adopted) under the age of 18, or under the age of 23 if attending school\""
+  },
+  "US-1cf281dc_1": {
+   "type": "yesno",
+   "label": "Are you the widow or widower of the person who died",
+   "ask": "Are you the widow or widower of the person who died?",
+   "find": "The official page says: \"Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22\""
+  },
+  "US-1cf281dc_2": {
+   "type": "yesno",
+   "label": "Are you the widow or widower and age 60 or older",
+   "ask": "Are you the widow or widower and age 60 or older?",
+   "find": "The official page says: \"Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22\""
+  },
+  "US-1cf281dc_3": {
+   "type": "yesno",
+   "label": "Are you the widow or widower, age 50 or older, and disabled",
+   "ask": "Are you the widow or widower, age 50 or older, and disabled?",
+   "find": "The official page says: \"Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22\""
+  },
+  "US-1cf281dc_4": {
+   "type": "yesno",
+   "label": "Are you the widow or widower of any age and caring for a child under age 16 or disabled before age 22",
+   "ask": "Are you the widow or widower of any age and caring for a child under age 16 or disabled before age 22?",
+   "find": "The official page says: \"Widow/widower age 60 or older, 50 or older if disabled, or any age if caring for a child under age 16 or disabled before age 22\""
+  },
+  "US-1cf281dc_5": {
+   "type": "yesno",
+   "label": "Are you a child of the person who died",
+   "ask": "Are you a child of the person who died?",
+   "find": "The official page says: \"Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and\""
+  },
+  "US-1cf281dc_6": {
+   "type": "yesno",
+   "label": "Are you unmarried and under age 18",
+   "ask": "Are you unmarried and under age 18?",
+   "find": "The official page says: \"Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and\""
+  },
+  "US-1cf281dc_7": {
+   "type": "yesno",
+   "label": "Are you unmarried, under age 19, and still in school",
+   "ask": "Are you unmarried, under age 19, and still in school?",
+   "find": "The official page says: \"Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and\""
+  },
+  "US-1cf281dc_8": {
+   "type": "yesno",
+   "label": "Are you unmarried, age 18 or older, and disabled before age 22",
+   "ask": "Are you unmarried, age 18 or older, and disabled before age 22?",
+   "find": "The official page says: \"Children, if they are unmarried and under age 18, under 19 but still in school, or 18 or older but disabled before age 22; and\""
+  },
+  "US-1cf281dc_9": {
+   "type": "yesno",
+   "label": "Are you a parent of the person who died and did they provide at least one-half of your support",
+   "ask": "Are you a parent of the person who died and did they provide at least one-half of your support?",
+   "find": "The official page says: \"Parents if you provided at least one-half of their support.\""
+  },
+  "US-9919e4eb_1": {
+   "type": "yesno",
+   "label": "Are you the surviving spouse or unmarried dependent child of a wartime Veteran",
+   "ask": "Are you the surviving spouse or unmarried dependent child of a wartime Veteran?",
+   "find": "The official page says: \"You may qualify if you’re the surviving spouse or unmarried dependent child of a wartime Veteran who meets certain income and net worth limits set by Congress.\""
+  },
+  "US-9919e4eb_2": {
+   "type": "yesno",
+   "label": "Does the wartime Veteran meet the income and net worth limits set by Congress",
+   "ask": "Does the wartime Veteran meet the income and net worth limits set by Congress?",
+   "find": "The official page says: \"who meets certain income and net worth limits set by Congress\""
+  },
+  "hospital": {
+   "type": "yesno",
+   "label": "hospital",
+   "ask": "Is or was someone ill, hurt or in hospital?"
+  },
+  "US-71a5f74b_1": {
+   "type": "yesno",
+   "label": "Did your biological mother serve in Vietnam",
+   "ask": "Did your biological mother serve in Vietnam?",
+   "find": "The official page says: \"If your biological mother served in Vietnam\""
+  },
+  "US-71a5f74b_2": {
+   "type": "yesno",
+   "label": "Do you have certain birth defects",
+   "ask": "Do you have certain birth defects?",
+   "find": "The official page says: \"and you have certain birth defects, you may be able to get compensation (payments), healthcare, and job training benefits\""
+  },
+  "US-174c64dc_1": {
+   "type": "yesno",
+   "label": "Are you the spouse or dependent child of a Veteran rated permanently and totally disabled from a service-connected disability",
+   "ask": "Are you the spouse or dependent child of a Veteran rated permanently and totally disabled from a service-connected disability?",
+   "find": "The official page says: \"You’re the spouse or dependent child of a Veteran who’s been rated permanently and totally disabled from a service-connected disability\""
+  },
+  "US-174c64dc_2": {
+   "type": "yesno",
+   "label": "Are you the surviving spouse or dependent child of a Veteran who died from a service-connected disability",
+   "ask": "Are you the surviving spouse or dependent child of a Veteran who died from a service-connected disability?",
+   "find": "The official page says: \"You’re the surviving spouse or dependent child of a Veteran who died from a service-connected disability\""
+  },
+  "US-174c64dc_3": {
+   "type": "yesno",
+   "label": "Are you the surviving spouse or dependent child of a Veteran who was rated permanently and totally disabled at the time of their death",
+   "ask": "Are you the surviving spouse or dependent child of a Veteran who was rated permanently and totally disabled at the time of their death?",
+   "find": "The official page says: \"You’re the surviving spouse or dependent child of a Veteran who was at the time of their death rated permanently and totally disabled from a service-connected disability\""
+  },
+  "US-174c64dc_4": {
+   "type": "yesno",
+   "label": "Are you eligible for or enrolled in TRICARE",
+   "ask": "Are you eligible for or enrolled in TRICARE?",
+   "find": "The official page says: \"If you’re eligible for or enrolled in TRICARE, you can’t get CHAMPVA benefits.\""
+  },
+  "US-174c64dc_5": {
+   "type": "yesno",
+   "label": "If you are a stepchild of the Veteran, have you left the Veteran’s household because of a divorce or remarriage",
+   "ask": "If you are a stepchild of the Veteran, have you left the Veteran’s household because of a divorce or remarriage?",
+   "find": "The official page says: \"If you’re the stepchild of a Veteran and you leave the Veteran’s household because of a divorce or remarriage, you no longer qualify for CHAMPVA.\""
+  },
+  "US-174c64dc_6": {
+   "type": "yesno",
+   "label": "If you are a dependent child aged 18 to 23, are you enrolled in high school, college, or another educational institution",
+   "ask": "If you are a dependent child aged 18 to 23, are you enrolled in high school, college, or another educational institution?",
+   "find": "The official page says: \"If you’re enrolled in high school, college, or another educational institution, you can keep CHAMPVA benefits between ages 18 and 23.\""
+  },
+  "US-174c64dc_7": {
+   "type": "yesno",
+   "label": "If you are a dependent child aged 18 or older, are you permanently unable to support yourself due to a disability that happened before age 18",
+   "ask": "If you are a dependent child aged 18 or older, are you permanently unable to support yourself due to a disability that happened before age 18?",
+   "find": "The official page says: \"If you’re permanently unable to support yourself due to a disability that happened before age 18, you can keep CHAMPVA benefits after age 18.\""
+  },
+  "US-d7cdd2ab_1": {
+   "type": "yesno",
+   "label": "Do you work for a private organization with at least 50 employees, a government agency, or a public or private elementary or secondary school",
+   "ask": "Do you work for a private organization with at least 50 employees, a government agency, or a public or private elementary or secondary school?",
+   "find": "The official page says: \"Private organizations with at least 50 employees\""
+  },
+  "US-d7cdd2ab_2": {
+   "type": "yesno",
+   "label": "Have you worked for your employer for at least 12 months",
+   "ask": "Have you worked for your employer for at least 12 months?",
+   "find": "The official page says: \"You've worked for your employer for at least 12 months.\""
+  },
+  "US-d7cdd2ab_3": {
+   "type": "yesno",
+   "label": "Have you worked at least 1250 hours for your employer in the last 12 months",
+   "ask": "Have you worked at least 1250 hours for your employer in the last 12 months?",
+   "find": "The official page says: \"You've worked at least 1250 hours for your employer in the last 12 months.\""
+  },
+  "US-d7cdd2ab_4": {
+   "type": "yesno",
+   "label": "Does your employer have 50 employees within 75 miles of your worksite",
+   "ask": "Does your employer have 50 employees within 75 miles of your worksite?",
+   "find": "The official page says: \"Your employer has 50 employees within 75 miles of your worksite.\""
+  },
+  "US-82b0f982_1": {
+   "type": "yesno",
+   "label": "Are you eligible for VA disability compensation",
+   "ask": "Are you eligible for VA disability compensation?",
+   "find": "The official page says: \"You’re eligible for VA disability compensation, and\""
+  },
+  "US-82b0f982_2": {
+   "type": "yesno",
+   "label": "Do you have a combined disability rating of at least 30%",
+   "ask": "Do you have a combined disability rating of at least 30%?",
+   "find": "The official page says: \"You have a combined disability rating of at least 30%\""
+  },
+  "US-82b0f982_3": {
+   "type": "yesno",
+   "label": "Do you have a spouse, a dependent parent, or an unmarried dependent child",
+   "ask": "Do you have a spouse, a dependent parent, or an unmarried dependent child?",
+   "find": "The official page says: \"A spouse (we recognize same-sex and common-law marriages)\""
+  },
+  "US-82b0f982_4": {
+   "type": "yesno",
+   "label": "Is the parent you are directly caring for below the income and net worth limits",
+   "ask": "Is the parent you are directly caring for below the income and net worth limits?",
+   "find": "The official page says: \"A parent, if you’re directly caring for them and their income and net worth are below a certain amount\""
+  },
+  "US-82b0f982_5": {
+   "type": "yesno",
+   "label": "Is your unmarried child under 18 years old",
+   "ask": "Is your unmarried child under 18 years old?",
+   "find": "The official page says: \"They’re under 18 years old, or\""
+  },
+  "US-82b0f982_6": {
+   "type": "yesno",
+   "label": "Is your unmarried child between 18 and 23 years old and enrolled in school full time or part time",
+   "ask": "Is your unmarried child between 18 and 23 years old and enrolled in school full time or part time?",
+   "find": "The official page says: \"They’re between the ages of 18 and 23 years old and enrolled in school either full time or part time, or\""
+  },
+  "US-82b0f982_7": {
+   "type": "yesno",
+   "label": "Did your unmarried child become permanently disabled before turning 18",
+   "ask": "Did your unmarried child become permanently disabled before turning 18?",
+   "find": "The official page says: \"They became permanently disabled before they turned 18\""
+  },
+  "US-cd0206ac_1": {
+   "type": "yesno",
+   "label": "Is your dependent child's income and assets within the limits to be eligible for pension benefits",
+   "ask": "Is your dependent child's income and assets within the limits to be eligible for pension benefits?",
+   "find": "The official page says: \"If you have a dependent child, their income and assets are within the limits to be eligible for pension benefits, or\""
+  },
+  "US-cd0206ac_2": {
+   "type": "yesno",
+   "label": "Are you married and are you and your spouse's combined income and assets within the limits to be eligible for pension benefits",
+   "ask": "Are you married and are you and your spouse's combined income and assets within the limits to be eligible for pension benefits?",
+   "find": "The official page says: \"If you’re married, you and your dependent spouse’s combined income and assets are within the limits to be eligible for pension benefits (you must report your spouse’s income and assets when you apply for pension benefits)\""
+  },
+  "US-cd0206ac_3": {
+   "type": "yesno",
+   "label": "Are you trying to add a parent as a dependent for pension benefits",
+   "ask": "Are you trying to add a parent as a dependent for pension benefits?",
+   "find": "The official page says: \"Note: You can’t add a parent as a dependent for pension benefits.\""
+  },
+  "US-6b755dbb_1": {
+   "type": "yesno",
+   "label": "Are you the primary family caregiver for a Veteran with disabilities",
+   "ask": "Are you the primary family caregiver for a Veteran with disabilities?",
+   "find": "The official page says: \"You’re the primary family caregiver for a Veteran with disabilities\""
+  },
+  "US-6b755dbb_2": {
+   "type": "yesno",
+   "label": "Do you have other health insurance",
+   "ask": "Do you have other health insurance?",
+   "find": "The official page says: \"You don’t have other health insurance\""
+  },
+  "US-039ae1af_1": {
+   "type": "yesno",
+   "label": "Are you the child of a Veteran who served in Vietnam, Thailand, or in or near the Korean Demilitarized Zone (DMZ)",
+   "ask": "Are you the child of a Veteran who served in Vietnam, Thailand, or in or near the Korean Demilitarized Zone (DMZ)?",
+   "find": "The official page says: \"If you’re the child of a Veteran who served in Vietnam, Thailand, or in or near the Korean Demilitarized Zone (DMZ)\""
+  },
+  "US-039ae1af_2": {
+   "type": "yesno",
+   "label": "Do you have spina bifida",
+   "ask": "Do you have spina bifida?",
+   "find": "The official page says: \"and you have spina bifida, you may be able to get VA benefits\""
+  },
+  "US-6e157fa6_1": {
+   "type": "yesno",
+   "label": "Do you get a VA Survivors Pension",
+   "ask": "Do you get a VA Survivors Pension?",
+   "find": "The official page says: \"If you get a VA Survivors Pension and you need help with daily activities or you’re housebound\""
+  },
+  "US-6e157fa6_2": {
+   "type": "yesno",
+   "label": "Do you need help with daily activities",
+   "ask": "Do you need help with daily activities?",
+   "find": "The official page says: \"If you get a VA Survivors Pension and you need help with daily activities or you’re housebound\""
+  },
+  "US-6e157fa6_3": {
+   "type": "yesno",
+   "label": "Are you housebound",
+   "ask": "Are you housebound?",
+   "find": "The official page says: \"If you get a VA Survivors Pension and you need help with daily activities or you’re housebound\""
+  }
+ },
+ "listed": [
+  "naic.org",
+  "unclaimed.org"
+ ],
+ "basis": {
+  "naic.org": "Wikidata Q6970687",
+  "unclaimed.org": "linked from https://www.usa.gov/unclaimed-money"
+ },
+ "leads": [
+  {
+   "title": "Workers' compensation",
+   "event": "hospital",
+   "url": "https://www.usa.gov/workers-compensation",
+   "quote": "Workers' compensation (workers’ comp) can help you if you experience a job-related injury or illness."
+  },
+  {
+   "title": "Benefits to dependents",
+   "event": "death",
+   "url": "https://www.usa.gov/workers-compensation",
+   "quote": "Benefits to dependents if a worker dies due to a work-related injury or illness"
+  },
+  {
+   "title": "Burial in a national cemetery",
+   "event": "death",
+   "url": "https://www.usa.gov/burial-survivor-benefits",
+   "quote": "The Department of Veterans Affairs (VA) allows qualifying veterans to be buried in national cemeteries."
+  },
+  {
+   "title": "Military funeral honors",
+   "event": "death",
+   "url": "https://www.usa.gov/burial-survivor-benefits",
+   "quote": "Learn how the military can honor a veteran at their funeral, and find out how to get a military grave marker."
+  },
+  {
+   "title": "Veterans burial allowance",
+   "event": "death",
+   "url": "https://www.usa.gov/burial-survivor-benefits",
+   "quote": "A veterans burial allowance helps pay for transportation, funeral, and burial costs for an eligible veteran."
+  },
+  {
+   "title": "One-time accrued benefits payment",
+   "event": "death",
+   "url": "https://www.va.gov/resources/the-pact-act-and-your-va-benefits/",
+   "quote": "A one-time accrued benefits payment."
+  },
+  {
+   "title": "Dependency and Indemnity Compensation (D.I.C.)",
+   "event": "death",
+   "url": "https://www.va.gov/resources/the-pact-act-and-your-va-benefits/",
+   "quote": "A monthly Dependency and Indemnity Compensation (D.I.C.) payment."
+  },
+  {
+   "title": "Survivors Pension",
+   "event": "death",
+   "url": "https://www.va.gov/resources/the-pact-act-and-your-va-benefits/",
+   "quote": "A Survivors Pension."
+  },
+  {
+   "title": "Burial benefits and memorial items",
+   "event": "death",
+   "url": "https://www.va.gov/resources/the-pact-act-and-your-va-benefits/",
+   "quote": "Burial benefits and memorial items such as a gravesite in a VA national cemetery or a free headstone, marker, or medallion."
+  },
+  {
+   "title": "Burial allowance",
+   "event": "death",
+   "url": "https://www.va.gov/resources/the-pact-act-and-your-va-benefits/",
+   "quote": "A burial allowance to help with the Veteran’s burial and funeral costs."
+  },
+  {
+   "title": "CHAMPVA health care",
+   "event": "hospital",
+   "url": "https://www.va.gov/resources/the-pact-act-and-your-va-benefits/",
+   "quote": "Health care through the Civilian Health and Medical Program of the Department of Veterans Affairs (CHAMPVA)."
+  },
+  {
+   "title": "Medal of Honor Pension",
+   "event": "death",
+   "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+   "quote": "If you’re the surviving spouse of a Medal of Honor recipient, you may be eligible for tax-free monthly payments through the Medal of Honor Pension."
+  },
+  {
+   "title": "Beneficiary Financial Counseling Service",
+   "event": "death",
+   "url": "https://www.va.gov/family-and-caregiver-benefits/survivors/",
+   "quote": "If you’re a beneficiary of a VA life insurance policy, you can get free financial counseling through the Beneficiary Financial Counseling Service."
+  },
+  {
+   "title": "Month-of-death benefits",
+   "event": "death",
+   "url": "https://www.va.gov/family-and-caregiver-benefits/survivors/",
+   "quote": "We’ll pay you month-of-death benefits for the VA disability compensation or pension benefits that the Veteran was receiving at the time of their death."
+  },
+  {
+   "title": "Accrued benefits",
+   "event": "death",
+   "url": "https://www.va.gov/family-and-caregiver-benefits/survivors/",
+   "quote": "Accrued benefits are benefits that we owed a beneficiary at the time of their death."
+  },
+  {
+   "title": "Camp Lejeune Family Member Program",
+   "event": "hospital",
+   "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+   "quote": "If your family lived at Camp Lejeune or Marine Corps Air Station (MCAS) New River, North Carolina, we may pay for or reimburse certain healthcare costs."
+  },
+  {
+   "title": "Separate Dependency and Indemnity Compensation payments for surviving children and parents",
+   "event": "death",
+   "url": "https://www.va.gov/manage-dependents/",
+   "quote": "Surviving children and parents of Veterans may also be eligible for their own separate Dependency and Indemnity Compensation payments."
+  }
+ ],
+ "report": {
+  "country": "United States",
+  "cc": "US",
+  "started": "2026-12-23T12:44:08.432Z",
+  "sites": [],
+  "refused": [
+   {
+    "url": "https://www.dol.gov/agencies/owcp",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ssa.gov/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.medicaid.gov/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.dol.gov/agencies/whd",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ssa.gov/benefits/survivors/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://content.naic.org/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.dol.gov/agencies/whd/fmla",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ssa.gov/benefits/disability/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://content.naic.org/consumer",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.usa.gov/after-a-death",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ssa.gov/benefits/retirement/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://content.naic.org/index.htm",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://militarypay.defense.gov/Benefits/Survivor-Benefit-Program/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ssa.gov/apply?benefits=disability&age=adult",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ssa.gov/benefits/disability/apply-child.html",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ssa.gov/benefits/disability/family.html",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ssa.gov/redbook/eng/overview-disability.htm",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.dol.gov/agencies/owcp",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.ssa.gov/benefits/survivors/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.dol.gov/agencies/owcp/wc",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://unblock.federalregister.gov/",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.ssa.gov/benefits/disability/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://unclaimed.org/zh/naupa-membership-benefits/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://unclaimed.org/es/cle-unclaimed-property-a-legal-overview/",
+    "why": "Ignoring non-200 response"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/",
+    "title": "Current D.I.C. Rates For Spouses And Dependents | Veterans Affairs",
+    "kind": "government",
+    "dated": "2026-12-15",
+    "hash": "ee4c0f3176541cd4",
+    "cut": true,
+    "sent": 8875,
+    "of": 39640,
+    "schemes": 2
+   },
+   {
+    "url": "https://www.usa.gov/workers-compensation",
+    "title": "Workers' compensation | USAGov",
+    "kind": "government",
+    "dated": null,
+    "hash": "01fde37366d93ba2",
+    "cut": false,
+    "sent": 1171,
+    "of": 1171,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.usa.gov/family-leave-act",
+    "title": "The Family and Medical Leave Act (FMLA) | USAGov",
+    "kind": "government",
+    "dated": null,
+    "hash": "14e8d8334f8245fd",
+    "cut": false,
+    "sent": 3531,
+    "of": 3531,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivors/",
+    "title": "Survivor Support And Benefits | Veterans Affairs",
+    "kind": "government",
+    "dated": "2026-12-14",
+    "hash": "b1361cfd21cfe9fa",
+    "cut": true,
+    "sent": 8967,
+    "of": 11904,
+    "schemes": 3
+   },
+   {
+    "url": "https://www.usa.gov/labor-laws",
+    "title": "Labor laws and worker protection | USAGov",
+    "kind": "government",
+    "dated": null,
+    "hash": "04f6e10f21f95517",
+    "cut": false,
+    "sent": 1241,
+    "of": 1241,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+    "title": "Health And Disability Benefits For Family And Caregivers | Veterans Affairs",
+    "kind": "government",
+    "dated": "2026-11-10",
+    "hash": "a24a238d14c25e2f",
+    "cut": true,
+    "sent": 8929,
+    "of": 29105,
+    "schemes": 4
+   },
+   {
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+    "title": "Survivors Pension And D.I.C. | Veterans Affairs",
+    "kind": "government",
+    "dated": "2026-12-02",
+    "hash": "a75af0ba8ad8ca4b",
+    "cut": true,
+    "sent": 8892,
+    "of": 25508,
+    "schemes": 4
+   },
+   {
+    "url": "https://www.cms.gov/medicare/health-drug-plans/medigap",
+    "title": "Medigap (Medicare Supplement Health Insurance) | CMS",
+    "kind": "government",
+    "dated": null,
+    "hash": "e021688534e3db11",
+    "cut": false,
+    "sent": 7635,
+    "of": 7635,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/parent-rates/",
+    "title": "Current D.I.C. Rates For Parents | Veterans Affairs",
+    "kind": "government",
+    "dated": "2026-12-16",
+    "hash": "b332b9d80b30f489",
+    "cut": true,
+    "sent": 8632,
+    "of": 65865,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.healthcare.gov/medicaid-chip/transfer-to-marketplace/",
+    "title": "Apply for Marketplace coverage if you lost of were denied Medicaid or CHIP | HealthCare.gov",
+    "kind": "government",
+    "dated": null,
+    "hash": "cf499764ee4d0956",
+    "cut": false,
+    "sent": 8921,
+    "of": 8921,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.va.gov/resources/the-pact-act-and-your-va-benefits/",
+    "title": "The PACT Act And Your VA Benefits | Veterans Affairs",
+    "kind": "government",
+    "dated": "2026-06-02",
+    "hash": "131b0b0af1191d95",
+    "cut": true,
+    "sent": 8467,
+    "of": 14395,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.cms.gov/",
+    "title": "Home - Centers for Medicare & Medicaid Services | CMS",
+    "kind": "government",
+    "dated": null,
+    "hash": "7e148229c5a9fad9",
+    "cut": false,
+    "sent": 4592,
+    "of": 4592,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.va.gov/manage-dependents/",
+    "title": "Manage Dependents For Disability, Pension, Or D.I.C. Benefits | Veterans Affairs",
+    "kind": "government",
+    "dated": "2026-11-30",
+    "hash": "62376eb672a9dd70",
+    "cut": true,
+    "sent": 8832,
+    "of": 16876,
+    "schemes": 3
+   },
+   {
+    "url": "https://www.healthcare.gov/medicaid-chip/medicaid-expansion-and-you/",
+    "title": "Medicaid expansion & what it means for you | HealthCare.gov",
+    "kind": "government",
+    "dated": null,
+    "hash": "5d59999b135f0d47",
+    "cut": false,
+    "sent": 6547,
+    "of": 6547,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.healthcare.gov/glossary/social-security-survivors-benefits/",
+    "title": "Social Security survivors benefits - Glossary | HealthCare.gov",
+    "kind": "government",
+    "dated": null,
+    "hash": "a17b3989ca6886c4",
+    "cut": false,
+    "sent": 616,
+    "of": 616,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.usa.gov/medicare",
+    "title": "How and when to apply for Medicare | USAGov",
+    "kind": "government",
+    "dated": null,
+    "hash": "4f14e32525334f36",
+    "cut": false,
+    "sent": 2423,
+    "of": 2423,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.healthcare.gov/medicaid-chip/cancelling-marketplace-plan/",
+    "title": "Changing from Marketplace to Medicaid or CHIP | HealthCare.gov",
+    "kind": "government",
+    "dated": null,
+    "hash": "74ff5ef39fd929e2",
+    "cut": false,
+    "sent": 6557,
+    "of": 6557,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.usa.gov/burial-survivor-benefits",
+    "title": "Veterans burial and survivor benefits | USAGov",
+    "kind": "government",
+    "dated": null,
+    "hash": "8e8d1c08d805edca",
+    "cut": false,
+    "sent": 882,
+    "of": 882,
+    "schemes": 0
+   }
+  ],
+  "dropped": [
+   {
+    "url": "https://www.usa.gov/family-leave-act",
+    "title": "FMLA leave",
+    "why": "no currency",
+    "what": "amount",
+    "quote": "up to 12 weeks of unpaid leave in a 12-month period"
+   },
+   {
+    "url": "https://www.va.gov/family-and-caregiver-benefits/health-and-disability/",
+    "title": "CHAMPVA healthcare benefits",
+    "why": "the question has a number that the quote lacks",
+    "what": "condition",
+    "quote": "If you’re eligible for Medicare, you must have Medicare Part A and Part B in order to get or keep CHAMPVA benefits."
+   },
+   {
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivors/",
+    "title": "Dependency and Indemnity Compensation (D.I.C.)",
+    "why": "same payment as US-687a8af2"
+   },
+   {
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/",
+    "title": "VA Survivors Pension",
+    "why": "same payment as US-9919e4eb"
+   },
+   {
+    "url": "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/parent-rates/",
+    "title": "Parents' Dependency and Indemnity Compensation (DIC)",
+    "why": "same payment as US-687a8af2"
+   }
+  ],
+  "notes": [],
+  "forum": [
+   {
+    "title": "Will my children owe taxes on my life insurance proceeds?",
+    "url": "https://money.stackexchange.com/questions/3395/will-my-children-owe-taxes-on-my-life-insurance-proceeds"
+   },
+   {
+    "title": "Economic viability of surviving the death of a sole provider leaving a $500k inheritance?",
+    "url": "https://money.stackexchange.com/questions/102116/economic-viability-of-surviving-the-death-of-a-sole-provider-leaving-a-500k-inh"
+   },
+   {
+    "title": "Only my husband&#39;s name is on the car title. How can I protect my ownership in case of divorce or death?",
+    "url": "https://money.stackexchange.com/questions/62734/only-my-husbands-name-is-on-the-car-title-how-can-i-protect-my-ownership-in-ca"
+   },
+   {
+    "title": "Who does the money go to if &quot;everyone&quot; in a family dies?",
+    "url": "https://money.stackexchange.com/questions/120264/who-does-the-money-go-to-if-everyone-in-a-family-dies"
+   },
+   {
+    "title": "Is the beneficiary of life insurance responsible for the debt?",
+    "url": "https://money.stackexchange.com/questions/77264/is-the-beneficiary-of-life-insurance-responsible-for-the-debt"
+   },
+   {
+    "title": "What power do I have as a driver if my interstate route is blocked by a protest?",
+    "url": "https://law.stackexchange.com/questions/15190/what-power-do-i-have-as-a-driver-if-my-interstate-route-is-blocked-by-a-protest"
+   },
+   {
+    "title": "How to protect assets from being passed to a beneficiary in a will when they are likely to die soon also",
+    "url": "https://law.stackexchange.com/questions/47048/how-to-protect-assets-from-being-passed-to-a-beneficiary-in-a-will-when-they-are"
+   },
+   {
+    "title": "Is it illegal to market a product as if it would protect against something, while never making explicit claims?",
+    "url": "https://law.stackexchange.com/questions/58996/is-it-illegal-to-market-a-product-as-if-it-would-protect-against-something-whil"
+   },
+   {
+    "title": "In the US, if a person is shot by the police, who is legally responsible for the cost of treatment?",
+    "url": "https://law.stackexchange.com/questions/114698/in-the-us-if-a-person-is-shot-by-the-police-who-is-legally-responsible-for-the"
+   },
+   {
+    "title": "Is homicide by misadventure illegal?",
+    "url": "https://law.stackexchange.com/questions/79190/is-homicide-by-misadventure-illegal"
+   },
+   {
+    "title": "Tenant claims they paid rent in cash and that it was stolen from a mailbox. What should I do?",
+    "url": "https://money.stackexchange.com/questions/71362/tenant-claims-they-paid-rent-in-cash-and-that-it-was-stolen-from-a-mailbox-what"
+   },
+   {
+    "title": "Why does Geico ask me not to reveal the limits of my liability coverage in case of a car accident?",
+    "url": "https://money.stackexchange.com/questions/103478/why-does-geico-ask-me-not-to-reveal-the-limits-of-my-liability-coverage-in-case"
+   },
+   {
+    "title": "Insurance company sent me huge check instead of pharmacy. Now what?",
+    "url": "https://money.stackexchange.com/questions/63651/insurance-company-sent-me-huge-check-instead-of-pharmacy-now-what"
+   },
+   {
+    "title": "The mortgage company is trying to force us to make repairs after an insurance claim",
+    "url": "https://money.stackexchange.com/questions/71637/the-mortgage-company-is-trying-to-force-us-to-make-repairs-after-an-insurance-cl"
+   },
+   {
+    "title": "Is there any reason a person would voluntarily choose to have PMI?",
+    "url": "https://money.stackexchange.com/questions/117597/is-there-any-reason-a-person-would-voluntarily-choose-to-have-pmi"
+   }
+  ],
+  "crawl": {
+   "by_curl": [],
+   "pages": 290,
+   "characters": 896647,
+   "sites": 8,
+   "seconds": 28,
+   "whole_page_used": 23,
+   "ended": "closespider_pagecount"
+  },
+  "seconds": 74,
+  "model": {
+   "calls": 55,
+   "in": 116246,
+   "out": 13251,
+   "failed": 0
+  }
+ }
+}

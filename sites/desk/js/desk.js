@@ -1,0 +1,380 @@
+// Everything the desk can do. The buttons and the assistant call these same functions, so
+// there is one set of rules. The engine decides; nothing here works out who is owed what.
+import { Case } from "../engine/case.js";
+import { PACKS } from "../engine/packs/index.js";
+import { Recorder, firstBrokenRecord } from "../engine/recorder.js";
+import { nextQuestion } from "../engine/engine.js";
+import { inWords, checkExplanation } from "../engine/explain.js";
+import { findFault, FAULTS } from "../engine/faults.js";
+import { read, rupees } from "../engine/parse.js";
+import { show, todayInIndia, daysBetween } from "../engine/dates.js";
+import { FIRST_STEPS, HELPER, NOTE, PAPER_KINDS, noteText } from "./now.js";
+import { find, policyCard, insurerRecord } from "../register/lookup.mjs";
+
+const localToday = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+const EVENTS = ["death", "hospital", "crash"];
+const OPEN = ["likely", "possible"];
+const DEATH_PAPERS = ["Death certificate", "Post-mortem report"];
+const CRASH_ONLY = ["injury", "victim_role", "other_vehicle_known", "other_vehicle_involved"];
+const HOSPITAL_SIGNS = ["work_accident", "off_work", "cashless_wait", "discharge_wait", "insurer_refused", "pmjay_ok"];
+export const EMERGENCY = { IN: "112", US: "911", CA: "911" };
+
+// One screen of "which of these did they have?", so that a long list of questions becomes one.
+export const THINGS = {
+  IN: {
+    death: ["bank_account", "locker", "life_policy", "jjby_debit", "sby_debit", "pf_member", "esic", "nps", "apy", "govt_savings", "shares"],
+    hospital: ["health_policy", "pmjay_ok", "esic"],
+  },
+};
+// Things to do at a desk or on a website, where a letter would only slow you down.
+const NO_LETTER = new Set(["PMJAY", "RAHAT", "NO-FAULT", "TRIBUNAL", "US-ER", "US-UNCLAIMED", "CA-LIFE-SEARCH"]);
+// Rules about being paid late or refused. They matter only once a claim is in, so their questions
+// wait until the person says so, or until one of these details is known.
+export const AFTER_CLAIM = {
+  "BANK-LATE": ["bank_papers_date", "bank_paid"], "LOCKER-LATE": ["locker_papers_date", "locker_done"], "LIFE-LATE": ["life_told_date"],
+  "SURVEY-LATE": ["surveyor_date", "survey_done"], "OMBUDSMAN": ["insurer_refused", "complaint_date"], "AWARD-LATE": ["award_date"],
+};
+export const PRIVATE = [
+  { id: "name", label: "Your name", autocomplete: "name" },
+  { id: "phone", label: "Your phone number", autocomplete: "tel" },
+  { id: "address", label: "Your address", autocomplete: "street-address" },
+  { id: "person", label: "Name of the person this is about", autocomplete: "off" },
+];
+const no = reason => ({ ok: false, reason });
+
+export class Desk {
+  constructor({ today, load, store = null, onChange = () => {} } = {}) {
+    this.fixedToday = today; this.load = load; this.store = store; this.onChange = onChange;
+    this.details = {}; this.keep = false; this.policy = null; this.shown = null; this.seen = [];
+    this.#fresh("IN");
+  }
+  #fresh(country, saved) {
+    this.country = country; this.pack = PACKS[country];
+    this.recorder = new Recorder(saved?.recorder || {});
+    this.skipped = new Set(saved?.skipped || []); this.off = new Set(saved?.off || []); this.letters = saved?.letters || {}; this.sent = saved?.sent || {};
+    this.version = (this.version || 0) + 1; this.stocked = saved?.stocked || false; this.ticks = new Set(saved?.ticks || []); this.nowOpen = saved?.nowOpen || false; this.chasing = new Set(saved?.chasing || []);
+    this.case = new Case({ today: this.today, recorder: this.recorder, pack: { ...this.pack, rules: this.pack.rules.filter(r => !this.off.has(r.id)) } });
+  }
+  get today() { return this.fixedToday || (this.country === "IN" ? todayInIndia() : localToday()); }
+  get started() { return EVENTS.some(e => this.case.values[e]); }
+  get facts() { return this.pack.facts; }
+
+  #changed() { this.version++; if (this.keep) this.store?.save(this.#copy()).catch(() => {}); this.onChange(); }
+  #copy() { return { country: this.country, facts: this.case.facts, filed: this.case.filed, recorder: this.recorder.saved(), skipped: [...this.skipped], off: [...this.off], letters: this.letters, sent: this.sent, stocked: this.stocked, ticks: [...this.ticks], nowOpen: this.nowOpen, chasing: [...this.chasing], details: this.details, policy: this.policy }; }
+
+  // ------------------------------------------------ keeping the case
+  async setKeep(on) { this.keep = !!on; if (on) await this.store.save(this.#copy()); else await this.store.clear(); this.onChange(); }
+  async restore() {
+    const s = await this.store?.load().catch(() => null);
+    if (!s || !PACKS[s.country]) return false;
+    this.#fresh(s.country, s);
+    // Only details this version still knows are brought back.
+    this.case.facts = Object.fromEntries(Object.entries(s.facts).filter(([id]) => this.facts[id])); this.case.filed = s.filed || [];
+    this.details = s.details || {}; this.policy = s.policy || null; this.keep = true;
+    await this.case.recalculate(); this.#changed();
+    return true;
+  }
+  async clear() { await this.store?.clear(); this.keep = false; this.details = {}; this.policy = null; this.shown = null; this.seen = []; this.version++; this.#fresh(this.country); this.onChange(); }
+
+  // ------------------------------------------------ facts
+  setCountry(country) {
+    if (!PACKS[country]) return no("There are checked rules for India, the United States and Canada only.");
+    if (country !== this.country) { this.#fresh(country); this.policy = null; this.onChange(); }
+    return { ok: true, country: this.pack.name };
+  }
+  // What happened, from the three boxes on the page. A box left empty is a "no".
+  // Something else happened too. Nothing already answered is lost.
+  async also(event) { if (!EVENTS.includes(event)) return no("Pick what happened."); await this.#set(event, "yes"); this.#changed(); return { ok: true }; }
+  async begin(events) {
+    if (!events.some(e => EVENTS.includes(e))) return no("Pick at least one.");
+    for (const e of EVENTS) await this.#set(e, events.includes(e) ? "yes" : "no");
+    this.#changed(); return { ok: true };
+  }
+  // An injury at work or a refused bill was told without naming the event: the hospital rules cover it.
+  // A death in a crash also opens the bank, insurance and pension rules.
+  async #follow() {
+    if (!EVENTS.some(e => this.case.values[e]) && HOSPITAL_SIGNS.some(f => this.case.values[f] !== undefined)) { for (const e of EVENTS) await this.#set(e, e === "hospital" ? "yes" : "no"); }
+    if (this.case.values.crash && this.case.values.injury === "death" && !this.case.values.death) { await this.#set("death", "yes"); if (!this.case.facts.death_cause) await this.#set("death_cause", "accident"); } }
+  async #set(fact, raw) { const r = await this.case.propose(fact, raw, "user"); return ["ok", "confirm", "unknown"].includes(r.status) ? this.case.confirm(fact) : r; }
+
+  // The person's own answer. Returns options when it can be read in two ways.
+  async answer(fact, raw, pick) {
+    const def = this.facts[fact]; if (!def) return no("That is not a detail this case uses.");
+    const r = pick === undefined ? await this.case.propose(fact, raw, "user") : this.case.waiting[fact]?.reading;
+    if (!r || r.status === "bad") { delete this.case.waiting[fact]; return no(r?.say || "Please answer again."); }
+    if (r.status === "choose" && pick === undefined) return { ok: false, reason: r.say, options: r.options };
+    if (r.status === "confirm" && pick === undefined) return { ok: false, reason: r.say, options: [{ value: r.value, label: this.say(fact, r.value) }] };
+    const done = await this.case.confirm(fact, pick);
+    if (done.ok) { this.skipped.delete(fact); await this.#follow(); this.#changed(); }
+    return done;
+  }
+  skip(fact) { this.skipped.add(fact); this.#changed(); }
+  things() {
+    const lists = THINGS[this.country] || {}, v = this.case.facts;
+    return [...new Set(EVENTS.filter(e => this.case.values[e]).flatMap(e => lists[e] || []))].filter(f => !v[f]).map(f => ({ fact: f, label: this.facts[f].label, ask: this.facts[f].ask, find: this.facts[f].find }));
+  }
+  async stock(have, rest) {
+    for (const t of this.things()) await this.#set(t.fact, have.includes(t.fact) ? "yes" : rest === "no" ? "no" : "don't know");
+    this.stocked = true; this.#changed(); return { ok: true };
+  }
+
+  // The assistant's notes. Nothing it writes counts until the person says it is right.
+  // The person wrote 5/12 and the model passed on "5 December". The person's own words win, so they choose.
+  #asTold(def, given) {
+    if (def.type !== "date") return given;
+    const got = read(def, String(given), { today: this.today }); if (!["ok", "confirm"].includes(got.status)) return given;
+    for (const [raw] of String(this.lastWords()).matchAll(/(?<!\d)\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}(?!\d)/g)) { const own = read(def, raw, { today: this.today }); if (own.status === "choose" && own.options.some(o => o.value === got.value)) return raw; }
+    return given;
+  }
+  async note(list) {
+    const noted = [], problems = [];
+    for (const { detail, said: given } of (list || []).slice(0, 40)) {
+      const def = this.facts[detail]; if (!def) { problems.push({ detail, problem: "There is no such detail. Use an id from details_you_can_note." }); continue; }
+      const said = this.#asTold(def, given);
+      const reading = read(def, String(said), { today: this.today }), now = this.case.facts[detail];
+      // Silence about a crash or a hospital is not a no. Only the page's own choice can say that.
+      if (EVENTS.includes(detail) && reading.value === false && this.case.values[detail] !== true) { noted.push({ detail, not_needed: true }); continue; }
+      if (["ok", "confirm"].includes(reading.status) && now && !now.unknown && now.value === reading.value) { noted.push({ detail, already_confirmed: true }); continue; }
+      const r = await this.case.propose(detail, String(said), "model");
+      if (r.status === "bad") { delete this.case.waiting[detail]; problems.push({ detail, problem: r.say }); }
+      else noted.push({ detail, read_as: r.status === "choose" ? null : r.status === "unknown" ? "don't know" : this.say(detail, r.value), ...(r.status === "choose" && { ask_which: r.options.map(o => o.label) }) });
+    }
+    // Details of a crash mean nothing without a crash.
+    if (!this.case.values.crash && !this.case.waiting.crash) for (const f of CRASH_ONLY) if (this.case.waiting[f]) { delete this.case.waiting[f]; const i = noted.findIndex(n => n.detail === f); if (i >= 0) noted.splice(i, 1); problems.push({ detail: f, problem: "This is only for a road crash. If there was one, note the crash too." }); }
+    this.#changed();
+    this.unread = problems;
+    return { ok: noted.length > 0, noted, problems };
+  }
+  waiting() { return Object.entries(this.case.waiting).map(([fact, w]) => ({ fact, by: w.by, label: this.facts[fact].label, status: w.reading.status, options: w.reading.options, say: w.reading.status === "unknown" ? "Don't know" : w.reading.value === undefined ? null : this.say(fact, w.reading.value) })); }
+  async confirmWaiting() {
+    const check = this.checkConfirm(); if (!check.ok) return check;
+    const unread = this.unread || []; this.unread = [];
+    for (const w of this.waiting()) if (w.status !== "choose") await this.case.confirm(w.fact);
+    // One true event answers the other two, unless the person said otherwise.
+    if (this.started) for (const e of EVENTS) if (!this.case.facts[e]) await this.#set(e, "no");
+    await this.#follow();
+    this.#changed();
+    return { ok: true, ...(unread.length && { could_not_read: unread }), ask_which_is_right: this.waiting().map(w => ({ about: w.label, options: w.options?.map(o => o.label) })), ...this.brief() };
+  }
+  checkConfirm() {
+    const ready = this.waiting().filter(w => w.status !== "choose");
+    return ready.length ? { ok: true, details: Object.fromEntries(ready.map(w => [w.label, w.say])) } : no([...this.waiting().map(w => `${w.label} can be read in more than one way: ${w.options.map(o => o.label).join(" or ")}. Ask which one.`), ...(this.unread || []).map(p => `${p.detail}: ${p.problem}`)].join(" ") || "Those details are already in the case.");
+  }
+  async pickWaiting(fact, value) { const r = await this.case.confirm(fact, value); if (r.ok) this.#changed(); return r; }
+  drop(fact) { delete this.case.waiting[fact]; this.#changed(); }
+
+  told() { return Object.entries(this.case.facts).map(([fact, f]) => ({ fact, label: this.facts[fact].label, say: f.unknown ? "Don't know" : this.say(fact, f.value), unknown: !!f.unknown })); }
+  say(fact, v) {
+    const d = this.facts[fact];
+    if (d.type === "yesno") return v ? "Yes" : "No";
+    if (d.type === "date") return show(v);
+    if (d.type === "money") return this.country === "IN" ? rupees(v) : `$${v.toLocaleString("en-US")}`;
+    if (d.type === "choice") return d.options.find(o => o.id === v)?.label ?? String(v);
+    if (d.type === "months") { const y = Math.floor(v / 12), m = Math.round(v % 12); return [y && `${y} year${y > 1 ? "s" : ""}`, m && `${m} month${m > 1 ? "s" : ""}`].filter(Boolean).join(" ") || "0 months"; }
+    if (d.type === "hours") return `${v} hour${v === 1 ? "" : "s"}`;
+    return String(v);
+  }
+
+  // ------------------------------------------------ results
+  // A rule that hangs on something they may not have had. Better to find that out than to answer ten more questions.
+  #findFirst(r) {
+    if (r.gate || r.state === "ruled_out") return null;
+    const listed = new Set(Object.values(THINGS[this.country] || {}).flat()), rule = this.pack.rules.find(x => x.id === r.rule);
+    return rule.needs.map(n => n.if.fact).find(f => listed.has(f) && this.case.facts[f]?.unknown) || null;
+  }
+  #later(r) {
+    const v = this.case.values, begun = f => v[f] !== undefined && !(f === "insurer_refused" && v[f] === false);
+    return r.state === "need_fact" && !!AFTER_CLAIM[r.rule] && !this.chasing.has(r.rule) && !AFTER_CLAIM[r.rule].some(begun);
+  }
+  // "I have already claimed": ask what is needed to see if they are late.
+  chase(rule) {
+    if (!AFTER_CLAIM[rule]) return no("That is not a check for after a claim.");
+    this.chasing.add(rule); this.#changed();
+    const r = this.case.run?.results.find(x => x.rule === rule);
+    return { ok: true, ask: r?.ask.find(f => !this.case.facts[f]) || null };
+  }
+  next() {
+    if (!this.case.run || this.case.run.clashes.length) return this.case.run?.next || null;
+    const useful = this.case.run.results.filter(r => r.relevant && !this.#findFirst(r) && !this.#later(r)), skip = [...this.case.unknowns, ...this.skipped];
+    const q = nextQuestion(useful, skip, [], this.facts);
+    return q && { ...q, type: this.facts[q.fact].type, label: this.facts[q.fact].label };
+  }
+  // What to ask now: first whatever settles a result that is one answer away, then the checklist, then the rest.
+  step() {
+    if (!this.case.run || this.case.run.clashes.length) return this.next();
+    const close = this.groups().close.filter(r => r.ask.some(f => !this.skipped.has(f)));
+    if (close.length) { const q = nextQuestion(close, [...this.case.unknowns, ...this.skipped], [], this.facts); if (q) return this.question(q.fact); }
+    const things = this.stocked ? [] : this.things();
+    return things.length > 1 ? { kind: "things", things } : this.next();
+  }
+  question(fact) { const d = this.facts[fact]; return d && { kind: "ask", fact, ask: d.ask, find: d.find, type: d.type, label: d.label, options: d.options?.map(o => ({ id: o.id, label: o.label })) }; }
+  groups() {
+    const all = (this.case.run?.results || []).filter(r => r.relevant), open = all.filter(r => OPEN.includes(r.state) && !this.#findFirst(r));
+    const soonest = r => r.clocks.filter(c => c.who === "you" && c.date && !c.passed).map(c => c.date).sort()[0] || "9999";
+    open.sort((a, b) => b.urgent - a.urgent || (soonest(a) < soonest(b) ? -1 : soonest(a) > soonest(b) ? 1 : 0) || (a.state === b.state ? 0 : a.state === "likely" ? -1 : 1));
+    const insured = ["life_policy", "health_policy", "own_damage_cover", "owner_cover", "jjby_debit", "sby_debit"].some(f => this.case.values[f] === true);
+    const later = all.filter(r => !r.gate && this.#later(r) && !this.#findFirst(r) && (r.event !== "complaint" || insured)), waiting = all.filter(r => r.state === "need_fact" && !this.#later(r)), first = new Map();
+    for (const r of all) { const f = this.#findFirst(r); if (f) first.set(f, [...(first.get(f) || []), r.title]); }
+    return { open, find: [...first].map(([fact, titles]) => ({ fact, label: this.facts[fact].label, find: this.facts[fact].find, titles })), later, close: waiting.filter(r => r.close && !this.#findFirst(r)), waiting: waiting.filter(r => !r.close && !this.#findFirst(r)), out: all.filter(r => r.state === "ruled_out"), off: [...this.off].map(id => ({ rule: id, title: this.pack.rules.find(r => r.id === id)?.title })) };
+  }
+  // Only sums of money the engine is sure about. The total is a floor, not a promise.
+  known() { const l = this.groups().open.filter(r => r.state === "likely" && r.amount?.min > 0); return { count: l.length, total: l.reduce((n, r) => n + r.amount.min, 0) }; }
+  money(n) { return this.country === "IN" ? rupees(n) : `$${n.toLocaleString("en-US")}`; }
+  dates() {
+    const rows = this.groups().open.flatMap(r => r.clocks.filter(c => c.date).map(c => ({ rule: r.rule, title: r.title, payer: r.payer, who: c.who, say: c.say, soft: c.soft, date: c.date, show: c.show, passed: c.passed, days: daysBetween(this.today, c.date) })));
+    if (this.policy?.tell_by) { const t = this.policy.tell_by; rows.push({ rule: null, title: this.policy.name, payer: "Your insurer", who: "you", say: "Tell your insurer", soft: false, date: t.date, show: t.show, passed: t.passed, days: daysBetween(this.today, t.date) }); }
+    return rows.sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
+  }
+  calendar() {
+    const esc = s => s.replace(/[\\;,]/g, m => `\\${m}`).replace(/\n/g, "\\n"), flat = d => d.replaceAll("-", ""), stamp = `${flat(this.today)}T000000Z`;
+    const rows = this.dates().filter(d => !d.passed);
+    return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//säkring//EN", ...rows.flatMap((d, i) => ["BEGIN:VEVENT", `UID:${flat(d.date)}-${i}-${d.rule || "policy"}@sakring`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${flat(d.date)}`, `SUMMARY:${esc(`${d.say}${d.soft ? " (best by)" : ""}`)}`, `DESCRIPTION:${esc(`${d.title}. ${d.payer}.`)}`, "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(d.say)}`, "TRIGGER:-P3D", "END:VALARM", "END:VEVENT"]), "END:VCALENDAR", ""].join("\r\n");
+  }
+  why(rule) {
+    const r = this.case.run?.results.find(x => x.rule === rule); if (!r) return null;
+    const s = Array.isArray(r.source) ? r.source[0] : r.source;
+    return { facts: r.used.filter(f => this.case.values[f] !== undefined).map(f => ({ fact: f, label: this.facts[f].label, say: this.say(f, this.case.values[f]) })), source: s && { name: s.name, url: s.url, para: s.para, checked: s.checked && show(s.checked), read: s.read, quote: s.quote }, version: r.version };
+  }
+
+  // ------------------------------------------------ letters
+  canWrite(rule) { return !NO_LETTER.has(rule) && this.groups().open.some(r => r.rule === rule); }
+  letter(rule) {
+    if (!this.canWrite(rule)) return no("There is no letter for this one. Follow the steps on its card.");
+    const r = this.case.run.results.find(x => x.rule === rule), why = this.why(rule), d = this.details, they = r.clocks.filter(c => c.who === "payer"), low = s => /^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s, listed = new Set(why.facts.map(f => f.fact)), always = ["death_date", "crash_date", "work_accident_date"].filter(f => this.case.values[f] && !listed.has(f)).map(f => ({ fact: f, label: this.facts[f].label, say: this.say(f, this.case.values[f]) }));
+    const lines = [`To: ${r.payer}`, `Date: ${show(this.today)}`, `Subject: ${r.title}${d.person ? ` (${d.person})` : ""}`, "", "Dear Sir or Madam,", "",
+      `I am writing about this: ${low(r.title)}. Please deal with it under the rules named below, and tell me your decision in writing.`, "",
+      "The details:", ...(d.person ? [`- Name: ${d.person}`] : []), ...[...always, ...why.facts].filter(f => !EVENTS.includes(f.fact) && this.case.values[f.fact] !== false).map(f => `- ${f.label}: ${f.say}`), ...(r.event === "crash" ? ["place", "my_vehicle", ...(r.payer === "Car insurer" ? ["my_policy"] : []), "other_vehicle", "police"].filter(id => d[id]).map(id => `- ${NOTE.find(n => n.id === id).label}: ${d[id]}`) : []), "",
+      ...(r.papers?.length ? ["I am sending copies of:", ...r.papers.filter(p => !/, if /.test(p)).map(p => `- ${p}`), ""] : []),
+      ...(they.length ? [`Time limit: ${they.map(c => `${low(c.say)}${c.date ? ` by ${c.show}` : ""}`).join("; ")}.`, ""] : []),
+      `The rule: ${why.source.name}${why.source.para ? `, ${why.source.para}` : ""}.`, "",
+      "If anything is missing, please list it in writing in one go.", "", "Yours faithfully,", d.name || "[your name]", ...(d.phone ? [d.phone] : []), ...(d.address ? [d.address] : [])];
+    return { ok: true, rule, title: r.title, payer: r.payer, text: lines.join("\n") };
+  }
+  // Only the boxes that were sent change. An empty box removes that detail.
+  setDetails(d) {
+    for (const p of [...PRIVATE, ...NOTE]) if (p.id in d) { const v = String(d[p.id] || "").replace(p.long ? /[\u0000-\u0009\u000b-\u001f]+/g : /[\u0000-\u001f]+/g, " ").trim().slice(0, p.max || 200); if (v) this.details[p.id] = v; else delete this.details[p.id]; }
+    this.#changed();
+  }
+  async approve(rule, text) { const r = await this.case.approve(rule, { rule, text }); if (r.ok) { this.letters[rule] = text; this.#changed(); } return r; }
+  approved(rule, text) { return !!this.case.approvals[rule] && this.letters[rule] === text; }
+  // This site sends nothing. The person sends the letter and tells us, so the record and dates are right.
+  async markSent(rule, text) {
+    const r = await this.case.file(rule, { rule, text }, async () => ({ sent_by: "the person", on: this.today }));
+    if (r.ok) { this.sent[rule] = this.today; } this.#changed(); return r;
+  }
+
+  // ------------------------------------------------ the first hour, papers and the printed case
+  firstSteps() { return FIRST_STEPS[this.country].map(p => ({ title: p.title, steps: p.steps.map(s => ({ ...s, done: this.ticks.has(`now:${s.id}`) })) })); }
+  helper() { return HELPER[this.country] || null; }
+  openNow(on = true) { this.nowOpen = on; this.#changed(); }
+  tick(id, on) { if (on) this.ticks.add(id); else this.ticks.delete(id); this.#changed(); }
+  note_text() { return noteText(this.details, show(this.today)); }
+  // One list for every open claim, so that a paper is fetched once.
+  papers() {
+    // A person who is alive has no death certificate to look for.
+    const died = this.case.values.death === true || this.case.values.injury === "death", list = new Map();
+    for (const r of this.groups().open) for (const p of (r.papers || []).filter(p => !/^None /.test(p))) {
+      const kinds = PAPER_KINDS.filter(([, re]) => re.test(p)).map(([name]) => name).filter(name => died || !DEATH_PAPERS.includes(name));
+      if (!died && !kinds.length && /if the person died/.test(p)) continue;
+      for (const name of kinds.length ? kinds : [p]) { if (!list.has(name)) list.set(name, []); list.get(name).push({ title: r.title, say: p }); }
+    }
+    return [...list].map(([name, uses]) => ({ id: `paper:${name}`, name, uses, have: this.ticks.has(`paper:${name}`) })).sort((a, b) => b.uses.length - a.uses.length);
+  }
+  // Everything on one printed page, for family, a lawyer or a help desk.
+  caseText() {
+    const g = this.groups(), rows = this.dates(), papers = this.papers(), n = NOTE.some(x => this.details[x.id]);
+    return ["säkring: case summary", `${this.pack.name}, ${show(this.today)}`, ...(this.details.person ? [`About: ${this.details.person}`] : []), "",
+      ...(rows.length ? ["DATES", ...rows.map(d => `- ${d.show}: ${d.say}${d.soft ? " (best by)" : ""}${d.passed ? " (passed)" : ""}. ${d.title}`), ""] : []),
+      "WHAT MAY BE OWED", ...(g.open.length ? g.open.flatMap(r => { const w = this.why(r.rule); return [`- ${r.title}: ${r.state === "likely" ? "likely owed" : "possible"}`, `  Who: ${r.payer}`, ...(r.amount?.text ? [`  Amount: ${r.amount.text}`] : []), ...(r.steps || []).map(s => `  Step: ${s}`), `  Rule: ${w.source.name}, ${w.source.para}${w.source.url ? `. ${w.source.url}` : ""}`, ...(this.sent[r.rule] ? [`  Sent on ${show(this.sent[r.rule])}`] : [])]; }) : ["- Nothing yet"]), "",
+      ...(papers.length ? ["PAPERS", ...papers.map(p => `[${p.have ? "x" : " "}] ${p.name}`), ""] : []),
+      "ANSWERS GIVEN", ...this.told().map(t => `- ${t.label}: ${t.say}`), "", ...(n ? [this.note_text(), ""] : []),
+      "General information from official rules. Not legal advice. No lawyer has checked these rules."].join("\n");
+  }
+  checklist(which) {
+    if (which === "papers") { this.shown = "papers"; this.onChange(); const p = this.papers(); return p.length ? { ok: true, papers: p.map(x => ({ paper: x.name, have: x.have, needed_for: x.uses.length })) } : no("There are no open results yet, so there is no paper list."); }
+    this.shown = "now"; this.openNow();
+    return { ok: true, steps: this.firstSteps().map(p => ({ when: p.title, do: p.steps.map(s => s.say) })), helping_a_stranger: this.helper()?.say, note: "The steps are open on the page. The visitor can write an accident note there. You cannot see it." };
+  }
+
+  // ------------------------------------------------ accountability
+  async flag(rule) {
+    const r = this.case.run?.results.find(x => x.rule === rule); if (!r) return no("That result is not here.");
+    const shown = this.case.runEvent, mark = await this.recorder.add({ owner: "user", action: "rule_flagged", parents: [shown.id], detail: { rule, version: r.version } });
+    const fault = findFault(this.recorder.events, shown.id, { rules: Object.fromEntries(this.pack.rules.map(x => [x.id, x])) });
+    this.off.add(rule); this.case.pack = { ...this.case.pack, rules: this.case.pack.rules.filter(x => x.id !== rule) };
+    await this.case.recalculate(); this.#changed();
+    return { ok: true, event: mark.id, fault };
+  }
+  async unflag(rule) { this.off.delete(rule); this.case.pack = { ...this.case.pack, rules: this.pack.rules.filter(x => !this.off.has(x.id)) }; await this.recorder.add({ owner: "user", action: "rule_back_on", detail: { rule } }); await this.case.recalculate(); this.#changed(); }
+  trace(event) { return findFault(this.recorder.events, event, { rules: Object.fromEntries(this.pack.rules.map(x => [x.id, x])) }); }
+  async recordOk() { return firstBrokenRecord(this.recorder.events); }
+  // The model's words, checked against the results. extra: text the assistant was shown, such as a policy.
+  async checkReply(text) {
+    if (!this.case.run) return [];
+    const problems = checkExplanation(text, { results: this.case.run.results, values: { ...this.case.values, ...Object.fromEntries(this.seen.map((s, i) => [`seen${i}`, s])) }, today: this.today });
+    await this.recorder.add({ owner: "model", action: "explained", parents: [this.case.runEvent.id], outcome: problems.length ? "marked" : "ok", detail: { problems: problems.length } });
+    this.onChange(); return problems;
+  }
+  // The person's latest message. The page fills this in.
+  lastWords = () => "";
+  heard(text) { this.seen.push(String(text).slice(0, 20000)); if (this.seen.length > 30) this.seen.shift(); }
+
+  // ------------------------------------------------ policies and hospitals (India)
+  async findPolicy(text) {
+    if (this.country !== "IN") return no("The policy list covers insurers in India only.");
+    const [{ policies }, { insurers }] = await Promise.all([this.load("index.json"), this.load("insurers.json")]);
+    const named = policies.map(p => ({ ...p, short: insurers[p.insurer]?.short || insurers[p.insurer]?.name })), r = find(named, text, { limit: 8 });
+    return { ok: r.options.length > 0, reason: r.options.length ? undefined : "No policy with that name. Try the insurer's name and a word from the policy, or the product number (UIN) on its first page.", exact: !!r.exact, options: r.options.map(p => ({ uin: p.uin, name: p.name, insurer: insurers[p.insurer]?.name || p.insurer })) };
+  }
+  async openPolicy(uin) {
+    const { policies } = await this.load("index.json"), row = policies.find(p => p.uin === uin); if (!row) return no("That product number is not in the list.");
+    const [file, { insurers }, lists] = await Promise.all([this.load(`policies/${row.insurer}.json`), this.load("insurers.json"), this.load("hospitals.json")]), p = file.policies.find(x => x.uin === uin), v = this.case.values;
+    const card = policyCard(p, { today: this.today, dates: { death: v.death_date, event: v.crash_date || v.work_accident_date || v.death_date } });
+    this.policy = { ...card, insurer: insurerRecord(insurers, row.insurer), hospitals: lists.insurers[row.insurer]?.list || null, kind: insurers[row.insurer]?.kind };
+    this.shown = "policy"; this.#changed();
+    return { ok: true, ...this.policyBrief() };
+  }
+  policyBrief() {
+    const p = this.policy; if (!p) return { policy: null };
+    return { policy: p.name, insurer: p.insurer?.name, tell_insurer: p.tell_by ? { by: p.tell_by.show, passed: p.tell_by.passed, rule: p.tell_by.text } : p.facts.find(f => f.key === "claim_intimation")?.text || p.tell, points: p.facts.slice(0, 14).map(f => ({ about: f.label, say: (f.text || "").slice(0, 300), clause: f.clause })), how_read: p.reading, complaints: p.insurer?.complaints_page };
+  }
+  async hospitals() { const d = await this.load("hospitals.json"); return { checked: show(d.checked), insurers: Object.entries(d.insurers).map(([slug, x]) => ({ slug, ...x })).sort((a, b) => a.full.localeCompare(b.full)) }; }
+  async findHospitals(insurer) {
+    if (this.country !== "IN") return no("Hospital lists are here for India only.");
+    const { insurers, checked } = await this.hospitals(), q = String(insurer || "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length > 2 && !/^(insurance|health|general|company|limited|ltd|the|and)$/.test(w));
+    const hit = q.length ? insurers.filter(i => q.some(w => `${i.name} ${i.full} ${i.slug}`.toLowerCase().split(/[^a-z0-9]+/).includes(w))) : [];
+    this.shown = "hospital"; this.onChange();
+    return { ok: true, insurers: hit.slice(0, 4).map(i => ({ name: i.full, official_list: i.list, website: i.list ? undefined : i.website })), government: GOVERNMENT_LISTS, ask_the_hospital: ASK_HOSPITAL, links_checked: checked, note: "These are the official lists. This site does not recommend or rank hospitals." };
+  }
+
+  // ------------------------------------------------ what the assistant may read
+  brief() {
+    const g = this.groups(), n = this.step();
+    return { results: g.open.map(r => ({ id: r.rule, title: r.title, payer: r.payer, state: r.state === "likely" ? "likely owed" : "possible", amount: r.amount?.text || null, your_dates: r.clocks.filter(c => c.who === "you" && c.date).map(c => `${c.say} ${c.soft ? "(best by)" : "by"} ${c.show}${c.passed ? " (passed)" : ""}`) })), one_answer_away: g.close.map(r => ({ title: r.title, payer: r.payer, needs: r.ask.map(f => this.facts[f].label) })), find_out_first: g.find.map(f => ({ detail: f.fact, about: f.label, where_to_look: f.find })), still_open: g.waiting.length, ruled_out: g.out.length,
+      next_question: !n ? null : n.kind === "clash" ? { clash: n.say } : n.kind === "things" ? { ask: "Which of these did they have?", checklist: n.things.map(t => ({ detail: t.fact, about: t.label })), tip: "Ask about these in one message. The visitor can also tick them on the page." } : { detail: n.fact, ask: n.ask, options: n.options?.map(o => o.label), where_to_look: n.find } };
+  }
+  state() {
+    const kinds = { yesno: "yes/no", int: "number", months: "length of time", hours: "hours", money: "amount", date: "date" };
+    return { today: show(this.today), country: this.pack.name, version: this.version, emergency_number: EMERGENCY[this.country],
+      confirmed: this.told().map(t => ({ detail: t.fact, about: t.label, value: t.say })), waiting_for_visitor: this.waiting().map(w => ({ detail: w.fact, about: w.label, value: w.say, choose: w.options?.map(o => o.label) })),
+      ...this.brief(), ...(this.policy ? { opened_policy: this.policy.name } : {}),
+      details_you_can_note: Object.fromEntries(Object.entries(this.facts).map(([id, d]) => [id, `${d.label} (${d.options ? d.options.map(o => o.id).join("|") : kinds[d.type]})`])) };
+  }
+  explain(rule) {
+    const r = this.case.run?.results.find(x => x.rule === rule && x.relevant); if (!r) return no("That result is not in this case. Use an id from the results.");
+    this.shown = rule; this.onChange();
+    return { ok: true, words: inWords(r, this.facts), papers: r.papers || [], steps: r.steps || [], tip: r.tip || null, letter: this.canWrite(rule) };
+  }
+}
+export const GOVERNMENT_LISTS = Object.freeze([
+  { name: "Ayushman Bharat (PM-JAY) hospital finder", url: "https://hospitals.pmjay.gov.in/", who: "For anyone with an Ayushman card, and everyone aged 70 or older. Helpline 14555." },
+  { name: "ESIC hospital and clinic directory", url: "https://esic.gov.in/directory", who: "For workers who have ESI cut from their pay, and their families." },
+]);
+export const ASK_HOSPITAL = Object.freeze([
+  "Are you in this insurer's network today, for my exact policy?",
+  "Do you do this treatment here, and is this doctor covered by the cashless arrangement?",
+  "Will my policy pay for this room, or will a costlier room cut the whole claim?",
+  "Who sends the cashless request, and at what time was it sent?",
+  "How much deposit do you want, and when do I get it back?",
+]);
+export { FAULTS };

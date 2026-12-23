@@ -1,0 +1,1651 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "127B005V01",
+   "name": "Sahara Accidental Death Bebefit Rider",
+   "insurer": "sahara-life-insurance",
+   "category": "life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-accidental-death-bebefit-rider-127b005v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Sahara ADB Rider",
+     "quote": "RIDER SCHEDULE Product Name: Sahara ADB Rider (UIN : 127B005V01) Type of Product: Non-Linked Accidental Death Benefit Rider",
+     "clause": "Part A, p. 2",
+     "note": "No named plan variants are shown beyond the rider product name."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Without delay, and within 90 days of the occurrence",
+     "quote": "the Company is informed of the claim in writing without delay, and in any event within 90 days of the occurrence giving rise to such claim",
+     "clause": "Part C(I)(a), p. 3"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Includes last medical attendant’s certificate/report, original Policy Document with Rider Document, medical/hospital records, hospital treatment certificate, death certificate, claimant identity proof, nomination-related documents, FIR/PIR, post mortem report and driving licence.",
+     "quote": "the Company is satisfied that the claim is payable and the Company has received all documents and information it requests, including but not limited to: I. the last medical attendant’s certificate/ report II. the original Policy Document with the Rider Document III all medical/ hospital records, ...",
+     "clause": "Part C(I)(b), p. 3",
+     "note": "The list is stated as including but not limited to these documents."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide/self-inflicted injury or intoxicants; non-passenger aerial flights; breach of law with criminal intent; hazardous sports/pastimes; war/civil commotion.",
+     "quote": "The Company shall not be liable to pay any benefit under this Rider in case the death of the life assured is caused either directly or indirectly, voluntarily or involuntarily by: (1) attempted suicide or self inflicted injuries while sane or insane ,or whilst the life assured was under the ...",
+     "clause": "Part F(I), p. 4"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "As specified in the Rider Schedule, not exceeding ` 20 Lacs inclusive of all policies on the same life with the Company",
+     "quote": "the Accidental Death Benefit Sum Assured as specified in the Rider Schedule but not exceeding ` 20 Lacs inclusive of all policies on the same life with the Company shall be paid to the Beneficiary",
+     "clause": "Part C(I), p. 3"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Accidental Death Benefit Sum Assured for accidental death within 180 days, capped at ` 20 Lacs across Company policies on the same life",
+     "quote": "In the event of the Life Insured’s Accidental Death, if death is caused within 180 days of any bodily injury sustained directly and solely from an accident and while ADB Rider is in force, the Accidental Death Benefit Sum Assured as specified in the Rider Schedule but not exceeding ` 20 Lacs ...",
+     "clause": "Part C(I), p. 3"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "No rider benefit for attempted suicide or self inflicted injuries while sane or insane",
+     "quote": "The Company shall not be liable to pay any benefit under this Rider in case the death of the life assured is caused either directly or indirectly, voluntarily or involuntarily by: (1) attempted suicide or self inflicted injuries while sane or insane",
+     "clause": "Part F(I), p. 4",
+     "note": "The rider wording does not limit this exclusion to the first 12 months."
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Accidental Death Benefit Rider",
+     "quote": "ACCIDENTAL DEATH BENEFIT RIDER",
+     "clause": "p. 1",
+     "note": "This product is the rider itself."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "15 days",
+     "quote": "Policyholder is entitled to review the terms and conditions of the rider within a period of fifteen days from the date of receipt",
+     "clause": "Part D(II), p. 3"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-accidental-death-bebefit-rider-127b005v01/document/14832"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-accidental-death-bebefit-rider-127b005v01/document/29748"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2015-02-18",
+   "summary": "Sahara ADB Rider is a non-linked accidental death benefit rider attached to a base policy. It pays the Accidental Death Benefit Sum Assured for accidental death within 180 days, subject to a maximum of ` 20 Lacs across policies on the same life with the Company.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127L022V01",
+   "name": "Sahara Utkarsh jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "ulip",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-utkarsh-jeevan-bima-127l022v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Single Premium; Regular Premium",
+     "quote": "Single Premium | 4.2 Regular Premium",
+     "clause": "4.1, p. 2"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "8-20 Years",
+     "quote": "Policy Term | 8-20 Years",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Maturity: policy bond, discharge voucher and deed of assignment if any. Death: death claim form, policy bond, death certificate and other documents depending on cause of death.",
+     "quote": "i) On maturity- (1) Policy bond; | (2) Discharge voucher; | (3) Deed of Assignment if any ... ii) On death- One or more of the following documents may be required on the basis of cause of death Prescribed Death Claim Form, Policy Bond, Original death Certificate, Certificate of cremation / burial, ...",
+     "clause": "13(i), p. 4; 13(ii), p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within one year voids insurance cover except Fund Value; monies may be forfeited for breach of policy conditions, untrue or incorrect statements, or withholding material information.",
+     "quote": "Insurance cover under the policy shall be void and nothing shall be payable except to the extent of a third party bonafide interest acquired in the policy for the valuable consideration, notice of which has been given at least one month prior to the date of death, in case life assured commits ...",
+     "clause": "13, p. 4"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Local Corporate Office or Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, Kapoorthala Complex, Lucknow-226024; then Ombudsman if unresolved.",
+     "quote": "Any grievance/ complaint pertaining to this policy may be addressed to the Local Corporate Office of the Company or to the Grievance Redressal Officer, at the following address: | “The Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, Kapoorthala ...",
+     "clause": "p. 4"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Single Premium: up to 45 years 125% of single premium; 46 years and above 110% of single premium. Regular Premium: up to 45 years 10 times annualized premium; 46 years and above 7 times annualized premium.",
+     "quote": "Sum Assured | Age at entry Sum Assured (Nearest birthday) Upto 45 Years - 125% of single premium 46 Years & - 110% of single premium above | Age at entry Sum Assured (Nearest birthday) Upto 45 Years - 10 times of annualized premium 46 Years & - 7 times of annualized premium above",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Conflicting: Sum Assured plus Fund Value, minimum 105 percent of total premiums paid; another wording says higher of adjusted sum assured or Fund Value.",
+     "quote": "The death benefit will be the Sum Assured plus Fund Value as on the date of receipt of intimation of death, subject to minimum being 105 percent of the total premiums paid. ... The death benefit will be the sum assured reduced by partial withdrawals, if any, within two years immediately preceding ...",
+     "clause": "13, p. 4; 13, p. 4",
+     "note": "The first excerpt is from the single premium policy bond. The product term wording gives the different higher-of ..."
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Fund value prevailing on the maturity date",
+     "quote": "Maturity Benefit: Life Assured surviving the date of maturity: Fund value prevailing on the maturity date if the life assured survives to maturity.",
+     "clause": "12, p. 4"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Same as policy term except Single Premium Plan",
+     "quote": "Premium Paying Term | Same as policy term except Single Premium Plan",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 Years (Nearest birthday)",
+     "quote": "Maximum Age at Maturity | 70 Years (Nearest birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Suicide before expiry of one year voids insurance cover; Fund Value as on receipt of intimation of death is payable.",
+     "quote": "Insurance cover under the policy shall be void and nothing shall be payable except to the extent of a third party bonafide interest acquired in the policy for the valuable consideration, notice of which has been given at least one month prior to the date of death, in case life assured commits ...",
+     "clause": "13, p. 4"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Conflicting accumulation rate before 5 years; surrender value payable after completion of 5 years, and after 5 years Fund Value as on date of surrender.",
+     "quote": "However, surrender value will be payable after completion of 5 years from the date of commencement of the policy. Under Single Premium Within 5 Years from the date of commencement- If the policy is surrendered within five years from the date of commencement, the fund as on the date of surrender ...",
+     "clause": "7, p. 3; 7, p. 3",
+     "note": "The single premium policy bond uses the rate of interest as applicable to savings bank account of State Bank India for ..."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within two years from the date of discontinuance, not later than expiry of 5 years from commencement",
+     "quote": "Such policy can be revived within a period of two years from the date of discontinuance and not later than expiry of 5 years period from the date of commencement of policy. ... However, the Company reserves the right to accept or decline the revival of such policy. The revival of such policy shall ...",
+     "clause": "11(a), p. 3"
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After 2 years, policy cannot be questioned for inaccurate or false statements unless material and fraudulent and known by the policyholder.",
+     "quote": "Section 45 of Insurance Act, 1938: No policy of life insurance shall, after the expiry of two years from the date on which it was effected, be called in question by the insurer on the ground that a statement made in the proposal for insurance or in any report of a medical officer, or referee, or ...",
+     "clause": "p. 4",
+     "note": "The policy wording prints the earlier two-year Section 45 wording."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "15 days",
+     "quote": "Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the date of receipt of the policy bond",
+     "clause": "13, p. 4"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "Grace period of 30 days from the due date irrespective of any calendar month will be allowed for payment of premium.",
+     "clause": "13, p. 4"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "12 Years to 55 Years (Nearest birthday)",
+     "quote": "Minimum Issue Age | 12 Years(Nearest birthday) Maximum Issue Age | 55 Years (Nearest birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium and Regular Premium",
+     "quote": "Single Premium | 4.2 Regular Premium",
+     "clause": "4.1, p. 2"
+    },
+    "lock_in": {
+     "label": "Lock-in period",
+     "say": "5 years",
+     "quote": "surrender value will be payable after completion of 5 years from the date of commencement of the policy ... Partial Withdrawal is allowed after five years from the date of commencement",
+     "clause": "7, p. 3"
+    },
+    "policy_admin_charge": {
+     "label": "Policy administration charge",
+     "say": "Rs.30 per month, increasing by 5% per annum; maximum Rs.100 per month",
+     "quote": "Administration Fee of Rs.30/- per month increased by 5% per annum compounding on every policy anniversary will be deducted by canceling appropriate number of Units at the beginning of the month at the prevailing unit value. Administration fee may be increased at the discretion of the Company ...",
+     "clause": "5.1, p. 2"
+    },
+    "mortality_charge": {
+     "label": "Mortality charge",
+     "say": "Recovered monthly; annual mortality charge per thousand Sum Assured ranges from 0.64 at age 12 to 43.55 at age 70",
+     "quote": "Mortality Charges:The risk premium i.e. mortality charge is recovered by cancellation of appropriate number of units on monthly basis at the beginning of the each month and depend on thef Sum Assured. The annual mortality charges per thousand of Sum Assured are given below: ... 12 | 0.64 ... 70 | ...",
+     "clause": "5.3, p. 2"
+    },
+    "discontinuance_charge": {
+     "label": "Discontinuance charge",
+     "say": "Years 1-4: up to Rs.3000/Rs.2000/Rs.1500/Rs.1000 for annualized premium up to Rs.25,000, and up to Rs.6000/Rs.5000/Rs.4000/Rs.2000 above Rs.25,000; 5 and onwards NIL",
+     "quote": "Where the policy is discontinued during the policy year | Discontinuance charges for the policies having annualized premium up to Rs.25,000/- | Discontinuance charges for the policies having annualized premium above Rs.25,000/- 1 | Lower of 20% of (Annualised Premium or Fund Value) subject to ...",
+     "clause": "5.6, p. 3"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-utkarsh-jeevan-bima-127l022v01/document/14831"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-utkarsh-jeevan-bima-127l022v01/document/14840"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-utkarsh-jeevan-bima-127l022v01/document/14800"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-utkarsh-jeevan-bima-127l022v01/document/14806"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2010-08-31",
+   "summary": "Sahara Utkarsh Jeevan Bima is a unit linked non-participating life insurance plan with single and regular premium options. The policy offers five fund options, a 5-year lock-in for surrender value and partial withdrawals, and death benefit wording differs between policy documents.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127L023V01",
+   "name": "Sahara Sugam Jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "ulip",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sugam-jeevan-bima-127l023v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "10 Years or 15 Years or 20 Years",
+     "quote": "Policy Term | 10 Years or 15 Years or 20 Years,",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Maturity: policy bond, discharge voucher and deed of assignment if any. Death: death claim form, policy bond, death certificate and other cause-of-death documents as required.",
+     "quote": "i) On maturity- (1) Policy bond; | (2) Discharge voucher; | (3) Deed of Assignment if any ... ii) On death- One or more of the following documents may be required on the basis of cause of death Prescribed Death Claim Form, Policy Bond, Original death Certificate, Certificate of cremation / burial, ...",
+     "clause": "13(i), p. 4; 13(ii), p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within one year; contravention of policy conditions; untrue or incorrect statement or withholding material information.",
+     "quote": "Insurance cover under the policy shall be void and nothing shall be payable except to the extent of a third party bonafide interest acquired in the policy for the valuable consideration, notice of which has been given at least one month prior to the date of death, in case life assured commits ...",
+     "clause": "13, p. 4"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Complain to the Local Corporate Office or the Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Lucknow; if unresolved, approach the nearest Ombudsman.",
+     "quote": "Any grievance/ complaint pertaining to this policy may be addressed to the Local Corporate Office of the Company or to the Grievance Redressal Officer, at the following address: | “The Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, Kapoorthala ...",
+     "clause": "p. 4"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Sum Assured = 10 times of Annualised Premium",
+     "quote": "Minimum/Maximum | Sum Assured = 10 times of Annualised Premium | Sum Assured |",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Higher of reduced sum assured or policy Fund Value, subject to a minimum of 105 percent of total premiums paid reduced by recent partial withdrawals.",
+     "quote": "If all due premiums are paid i.e. policy is in-force. Death Benefit is payable on receipt of intimation of death of the Life Assured. The death benefit will be the sum assured reduced by partial withdrawals, if any, within two years immediately preceding the date of death of the life assured or the ...",
+     "clause": "13, p. 4"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Fund value prevailing on the maturity date.",
+     "quote": "Maturity Benefit: Life Assured surviving the date of maturity: Fund value prevailing on the maturity date if the life assured survives to maturity.",
+     "clause": "12, p. 4"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Same as policy term",
+     "quote": "Premium Paying Term | Same as policy term",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 Years (Nearest birthday)",
+     "quote": "Maximum Age at Maturity 70 Years (Nearest birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 1 year, insurance cover is void; fund value as on date of receipt of intimation of death is payable.",
+     "quote": "Insurance cover under the policy shall be void and nothing shall be payable except to the extent of a third party bonafide interest acquired in the policy for the valuable consideration, notice of which has been given at least one month prior to the date of death, in case life assured commits ...",
+     "clause": "13, p. 4"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Surrender any time; value payable after 5 years. Within 5 years, fund value less discontinuance charges goes to Discontinued Policy Fund and is paid at end of 5th policy year with 4% p.a. accumulation floor; after 5 years, fund value is paid.",
+     "quote": "Surrender: The policy can be surrendered at any time during the term of the policy. However, surrender value will be payable after completion of 5 years from the date of commencement of the policy. If the policy is surrendered within five years from the date of commencement the surrender value ...",
+     "clause": "7, p. 3"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Option to convert the policy into paid-up policy after 5 policy years.",
+     "quote": "ii Discontinuance of premium after 5 policy years - If premium is not paid within the period of grace, the Company will send a notice within a period of fifteen days from the date of expiry of grace period to the policyholder to exercise the options 1 to revive the policy within a period of two ...",
+     "clause": "10(c)(i), p. 3",
+     "note": "The policy wording does not state the paid-up cover formula."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within 2 years from discontinuance, not later than expiry of 5 years from commencement.",
+     "quote": "Such policy can be revived within a period of two years from the date of discontinuance and not later than expiry of 5 years period from the date of commencement of policy. ... However, the Company reserves the right to accept or decline the revival of such policy. The revival of such policy shall ...",
+     "clause": "11(a), p. 3"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Accidental Death Benefit and Accidental Total and Permanent Disability Benefit, if opted.",
+     "quote": "“Insurance Cover” means Sum Assured including Accidental Death Benefit & Accidental Total and Permanent Disability Benefit, if opted.. ... 21 Riders: Benefits of riders, if any are attached.",
+     "clause": "1(i), p. 2; 13(ii), p. 4"
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After 2 years, only for material misstatement or suppression that was fraudulently made and known to be false or material",
+     "quote": "after the expiry of two years from the date on which it was effected, be called in question by the insurer ... in any other document leading to the issue of the policy, was inaccurate or false ... unless the insurer shows that such statement was on a material matter or suppressed facts which it was ...",
+     "clause": "p. 4",
+     "note": "The wording uses two years, not three years."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "15 days",
+     "quote": "Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the date of receipt of the policy bond",
+     "clause": "13, p. 4"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "Grace period of 30 days from the due date irrespective of any calendar month will be allowed for payment of premium.",
+     "clause": "13, p. 4"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Minimum 10 Years; maximum 55 Years (Nearest birthday)",
+     "quote": "Minimum Issue Age | 10 Years(Nearest birthday) ... Maximum Issue Age | 55 Years (Nearest birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Regular premium; premium paying term same as policy term",
+     "quote": "Premium Paying Term | Same as policy term ... The benefits under a Regular Premium policy Age 35 years, Term 15 years, Premium ₹ 12,500 and Sum Assured ₹ 1,25,000 are illustrated below:",
+     "clause": "p. 1",
+     "note": "From the sales brochure. The policy wording also contains a general note for single premium policies but does not state ..."
+    },
+    "lock_in": {
+     "label": "Lock-in period",
+     "say": "5 years",
+     "quote": "However, surrender value will be payable after completion of 5 years from the date of commencement of the policy. ... Partial Withdrawal is allowed after five years from the date of commencement",
+     "clause": "7, p. 3"
+    },
+    "policy_admin_charge": {
+     "label": "Policy administration charge",
+     "say": "Rs.30 per month, increasing by 5% p.a.; maximum Rs.100 per month with IRDA approval.",
+     "quote": "Administration Fee of Rs.30/- per month increased by 5% per annum compounding on every policy anniversary will be deducted by canceling appropriate number of Units at the beginning of the month at the prevailing unit value. Administration fee may be increased at the discretion of the Company ...",
+     "clause": "5.1, p. 2"
+    },
+    "mortality_charge": {
+     "label": "Mortality charge",
+     "say": "Deducted monthly by cancellation of units; annual mortality charges per thousand of Sum at Risk by age.",
+     "quote": "Mortality Charges:The risk premium i.e. mortality charge is recovered by cancellation of appropriate number of units on monthly basis at the beginning of the each month and depend on the amount of Sum at Risk, where Sum at Risk will be the sum assured or 105 percent of the total premiums paid ...",
+     "clause": "5.3, p. 2"
+    },
+    "discontinuance_charge": {
+     "label": "Discontinuance charge",
+     "say": "Year 1 to 4 charges apply by premium band; 5 and onwards: NIL.",
+     "quote": "Where the policy is discontinued during the policy year | Discontinuance charges for the policies having annualized premium up to Rs.25,000/- | Discontinuance charges for the policies having annualized premium above Rs.25,000/- 1 | Lower of 20% of (Annualised Premium or Fund Value) subject to ...",
+     "clause": "5.6, p. 3"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sugam-jeevan-bima-127l023v01/document/14834"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sugam-jeevan-bima-127l023v01/document/14807"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sugam-jeevan-bima-127l023v01/document/14824"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2010-11-02",
+   "summary": "Sahara Sugam Jeevan Bima is a unit linked non-participating life insurance plan with policy terms of 10, 15 or 20 years and sum assured equal to 10 times annualised premium. It offers five fund options and pays the higher of reduced sum assured or fund value on death, subject to a minimum of 105 percent of total premiums paid reduced by recent partial withdrawals.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127L024V01",
+   "name": "Sahara Sanchit Jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "ulip",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sanchit-jeevan-bima-127l024v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "5 Years to 10 Years",
+     "quote": "Minimum Issue Age Maximum Issue Age Policy Term Premium Paying Term Maximum Age at Maturity | 18 Years (Nearest birthday) 65 Years (Nearest birthday) 5 Years to 10 Years Single Premium Plan 75 Years (Nearest birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Maturity: policy bond, discharge voucher and deed of assignment if any. Death: prescribed death claim form, policy bond, original death certificate and other listed documents depending on cause of death.",
+     "quote": "i) On maturity- (1) Policy bond; | (2) Discharge voucher; | (3) Deed of Assignment if any ... ii) On death- One or more of the following documents may be required on the basis of cause of death Prescribed Death Claim Form, Policy Bond, Original death Certificate, Certificate of cremation / burial, ...",
+     "clause": "14(i), p. 3; 14(ii), p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within one year makes the insurance cover void, except for specified third party bonafide interest; fund value is payable.",
+     "quote": "Insurance cover under the policy shall be void and nothing shall be payable except to the extent of a third party bonafide interest acquired in the policy for the valuable consideration, notice of which has been given at least one month prior to the date of death, in case life assured commits ...",
+     "clause": "14, p. 3"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Complain to the Local Corporate Office or Grievance Redressal Officer first; then the nearest Ombudsman if unresolved.",
+     "quote": "Any grievance/ complaint pertaining to this policy may be addressed to the Local Corporate Office of the Company or to the Grievance Redressal Officer, at the following address: “The Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, Kapoorthala Complex, ...",
+     "clause": "14(ii), p. 3"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Up to 45 Years: 125% of single premium; 46 Years & above: 110% of single premium",
+     "quote": "Minimum Premium Maximum Premium Sum Assured | Rs.30,000 Top ups are not allowed. No limit subject to underwriting Age at entry (Nearest birthday) Sum Assured Up to 45 Years 125% of single premium 46 Years & above 110% of single premium",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Higher of adjusted sum assured or policy Fund Value as on death intimation date",
+     "quote": "If policy is in-force. Death Benefit is payable as on the date of receipt of intimation of death of the Life Assured. The death benefit will be the sum assured reduced by partial withdrawals, if any, within two years immediately preceding the date of death of the life assured or the policy Fund ...",
+     "clause": "12, p. 3"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Fund value prevailing on the maturity date",
+     "quote": "Life Assured surviving the date of maturity: Fund value prevailing on the maturity date if the life assured survives to maturity.",
+     "clause": "11, p. 3"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Premium",
+     "quote": "“Installment Premium” means the premium paid by the policyholder at the time of inception of policy as Single Premium..",
+     "clause": "p. 2"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "75 Years (Nearest birthday)",
+     "quote": "Minimum Issue Age Maximum Issue Age Policy Term Premium Paying Term Maximum Age at Maturity | 18 Years (Nearest birthday) 65 Years (Nearest birthday) 5 Years to 10 Years Single Premium Plan 75 Years (Nearest birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within one year, insurance cover is void; Fund Value is payable",
+     "quote": "Insurance cover under the policy shall be void and nothing shall be payable except to the extent of a third party bonafide interest acquired in the policy for the valuable consideration, notice of which has been given at least one month prior to the date of death, in case life assured commits ...",
+     "clause": "14, p. 3"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Surrender any time; value payable after 5 years. Within 5 years, pay higher of discontinued policy fund value or amount credited accumulated at 4% p.a.; after five years, Fund Value",
+     "quote": "The policy can be surrendered at any time during the term of the policy. However, surrender value will be payable after completion of 5 years from the date of commencement of the policy and on payment of surrender value, the policy contract will terminate. Surrender Benefit within 5 Years from the ...",
+     "clause": "7, p. 3; p. 1",
+     "note": "Policy wording says 4% per annum compounding yearly. English sales brochure says: \"transferred to discontinued policy ..."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "Brochure states a two-year Section 45 rule with material matter and fraud conditions",
+     "quote": "Section 45 of Insurance Act, 1938: No policy of life insurance shall, after the expiry of two years from the date on which it was effected, be called in question by the insurer on the ground that a statement made in the proposal for insurance or in any report of a medical officer, or referee, or ...",
+     "clause": "p. 1",
+     "note": "From the sales brochure. The policy wording says fraud or misrepresentation will be dealt with under section 45 and ..."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "fifteen days",
+     "quote": "Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the date of receipt of the policy bond and in case of any disagreement with the terms and conditions, the policyholder shall have option to return the policy bond stating the reasons for ...",
+     "clause": "14, p. 3"
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 Years to 65 Years (Nearest birthday)",
+     "quote": "Minimum Issue Age Maximum Issue Age Policy Term Premium Paying Term Maximum Age at Maturity | 18 Years (Nearest birthday) 65 Years (Nearest birthday) 5 Years to 10 Years Single Premium Plan 75 Years (Nearest birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium",
+     "quote": "“Installment Premium” means the premium paid by the policyholder at the time of inception of policy as Single Premium..",
+     "clause": "p. 2"
+    },
+    "lock_in": {
+     "label": "Lock-in period",
+     "say": "5 years",
+     "quote": "surrender value will be payable after completion of 5 years from the date of commencement of the policy",
+     "clause": "7, p. 3",
+     "note": "Surrender value is payable after 5 years; partial withdrawal is also allowed after five years."
+    },
+    "policy_admin_charge": {
+     "label": "Policy administration charge",
+     "say": "Rs.30/- per month, increased by 5% per annum; maximum Rs.100/- per month",
+     "quote": "Administration Fee of Rs.30/- per month increased by 5% per annum compounding on every policy anniversary will be deducted by canceling appropriate number of Units at the beginning of the month at the prevailing unit value. Administration fee may be increased at the discretion of the Company ...",
+     "clause": "5.1, p. 2"
+    },
+    "mortality_charge": {
+     "label": "Mortality charge",
+     "say": "Monthly by cancellation of units; depends on Sum at Risk, with age table such as 18: 1.10 and 75: 75.27",
+     "quote": "Mortality Charges:The risk premium i.e. mortality charge is recovered by cancellation of appropriate number of units on monthly basis at the beginning of the each month and depend on the amount of Sum at Risk, where Sum at Risk is Sum Assured reduced by both partial withdrawals, if any, within last ...",
+     "clause": "5.3, p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sanchit-jeevan-bima-127l024v01/document/14833"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sanchit-jeevan-bima-127l024v01/document/14796"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sanchit-jeevan-bima-127l024v01/document/14804"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2010-12-09",
+   "summary": "Sahara Sanchit-Jeevan Bima is a unit linked non-participating single premium life plan with a 5 Years to 10 Years policy term and maximum maturity age of 75 Years. It offers five fund options, pays fund value on maturity, and pays the higher of adjusted sum assured or fund value on death.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127N004V01",
+   "name": "Sahara Sanjeevani",
+   "insurer": "sahara-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sanjeevani-127n004v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "During the life time of Annuitant",
+     "quote": "How long Annuity is payable | During the life time of Annuitant",
+     "clause": "p. 1"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Annuity: survival certificate, discharge voucher and deed of assignment if any; death: legal title, claimant’s certificate, original death certificate, policy bond, discharge voucher and any other required document",
+     "quote": "Claim settlement: Normally the following documents will be required for payment of annuity/return of purchase price. ... (1) Periodical survival certificate. (2) Discharge voucher. (3) Deed of Assignment if any ... This will be applicable only if the option is for return of purchase price. (1) ...",
+     "clause": "10, p. 2; p. 2; p. 2",
+     "note": "Death claim documents apply only if the option is for return of purchase price."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Local Corporate Office or Grievance Redressal Officer, Lucknow",
+     "quote": "Grievance Redressal: Any grievance/ complaint pertaining to this policy may be addressed to the Local Corporate Office of the Company or to the Grievance Redressal Officer, at the following address: “The Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, ...",
+     "clause": "11, p. 2"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "With/without return of purchase price",
+     "quote": "Death of the Annuitant | With/without return of purchase price ... To whom death benefit is payable | The proposer or his Assigns or Nominees (under section 39 of the Insurance Act, 1938) or Proving Executors or Administrators or other legal Representative under law.",
+     "clause": "p. 1"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "During the life time of Annuitant",
+     "quote": "How long Annuity is payable | During the life time of Annuitant",
+     "clause": "p. 1",
+     "note": "No maximum maturity age is printed."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "The policy cannot be surrendered",
+     "quote": "Surrender Value: The policy cannot be surrendered.",
+     "clause": "4, p. 2"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Not eligible for paid up value",
+     "quote": "Non-forfeiture: The policy is not eligible for paid up value.",
+     "clause": "5, p. 2"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "15 days",
+     "quote": "Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the receipt of the policy bond and in case he/she disagrees with term and conditions, he/she has an option to return the policy bond stating the reasons for disagreement. ... In such a ...",
+     "clause": "9, p. 2",
+     "note": "Refund is after deduction of annuity paid if any and stamp duty charges."
+    },
+    "guaranteed_benefits": {
+     "label": "Guaranteed benefits",
+     "say": "Level annuity during lifetime",
+     "quote": "Amount of Annuity | R. p.a. payable as level annuity ... How long Annuity is payable | During the life time of Annuitant",
+     "clause": "p. 1",
+     "note": "The rupee amount is not filled in the provided schedule."
+    },
+    "money_back": {
+     "label": "Survival or money-back payouts",
+     "say": "Annuity instalments payable Mly/Qly/Hly/Yly during lifetime",
+     "quote": "Annuity installment | Rs. Payable Mly/Qly/Hly/Yly | Age last Birth Day ... How long Annuity is payable | During the life time of Annuitant",
+     "clause": "p. 1; p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-sanjeevani-127n004v01/document/14789"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2004-08-11",
+   "summary": "Sahara Sanjeevani is an annuity product where annuity is payable during the life time of the annuitant. The policy has a 15-day free-look period, cannot be surrendered, is not eligible for paid-up value, and does not grant loans.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127N008V02",
+   "name": "Sahara Samooh Suraksha",
+   "insurer": "sahara-life-insurance",
+   "category": "life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-samooh-suraksha-127n008v02",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "One-year renewable group term assurance; period of assurance one year; frequency of renewal yearly",
+     "quote": "Type of assurance | One-year renewable group term assurance (OYRGTA) plan Commencement of | From entry date assurance Period of assurance | One year Frequency of renewal | Yearly",
+     "clause": "1, p. 4"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Satisfactory proof of death and discharge; Legal title, Claimant’s statement, Last medical attendant/Hospital report, Cremation/burial Certificate, Police investigation report and any other document as may be felt necessary",
+     "quote": "on receipt of satisfactory proof of death and discharge. However one or more of the following documents may also be required depending on cause of death: Legal title, Claimant’s statement, Last medical attendant/Hospital report, Cremation/burial Certificate, Police investigation report and any ...",
+     "clause": "1, p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No benefit if premiums are not paid within the grace period; cover terminates on non-payment, age 64 nearer birthday on renewal, or cessation of membership; maturity value, paid-up value, surrender value and loan are not admissible",
+     "quote": "If premiums are not paid within the grace period, the policy shall lapse and stand terminated with effect from the date of first unpaid premium and no benefit shall be payable thereunder. ... Term assurance cover shall terminate on the happening of any one of the following events: • Premium is not ...",
+     "clause": "p. 2; 4, p. 5; 5, p. 5"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Uniform Sum assured for each member | ---Sum assured per member-- --------",
+     "quote": "‘Sum Assured’ shall mean the amount for which risk is covered under the Scheme for each member as mentioned in part II of the Schedule of this policy, by effecting Term Assurance on the life of the members. ... Uniform Sum assured for each member | ---Sum assured per member-- --------",
+     "clause": "1, p. 1; 1, p. 4",
+     "note": "No minimum or maximum amount is printed; the wording uses a placeholder for the sum assured per member."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Sum assured payable on death during the currency of membership, to the Group Policyholder for the benefit of the beneficiary",
+     "quote": "Upon death of a member during currency of membership, Sahara Life shall pay sum assured to the Group Policyholder as per the provisions of this policy, for the benefit of the beneficiary.",
+     "clause": "1, p. 1"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Maturity value: Not admissible under this scheme",
+     "quote": "Maturity value/Paid up value/Surrender value/Loan: Not admissible under this scheme.",
+     "clause": "5, p. 5"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Yearly Premium in advance on or before commencement of the risk and on each renewal date thereafter",
+     "quote": "Premiums: Group Policyholder shall pay ‘Yearly Premium’ in advance on or before commencement of the risk and on each renewal date thereafter.",
+     "clause": "5(b), p. 6"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Age 64 years nearer birthday on the date of renewal",
+     "quote": "Term assurance cover shall terminate on the happening of any one of the following events: • Premium is not paid on the due date. • Member attaining age of 64 years nearer birthday on the date of renewal of the scheme. • At the end of the policy anniversary which is coincident with or next follows ...",
+     "clause": "4, p. 5; 5(b), p. 6",
+     "note": "The Rules section also defines Terminal Date as the last date of the month in which the member completes age of ..."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Surrender value: Not admissible under this scheme",
+     "quote": "Maturity value/Paid up value/Surrender value/Loan: Not admissible under this scheme.",
+     "clause": "5, p. 5"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Paid up value: Not admissible under this scheme",
+     "quote": "Maturity value/Paid up value/Surrender value/Loan: Not admissible under this scheme.",
+     "clause": "5, p. 5"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "There shall be grace period of 30 days for payment of annual renewal premium.",
+     "clause": "p. 2",
+     "note": "For payment of annual renewal premium."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Completed age of 18 years and aged not more than 64 years nearer birthday",
+     "quote": "That the member has completed age of 18 years and is aged not more than 64 years nearer birthday as on the entry date.",
+     "clause": "Part I, p. 4"
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Yearly Premium in advance on or before commencement of the risk and on each renewal date thereafter",
+     "quote": "Premiums: Group Policyholder shall pay ‘Yearly Premium’ in advance on or before commencement of the risk and on each renewal date thereafter.",
+     "clause": "5(b), p. 6"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-samooh-suraksha-127n008v02/document/14795"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2013-07-25",
+   "summary": "Sahara Samooh Suraksha is a one-year renewable group term assurance plan for regular group members aged 18 to not more than 64 years nearer birthday. It pays the sum assured on death during the currency of policy and has no maturity value, paid-up value, surrender value or loan.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127N028V01",
+   "name": "Sahara Subh Nivesh Jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-subh-nivesh-jeevan-bima-127n028v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Sahara Nivesh Plan",
+     "quote": "Coverage type | Product Code | Sum Assured (In Rupees) | Policy Term (In Years) | Premium Paying Term | Maturity Date | Premium (In Rupees) Sahara Nivesh Plan | SNP1 Single Premium",
+     "clause": "p. 1"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "10 years (fixed)",
+     "quote": "Policy Term | 10 years (fixed)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Maturity: policy bond, discharge voucher and deed of assignment if any. Death: prescribed death claim form, policy bond, original death certificate and other documents depending on cause of death.",
+     "quote": "Normally the following documents will be required for settlement of claim: ... a) On maturity- (1) Policy bond (2) Discharge voucher (3) Deed of Assignment if any ... b) On death- One or more of the following documents may be required on the basis of cause of death (1) Prescribed Death Claim Form ...",
+     "clause": "15, p. 3; 15(a), p. 3; 15(b), p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within twelve months: nominee / beneficiary gets 80% of the single premium paid.",
+     "quote": "Suicide: In case of death due to suicide within twelve months from the date of inception of the policy, the nominee / beneficiary shall be entitled to 80% of the single premium paid.",
+     "clause": "3, p. 2"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Local Corporate Office or the Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Lucknow-226024.",
+     "quote": "Grievance Redressal: Any grievance/ complaint pertaining to this policy may be addressed to the Local Corporate Office of the Company or to the Grievance Redressal Officer, at the following address: “The Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, ...",
+     "clause": "16, p. 3"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum Rs. 50,000; maximum no limit subject to underwriting.",
+     "quote": "Minimum Sum Assured Rs. 50,000/-(Thereafter in multiple of Rs 5000/-) Maximum Sum Assured No Limit subject to underwriting",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Sum Assured payable immediately on death of the life assured.",
+     "quote": "Death Benefit: Sum Assured will be payable immediately on the death of the life assured.",
+     "clause": "9, p. 2"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Sum Assured payable if the life assured survives the date of maturity.",
+     "quote": "Maturity Benefit: In case the life assured survives the date of maturity Sum Assured shall be payable under the policy.",
+     "clause": "8, p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Premium",
+     "quote": "Period during which premiums payable | Single Premium.",
+     "clause": "p. 1"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 Years",
+     "quote": "Maximum Maturity Age 70 Years",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within twelve months from inception: 80% of the single premium paid.",
+     "quote": "Suicide: In case of death due to suicide within twelve months from the date of inception of the policy, the nominee / beneficiary shall be entitled to 80% of the single premium paid.",
+     "clause": "3, p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Any time from commencement of risk; higher of GSV or SSV. GSV is 70% of single premium in first three years and 90% thereafter, excluding extra premium.",
+     "quote": "Surrender Value: The policy can be surrendered any time from the date of commencement of risk. Surrender benefit payable will be higher of the Guaranteed Surrender Value or the Special Surrender Value, where: • Guaranteed Surrender Value is equal to 70% of the single premium paid excluding extra ...",
+     "clause": "10, p. 2"
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After expiry of two years, policy cannot be called in question except for material and fraudulent statements known by the policyholder.",
+     "quote": "Section 45 of Insurance Act, 1938: No policy of life insurance shall, after the expiry of two years from the date on which it was effected, be called in question by the insurer on the ground that a statement made in the proposal for insurance or in any report of a medical officer, or referee, or ...",
+     "clause": "p. 1; 6, p. 2",
+     "note": "From the sales brochure for the detailed wording; the policy wording says Section 45 applies as amended from time to ..."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "fifteen days",
+     "quote": "Free Look period: Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the date of receipt of the policy bond and in case of any disagreement with the terms and conditions, the policyholder shall have option to return the policy bond stating ...",
+     "clause": "11, p. 2",
+     "note": "Refund is after deduction of proportionate risk premium, expenses incurred towards medical examination and stamp duty ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Minimum 9 Years; maximum 60 Years.",
+     "quote": "Minimum Entry Age | 9 Years (Nearer birthday) where the risk commences immediately Maximum Entry Age | 60 Years (Nearer birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium",
+     "quote": "Premium Paying Term Single Premium",
+     "clause": "p. 1"
+    },
+    "guaranteed_benefits": {
+     "label": "Guaranteed benefits",
+     "say": "Guaranteed Death Benefit and Guaranteed Maturity Benefit are Sum Assured.",
+     "quote": "What are the benefits under the policy? Maturity Benefit: Sum Assured will be payable if the life assured survives till maturity. Death Benefit: Sum Assured is payable immediately on death of the life assured. ... Statutory Warning: (1) In this plan, benefits are guaranteed and are clearly marked ...",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "money_back": {
+     "label": "Survival or money-back payouts",
+     "say": "Survival upto the end of policy term: Sum assured.",
+     "quote": "Event | Benefit Survival upto the end of policy term | Sum assured. Death during policy term | Sum assured.",
+     "clause": "p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-subh-nivesh-jeevan-bima-127n028v01/document/14823"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-subh-nivesh-jeevan-bima-127n028v01/document/29749"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-subh-nivesh-jeevan-bima-127n028v01/document/14787"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2013-10-31",
+   "summary": "Sahara Shubh Nivesh Jeevan Bima is a non-linked, without-profit single premium endowment plan with a fixed 10-year term. It pays Sum Assured on death or survival to maturity, has a 15-day free-look period and allows loans up to 90% of surrender value.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127N029V01",
+   "name": "Sahara Dhan Sachay Jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhan-sachay-jeevan-bima-127n029v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Sahara Dhan Sanchay",
+     "quote": "Coverage type | Product Code | Sum Assured (In Rupees) | Policy Term (In Years) | Premium Paying Term (In Years) | Maturity Date | Premium (In Rupees) Sahara Dhan Sanchay | SDS1",
+     "clause": "p. 1",
+     "note": "No other named plan variant is stated."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "15 to 40 years, subject to maximum maturity age of 70 years",
+     "quote": "Minimum Policy Term | 15 Years Maximum Policy Term | 40 Years subject to maximum maturity | age of 70 years",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Maturity: policy bond, discharge voucher and deed of assignment if any. Death: prescribed death claim form, policy bond, death certificate and other listed documents depending on cause of death.",
+     "quote": "a) On maturity- (1) Policy bond (2) Discharge voucher (3) Deed of Assignment if any ... b) On death- One or more of the following documents may be required on the basis of cause of death. 1. Prescribed Death Claim Form. 2. Policy Bond 3. Original death Certificate 4. Certificate of cremation / ...",
+     "clause": "19(a), p. 3; 19(b), p. 3"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within twelve months: limited payment as stated in the suicide clause.",
+     "quote": "3 Suicide: In case of death due to suicide within twelve months i) from the date of inspections of the policy, 80% of the premium(s) paid shall be payable, or ii) from the date of revival of the policy, an amount higher of 80% of the premium(s) paid till the date of death or the surrender value ...",
+     "clause": "3, p. 2",
+     "note": "No other exclusion is stated in the policy wording."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Local Corporate Office or Grievance Redressal Officer, Lucknow",
+     "quote": "Grievance Redressal: Any grievance/ complaint pertaining to this policy may be addressed to the Local Corporate Office of the Company or to the Grievance Redressal Officer, at the following address: “The Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, ...",
+     "clause": "20, p. 4"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum Rs 50000/-; no limit, subject to underwriting",
+     "quote": "Minimum Sum Assured | Rs 50000/- and thereafter in multiples | of Rs 5000/- where sum assured will | not be less than 10 times of | annualized premium for age at entry | less than 45 years and 7 times of | annualized premium for age at entry | more than or equal to 45 years. Maximum Sum Assured | ...",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Higher of sum assured with vested bonuses or 105% of premiums paid; paid-up policy gets paid-up sum assured with attached bonuses",
+     "quote": "Death Benefit: If the policy is in force on the date of death, higher of the sum assured along with vested bonuses or 105% of all premiums paid excluding extra/additional premiums if any will be payable. In case of paid-up policy, attached bonuses along with paid up sum assured will be payable ...",
+     "clause": "12, p. 3"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Sum assured with all vested bonuses at maturity; paid-up policy gets paid up sum assured with vested bonuses",
+     "quote": "Maturity Benefit: If the policy is in force for full sum assured, sum assured along with all vested bonuses will be payable at maturity. In case of paid-up policy, paid up sum assured along with vested bonuses is payable on maturity.",
+     "clause": "11, p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Same as policy term",
+     "quote": "Premium Paying Term | Same as policy term ... Period during which premiums payable | Survival up to the policy term or death if earlier.",
+     "clause": "p. 1; p. 1",
+     "note": "The 'same as policy term' statement is from the sales brochure."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 years",
+     "quote": "Maximum Policy Term | 40 Years subject to maximum maturity | age of 70 years ... Maximum Coverage Age | 70 Years",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within twelve months: 80% of premiums paid; from revival, higher of 80% of premiums paid till death or surrender value",
+     "quote": "3 Suicide: In case of death due to suicide within twelve months i) from the date of inspections of the policy, 80% of the premium(s) paid shall be payable, or ii) from the date of revival of the policy, an amount higher of 80% of the premium(s) paid till the date of death or the surrender value ...",
+     "clause": "3, p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "After at least three years premiums; higher of Special Surrender Value or Guaranteed Surrender Value",
+     "quote": "Surrender Value: The policy can be surrendered during the term of the policy if at least three years premiums have been paid under the policy. On surrender, higher of Special Surrender Value or Guaranteed Surrender Value will be payable, where: Guaranteed Surrender Value will be: • 3rd year- 30% of ...",
+     "clause": "14, p. 3"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Available after at least three full years premiums; reduced paid-up sum assured with existing bonus additions attached",
+     "quote": "Non-forfeiture: If at least three full years premiums have been paid and subsequent premiums are not paid, the policy shall not be wholly void by reason of non-payment of further premiums but shall be kept alive to the extent of reduced paid-up sum assured in the same ratio to the full sum assured ...",
+     "clause": "7, p. 2"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within two consecutive years from first unpaid premium, before maturity",
+     "quote": "Revival: If premium is not paid within the grace period, the policy shall lapse. A lapsed policy can be revived within a period of two consecutive years from the date of discontinuance i.e. date of first unpaid premium but before the date of maturity on payment of all arrears of premium together ...",
+     "clause": "9, p. 2"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "15 days",
+     "quote": "Free Look period: Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the date of receipt of the policy bond and in case of any disagreement with the terms and conditions, the policyholder shall have option to return the policy bond stating ...",
+     "clause": "15, p. 3",
+     "note": "Refund is after deduction of proportionate risk premium, medical examination expenses and stamp duty charges."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days for monthly mode",
+     "quote": "Grace period: Grace period of 30 days irrespective of any calendar month will be allowed for payment under yearly, halfyearly and quarterly modes and 15 days under monthly mode of payment.",
+     "clause": "8, p. 2",
+     "note": "30 days applies to yearly, halfyearly and quarterly modes; 15 days applies to monthly mode."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "14 years to 50 years",
+     "quote": "Minimum Issue Age | 14 Years (Nearer birthday) Maximum Issue Age | 50 Years (Nearer birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Regular premium; premium paying term same as policy term",
+     "quote": "“installment premium” means the premium payable yearly, half yearly, quarterly or monthly under the policy depending on the mode of payment opted by the policyholder. ... Premium Paying Term | Same as policy term",
+     "clause": "p. 2; p. 1",
+     "note": "The 'same as policy term' statement is from the sales brochure."
+    },
+    "guaranteed_benefits": {
+     "label": "Guaranteed benefits",
+     "say": "Sum assured at maturity; death benefit at least 105% of premiums paid; Guaranteed Surrender Value after 3 years premiums",
+     "quote": "Maturity Benefit: If the policy is in force for full sum assured, sum assured along with all vested bonuses will be payable at maturity. ... Death Benefit: If the policy is in force on the date of death, higher of the sum assured along with vested bonuses or 105% of all premiums paid excluding ...",
+     "clause": "11, p. 2; 12, p. 3; 14, p. 3",
+     "note": "Vested bonuses are payable where stated, but the bonus rate is linked to participation in profits."
+    },
+    "money_back": {
+     "label": "Survival or money-back payouts",
+     "say": "Survival benefit at end of policy term only",
+     "quote": "Event | Benefit Survival upto the end of policy term | Sum Assured along with vested bonuses.. Death during policy term | Higher of the sum assured along with vested bonuses or 105% of all premiums paid excluding extra /additional premiums, if any.",
+     "clause": "p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhan-sachay-jeevan-bima-127n029v01/document/14822"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhan-sachay-jeevan-bima-127n029v01/document/29750"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhan-sachay-jeevan-bima-127n029v01/document/14790"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2013-10-31",
+   "summary": "Sahara Dhan Sanchay Jeevan Bima is a non-linked endowment assurance with profits plan with policy terms from 15 to 40 years and premium paying term the same as the policy term. It pays sum assured with vested bonuses on maturity, and on death pays the higher of sum assured with vested bonuses or 105% of premiums paid excluding extra or additional premiums.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127N030V01",
+   "name": "Sahara Dhanvarsha Jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhanvarsha-jeevan-bima-127n030v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Sahara Dhan Varsha | DN20",
+     "quote": "Sahara Dhan Varsha | DN20",
+     "clause": "p. 1"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "20 Years",
+     "quote": "Product Name: Sahara Dhanvarsha- Jeevan Bima (Policy Term-20 Years) (UIN: 127N030V01)",
+     "clause": "p. 1"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Maturity and death claim documents listed",
+     "quote": "Claim settlements: Normally the following documents will be required for settlement of claim: ... a) On maturity- (1) Policy bond (2) Discharge voucher (3) Deed of Assignment if any ... b) On death- One or more of the following documents may be required on the basis of cause of death (1) Prescribed ...",
+     "clause": "19, p. 3; 19(a), p. 3; 19(b), p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within twelve months is paid at the limited amount stated",
+     "quote": "In case of death due to suicide within twelve months: i) from the date of inception of the policy, 80% of the premium(s), excluding any extra premiums, paid shall be payable, or ii) from the date of revival of the policy, an amount higher of 80% of the premium(s), excluding any extra premiums, paid ...",
+     "clause": "3, p. 2"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Local Corporate Office or Grievance Redressal Officer, Lucknow",
+     "quote": "Grievance Redressal: Any grievance/ complaint pertaining to this policy may be addressed to the Local Corporate Office of the Company or to the Grievance Redressal Officer, at the following address: “The Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, ...",
+     "clause": "20, p. 4"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Full Sum Assured, minimum 105% of all premiums paid excluding extra premiums; paid-up sum assured if paid-up",
+     "quote": "Death Benefit: If the policy is in force, full Sum Assured will be payable immediately on death of the life assured. However, death benefit will not be less than 105% of all premiums paid, excluding extra premiums if any, as on the date of death of the life assured. In case of paid-up policy, paid ...",
+     "clause": "12, p. 3"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "30% of the Sum Assured at maturity; paid-up Sum Assured if paid-up",
+     "quote": "Maturity Benefit: If the policy is in force for full sum assured, 30% of the Sum Assured will be payable at maturity. In case of paid-up policy, paid-up Sum Assured as specified in condition no. 5 above will be payable on maturity.",
+     "clause": "11, p. 3"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within twelve months: 80% of premiums paid, or after revival higher of 80% of premiums paid and surrender value",
+     "quote": "In case of death due to suicide within twelve months: i) from the date of inception of the policy, 80% of the premium(s), excluding any extra premiums, paid shall be payable, or ii) from the date of revival of the policy, an amount higher of 80% of the premium(s), excluding any extra premiums, paid ...",
+     "clause": "3, p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "After at least three years premiums: higher of Guaranteed Surrender Value and Special Surrender Value",
+     "quote": "Surrender Value: If at least three years premiums have been paid, the policy can be surrendered anytime during the term of the policy when higher of the Guaranteed Surrender Value and Special Surrender Value will be, payable, where Guaranteed Surrender Value will be: • If surrendered during the 3rd ...",
+     "clause": "14, p. 3"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "After at least three consecutive years' premiums, automatically converted into a paid-up policy",
+     "quote": "Non-forfeiture benefit if payment of premiums is discontinued: If the premiums have been paid for at least three consecutive years and the policyholder does not pay due premiums thereafter within the grace period, the policy will be automatically converted into a paid-up policy. Paid-up sum assured ...",
+     "clause": "7, p. 2"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "two years from the date of discontinuance due to non-payment of premium",
+     "quote": "Revival: If premium is not paid within the grace period, the policy shall lapse. A lapsed policy can be revived during the revival period of two years from the date of discontinuance due to non-payment of premium (date of first unpaid premium) of the policy but before the date of maturity on ...",
+     "clause": "9, p. 3"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "fifteen days",
+     "quote": "Free Look period: Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the date of receipt of the policy bond and in case of any disagreement with the terms and conditions, the policyholder shall have option to return the policy bond stating ...",
+     "clause": "15, p. 3"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days",
+     "quote": "Grace Period: Grace period of 30 days irrespective of any calendar month will be allowed for payment of yearly, halfyearly and quarterly premiums and 15 days under monthly mode of premium.",
+     "clause": "8, p. 3",
+     "note": "15 days under monthly mode of premium."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Installment Premium",
+     "quote": "Installment Premium",
+     "clause": "p. 1",
+     "note": "The document does not state whether instalments are payable for the full policy term or for a limited premium-paying ..."
+    },
+    "guaranteed_benefits": {
+     "label": "Guaranteed benefits",
+     "say": "Maturity 30% of Sum Assured; death full Sum Assured with 105% premium minimum; survival benefits 10%, 15%, 20%, 25%",
+     "quote": "Maturity Benefit: If the policy is in force for full sum assured, 30% of the Sum Assured will be payable at maturity. ... Death Benefit: If the policy is in force, full Sum Assured will be payable immediately on death of the life assured. However, death benefit will not be less than 105% of all ...",
+     "clause": "11, p. 3; 12, p. 3; 13, p. 3"
+    },
+    "money_back": {
+     "label": "Survival or money-back payouts",
+     "say": "10% at 4th year, 15% at 8th year, 20% at 12th year, 25% at 16th year",
+     "quote": "Survival Benefit: Survival benefit is payable at specified intervals as stated hereunder upon survival of the life assured: At the end of the 4th Year : 10% of the Sum Assured At the end of the 8th Year : 15% of the Sum Assured At the end of the 12th Year : 20% of the Sum Assured At the end of the ...",
+     "clause": "13, p. 3"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhanvarsha-jeevan-bima-127n030v01/document/14828"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhanvarsha-jeevan-bima-127n030v01/document/29751"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhanvarsha-jeevan-bima-127n030v01/document/29753"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2013-11-27",
+   "summary": "Sahara Dhanvarsha-Jeevan Bima is a non-linked money-back endowment assurance without profits plan with a 20-year policy term. It pays survival benefits at the ends of the 4th, 8th, 12th and 16th years, 30% of sum assured at maturity, and full sum assured on death subject to a 105% of premiums paid minimum.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127N031V01",
+   "name": "Sahara Secure Jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-secure-jeevan-bima-127n031v01",
+   "read": "no",
+   "facts": {},
+   "documents": [],
+   "first_seen": "2026-12-23",
+   "approved": "2014-02-28",
+   "summary": "",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127N033V01",
+   "name": "Sahara Shrestha Nivesh Jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-shrestha-nivesh-jeevan-bima-127n033v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "5 Years to 10 Years",
+     "quote": "Policy Term under the plan is | 5 Years to 10 Years subject to minimum | maturity age of 19 years (Nearer birthday).",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Maturity: policy bond, discharge voucher and assignment deed if any. Death: prescribed death claim form, policy bond, death certificate and other documents depending on cause of death.",
+     "quote": "Claim settlements: Claim will be settled in the name of the nominee or in the absence of the nominee, the legal heir Normally the following documents will be required for settlement of claim: ... a) On maturity- (1) Policy bond (2) Discharge voucher (3) Deed of Assignment if any ... b) On death- ...",
+     "clause": "15, p. 3; 15(a), p. 3; 15(b), p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within twelve months from inception is limited to 80% of the single premium paid.",
+     "quote": "Suicide: In case of death due to suicide within twelve months from the date of inception of the policy, the nominee / beneficiary shall be entitled to 80% of the single premium paid.",
+     "clause": "3, p. 2"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Local Corporate Office or Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Lucknow.",
+     "quote": "Grievance Redressal: Any grievance/complaint pertaining to this policy may be addressed to the Local Corporate Office of the Company or to the Grievance Redressal Officer, at the following address: “The Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, ...",
+     "clause": "16, p. 4"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum Rs. 30,000/-; maximum Rs. 1 Crore subject to underwriting.",
+     "quote": "Minimum Sum Assured | Rs. 30,000/- | Maximum Sum Assured | Rs. 1 Crore subject to underwriting",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Sum Assured payable immediately on death.",
+     "quote": "Death Benefit: Sum Assured will be payable immediately on the death of the life assured.",
+     "clause": "9, p. 2"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Sum Assured on survival to maturity.",
+     "quote": "Maturity Benefit: In case the life assured survives the date of maturity Sum Assured shall be payable under the policy.",
+     "clause": "8, p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Premium",
+     "quote": "Period during which premiums payable | Single Premium.",
+     "clause": "p. 1"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 Years",
+     "quote": "Maximum Maturity Age | 70 Years",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within twelve months from inception: 80% of single premium paid.",
+     "quote": "Suicide: In case of death due to suicide within twelve months from the date of inception of the policy, the nominee / beneficiary shall be entitled to 80% of the single premium paid.",
+     "clause": "3, p. 2"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Any time from commencement of risk; higher of GSV or SSV.",
+     "quote": "Surrender Value: The policy can be surrendered any time from the date of commencement of risk. Surrender benefit payable will be higher of the Guaranteed Surrender Value or the Special Surrender Value, where: Guaranteed Surrender Value is equal to x% (where 'x%' for different policy term is given ...",
+     "clause": "10, p. 2; p. 3",
+     "note": "The GSV percentage varies by policy year and policy term as shown in the policy table."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "Policy wording points to Section 45 as amended; brochure says after expiry of two years.",
+     "quote": "Fraud, Misrepresentation and forfeiture: In case of fraud or misrepresentation, the policy will be dealt with in accordance with provisions of sec.45 of the Insurance Act, 1938 as amended from time to time. ... Section 45 of Insurance Act, 1938: No policy of life insurance shall, after the expiry ...",
+     "clause": "6, p. 2; p. 1",
+     "note": "The detailed wording is from the sales brochure; it states two years, not three years."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "fifteen days",
+     "quote": "Free Look period: Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the date of receipt of the policy bond",
+     "clause": "11, p. 3",
+     "note": "Refund is after deduction of proportionate risk premium, medical examination expenses and stamp duty charges."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium",
+     "quote": "Product Name: Sahara Shrestha Nivesh – Jeevan Bima (UIN: 127N033V01) Type of Product: Single Premium Non-linked Non-Par Endowment Plan",
+     "clause": "p. 1"
+    },
+    "guaranteed_benefits": {
+     "label": "Guaranteed benefits",
+     "say": "Sum Assured on survival to end of term and on death during term.",
+     "quote": "Event | Benefit Survival upto the end of policy term | Sum assured. Death during policy term | Sum assured. ... In this plan, benefits are guaranteed and are clearly marked | \"guaranteed\" in the illustration table on this page.",
+     "clause": "p. 1; p. 1"
+    },
+    "money_back": {
+     "label": "Survival or money-back payouts",
+     "say": "No money-back instalments; Sum Assured on survival to end of policy term.",
+     "quote": "Event | Benefit Survival upto the end of policy term | Sum assured. Death during policy term | Sum assured.",
+     "clause": "p. 1"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-shrestha-nivesh-jeevan-bima-127n033v01/document/14825"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-shrestha-nivesh-jeevan-bima-127n033v01/document/29755"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-shrestha-nivesh-jeevan-bima-127n033v01/document/14791"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2014-05-01",
+   "summary": "Sahara Shrestha Nivesh Jeevan Bima is a single premium non-linked non-par endowment life plan. It pays the Sum Assured on death during the policy term or on survival to maturity, with policy terms of 5 Years to 10 Years stated in the sales brochure.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127N034V01",
+   "name": "Sahara Dhanavriddhi Jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhanavriddhi-jeevan-bima-127n034v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "9 Year, 12 year, 15 Year",
+     "quote": "Sum Assured (SA) bands (Rs) | 9 Year | 12 year | 15 Year",
+     "clause": "p. 2",
+     "note": "These are policy-term variants; no separate named plan variants are stated."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "9 Years, 12 Years or 15 Years",
+     "quote": "Policy Term | Policy Year At the end of 3rd Year | At the end of 6th Year | At the end of 9th Year | At the end of 12th Year 9 Years | 15% of Sum Assured | 15% of Sum Assured | - | - 12 Years | 15% of Sum Assured | 15% of Sum Assured | 15% of Sum Assured | - 15 Years | 15% of Sum Assured | 15% of ...",
+     "clause": "p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Maturity: policy bond, discharge voucher, deed of assignment if any. Death: prescribed death claim form, policy bond, original death certificate, cremation/burial certificate, discharge form, medical attendant certificate and other documents depending on cause of death.",
+     "quote": "a) On maturity- Normally following documents will be required for settlement of claim: (1) Policy bond (2) Discharge voucher (3) Deed of Assignment if any ... b) On death- Claim will be settled in favour of the nominee/ appointee / assignee or in the absence of the nominee, the legal heir(s). One ...",
+     "clause": "9(a), p. 4; 9(b), p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within twelve months from inception: 80% of the Single Premium paid, excluding taxes and extra premium, payable without interest.",
+     "quote": "Suicide: In case of death due to suicide within twelve months from the date of inception of the policy, the nominee / beneficiary shall be entitled to 80% of the Single Premium paid excluding any taxes and extra premium and the premium shall be payable without interest.",
+     "clause": "2, p. 3"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum Rs. 50,000/-; Maximum Rs. 1 Crore, subject to underwriting",
+     "quote": "Minimum Sum Assured | Rs. 50,000/- | Maximum Sum Assured | Rs. 1 Crore, subject to underwriting",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Highest of 125% of Single Premium, guaranteed amount on maturity or sum assured for entry age less than 45 years; highest of 110% of Single Premium, guaranteed amount on maturity or sum assured for entry age more than or equal to 45%",
+     "quote": "Death Benefit: If age at entry is less than 45 years, the amount payable on death will be the highest of 125% of the Single Premium* or the guaranteed amount on maturity or the sum assured. If age at entry is more than or equal to 45% the amount payable on death will be the highest of 110% of the ...",
+     "clause": "p. 2",
+     "note": "The policy wording prints “45%” in the second age condition."
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Return of Single Premium plus Guaranteed One Time Addition, if any; addition ranges by sum assured band and term from 0.00% to 20.00% of single premium",
+     "quote": "Maturity Benefit: On Maturity, the amount payable will be return of Single Premium* paid along with Guaranteed One Time Addition, if any, as specified in the table below: Guaranteed One Time Addition as a percentage of single premium* for different policy terms Sum Assured (SA) bands (Rs) | 9 Year ...",
+     "clause": "p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Premium",
+     "quote": "Premium Payment: This is a Single Premium Policy. One time premium payable under the policy stands already paid.",
+     "clause": "p. 2"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 Years",
+     "quote": "Maximum Maturity Age | 70 Years",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within twelve months: 80% of Single Premium paid excluding taxes and extra premium, without interest",
+     "quote": "Suicide: In case of death due to suicide within twelve months from the date of inception of the policy, the nominee / beneficiary shall be entitled to 80% of the Single Premium paid excluding any taxes and extra premium and the premium shall be payable without interest.",
+     "clause": "2, p. 3"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Any time after commencement; higher of GSV or SSV, reduced by survival benefits paid, if any",
+     "quote": "Surrender Value: The policy can be surrendered any time after the date of commencement. Surrender benefit payable will be higher of the Guaranteed Surrender Value or the Special Surrender Value reduced by the Survival Benefits paid, if any, where: Guaranteed Surrender Value is equal to x% (where ...",
+     "clause": "p. 3",
+     "note": "The GSV factors table shows percentages by policy year and term from 70% to 130% of single premium paid."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After expiry of two years, only on material fraudulent misstatement with the policyholder’s knowledge",
+     "quote": "No policy of life insurance shall, after the expiry of two years from the date | on which it was effected, be called in question by the insurer on the ground | that a statement made in the proposal for insurance or in any report of a medical officer, or referee, or friend of the insured, or in any ...",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "fifteen days",
+     "quote": "Free Look Period: Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the date of receipt of the policy bond and in case of any disagreement with the terms and conditions, the policyholder shall have option to return the policy bond stating ...",
+     "clause": "p. 2",
+     "note": "Refund is after deduction of risk premium for the period on cover, medical expenses if any, and stamp duty charges."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Minimum 9 Years; Maximum 60 Years",
+     "quote": "Minimum Entry Age | 9 Years (Nearer birthday) | Maximum Entry Age | 60 Years (Nearer birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium",
+     "quote": "Premium Payment: This is a Single Premium Policy.",
+     "clause": "p. 2"
+    },
+    "guaranteed_benefits": {
+     "label": "Guaranteed benefits",
+     "say": "Survival benefits: 15% of Sum Assured at specified intervals; maturity: return of Single Premium with Guaranteed One Time Addition, if any",
+     "quote": "Maturity Benefit: On Maturity, the amount payable will be return of Single Premium* paid along with Guaranteed One Time Addition, if any, as specified in the table below: ... Survival Benefit: Survival Benefit will be payable at specified intervals as stated hereunder upon survival of the life ...",
+     "clause": "p. 2; p. 2",
+     "note": "Guaranteed One Time Addition varies by sum assured band and term."
+    },
+    "money_back": {
+     "label": "Survival or money-back payouts",
+     "say": "15% of Sum Assured at the end of 3rd and 6th years for 9 Years; at 3rd, 6th and 9th years for 12 Years; at 3rd, 6th, 9th and 12th years for 15 Years",
+     "quote": "Survival Benefit: Survival Benefit will be payable at specified intervals as stated hereunder upon survival of the life assured: Survival Benefit (% of Sum Assured) Policy Term | Policy Year At the end of 3rd Year | At the end of 6th Year | At the end of 9th Year | At the end of 12th Year 9 Years | ...",
+     "clause": "p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhanavriddhi-jeevan-bima-127n034v01/document/14827"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhanavriddhi-jeevan-bima-127n034v01/document/14837"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhanavriddhi-jeevan-bima-127n034v01/document/14838"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-dhanavriddhi-jeevan-bima-127n034v01/document/29757"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2014-07-30",
+   "summary": "Sahara Dhanvriddhi Jeevan Bima is a single premium non-linked without profits money back endowment plan with policy terms of 9, 12 or 15 years. It pays survival benefits of 15% of sum assured at specified anniversaries, a death benefit based on the higher formula, and maturity return of single premium with any guaranteed one time addition.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "127N035V01",
+   "name": "Sahara Pay back - Jeevan Bima",
+   "insurer": "sahara-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-pay-back-jeevan-bima-127n035v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "12, 16 and 20 years policy terms",
+     "quote": "For 12 years policy term: | For 16 years policy term: | For 20 years policy term:",
+     "clause": "Part C(II), p. 2"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "12, 16 or 20 years",
+     "quote": "premium paying term is 5 years for 12 years policy term, 5 or 10 years for 16 years policy term and 5 or 10 or 15 years for 20 years policy term.",
+     "clause": "Part C(IV), p. 2"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Maturity: Policy bond, Discharge voucher, Deed of Assignment if any. Death: Prescribed Death Claim Form, Policy Bond, Original death Certificate and other cause-of-death documents.",
+     "quote": "On maturity- Normally following documents will be required for settlement of claim: (1) Policy bond (2) Discharge voucher (3) Deed of Assignment if any ... On death- Claim will be settled in favour of the nominee/ appointee / assignee or in the absence of the nominee, the legal heir(s). One or more ...",
+     "clause": "Part F(IX)(a), p. 4; Part F(IX)(b), p. 4"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within twelve months; no survival payback if reduced paid-up or lapsed; lapsed policy gets no benefits.",
+     "quote": "In case of death due to suicide, within twelve months from the date of inception of the policy ... In case of reduced paid up or lapse the survival benefits will cease therefore no payback is payable. ... If the policy is lapsed: The policyholder will not be entitled to any benefit. ... Upon ...",
+     "clause": "Part F(II), p. 4; Part C(II), p. 2; Part C(I), p. 2; Part D("
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Company Registered Office or Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, Kapoorthala Complex, Lucknow-226024",
+     "quote": "Any grievance/complaint pertaining to this policy may be addressed to the Company at its Registered Office or to its Grievance Redressal Officer, at the following address: | The Grievance Redressal Officer, Sahara India Life Insurance Company Ltd., Sahara India Centre, 2, Kapoorthala Complex, ...",
+     "clause": "Part G, p. 4",
+     "note": "If unresolved or no reply is received within 15 days, the policyholder may approach IGMS or the Insurance Ombudsman."
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Rs 75000/- minimum; Rs. 1 Crore maximum, subject to underwriting",
+     "quote": "Minimum Sum Assured Rs 75000/- and thereafter in multiples of Rs 5000/- ... Maximum Sum Assured Rs. 1 Crore, subject to underwriting",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "In force: sum assured on death plus vested bonuses; 10 times annualized premium if entry age 45, 7 times if entry age =45; at least 105% of premiums paid",
+     "quote": "If age at entry of life assured is less than 45 years, sum assured on death will be higher of minimum Sum Assured or 10 times of annualized premium. The death benefit payable immediately will be the sum assured on death plus all vested bonuses. However, death benefit will not be less than 105% of ...",
+     "clause": "Part C(I), p. 2",
+     "note": "For paid-up status, paid up sum assured on death with vested bonuses is payable; if lapsed, no benefit is payable."
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "60% of the Sum Assured with all vested bonuses if in-force",
+     "quote": "If policy is in-force and life assured is surviving at the end of the policy term, 60% of the Sum Assured will be payable along with all vested bonuses. In case of paid-up policy, paid up sum assured along with all vested bonuses will be payable on maturity where paid-up sum assured on maturity ...",
+     "clause": "Part C(III), p. 2"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "5 years for 12 years term; 5 or 10 years for 16 years term; 5, 10 or 15 years for 20 years term",
+     "quote": "premium paying term is 5 years for 12 years policy term, 5 or 10 years for 16 years policy term and 5 or 10 or 15 years for 20 years policy term.",
+     "clause": "Part C(IV), p. 2"
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "70 Years",
+     "quote": "Maximum Coverage Age 70 Years",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within twelve months: at least 80% of premiums paid if in-force; from revival, higher of at least 80% of premiums paid till death or surrender value",
+     "quote": "In case of death due to suicide, within twelve months from the date of inception of the policy, the nominee or beneficiary of the policyholder shall be entitled to at least 80% of the premiums paid provided policy is in-force or from the date of revival of the policy the nominee or beneficiary of ...",
+     "clause": "Part F(II), p. 4"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Surrender value after 2 full policy years premiums for PPT 5, and after 3 full policy years premiums for PPT 10 or 15; higher of Special surrender value and guaranteed surrender value",
+     "quote": "The policy acquires surrender value if at least two full policy years premiums have been paid for premium paying term of 5 years and if at least three full policy years premiums have been paid for premium paying term of 10 years and 15 years. The policyholder may terminate an in-force or paid up ...",
+     "clause": "Part D(V), p. 3",
+     "note": "Guaranteed surrender value percentages vary by policy term, premium paying term and policy year in the policy table."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Paid-up after 2 years premiums for PPT 5 or 3 years premiums for PPT 10/15; no future bonuses",
+     "quote": "If the premiums have been paid for at least two years for premium paying term of 5 years and for at least three years for premium paying term of 10 years and 15 years and the policyholder does not pay due premiums thereafter within the grace period, the policy will be discontinued and automatically ...",
+     "clause": "Part D(III), p. 3",
+     "note": "Paid-up death and maturity benefits are those defined under Part C(I) and Part C(III)."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within two consecutive years from discontinuance/date of first unpaid premium, before maturity",
+     "quote": "A discontinued policy can be revived within a period of two consecutive years from the date of discontinuance i.e. date of first unpaid premium but before the date of maturity on payment of all arrears of premium together with interest at such rate as may be decided by the Company from time to time ...",
+     "clause": "Part D(II), p. 3",
+     "note": "The Company reserves the right to accept or decline revival."
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Accidental Death Benefit (ADB)",
+     "quote": "Rider Available Under the Plan Accidental Death Benefit (ADB) ... Accidental death benefit (ADB) rider, as approved by the IRDA of India, available under this plan as an option.",
+     "clause": "p. 1",
+     "note": "From the sales brochure. The rider can be opted at policy anniversary during the policy term if at least 5 years ..."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "15 days",
+     "quote": "Policyholder is entitled to review the terms and conditions of the policy within a period of fifteen days from the date of receipt of the policy bond and in case of any disagreement with the terms and conditions, the policyholder shall have option to return the policy bond stating the reasons for ...",
+     "clause": "Part D(I), p. 3",
+     "note": "Refund is after deduction of risk premium for the period on cover, medical expenses if any, and stamp duty charges."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days in monthly mode",
+     "quote": "Grace period of 30 days irrespective of any calendar month will be allowed for payment of yearly, half-yearly and quarterly premiums and 15 days in monthly mode of premiums.",
+     "clause": "Part C(V), p. 2",
+     "note": "30 days applies to yearly, half-yearly and quarterly premiums; 15 days applies to monthly mode."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "16 years nearer birthday to 50 Years (Nearer birthday)",
+     "quote": "Minimum Issue Age | 16 years nearer birthday. ... Maximum Issue Age | 50 Years (Nearer birthday)",
+     "clause": "p. 1",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Limited premium payment",
+     "quote": "This is a Limited Premium Payment Money Back Endowment Policy",
+     "clause": "Part C(IV), p. 2"
+    },
+    "guaranteed_benefits": {
+     "label": "Guaranteed benefits",
+     "say": "Survival benefits 10%, 15% and 25% of sum assured; maturity 60% of Sum Assured; death benefit not less than 105% of premiums paid",
+     "quote": "At the end of 3rd Year : 10% of sum assured | At the end of4th Year : 10% of sum assured | At the end of 5th Year : 10% of sum assured At the end of 6th Year : 15% of sum assured | At the end of 8th Year : 15% of sum assured | At the end of 10th Year : 15% of sum assured At the end of 9th Year : ...",
+     "clause": "Part C(II), p. 2; Part C(III), p. 2; Part C(I), p. 2",
+     "note": "The survival benefit years depend on whether the policy term is 12, 16 or 20 years."
+    },
+    "money_back": {
+     "label": "Survival or money-back payouts",
+     "say": "12 years: 10% at year 3, 15% at year 6, 25% at year 9; 16 years: 10% at year 4, 15% at year 8, 25% at year 12; 20 years: 10% at year 5, 15% at year 10, 25% at year 15",
+     "quote": "Survival Benefit will be payable at specified intervals as stated hereunder upon survival of the life assured provided the policy is in-force: For 12 years policy term: | For 16 years policy term: | For 20 years policy term: At the end of 3rd Year : 10% of sum assured | At the end of4th Year : 10% ...",
+     "clause": "Part C(II), p. 2",
+     "note": "In case of reduced paid up or lapse the survival benefits cease."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-pay-back-jeevan-bima-127n035v01/document/14829"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-pay-back-jeevan-bima-127n035v01/document/14835"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-pay-back-jeevan-bima-127n035v01/document/14836"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/sahara-life-insurance/sahara-pay-back-jeevan-bima-127n035v01/document/29758"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2015-02-18",
+   "summary": "Sahara Pay Back – Jeevan Bima is a non-linked limited premium money-back with profits endowment plan with 12, 16 or 20 year policy terms. It pays survival benefits of 10%, 15% and 25% of sum assured at term-specific intervals and 60% of sum assured with vested bonuses at maturity if in force.",
+   "checked": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "brand": "Palash Transport Office Assistant",
+  "networks": [
+    {
+      "name": "palash_vehicle_desk",
+      "front_man": "vehicle_assistant",
+      "hocon": "./palash_vehicle_desk.network.json",
+      "description": "Find out which insurer covered a vehicle on the day of a crash.",
+      "tags": [
+        "agentified-website"
+      ],
+      "sample_queries": [
+        "Who insured PX 01 AB 4821 on 20 December 2026?",
+        "Was PX 07 TK 0093 insured on 1 December 2026?",
+        "What do I do if the vehicle had no insurance?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "http://localhost:8790/v1",
+    "publisher_funded": true,
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "palash-agent-mcp/v1",
+    "network": "palash_vehicle_desk",
+    "front_man": "vehicle_assistant",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#7a2e12"
+  },
+  "linking": {
+    "protocol": "palash-link/v1",
+    "exports": [
+      {
+        "network": "palash_vehicle_desk",
+        "front_man": "vehicle_assistant",
+        "aliases": [
+          "palash_vehicle_desk",
+          "vehicle_assistant"
+        ],
+        "url": "palash_vehicle_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "check_vehicle"
+    ]
+  }
+}

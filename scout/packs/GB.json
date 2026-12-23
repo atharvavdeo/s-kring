@@ -1,0 +1,2700 @@
+{
+ "country": "United Kingdom",
+ "cc": "GB",
+ "language": "en",
+ "made": "2026-12-23",
+ "rules": [
+  {
+   "id": "GB-5fa55165",
+   "version": 1,
+   "event": "crash",
+   "payer": "Department for Infrastructure (DfI)",
+   "title": "Compensation for personal injury",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"There is no automatic entitlement to compensation. Each claim must be investigated.\"",
+    "This may also matter: \"You must send photographs of the damage to your property or vehicle so your claim can be processed.\"",
+    "This may also matter: \"You should keep the damaged parts/ items as these may need to be inspected by a representative acting on behalf of the Department for Infrastructure (DfI).\"",
+    "This may also matter: \"Compensation is not guaranteed.\"",
+    "This may also matter: \"Any compensation paid will be held by the court until the minor reaches the age of 18.\""
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-5fa55165_1",
+      "is": true
+     },
+     "no": "The official page says: \"If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation.\"",
+     "quotes": [
+      "If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5fa55165_2",
+      "is": true
+     },
+     "no": "The official page says: \"you believe the Department for Infrastructure (DfI) is responsible\"",
+     "quotes": [
+      "you believe the Department for Infrastructure (DfI) is responsible"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5fa55165_3",
+      "is": true
+     },
+     "no": "The official page says: \"Keep a note of the 'W' reference number you're given after reporting it, as you will be asked for this when completing a claim form.\"",
+     "quotes": [
+      "Keep a note of the 'W' reference number you're given after reporting it, as you will be asked for this when completing a claim form."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5fa55165_4",
+      "is": true
+     },
+     "no": "The official page says: \"If the claim is for personal injury and you're the claimant and are under 18 years of age (a minor), you must nominate a parent or other representative to make this claim on your behalf.\"",
+     "quotes": [
+      "If the claim is for personal injury and you're the claimant and are under 18 years of age (a minor), you must nominate a parent or other representative to make this claim on your behalf."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "If you have not yet reported the problem that you believe caused the property damage, vehicle damage, or personal injury, do this by choosing one of the pages in the following section:",
+    "You can claim compensation for personal injury online at this link:"
+   ],
+   "source": {
+    "name": "Claim compensation due to a road or street problem | nidirect",
+    "url": "https://www.nidirect.gov.uk/articles/claim-compensation-due-road-or-street-problem",
+    "para": "If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nidirect.gov.uk/articles/claim-compensation-due-road-or-street-problem",
+      "hash": "b566860c551711aa"
+     }
+    ],
+    "page_date": "2025-09-11",
+    "read_on": "2026-12-23",
+    "page_hash": "b566860c551711aa"
+   }
+  },
+  {
+   "id": "GB-19947a54",
+   "version": 1,
+   "event": "crash",
+   "payer": "Department for Infrastructure (DfI)",
+   "title": "Compensation for property damage",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"There is no automatic entitlement to compensation. Each claim must be investigated.\"",
+    "This may also matter: \"Compensation is not guaranteed.\"",
+    "This may also matter: \"There is no legal entitlement to provide 'new for old', therefore the amount of compensation paid may be less than the amount claimed.\"",
+    "This may also matter: \"You must keep all original receipts/ estimates about the claim, as the originals may be needed by DfI to complete your claim.\""
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-19947a54_1",
+      "is": true
+     },
+     "no": "The official page says: \"If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation.\"",
+     "quotes": [
+      "If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-19947a54_2",
+      "is": true
+     },
+     "no": "The official page says: \"you believe the Department for Infrastructure (DfI) is responsible\"",
+     "quotes": [
+      "you believe the Department for Infrastructure (DfI) is responsible"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-19947a54_3",
+      "is": true
+     },
+     "no": "The official page says: \"Keep a note of the 'W' reference number you're given after reporting it, as you will be asked for this when completing a claim form.\"",
+     "quotes": [
+      "Keep a note of the 'W' reference number you're given after reporting it, as you will be asked for this when completing a claim form."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-19947a54_4",
+      "is": true
+     },
+     "no": "The official page says: \"You must send photographs of the damage to your property or vehicle so your claim can be processed.\"",
+     "quotes": [
+      "You must send photographs of the damage to your property or vehicle so your claim can be processed."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-19947a54_5",
+      "is": true
+     },
+     "no": "The official page says: \"You should keep the damaged parts/ items as these may need to be inspected by a representative acting on behalf of the Department for Infrastructure (DfI).\"",
+     "quotes": [
+      "You should keep the damaged parts/ items as these may need to be inspected by a representative acting on behalf of the Department for Infrastructure (DfI)."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "You must send photographs of the damage to your property or vehicle so your claim can be processed.",
+    "valued over £350 - receipts or three estimates/ quotations are required",
+    "valued below £350 - receipts or two estimates/ quotations are required"
+   ],
+   "steps": [
+    "If you have not yet reported the problem that you believe caused the property damage, vehicle damage, or personal injury, do this by choosing one of the pages in the following section:",
+    "You can claim compensation for property damage online at this link:"
+   ],
+   "source": {
+    "name": "Claim compensation due to a road or street problem | nidirect",
+    "url": "https://www.nidirect.gov.uk/articles/claim-compensation-due-road-or-street-problem",
+    "para": "If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nidirect.gov.uk/articles/claim-compensation-due-road-or-street-problem",
+      "hash": "b566860c551711aa"
+     }
+    ],
+    "page_date": "2025-09-11",
+    "read_on": "2026-12-23",
+    "page_hash": "b566860c551711aa"
+   }
+  },
+  {
+   "id": "GB-53c30669",
+   "version": 1,
+   "event": "crash",
+   "payer": "Department for Infrastructure (DfI)",
+   "title": "Compensation for vehicle damage",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"There is no automatic entitlement to compensation. Each claim must be investigated.\"",
+    "This may also matter: \"Compensation is not guaranteed. DfI must thoroughly investigate every claim to see if it has a defence to the allegations made.\"",
+    "This may also matter: \"the amount offered will be the amount estimated to return your property or vehicle to the condition it was in immediately before the damage\"",
+    "This may also matter: \"There is no legal entitlement to provide 'new for old', therefore the amount of compensation paid may be less than the amount claimed.\""
+   ],
+   "when": {
+    "fact": "crash",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-53c30669_1",
+      "is": true
+     },
+     "no": "The official page says: \"If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation.\"",
+     "quotes": [
+      "If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-53c30669_2",
+      "is": true
+     },
+     "no": "The official page says: \"you believe the Department for Infrastructure (DfI) is responsible\"",
+     "quotes": [
+      "you believe the Department for Infrastructure (DfI) is responsible"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-53c30669_3",
+      "is": true
+     },
+     "no": "The official page says: \"Keep a note of the 'W' reference number you're given after reporting it, as you will be asked for this when completing a claim form.\"",
+     "quotes": [
+      "Keep a note of the 'W' reference number you're given after reporting it, as you will be asked for this when completing a claim form."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-53c30669_4",
+      "is": true
+     },
+     "no": "The official page says: \"You must send photographs of the damage to your property or vehicle so your claim can be processed.\"",
+     "quotes": [
+      "You must send photographs of the damage to your property or vehicle so your claim can be processed."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-53c30669_5",
+      "is": true
+     },
+     "no": "The official page says: \"You should keep the damaged parts/ items as these may need to be inspected by a representative acting on behalf of the Department for Infrastructure (DfI).\"",
+     "quotes": [
+      "You should keep the damaged parts/ items as these may need to be inspected by a representative acting on behalf of the Department for Infrastructure (DfI)."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "You must send photographs of the damage to your property or vehicle so your claim can be processed.",
+    "valued over £350 - receipts or three estimates/ quotations are required",
+    "valued below £350 - receipts or two estimates/ quotations are required"
+   ],
+   "steps": [
+    "If you have not yet reported the problem that you believe caused the property damage, vehicle damage, or personal injury, do this by choosing one of the pages in the following section:",
+    "You can claim compensation for vehicle damage online at this link:"
+   ],
+   "source": {
+    "name": "Claim compensation due to a road or street problem | nidirect",
+    "url": "https://www.nidirect.gov.uk/articles/claim-compensation-due-road-or-street-problem",
+    "para": "If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nidirect.gov.uk/articles/claim-compensation-due-road-or-street-problem",
+      "hash": "b566860c551711aa"
+     }
+    ],
+    "page_date": "2025-09-11",
+    "read_on": "2026-12-23",
+    "page_hash": "b566860c551711aa"
+   }
+  },
+  {
+   "id": "GB-b7b324b9",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind nidirect.gov.uk",
+   "title": "Bereavement Support Payment",
+   "status": "draft",
+   "flags": [
+    "A condition could not be confirmed on the page.",
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "This may also matter: \"If your partner died before 6 April 2017, you may be able to get Widowed Parents Allowance instead.\"",
+    "This may also matter: \"Bereavement Support Payment eligibility and payments stop when you reach State Pension age regardless of whether you choose to delay your State Pension.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "GB-b7b324b9_1",
+        "is": true
+       },
+       {
+        "fact": "GB-b7b324b9_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"married or in a registered civil partnership\" or \"living together as if you were married, at the time of your partner’s death\"",
+     "quotes": [
+      "married or in a registered civil partnership",
+      "living together as if you were married, at the time of your partner’s death"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-b7b324b9_6",
+      "is": true
+     },
+     "no": "The official page says: \"you were under State Pension age when your partner died\"",
+     "quotes": [
+      "you were under State Pension age when your partner died"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-b7b324b9_7",
+      "is": true
+     },
+     "no": "The official page says: \"you were resident in the UK at the time of the death or live in a country where the UK has a relevant European Union or reciprocal agreement\"",
+     "quotes": [
+      "you were resident in the UK at the time of the death or live in a country where the UK has a relevant European Union or reciprocal agreement"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-b7b324b9_8",
+      "is": true
+     },
+     "no": "The official page says: \"your partner had paid a minimum of 25 Class 1 or Class 2 National Insurance contributions in any single tax year during their working life\"",
+     "quotes": [
+      "your partner had paid a minimum of 25 Class 1 or Class 2 National Insurance contributions in any single tax year during their working life"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-b7b324b9_9",
+      "is": false
+     },
+     "no": "The official page says: \"You cannot claim Bereavement Support Payment if you’re in prison.\"",
+     "quotes": [
+      "You cannot claim Bereavement Support Payment if you’re in prison."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "GB-b7b324b9_3",
+         "is": true
+        },
+        {
+         "fact": "GB-b7b324b9_4",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"getting Child Benefit\" or \"you were told by the Child Benefit Office that you were entitled to Child Benefit for a child that lived with you, even if you chose not to get it\"",
+     "quotes": [
+      "getting Child Benefit",
+      "you were told by the Child Benefit Office that you were entitled to Child Benefit for a child that lived with you, even if you chose not to get it"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "GB-b7b324b9_5",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"your partner died on or after 6 April 2017\"",
+     "quotes": [
+      "your partner died on or after 6 April 2017"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "standard rate initial payment: GBP 2,500; standard rate monthly payments: up to GBP 100; higher rate initial payment: GBP 3,500; higher rate monthly payments: up to GBP 350",
+    "parts": [
+     {
+      "value": 2500,
+      "currency": "GBP",
+      "kind": "fixed",
+      "for": "standard rate initial payment",
+      "quote": "an initial payment of £2,500"
+     },
+     {
+      "value": 100,
+      "currency": "GBP",
+      "kind": "upto",
+      "per_month": "",
+      "for": "standard rate monthly payments",
+      "quote": "up to 18 monthly payments of £100"
+     },
+     {
+      "value": 3500,
+      "currency": "GBP",
+      "kind": "fixed",
+      "for": "higher rate initial payment",
+      "quote": "an initial payment of £3,500"
+     },
+     {
+      "value": 350,
+      "currency": "GBP",
+      "kind": "upto",
+      "per_month": "",
+      "for": "higher rate monthly payments",
+      "quote": "up to 18 monthly payments of £350"
+     }
+    ]
+   },
+   "clocks": [
+    {
+     "who": "you",
+     "say": "claim to get the initial payment",
+     "from": "death_date",
+     "months": 12,
+     "quote": "You must claim within 12 months of your partner’s death to get the initial payment."
+    },
+    {
+     "who": "you",
+     "say": "claim to be eligible for up to 18 monthly payments",
+     "from": "death_date",
+     "months": 3,
+     "quote": "To be eligible for up to 18 monthly payments, your claim must be made within three months of the death."
+    },
+    {
+     "who": "you",
+     "say": "claim",
+     "from": "death_date",
+     "months": 21,
+     "quote": "You can claim up to 21 months after the death but your payments will be less."
+    }
+   ],
+   "papers": [
+    "your National Insurance number",
+    "your bank or building society account details",
+    "the date your spouse or civil partner died",
+    "your partner’s National Insurance number (this can be found on their National Insurance card, benefit letter, payslip or P60)"
+   ],
+   "steps": [
+    "You can apply for Bereavement Support Payment online, by telephone or by post."
+   ],
+   "source": {
+    "name": "Bereavement Support Payment | nidirect",
+    "url": "https://www.nidirect.gov.uk/articles/bereavement-support-payment",
+    "para": "Bereavement Support Payment gives financial help to deal with the more immediate costs caused by the death of a partner.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nidirect.gov.uk/articles/bereavement-support-payment",
+      "hash": "7dabcc3043985798"
+     }
+    ],
+    "page_date": "2026-06-24",
+    "read_on": "2026-12-23",
+    "page_hash": "7dabcc3043985798"
+   }
+  },
+  {
+   "id": "GB-dc3e8223",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind nidirect.gov.uk",
+   "title": "Child Funeral Fund",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-dc3e8223_1",
+      "is": true
+     },
+     "no": "The official page says: \"the death of a child under the age of 18, or stillborn after the 24th week of pregnancy\"",
+     "quotes": [
+      "the death of a child under the age of 18, or stillborn after the 24th week of pregnancy"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-dc3e8223_2",
+      "is": false
+     },
+     "no": "The official page says: \"You cannot get money from the Child Funeral Fund if you have already had a payment from another government funeral or bereavement scheme.\"",
+     "quotes": [
+      "You cannot get money from the Child Funeral Fund if you have already had a payment from another government funeral or bereavement scheme."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Funeral Expenses Payments | nidirect",
+    "url": "https://www.nidirect.gov.uk/articles/funeral-expenses-payments",
+    "para": "The Child Funeral Fund is available as a one-off lump sum payment. It helps cover the cost of a funeral of the death of a child under the age of 18, or stillborn after the 24th week of pregnancy.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nidirect.gov.uk/articles/funeral-expenses-payments",
+      "hash": "25e63a152fa58734"
+     }
+    ],
+    "page_date": "2026-12-01",
+    "read_on": "2026-12-23",
+    "page_hash": "25e63a152fa58734"
+   }
+  },
+  {
+   "id": "GB-fc46c619",
+   "version": 1,
+   "event": "death",
+   "payer": "NHS Pension Scheme",
+   "title": "Dependants’ pension",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"If the member was living with a partner but was not married or in a civil partnership, the partner is not automatically entitled to these benefits.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "GB-fc46c619_1",
+        "is": true
+       },
+       {
+        "fact": "GB-fc46c619_2",
+        "is": true
+       },
+       {
+        "fact": "GB-fc46c619_3",
+        "is": true
+       },
+       {
+        "fact": "GB-fc46c619_4",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"married partner, wife or husband\" or \"registered civil partner\" or \"qualifying scheme partner\" or \"dependant child or children\"",
+     "quotes": [
+      "married partner, wife or husband",
+      "registered civil partner",
+      "qualifying scheme partner",
+      "dependant child or children"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "Before you do anything else, report the death using Tell Us Once.",
+    "Once you've reported the death to us, we'll send you the forms you need to claim any benefits."
+   ],
+   "source": {
+    "name": "Bereavement | NHSBSA",
+    "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement",
+    "para": "From the date of a member’s death, we may pay a dependants’ pension to a:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement",
+      "hash": "8eebb4c9204a4340"
+     },
+     {
+      "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement/benefit-types-after-death",
+      "hash": "5bc052d8c7ff97ba"
+     },
+     {
+      "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement/report-death",
+      "hash": "6841e59c0f7f76ce"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "8eebb4c9204a4340"
+   }
+  },
+  {
+   "id": "GB-923cfb47",
+   "version": 1,
+   "event": "death",
+   "payer": "Social Fund",
+   "title": "Funeral Expenses Payment",
+   "status": "draft",
+   "flags": [
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "A deadline starts from something other than the event.",
+    "This may also matter: \"There are different rules if the funeral takes place:\n- outside the UK\n- in the Republic of Ireland if the deceased was not normally resident in Northern Ireland\"",
+    "This may also matter: \"If the person who died had a pre-paid funeral plan, you’ll only get help for items not covered by the plan.\"",
+    "This may also matter: \"This could include money from the estate of the person who died and from insurance policies.\"",
+    "This may also matter: \"You’ll usually have to pay back any money you get from the deceased person’s estate if they have one.\"",
+    "This may also matter: \"You cannot get money from the Child Funeral Fund if you have already had a payment from another government funeral or bereavement scheme.\"",
+    "A time limit applies: \"You must apply within six months of the funeral.\"",
+    "Another official page gives other amounts: https://www.gov.uk/funeral-payments"
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-923cfb47_1",
+      "is": true
+     },
+     "no": "The official page says: \"To get a Funeral Expenses Payment you must be responsible for the funeral\"",
+     "quotes": [
+      "To get a Funeral Expenses Payment you must be responsible for the funeral"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-923cfb47_2",
+      "is": true
+     },
+     "no": "The official page says: \"You may be eligible if you or your partner get any of the following benefits:\"",
+     "quotes": [
+      "You may be eligible if you or your partner get any of the following benefits:"
+     ]
+    },
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "GB-923cfb47_3",
+        "is": true
+       },
+       {
+        "fact": "GB-923cfb47_4",
+        "is": true
+       },
+       {
+        "fact": "GB-923cfb47_5",
+        "is": true
+       },
+       {
+        "fact": "GB-923cfb47_6",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"the partner of the deceased when they died\" or \"a close relative or close friend of the deceased\" or \"the parent of a baby stillborn after 24 weeks of pregnancy\" or \"the parent of the deceased child if they were under 16 (or under 20 and in full-time education)\"",
+     "quotes": [
+      "the partner of the deceased when they died",
+      "a close relative or close friend of the deceased",
+      "the parent of a baby stillborn after 24 weeks of pregnancy",
+      "the parent of the deceased child if they were under 16 (or under 20 and in full-time education)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-923cfb47_7",
+      "is": false
+     },
+     "no": "The official page says: \"the deceased had a partner when they died\"",
+     "quotes": [
+      "the deceased had a partner when they died"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-923cfb47_8",
+      "is": false
+     },
+     "no": "The official page says: \"there is a parent, son or daughter of the deceased who has not been awarded one of the qualifying benefits or was not estranged from the deceased\"",
+     "quotes": [
+      "there is a parent, son or daughter of the deceased who has not been awarded one of the qualifying benefits or was not estranged from the deceased"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-923cfb47_9",
+      "is": false
+     },
+     "no": "The official page says: \"there is a close relative of the deceased, other than a close relative in one of the excluded groups listed above, who was in closer contact with the deceased than you were, or had equally close contact and is not getting a qualifying benefit\"",
+     "quotes": [
+      "there is a close relative of the deceased, other than a close relative in one of the excluded groups listed above, who was in closer contact with the deceased than you were, or had equally close contact and is not getting a qualifying benefit"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-923cfb47_10",
+      "is": true
+     },
+     "no": "The official page says: \"the funeral must usually take place in the UK\"",
+     "quotes": [
+      "the funeral must usually take place in the UK"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "funeral expenses such as funeral director's fees, flowers, coffin: up to GBP 1,000",
+    "parts": [
+     {
+      "value": 1000,
+      "currency": "GBP",
+      "kind": "upto",
+      "for": "funeral expenses such as funeral director's fees, flowers, coffin",
+      "quote": "up to £1000 for funeral expenses for fees or items such as funeral director’s fees, flowers, coffin"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "You can claim a Funeral Expenses Payment by phone, by downloading a claim form or by asking for a form.",
+    "Call the Bereavement Service helpline.",
+    "Download an application form from the following page:"
+   ],
+   "source": {
+    "name": "Funeral Expenses Payments | nidirect",
+    "url": "https://www.nidirect.gov.uk/articles/funeral-expenses-payments",
+    "para": "If you're on a low income and need help to pay for a funeral you're arranging, you may be able to get a Funeral Expenses Payment from the Social Fund.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nidirect.gov.uk/articles/funeral-expenses-payments",
+      "hash": "25e63a152fa58734"
+     }
+    ],
+    "page_date": "2026-12-01",
+    "read_on": "2026-12-23",
+    "page_hash": "25e63a152fa58734"
+   }
+  },
+  {
+   "id": "GB-a9832dd9",
+   "version": 1,
+   "event": "death",
+   "payer": "NHS Pension Scheme",
+   "title": "Lump sum on death benefit",
+   "status": "draft",
+   "flags": [
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "The second reader did not find: Are you the member's married partner, wife or husband?",
+    "The second reader did not find: Are you the member's registered civil partner?",
+    "The second reader did not find: Are you a qualifying scheme partner (a partner who meets certain conditions set by the scheme)?",
+    "This may also matter: \"If they’d retired, the lump sum depends on the amount the scheme had already paid when they retired.\"",
+    "This may also matter: \"If the member was aged 75 on or before 5 April 2011, we'll instead pay the lump sum as an annual pension.\"",
+    "This may also matter: \"If the member was aged 75 on or after 6 April 2011, and we pay the lump sum to an organisation, a 45% death benefit charge will apply.\"",
+    "This may also matter: \"If we pay the lump sum to a person, it will be taxed at their marginal tax rate.\"",
+    "This may also matter: \"From 6 April 2027, most unused pension funds and pension death benefits will be included in the value of a deceased person's estate for inheritance tax purposes.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "GB-a9832dd9_1",
+        "is": true
+       },
+       {
+        "fact": "GB-a9832dd9_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"before retiring\" or \"within 5 years after their retirement\"",
+     "quotes": [
+      "before retiring",
+      "within 5 years after their retirement"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-a9832dd9_6",
+      "is": false
+     },
+     "no": "The official page says: \"If the member nominated someone else to get their benefits, we’ll pay the lump sum to them instead.\"",
+     "quotes": [
+      "If the member nominated someone else to get their benefits, we’ll pay the lump sum to them instead."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "GB-a9832dd9_3",
+         "is": true
+        },
+        {
+         "fact": "GB-a9832dd9_4",
+         "is": true
+        },
+        {
+         "fact": "GB-a9832dd9_5",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"married partner, wife or husband\" or \"registered civil partner\" or \"qualifying scheme partner (a partner who meets certain conditions set by the scheme)\"",
+     "quotes": [
+      "married partner, wife or husband",
+      "registered civil partner",
+      "qualifying scheme partner (a partner who meets certain conditions set by the scheme)"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "lump sum paid to an organisation: 45%; pensions included in the estate: 40%",
+    "parts": [
+     {
+      "value": 45,
+      "currency": "",
+      "kind": "percent",
+      "for": "lump sum paid to an organisation",
+      "quote": "a 45% death benefit charge will apply"
+     },
+     {
+      "value": 40,
+      "currency": "",
+      "kind": "percent",
+      "for": "pensions included in the estate",
+      "quote": "pensions could be subject to a 40% inheritance tax if the estate is large enough"
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "Before you do anything else, report the death using Tell Us Once.",
+    "Call us on 0300 330 1346 (or +44 191 283 8918 if you’re outside the UK) between 8am and 6pm with any queries about reporting a death, pensions and benefits.",
+    "Once you've reported the death to us, we'll send you the forms you need to claim any benefits."
+   ],
+   "source": {
+    "name": "Bereavement | NHSBSA",
+    "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement",
+    "para": "We may pay a lump sum on death benefit if a member dies either:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement",
+      "hash": "8eebb4c9204a4340"
+     },
+     {
+      "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement/benefit-types-after-death",
+      "hash": "5bc052d8c7ff97ba"
+     },
+     {
+      "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement/report-death",
+      "hash": "6841e59c0f7f76ce"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "8eebb4c9204a4340"
+   }
+  },
+  {
+   "id": "GB-3d33a75c",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind nidirect.gov.uk",
+   "title": "Widowed Parent's Allowance",
+   "status": "draft",
+   "flags": [
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "This may also matter: \"If you were married or in a civil partnership, your partner must also have only recently been declared dead. You’ll need to confirm the cause of death.\"",
+    "This may also matter: \"You may also claim WPA if you were pregnant when your partner died, or you became pregnant through fertility treatment after your partner died.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-3d33a75c_1",
+      "is": true
+     },
+     "no": "The official page says: \"You can only make a new claim for WPA if your partner died before 6 April 2017.\"",
+     "quotes": [
+      "You can only make a new claim for WPA if your partner died before 6 April 2017."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-3d33a75c_3",
+      "is": true
+     },
+     "no": "The official page says: \"you are under State Pension age\"",
+     "quotes": [
+      "you are under State Pension age"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-3d33a75c_4",
+      "is": true
+     },
+     "no": "The official page says: \"you’re entitled to Child Benefit for at least one child\"",
+     "quotes": [
+      "you’re entitled to Child Benefit for at least one child"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-3d33a75c_6",
+      "is": false
+     },
+     "no": "The official page says: \"were divorced from your husband, wife or civil partner when they died\"",
+     "quotes": [
+      "were divorced from your husband, wife or civil partner when they died"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-3d33a75c_7",
+      "is": false
+     },
+     "no": "The official page says: \"have remarried or are living with another person as if you’re married to them or as if you’ve formed a civil partnership\"",
+     "quotes": [
+      "have remarried or are living with another person as if you’re married to them or as if you’ve formed a civil partnership"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-3d33a75c_8",
+      "is": false
+     },
+     "no": "The official page says: \"were over State Pension age when your partner died – you may be able to get extra State Pension\"",
+     "quotes": [
+      "were over State Pension age when your partner died – you may be able to get extra State Pension"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-3d33a75c_9",
+      "is": false
+     },
+     "no": "The official page says: \"are in prison\"",
+     "quotes": [
+      "are in prison"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "GB-3d33a75c_2",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"When they died, you and your partner must have either been:\n- married or in a civil partnership\n- living together as though you were married or in a civil partnership\"",
+     "quotes": [
+      "When they died, you and your partner must have either been:\n- married or in a civil partnership\n- living together as though you were married or in a civil partnership"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "GB-3d33a75c_5",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"your partner paid National Insurance contributions or they died because of an accident at work or a disease caused by work\"",
+     "quotes": [
+      "your partner paid National Insurance contributions or they died because of an accident at work or a disease caused by work"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "maximum basic Widowed Parent’s Allowance: up to GBP 156.65",
+    "parts": [
+     {
+      "value": 156.65,
+      "currency": "GBP",
+      "kind": "upto",
+      "for": "maximum basic Widowed Parent’s Allowance",
+      "quote": "The maximum basic Widowed Parent’s Allowance is £156.65 a week."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [
+    "To claim, phone the Bereavement Service.",
+    "You can also download an application form."
+   ],
+   "source": {
+    "name": "Widowed Parent's Allowance | nidirect",
+    "url": "https://www.nidirect.gov.uk/articles/widowed-parents-allowance",
+    "para": "If you’re a parent whose partner died before 6 April 2017 and you have at least one child you are entitled to Child Benefit for, you may be able to get Widowed Parent's Allowance.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nidirect.gov.uk/articles/widowed-parents-allowance",
+      "hash": "f06a2e9e996f2c78"
+     }
+    ],
+    "page_date": "2026-06-24",
+    "read_on": "2026-12-23",
+    "page_hash": "f06a2e9e996f2c78"
+   }
+  },
+  {
+   "id": "GB-fb86bd5d",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind nhs.uk",
+   "title": "Attendance Allowance",
+   "status": "draft",
+   "flags": [
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "This may also matter: \"It does not matter how much income or savings you have.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-fb86bd5d_1",
+      "is": true
+     },
+     "no": "The official page says: \"Attendance Allowance is for people over State Pension age who have a disability or illness severe enough to need someone to help look after them.\"",
+     "quotes": [
+      "Attendance Allowance is for people over State Pension age who have a disability or illness severe enough to need someone to help look after them."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-fb86bd5d_2",
+      "is": true
+     },
+     "no": "The official page says: \"Attendance Allowance is for people over State Pension age who have a disability or illness severe enough to need someone to help look after them.\"",
+     "quotes": [
+      "Attendance Allowance is for people over State Pension age who have a disability or illness severe enough to need someone to help look after them."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-fb86bd5d_3",
+      "is": true
+     },
+     "no": "The official page says: \"You must have needed help for at least 6 months (unless you are terminally ill).\"",
+     "quotes": [
+      "You must have needed help for at least 6 months (unless you are terminally ill)."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-fb86bd5d_4",
+      "is": false
+     },
+     "no": "The official page says: \"You cannot usually get Attendance Allowance if you live in a care home and your care is paid for by your local authority.\"",
+     "quotes": [
+      "You cannot usually get Attendance Allowance if you live in a care home and your care is paid for by your local authority."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Money, work, benefits and social care - Social care and support guide - NHS",
+    "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+    "para": "Attendance Allowance is for people over State Pension age who have a disability or illness severe enough to need someone to help look after them.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+      "hash": "c37f7d123684806b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/work-and-disability/",
+      "hash": "ac653ba466f7bd5b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-over-state-pension-age/",
+      "hash": "15a8636085dae873"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-under-state-pension-age/",
+      "hash": "7c6ea359f67d98a4"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-funded-nursing-care/",
+      "hash": "ea34414bc11648b0"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-continuing-healthcare/",
+      "hash": "5a0533fd12b685a3"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/personal-budgets/",
+      "hash": "27db15e31488e4c7"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/when-the-council-might-pay-for-your-care/",
+      "hash": "c3f1285f9d8007cc"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/paying-for-your-own-care-self-funding/",
+      "hash": "e026c01779969442"
+     }
+    ],
+    "page_date": "2026-11-04",
+    "read_on": "2026-12-23",
+    "page_hash": "c37f7d123684806b"
+   }
+  },
+  {
+   "id": "GB-0166f627",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind nhs.uk",
+   "title": "Constant Attendance Allowance",
+   "status": "draft",
+   "flags": [
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "This may also matter: \"How much you get depends on the extent of your disability and the amount of care you need.\"",
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-0166f627_1",
+      "is": true
+     },
+     "no": "The official page says: \"You can get Constant Attendance Allowance if you receive Industrial Injuries Disablement Benefit or a War Disablement Pension and you need daily care because of a disability.\"",
+     "quotes": [
+      "You can get Constant Attendance Allowance if you receive Industrial Injuries Disablement Benefit or a War Disablement Pension and you need daily care because of a disability."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-0166f627_2",
+      "is": true
+     },
+     "no": "The official page says: \"You can get Constant Attendance Allowance if you receive Industrial Injuries Disablement Benefit or a War Disablement Pension and you need daily care because of a disability.\"",
+     "quotes": [
+      "You can get Constant Attendance Allowance if you receive Industrial Injuries Disablement Benefit or a War Disablement Pension and you need daily care because of a disability."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-0166f627_3",
+      "is": false
+     },
+     "no": "The official page says: \"If you get Constant Attendance Allowance, you cannot get Attendance Allowance as well.\"",
+     "quotes": [
+      "If you get Constant Attendance Allowance, you cannot get Attendance Allowance as well."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Money, work, benefits and social care - Social care and support guide - NHS",
+    "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+    "para": "Constant Attendance Allowance is a payment for people who are ill or disabled because of specific circumstances.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+      "hash": "c37f7d123684806b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/work-and-disability/",
+      "hash": "ac653ba466f7bd5b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-over-state-pension-age/",
+      "hash": "15a8636085dae873"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-under-state-pension-age/",
+      "hash": "7c6ea359f67d98a4"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-funded-nursing-care/",
+      "hash": "ea34414bc11648b0"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-continuing-healthcare/",
+      "hash": "5a0533fd12b685a3"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/personal-budgets/",
+      "hash": "27db15e31488e4c7"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/when-the-council-might-pay-for-your-care/",
+      "hash": "c3f1285f9d8007cc"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/paying-for-your-own-care-self-funding/",
+      "hash": "e026c01779969442"
+     }
+    ],
+    "page_date": "2026-11-04",
+    "read_on": "2026-12-23",
+    "page_hash": "c37f7d123684806b"
+   }
+  },
+  {
+   "id": "GB-da40e5cb",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind nhs.uk",
+   "title": "Industrial Injuries Disablement Benefit",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "GB-da40e5cb_1",
+        "is": true
+       },
+       {
+        "fact": "GB-da40e5cb_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"you're disabled because of an accident at work\" or \"you have an illness that was caused by work or an employment training scheme\"",
+     "quotes": [
+      "you're disabled because of an accident at work",
+      "you have an illness that was caused by work or an employment training scheme"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-da40e5cb_3",
+      "is": false
+     },
+     "no": "The official page says: \"You cannot get Industrial Injuries Disablement Benefit if you were self-employed at the time of the accident.\"",
+     "quotes": [
+      "You cannot get Industrial Injuries Disablement Benefit if you were self-employed at the time of the accident."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Money, work, benefits and social care - Social care and support guide - NHS",
+    "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+    "para": "Industrial Injuries Disablement Benefit is a weekly payment you can get if either:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+      "hash": "c37f7d123684806b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/work-and-disability/",
+      "hash": "ac653ba466f7bd5b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-over-state-pension-age/",
+      "hash": "15a8636085dae873"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-under-state-pension-age/",
+      "hash": "7c6ea359f67d98a4"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-funded-nursing-care/",
+      "hash": "ea34414bc11648b0"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-continuing-healthcare/",
+      "hash": "5a0533fd12b685a3"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/personal-budgets/",
+      "hash": "27db15e31488e4c7"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/when-the-council-might-pay-for-your-care/",
+      "hash": "c3f1285f9d8007cc"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/paying-for-your-own-care-self-funding/",
+      "hash": "e026c01779969442"
+     }
+    ],
+    "page_date": "2026-11-04",
+    "read_on": "2026-12-23",
+    "page_hash": "c37f7d123684806b"
+   }
+  },
+  {
+   "id": "GB-5773428c",
+   "version": 1,
+   "event": "hospital",
+   "payer": "NHS",
+   "title": "NHS Low Income Scheme (LIS)",
+   "status": "draft",
+   "flags": [
+    "The second reader read the opposite for: Is your income greater than your requirements by more than half the current English prescription charge?",
+    "This may also matter: \"Certificates are usually valid for periods of between 6 months and 5 years, depending on your circumstances.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "GB-5773428c_1",
+        "is": true
+       },
+       {
+        "fact": "GB-5773428c_2",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"if your income is less than or equal to your requirements\" or \"your income is greater than your requirements by no more than half the current English prescription charge\"",
+     "quotes": [
+      "if your income is less than or equal to your requirements",
+      "your income is greater than your requirements by no more than half the current English prescription charge"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "GB-5773428c_3",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"if your income is greater than your requirements by more than half the current English prescription charge\"",
+     "quotes": [
+      "if your income is greater than your requirements by more than half the current English prescription charge"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Help with health costs - NHS",
+    "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/",
+    "para": "If you're on a low income, the NHS Low Income Scheme (LIS) may be able to help you.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/",
+      "hash": "91a31673b3b1f34a"
+     },
+     {
+      "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/wigs-and-fabric-supports-on-the-nhs/",
+      "hash": "2e1bab4c012a74a7"
+     },
+     {
+      "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/help-with-health-costs-for-people-getting-universal-credit/",
+      "hash": "a9e05568f880a888"
+     }
+    ],
+    "page_date": "2026-04-15",
+    "read_on": "2026-12-23",
+    "page_hash": "91a31673b3b1f34a"
+   }
+  },
+  {
+   "id": "GB-f4841348",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind nhs.uk",
+   "title": "Personal Independence Payment (PIP)",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-f4841348_1",
+      "is": true
+     },
+     "no": "The official page says: \"PIP is for people between 16 and State Pension age who have a long-term physical or mental health condition or disability.\"",
+     "quotes": [
+      "PIP is for people between 16 and State Pension age who have a long-term physical or mental health condition or disability."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-f4841348_2",
+      "is": true
+     },
+     "no": "The official page says: \"PIP is for people between 16 and State Pension age who have a long-term physical or mental health condition or disability.\"",
+     "quotes": [
+      "PIP is for people between 16 and State Pension age who have a long-term physical or mental health condition or disability."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Money, work, benefits and social care - Social care and support guide - NHS",
+    "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+    "para": "PIP is for people between 16 and State Pension age who have a long-term physical or mental health condition or disability.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+      "hash": "c37f7d123684806b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/work-and-disability/",
+      "hash": "ac653ba466f7bd5b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-over-state-pension-age/",
+      "hash": "15a8636085dae873"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-under-state-pension-age/",
+      "hash": "7c6ea359f67d98a4"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-funded-nursing-care/",
+      "hash": "ea34414bc11648b0"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-continuing-healthcare/",
+      "hash": "5a0533fd12b685a3"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/personal-budgets/",
+      "hash": "27db15e31488e4c7"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/when-the-council-might-pay-for-your-care/",
+      "hash": "c3f1285f9d8007cc"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/paying-for-your-own-care-self-funding/",
+      "hash": "e026c01779969442"
+     }
+    ],
+    "page_date": "2026-11-04",
+    "read_on": "2026-12-23",
+    "page_hash": "c37f7d123684806b"
+   }
+  },
+  {
+   "id": "GB-24f18170",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind nhs.uk",
+   "title": "Reduced Earnings Allowance",
+   "status": "draft",
+   "flags": [
+    "The page is long, so only its most relevant parts were read. Check the rest for exceptions."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-24f18170_1",
+      "is": true
+     },
+     "no": "The official page says: \"Reduced Earnings Allowance is a payment you can get if you had an accident that happened, or a health condition that started, before 1 October 1990.\"",
+     "quotes": [
+      "Reduced Earnings Allowance is a payment you can get if you had an accident that happened, or a health condition that started, before 1 October 1990."
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-24f18170_2",
+      "is": true
+     },
+     "no": "The official page says: \"You can get it if you work but you cannot earn as much as you used to because of an accident or illness caused by work.\"",
+     "quotes": [
+      "You can get it if you work but you cannot earn as much as you used to because of an accident or illness caused by work."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Money, work, benefits and social care - Social care and support guide - NHS",
+    "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+    "para": "Reduced Earnings Allowance is a payment you can get if you had an accident that happened, or a health condition that started, before 1 October 1990.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+      "hash": "c37f7d123684806b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/work-and-disability/",
+      "hash": "ac653ba466f7bd5b"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-over-state-pension-age/",
+      "hash": "15a8636085dae873"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/benefits-if-you-are-under-state-pension-age/",
+      "hash": "7c6ea359f67d98a4"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-funded-nursing-care/",
+      "hash": "ea34414bc11648b0"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/nhs-continuing-healthcare/",
+      "hash": "5a0533fd12b685a3"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/personal-budgets/",
+      "hash": "27db15e31488e4c7"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/when-the-council-might-pay-for-your-care/",
+      "hash": "c3f1285f9d8007cc"
+     },
+     {
+      "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/paying-for-your-own-care-self-funding/",
+      "hash": "e026c01779969442"
+     }
+    ],
+    "page_date": "2026-11-04",
+    "read_on": "2026-12-23",
+    "page_hash": "c37f7d123684806b"
+   }
+  },
+  {
+   "id": "GB-5c006ca0",
+   "version": 1,
+   "event": "hospital",
+   "payer": "employer",
+   "title": "Statutory Sick Pay (SSP)",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"Your employee is no longer eligible for SSP if they have a continuous series of linked periods that lasts more than 3 years.\"",
+    "The page seems to be from 2014. Look for a newer one."
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "GB-5c006ca0_1",
+      "is": true
+     },
+     "no": "The official page says: \"have an employment contract\"",
+     "quotes": [
+      "have an employment contract"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5c006ca0_2",
+      "is": true
+     },
+     "no": "The official page says: \"have done some work under their contract\"",
+     "quotes": [
+      "have done some work under their contract"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5c006ca0_3",
+      "is": true
+     },
+     "no": "The official page says: \"have been sick for at least one full working day - known as a ‘period of incapacity for work’\"",
+     "quotes": [
+      "have been sick for at least one full working day - known as a ‘period of incapacity for work’"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5c006ca0_4",
+      "is": true
+     },
+     "no": "The official page says: \"give you notice and proof of illness when needed\"",
+     "quotes": [
+      "give you notice and proof of illness when needed"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5c006ca0_5",
+      "is": false
+     },
+     "no": "The official page says: \"have received the maximum amount of SSP (28 weeks in total)\"",
+     "quotes": [
+      "have received the maximum amount of SSP (28 weeks in total)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5c006ca0_6",
+      "is": false
+     },
+     "no": "The official page says: \"are getting Statutory Maternity Pay or Maternity Allowance\"",
+     "quotes": [
+      "are getting Statutory Maternity Pay or Maternity Allowance"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5c006ca0_7",
+      "is": false
+     },
+     "no": "The official page says: \"are off work for a pregnancy-related illness in the 4 weeks before the week (Sunday to Saturday) that their baby is due\"",
+     "quotes": [
+      "are off work for a pregnancy-related illness in the 4 weeks before the week (Sunday to Saturday) that their baby is due"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5c006ca0_8",
+      "is": false
+     },
+     "no": "The official page says: \"were in custody or on strike on the first day of sickness (including any linked periods)\"",
+     "quotes": [
+      "were in custody or on strike on the first day of sickness (including any linked periods)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5c006ca0_9",
+      "is": false
+     },
+     "no": "The official page says: \"are working outside the EU and you’re not liable for their National Insurance contributions\"",
+     "quotes": [
+      "are working outside the EU and you’re not liable for their National Insurance contributions"
+     ]
+    },
+    {
+     "if": {
+      "fact": "GB-5c006ca0_10",
+      "is": false
+     },
+     "no": "The official page says: \"received Employment and Support Allowance within 12 weeks of starting or returning to work for you\"",
+     "quotes": [
+      "received Employment and Support Allowance within 12 weeks of starting or returning to work for you"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "They use form SSP1 to support their application."
+   ],
+   "steps": [
+    "Use the SSP calculator to check eligibility."
+   ],
+   "source": {
+    "name": "Statutory Sick Pay (SSP): employer guide: Eligibility and form SSP1 - GOV.UK",
+    "url": "https://www.gov.uk/employers-sick-pay/eligibility-and-form-ssp1",
+    "para": "To qualify for Statutory Sick Pay (SSP) employees must:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.gov.uk/employers-sick-pay/eligibility-and-form-ssp1",
+      "hash": "ede87c081f86479b"
+     }
+    ],
+    "page_date": "2014-11-25",
+    "read_on": "2026-12-23",
+    "page_hash": "ede87c081f86479b"
+   }
+  }
+ ],
+ "facts": {
+  "crash": {
+   "type": "yesno",
+   "label": "crash",
+   "ask": "Was there a road crash?"
+  },
+  "GB-5fa55165_1": {
+   "type": "yesno",
+   "label": "Did you suffer a personal injury because of a road or street problem",
+   "ask": "Did you suffer a personal injury because of a road or street problem?",
+   "find": "The official page says: \"If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation.\""
+  },
+  "GB-5fa55165_2": {
+   "type": "yesno",
+   "label": "Do you believe the Department for Infrastructure is responsible",
+   "ask": "Do you believe the Department for Infrastructure is responsible?",
+   "find": "The official page says: \"you believe the Department for Infrastructure (DfI) is responsible\""
+  },
+  "GB-5fa55165_3": {
+   "type": "yesno",
+   "label": "Have you reported the problem and kept the 'W' reference number",
+   "ask": "Have you reported the problem and kept the 'W' reference number?",
+   "find": "The official page says: \"Keep a note of the 'W' reference number you're given after reporting it, as you will be asked for this when completing a claim form.\""
+  },
+  "GB-5fa55165_4": {
+   "type": "yesno",
+   "label": "If the claimant is under 18, has a parent or other representative been nominated to make the claim",
+   "ask": "If the claimant is under 18, has a parent or other representative been nominated to make the claim?",
+   "find": "The official page says: \"If the claim is for personal injury and you're the claimant and are under 18 years of age (a minor), you must nominate a parent or other representative to make this claim on your behalf.\""
+  },
+  "GB-19947a54_1": {
+   "type": "yesno",
+   "label": "Was your property damaged because of a road or street problem",
+   "ask": "Was your property damaged because of a road or street problem?",
+   "find": "The official page says: \"If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation.\""
+  },
+  "GB-19947a54_2": {
+   "type": "yesno",
+   "label": "Do you believe the Department for Infrastructure is responsible",
+   "ask": "Do you believe the Department for Infrastructure is responsible?",
+   "find": "The official page says: \"you believe the Department for Infrastructure (DfI) is responsible\""
+  },
+  "GB-19947a54_3": {
+   "type": "yesno",
+   "label": "Have you reported the problem and kept the 'W' reference number",
+   "ask": "Have you reported the problem and kept the 'W' reference number?",
+   "find": "The official page says: \"Keep a note of the 'W' reference number you're given after reporting it, as you will be asked for this when completing a claim form.\""
+  },
+  "GB-19947a54_4": {
+   "type": "yesno",
+   "label": "Can you send photographs of the damage to your property",
+   "ask": "Can you send photographs of the damage to your property?",
+   "find": "The official page says: \"You must send photographs of the damage to your property or vehicle so your claim can be processed.\""
+  },
+  "GB-19947a54_5": {
+   "type": "yesno",
+   "label": "Can you keep the damaged parts or items in case they need to be inspected",
+   "ask": "Can you keep the damaged parts or items in case they need to be inspected?",
+   "find": "The official page says: \"You should keep the damaged parts/ items as these may need to be inspected by a representative acting on behalf of the Department for Infrastructure (DfI).\""
+  },
+  "GB-53c30669_1": {
+   "type": "yesno",
+   "label": "Was your vehicle damaged because of a road or street problem",
+   "ask": "Was your vehicle damaged because of a road or street problem?",
+   "find": "The official page says: \"If your property or vehicle has been damaged, or you’ve suffered a personal injury, due to a road or street problem and you believe the Department for Infrastructure (DfI) is responsible, you can make a claim for compensation.\""
+  },
+  "GB-53c30669_2": {
+   "type": "yesno",
+   "label": "Do you believe the Department for Infrastructure is responsible",
+   "ask": "Do you believe the Department for Infrastructure is responsible?",
+   "find": "The official page says: \"you believe the Department for Infrastructure (DfI) is responsible\""
+  },
+  "GB-53c30669_3": {
+   "type": "yesno",
+   "label": "Have you reported the problem and kept the 'W' reference number",
+   "ask": "Have you reported the problem and kept the 'W' reference number?",
+   "find": "The official page says: \"Keep a note of the 'W' reference number you're given after reporting it, as you will be asked for this when completing a claim form.\""
+  },
+  "GB-53c30669_4": {
+   "type": "yesno",
+   "label": "Can you send photographs of the damage to your vehicle",
+   "ask": "Can you send photographs of the damage to your vehicle?",
+   "find": "The official page says: \"You must send photographs of the damage to your property or vehicle so your claim can be processed.\""
+  },
+  "GB-53c30669_5": {
+   "type": "yesno",
+   "label": "Can you keep the damaged parts or items in case they need to be inspected",
+   "ask": "Can you keep the damaged parts or items in case they need to be inspected?",
+   "find": "The official page says: \"You should keep the damaged parts/ items as these may need to be inspected by a representative acting on behalf of the Department for Infrastructure (DfI).\""
+  },
+  "death": {
+   "type": "yesno",
+   "label": "death",
+   "ask": "Has someone died?"
+  },
+  "GB-b7b324b9_1": {
+   "type": "yesno",
+   "label": "Were you and your partner married or in a registered civil partnership",
+   "ask": "Were you and your partner married or in a registered civil partnership?",
+   "find": "The official page says: \"married or in a registered civil partnership\""
+  },
+  "GB-b7b324b9_2": {
+   "type": "yesno",
+   "label": "Were you living together as if you were married at the time of your partner's death",
+   "ask": "Were you living together as if you were married at the time of your partner's death?",
+   "find": "The official page says: \"living together as if you were married, at the time of your partner’s death\""
+  },
+  "GB-b7b324b9_3": {
+   "type": "yesno",
+   "label": "When your partner died, were you getting Child Benefit",
+   "ask": "When your partner died, were you getting Child Benefit?",
+   "find": "The official page says: \"getting Child Benefit\""
+  },
+  "GB-b7b324b9_4": {
+   "type": "yesno",
+   "label": "Were you told by the Child Benefit Office that you were entitled to Child Benefit for a child that lived with you, even if you chose not to get it",
+   "ask": "Were you told by the Child Benefit Office that you were entitled to Child Benefit for a child that lived with you, even if you chose not to get it?",
+   "find": "The official page says: \"you were told by the Child Benefit Office that you were entitled to Child Benefit for a child that lived with you, even if you chose not to get it\""
+  },
+  "GB-b7b324b9_5": {
+   "type": "yesno",
+   "label": "Did your partner die on or after 6 April 2017",
+   "ask": "Did your partner die on or after 6 April 2017?",
+   "find": "The official page says: \"your partner died on or after 6 April 2017\""
+  },
+  "GB-b7b324b9_6": {
+   "type": "yesno",
+   "label": "Were you under State Pension age when your partner died",
+   "ask": "Were you under State Pension age when your partner died?",
+   "find": "The official page says: \"you were under State Pension age when your partner died\""
+  },
+  "GB-b7b324b9_7": {
+   "type": "yesno",
+   "label": "Were you resident in the UK at the time of the death, or do you live in a country where the UK has a relevant European Union or reciprocal agreement",
+   "ask": "Were you resident in the UK at the time of the death, or do you live in a country where the UK has a relevant European Union or reciprocal agreement?",
+   "find": "The official page says: \"you were resident in the UK at the time of the death or live in a country where the UK has a relevant European Union or reciprocal agreement\""
+  },
+  "GB-b7b324b9_8": {
+   "type": "yesno",
+   "label": "Had your partner paid a minimum of 25 Class 1 or Class 2 National Insurance contributions in any single tax year during their working life",
+   "ask": "Had your partner paid a minimum of 25 Class 1 or Class 2 National Insurance contributions in any single tax year during their working life?",
+   "find": "The official page says: \"your partner had paid a minimum of 25 Class 1 or Class 2 National Insurance contributions in any single tax year during their working life\""
+  },
+  "GB-b7b324b9_9": {
+   "type": "yesno",
+   "label": "Are you in prison",
+   "ask": "Are you in prison?",
+   "find": "The official page says: \"You cannot claim Bereavement Support Payment if you’re in prison.\""
+  },
+  "death_date": {
+   "type": "date",
+   "label": "Date of death",
+   "ask": "What date is on the death certificate?"
+  },
+  "GB-dc3e8223_1": {
+   "type": "yesno",
+   "label": "Was the child under 18 when they died, or stillborn after the 24th week of pregnancy",
+   "ask": "Was the child under 18 when they died, or stillborn after the 24th week of pregnancy?",
+   "find": "The official page says: \"the death of a child under the age of 18, or stillborn after the 24th week of pregnancy\""
+  },
+  "GB-dc3e8223_2": {
+   "type": "yesno",
+   "label": "Have you already had a payment from another government funeral or bereavement scheme",
+   "ask": "Have you already had a payment from another government funeral or bereavement scheme?",
+   "find": "The official page says: \"You cannot get money from the Child Funeral Fund if you have already had a payment from another government funeral or bereavement scheme.\""
+  },
+  "GB-fc46c619_1": {
+   "type": "yesno",
+   "label": "Are you the member's married partner, wife or husband",
+   "ask": "Are you the member's married partner, wife or husband?",
+   "find": "The official page says: \"married partner, wife or husband\""
+  },
+  "GB-fc46c619_2": {
+   "type": "yesno",
+   "label": "Are you the member's registered civil partner",
+   "ask": "Are you the member's registered civil partner?",
+   "find": "The official page says: \"registered civil partner\""
+  },
+  "GB-fc46c619_3": {
+   "type": "yesno",
+   "label": "Are you a qualifying scheme partner",
+   "ask": "Are you a qualifying scheme partner?",
+   "find": "The official page says: \"qualifying scheme partner\""
+  },
+  "GB-fc46c619_4": {
+   "type": "yesno",
+   "label": "Are you a dependant child of the member",
+   "ask": "Are you a dependant child of the member?",
+   "find": "The official page says: \"dependant child or children\""
+  },
+  "GB-923cfb47_1": {
+   "type": "yesno",
+   "label": "Are you responsible for arranging the funeral",
+   "ask": "Are you responsible for arranging the funeral?",
+   "find": "The official page says: \"To get a Funeral Expenses Payment you must be responsible for the funeral\""
+  },
+  "GB-923cfb47_2": {
+   "type": "yesno",
+   "label": "Do you or your partner get one of the qualifying benefits",
+   "ask": "Do you or your partner get one of the qualifying benefits?",
+   "find": "The official page says: \"You may be eligible if you or your partner get any of the following benefits:\""
+  },
+  "GB-923cfb47_3": {
+   "type": "yesno",
+   "label": "Are you the partner of the deceased when they died",
+   "ask": "Are you the partner of the deceased when they died?",
+   "find": "The official page says: \"the partner of the deceased when they died\""
+  },
+  "GB-923cfb47_4": {
+   "type": "yesno",
+   "label": "Are you a close relative or close friend of the deceased",
+   "ask": "Are you a close relative or close friend of the deceased?",
+   "find": "The official page says: \"a close relative or close friend of the deceased\""
+  },
+  "GB-923cfb47_5": {
+   "type": "yesno",
+   "label": "Are you the parent of a baby stillborn after 24 weeks of pregnancy",
+   "ask": "Are you the parent of a baby stillborn after 24 weeks of pregnancy?",
+   "find": "The official page says: \"the parent of a baby stillborn after 24 weeks of pregnancy\""
+  },
+  "GB-923cfb47_6": {
+   "type": "yesno",
+   "label": "Are you the parent of the deceased child who was under 16 (or under 20 and in full-time education)",
+   "ask": "Are you the parent of the deceased child who was under 16 (or under 20 and in full-time education)?",
+   "find": "The official page says: \"the parent of the deceased child if they were under 16 (or under 20 and in full-time education)\""
+  },
+  "GB-923cfb47_7": {
+   "type": "yesno",
+   "label": "Did the deceased have a partner when they died",
+   "ask": "Did the deceased have a partner when they died?",
+   "find": "The official page says: \"the deceased had a partner when they died\""
+  },
+  "GB-923cfb47_8": {
+   "type": "yesno",
+   "label": "Is there a parent, son or daughter of the deceased who was not awarded a qualifying benefit and was not estranged from the deceased",
+   "ask": "Is there a parent, son or daughter of the deceased who was not awarded a qualifying benefit and was not estranged from the deceased?",
+   "find": "The official page says: \"there is a parent, son or daughter of the deceased who has not been awarded one of the qualifying benefits or was not estranged from the deceased\""
+  },
+  "GB-923cfb47_9": {
+   "type": "yesno",
+   "label": "Is there a close relative of the deceased who was in closer contact with them than you were, or had equally close contact, and is not getting a qualifying benefit",
+   "ask": "Is there a close relative of the deceased who was in closer contact with them than you were, or had equally close contact, and is not getting a qualifying benefit?",
+   "find": "The official page says: \"there is a close relative of the deceased, other than a close relative in one of the excluded groups listed above, who was in closer contact with the deceased than you were, or had equally close contact and is not getting a qualifying benefit\""
+  },
+  "GB-923cfb47_10": {
+   "type": "yesno",
+   "label": "Will the funeral usually take place in the UK",
+   "ask": "Will the funeral usually take place in the UK?",
+   "find": "The official page says: \"the funeral must usually take place in the UK\""
+  },
+  "GB-a9832dd9_1": {
+   "type": "yesno",
+   "label": "Did the member die before retiring",
+   "ask": "Did the member die before retiring?",
+   "find": "The official page says: \"before retiring\""
+  },
+  "GB-a9832dd9_2": {
+   "type": "yesno",
+   "label": "Did the member die within 5 years after their retirement",
+   "ask": "Did the member die within 5 years after their retirement?",
+   "find": "The official page says: \"within 5 years after their retirement\""
+  },
+  "GB-a9832dd9_3": {
+   "type": "yesno",
+   "label": "Are you the member's married partner, wife or husband",
+   "ask": "Are you the member's married partner, wife or husband?",
+   "find": "The official page says: \"married partner, wife or husband\""
+  },
+  "GB-a9832dd9_4": {
+   "type": "yesno",
+   "label": "Are you the member's registered civil partner",
+   "ask": "Are you the member's registered civil partner?",
+   "find": "The official page says: \"registered civil partner\""
+  },
+  "GB-a9832dd9_5": {
+   "type": "yesno",
+   "label": "Are you a qualifying scheme partner (a partner who meets certain conditions set by the scheme)",
+   "ask": "Are you a qualifying scheme partner (a partner who meets certain conditions set by the scheme)?",
+   "find": "The official page says: \"qualifying scheme partner (a partner who meets certain conditions set by the scheme)\""
+  },
+  "GB-a9832dd9_6": {
+   "type": "yesno",
+   "label": "Did the member nominate someone else to get their benefits",
+   "ask": "Did the member nominate someone else to get their benefits?",
+   "find": "The official page says: \"If the member nominated someone else to get their benefits, we’ll pay the lump sum to them instead.\""
+  },
+  "GB-3d33a75c_1": {
+   "type": "yesno",
+   "label": "Did your partner die before 6 April 2017",
+   "ask": "Did your partner die before 6 April 2017?",
+   "find": "The official page says: \"You can only make a new claim for WPA if your partner died before 6 April 2017.\""
+  },
+  "GB-3d33a75c_2": {
+   "type": "yesno",
+   "label": "When your partner died, were you and your partner married or in a civil partnership, or living together as though you were married or in a civil partnership",
+   "ask": "When your partner died, were you and your partner married or in a civil partnership, or living together as though you were married or in a civil partnership?",
+   "find": "The official page says: \"When they died, you and your partner must have either been:\n- married or in a civil partnership\n- living together as though you were married or in a civil partnership\""
+  },
+  "GB-3d33a75c_3": {
+   "type": "yesno",
+   "label": "Are you under State Pension age",
+   "ask": "Are you under State Pension age?",
+   "find": "The official page says: \"you are under State Pension age\""
+  },
+  "GB-3d33a75c_4": {
+   "type": "yesno",
+   "label": "Are you entitled to Child Benefit for at least one child",
+   "ask": "Are you entitled to Child Benefit for at least one child?",
+   "find": "The official page says: \"you’re entitled to Child Benefit for at least one child\""
+  },
+  "GB-3d33a75c_5": {
+   "type": "yesno",
+   "label": "Did your partner pay National Insurance contributions, or did they die because of an accident at work or a disease caused by work",
+   "ask": "Did your partner pay National Insurance contributions, or did they die because of an accident at work or a disease caused by work?",
+   "find": "The official page says: \"your partner paid National Insurance contributions or they died because of an accident at work or a disease caused by work\""
+  },
+  "GB-3d33a75c_6": {
+   "type": "yesno",
+   "label": "Were you divorced from your husband, wife or civil partner when they died",
+   "ask": "Were you divorced from your husband, wife or civil partner when they died?",
+   "find": "The official page says: \"were divorced from your husband, wife or civil partner when they died\""
+  },
+  "GB-3d33a75c_7": {
+   "type": "yesno",
+   "label": "Have you remarried or are you living with another person as if you’re married to them or as if you’ve formed a civil partnership",
+   "ask": "Have you remarried or are you living with another person as if you’re married to them or as if you’ve formed a civil partnership?",
+   "find": "The official page says: \"have remarried or are living with another person as if you’re married to them or as if you’ve formed a civil partnership\""
+  },
+  "GB-3d33a75c_8": {
+   "type": "yesno",
+   "label": "Were you over State Pension age when your partner died",
+   "ask": "Were you over State Pension age when your partner died?",
+   "find": "The official page says: \"were over State Pension age when your partner died – you may be able to get extra State Pension\""
+  },
+  "GB-3d33a75c_9": {
+   "type": "yesno",
+   "label": "Are you in prison",
+   "ask": "Are you in prison?",
+   "find": "The official page says: \"are in prison\""
+  },
+  "hospital": {
+   "type": "yesno",
+   "label": "hospital",
+   "ask": "Is or was someone ill, hurt or in hospital?"
+  },
+  "GB-fb86bd5d_1": {
+   "type": "yesno",
+   "label": "Are you over State Pension age",
+   "ask": "Are you over State Pension age?",
+   "find": "The official page says: \"Attendance Allowance is for people over State Pension age who have a disability or illness severe enough to need someone to help look after them.\""
+  },
+  "GB-fb86bd5d_2": {
+   "type": "yesno",
+   "label": "Do you have a disability or illness severe enough to need someone to help look after you",
+   "ask": "Do you have a disability or illness severe enough to need someone to help look after you?",
+   "find": "The official page says: \"Attendance Allowance is for people over State Pension age who have a disability or illness severe enough to need someone to help look after them.\""
+  },
+  "GB-fb86bd5d_3": {
+   "type": "yesno",
+   "label": "Have you needed help for at least 6 months",
+   "ask": "Have you needed help for at least 6 months?",
+   "find": "The official page says: \"You must have needed help for at least 6 months (unless you are terminally ill).\""
+  },
+  "GB-fb86bd5d_4": {
+   "type": "yesno",
+   "label": "Do you live in a care home and have your care paid for by your local authority",
+   "ask": "Do you live in a care home and have your care paid for by your local authority?",
+   "find": "The official page says: \"You cannot usually get Attendance Allowance if you live in a care home and your care is paid for by your local authority.\""
+  },
+  "GB-0166f627_1": {
+   "type": "yesno",
+   "label": "Do you receive Industrial Injuries Disablement Benefit or a War Disablement Pension",
+   "ask": "Do you receive Industrial Injuries Disablement Benefit or a War Disablement Pension?",
+   "find": "The official page says: \"You can get Constant Attendance Allowance if you receive Industrial Injuries Disablement Benefit or a War Disablement Pension and you need daily care because of a disability.\""
+  },
+  "GB-0166f627_2": {
+   "type": "yesno",
+   "label": "Do you need daily care because of a disability",
+   "ask": "Do you need daily care because of a disability?",
+   "find": "The official page says: \"You can get Constant Attendance Allowance if you receive Industrial Injuries Disablement Benefit or a War Disablement Pension and you need daily care because of a disability.\""
+  },
+  "GB-0166f627_3": {
+   "type": "yesno",
+   "label": "Do you get Attendance Allowance as well",
+   "ask": "Do you get Attendance Allowance as well?",
+   "find": "The official page says: \"If you get Constant Attendance Allowance, you cannot get Attendance Allowance as well.\""
+  },
+  "GB-da40e5cb_1": {
+   "type": "yesno",
+   "label": "Are you disabled because of an accident at work",
+   "ask": "Are you disabled because of an accident at work?",
+   "find": "The official page says: \"you're disabled because of an accident at work\""
+  },
+  "GB-da40e5cb_2": {
+   "type": "yesno",
+   "label": "Do you have an illness that was caused by work or an employment training scheme",
+   "ask": "Do you have an illness that was caused by work or an employment training scheme?",
+   "find": "The official page says: \"you have an illness that was caused by work or an employment training scheme\""
+  },
+  "GB-da40e5cb_3": {
+   "type": "yesno",
+   "label": "Were you self-employed at the time of the accident",
+   "ask": "Were you self-employed at the time of the accident?",
+   "find": "The official page says: \"You cannot get Industrial Injuries Disablement Benefit if you were self-employed at the time of the accident.\""
+  },
+  "GB-5773428c_1": {
+   "type": "yesno",
+   "label": "Is your income less than or equal to your requirements",
+   "ask": "Is your income less than or equal to your requirements?",
+   "find": "The official page says: \"if your income is less than or equal to your requirements\""
+  },
+  "GB-5773428c_2": {
+   "type": "yesno",
+   "label": "Is your income greater than your requirements by no more than half the current English prescription charge",
+   "ask": "Is your income greater than your requirements by no more than half the current English prescription charge?",
+   "find": "The official page says: \"your income is greater than your requirements by no more than half the current English prescription charge\""
+  },
+  "GB-5773428c_3": {
+   "type": "yesno",
+   "label": "Is your income greater than your requirements by more than half the current English prescription charge",
+   "ask": "Is your income greater than your requirements by more than half the current English prescription charge?",
+   "find": "The official page says: \"if your income is greater than your requirements by more than half the current English prescription charge\""
+  },
+  "GB-f4841348_1": {
+   "type": "yesno",
+   "label": "Are you between 16 and State Pension age",
+   "ask": "Are you between 16 and State Pension age?",
+   "find": "The official page says: \"PIP is for people between 16 and State Pension age who have a long-term physical or mental health condition or disability.\""
+  },
+  "GB-f4841348_2": {
+   "type": "yesno",
+   "label": "Do you have a long-term physical or mental health condition or disability",
+   "ask": "Do you have a long-term physical or mental health condition or disability?",
+   "find": "The official page says: \"PIP is for people between 16 and State Pension age who have a long-term physical or mental health condition or disability.\""
+  },
+  "GB-24f18170_1": {
+   "type": "yesno",
+   "label": "Did your accident happen, or your health condition start, before 1 October 1990",
+   "ask": "Did your accident happen, or your health condition start, before 1 October 1990?",
+   "find": "The official page says: \"Reduced Earnings Allowance is a payment you can get if you had an accident that happened, or a health condition that started, before 1 October 1990.\""
+  },
+  "GB-24f18170_2": {
+   "type": "yesno",
+   "label": "Do you work but cannot earn as much as you used to because of an accident or illness caused by work",
+   "ask": "Do you work but cannot earn as much as you used to because of an accident or illness caused by work?",
+   "find": "The official page says: \"You can get it if you work but you cannot earn as much as you used to because of an accident or illness caused by work.\""
+  },
+  "GB-5c006ca0_1": {
+   "type": "yesno",
+   "label": "Does the employee have an employment contract",
+   "ask": "Does the employee have an employment contract?",
+   "find": "The official page says: \"have an employment contract\""
+  },
+  "GB-5c006ca0_2": {
+   "type": "yesno",
+   "label": "Has the employee done some work under their contract",
+   "ask": "Has the employee done some work under their contract?",
+   "find": "The official page says: \"have done some work under their contract\""
+  },
+  "GB-5c006ca0_3": {
+   "type": "yesno",
+   "label": "Has the employee been sick for at least one full working day",
+   "ask": "Has the employee been sick for at least one full working day?",
+   "find": "The official page says: \"have been sick for at least one full working day - known as a ‘period of incapacity for work’\""
+  },
+  "GB-5c006ca0_4": {
+   "type": "yesno",
+   "label": "Has the employee given notice and proof of illness when needed",
+   "ask": "Has the employee given notice and proof of illness when needed?",
+   "find": "The official page says: \"give you notice and proof of illness when needed\""
+  },
+  "GB-5c006ca0_5": {
+   "type": "yesno",
+   "label": "Has the employee received the maximum amount of SSP (28 weeks in total)",
+   "ask": "Has the employee received the maximum amount of SSP (28 weeks in total)?",
+   "find": "The official page says: \"have received the maximum amount of SSP (28 weeks in total)\""
+  },
+  "GB-5c006ca0_6": {
+   "type": "yesno",
+   "label": "Is the employee getting Statutory Maternity Pay or Maternity Allowance",
+   "ask": "Is the employee getting Statutory Maternity Pay or Maternity Allowance?",
+   "find": "The official page says: \"are getting Statutory Maternity Pay or Maternity Allowance\""
+  },
+  "GB-5c006ca0_7": {
+   "type": "yesno",
+   "label": "Is the employee off work for a pregnancy-related illness in the 4 weeks before the week their baby is due",
+   "ask": "Is the employee off work for a pregnancy-related illness in the 4 weeks before the week their baby is due?",
+   "find": "The official page says: \"are off work for a pregnancy-related illness in the 4 weeks before the week (Sunday to Saturday) that their baby is due\""
+  },
+  "GB-5c006ca0_8": {
+   "type": "yesno",
+   "label": "Was the employee in custody or on strike on the first day of sickness",
+   "ask": "Was the employee in custody or on strike on the first day of sickness?",
+   "find": "The official page says: \"were in custody or on strike on the first day of sickness (including any linked periods)\""
+  },
+  "GB-5c006ca0_9": {
+   "type": "yesno",
+   "label": "Is the employee working outside the EU with no liability for their National Insurance contributions",
+   "ask": "Is the employee working outside the EU with no liability for their National Insurance contributions?",
+   "find": "The official page says: \"are working outside the EU and you’re not liable for their National Insurance contributions\""
+  },
+  "GB-5c006ca0_10": {
+   "type": "yesno",
+   "label": "Did the employee receive Employment and Support Allowance within 12 weeks of starting or returning to work for you",
+   "ask": "Did the employee receive Employment and Support Allowance within 12 weeks of starting or returning to work for you?",
+   "find": "The official page says: \"received Employment and Support Allowance within 12 weeks of starting or returning to work for you\""
+  }
+ },
+ "listed": [
+  "mib.org.uk",
+  "fca.org.uk"
+ ],
+ "basis": {
+  "mib.org.uk": "Wikidata Q105576566",
+  "fca.org.uk": "Wikidata Q5449586"
+ },
+ "leads": [
+  {
+   "title": "Employment and Support Allowance",
+   "event": "hospital",
+   "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+   "quote": "Employment and Support Allowance gives you:"
+  },
+  {
+   "title": "Adult dependant’s pension",
+   "event": "death",
+   "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement",
+   "quote": "If their membership ended on or after 1 April 2008, the pension is payable for life even if you remarry, form a civil partnership or live with a married partner, wife or husband, or a partner."
+  },
+  {
+   "title": "Free wigs and fabric supports",
+   "event": "hospital",
+   "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/",
+   "quote": "Wigs and fabric supports are available on the NHS, but you will be charged for them unless you qualify for help with charges."
+  },
+  {
+   "title": "Help with health costs for people getting Universal Credit",
+   "event": "hospital",
+   "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/",
+   "quote": "If you receive Universal Credit, you may also qualify for help with health costs."
+  }
+ ],
+ "report": {
+  "country": "United Kingdom",
+  "cc": "GB",
+  "started": "2026-12-23T13:00:21.194Z",
+  "sites": [],
+  "refused": [
+   {
+    "url": "https://www.nhsbsa.nhs.uk/help-nhs-costs",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://exchange.thepensionsregulator.gov.uk/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://forms.office.com/e/1x5MdiDU5R",
+    "why": "not a confirmed official site"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://www.nidirect.gov.uk/articles/funeral-expenses-payments",
+    "title": "Funeral Expenses Payments | nidirect",
+    "kind": "government",
+    "dated": "2026-12-01",
+    "hash": "25e63a152fa58734",
+    "cut": false,
+    "sent": 6814,
+    "of": 6814,
+    "schemes": 2
+   },
+   {
+    "url": "https://www.mib.org.uk/about-mib/",
+    "title": "Our purpose and how we’re funded | MIB",
+    "kind": "listed",
+    "dated": null,
+    "hash": "f8c3898ba48f4fb2",
+    "cut": true,
+    "sent": 8718,
+    "of": 21736,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+    "title": "Work out your employee's Statutory Sick Pay manually - GOV.UK",
+    "kind": "government",
+    "dated": "2026-04-06",
+    "hash": "f14b6d38d814b98f",
+    "cut": true,
+    "sent": 8924,
+    "of": 12200,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.gov.uk/government/publications/bereavement-support-payment-claim-form",
+    "title": "Bereavement Support Payment claim form - GOV.UK",
+    "kind": "government",
+    "dated": "2026-02-11",
+    "hash": "18449d3eca4f7e33",
+    "cut": false,
+    "sent": 954,
+    "of": 954,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.mib.org.uk/make-a-claim/",
+    "title": "Make a claim with MIB – everything you need to know | MIB",
+    "kind": "listed",
+    "dated": null,
+    "hash": "bea9a465d2a9c5e2",
+    "cut": true,
+    "sent": 8966,
+    "of": 23341,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.gov.uk/guidance/statutory-sick-pay-how-different-employment-types-affect-what-you-pay",
+    "title": "Statutory Sick Pay: how different employment types affect what you pay - GOV.UK",
+    "kind": "government",
+    "dated": "2026-04-06",
+    "hash": "7810e9363730f8a0",
+    "cut": true,
+    "sent": 8601,
+    "of": 13056,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.gov.uk/funeral-payments",
+    "title": "Get help with funeral costs (Funeral Expenses Payment): How it works - GOV.UK",
+    "kind": "government",
+    "dated": "2015-01-12",
+    "hash": "e681403f70a8997a",
+    "cut": false,
+    "sent": 1894,
+    "of": 1894,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.mib.org.uk/",
+    "title": "Make a claim or check and learn about insurance | Making roads safer | MIB",
+    "kind": "listed",
+    "dated": null,
+    "hash": "923c460baed21157",
+    "cut": false,
+    "sent": 4222,
+    "of": 4222,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.nhs.uk/social-care-and-support/money-work-and-benefits/",
+    "title": "Money, work, benefits and social care - Social care and support guide - NHS",
+    "kind": "government",
+    "dated": "2026-11-04",
+    "hash": "c37f7d123684806b",
+    "cut": true,
+    "sent": 8573,
+    "of": 40352,
+    "schemes": 5
+   },
+   {
+    "url": "https://www.nidirect.gov.uk/articles/bereavement-support-payment",
+    "title": "Bereavement Support Payment | nidirect",
+    "kind": "government",
+    "dated": "2026-06-24",
+    "hash": "7dabcc3043985798",
+    "cut": false,
+    "sent": 4952,
+    "of": 4952,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.fca.org.uk/consumers/using-claims-management-companies",
+    "title": "Using claims management companies | FCA",
+    "kind": "listed",
+    "dated": "2026-05-12",
+    "hash": "c1ee3a42dbd859f5",
+    "cut": true,
+    "sent": 8320,
+    "of": 9021,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.gov.uk/statutory-sick-pay",
+    "title": "Statutory Sick Pay (SSP) : Overview - GOV.UK",
+    "kind": "government",
+    "dated": "2015-03-09",
+    "hash": "e223de923fb21228",
+    "cut": false,
+    "sent": 4084,
+    "of": 4084,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.nidirect.gov.uk/articles/widowed-parents-allowance",
+    "title": "Widowed Parent's Allowance | nidirect",
+    "kind": "government",
+    "dated": "2026-06-24",
+    "hash": "f06a2e9e996f2c78",
+    "cut": false,
+    "sent": 3632,
+    "of": 3632,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.mib.org.uk/anti-slavery-statement/",
+    "title": "MIB's anti-slavery statement | MIB",
+    "kind": "listed",
+    "dated": null,
+    "hash": "88962e806edfe422",
+    "cut": true,
+    "sent": 2676,
+    "of": 9803,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.gov.uk/employers-sick-pay/eligibility-and-form-ssp1",
+    "title": "Statutory Sick Pay (SSP): employer guide: Eligibility and form SSP1 - GOV.UK",
+    "kind": "government",
+    "dated": "2014-11-25",
+    "hash": "ede87c081f86479b",
+    "cut": false,
+    "sent": 2597,
+    "of": 2597,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.nhsbsa.nhs.uk/pensioner-hub/bereavement",
+    "title": "Bereavement | NHSBSA",
+    "kind": "government",
+    "dated": null,
+    "hash": "8eebb4c9204a4340",
+    "cut": true,
+    "sent": 6601,
+    "of": 9143,
+    "schemes": 2
+   },
+   {
+    "url": "https://www.nidirect.gov.uk/articles/claim-compensation-due-road-or-street-problem",
+    "title": "Claim compensation due to a road or street problem | nidirect",
+    "kind": "government",
+    "dated": "2025-09-11",
+    "hash": "b566860c551711aa",
+    "cut": false,
+    "sent": 6920,
+    "of": 6920,
+    "schemes": 3
+   },
+   {
+    "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/",
+    "title": "Help with health costs - NHS",
+    "kind": "government",
+    "dated": "2026-04-15",
+    "hash": "91a31673b3b1f34a",
+    "cut": false,
+    "sent": 6220,
+    "of": 6220,
+    "schemes": 1
+   }
+  ],
+  "dropped": [
+   {
+    "url": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+    "title": "Statutory Sick Pay (SSP)",
+    "why": "the quote is not on the page",
+    "what": "amount",
+    "quote": "£123.25"
+   },
+   {
+    "url": "https://www.nidirect.gov.uk/articles/bereavement-support-payment",
+    "title": "Bereavement Support Payment",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "Pregnant"
+   },
+   {
+    "url": "https://www.nhs.uk/nhs-services/help-with-health-costs/",
+    "title": "Free wigs and fabric supports",
+    "why": "the quote is not on the page",
+    "what": "condition",
+    "quote": "under 16"
+   },
+   {
+    "url": "https://www.gov.uk/guidance/statutory-sick-pay-how-different-employment-types-affect-what-you-pay",
+    "title": "Statutory Sick Pay",
+    "why": "same payment as GB-5c006ca0"
+   },
+   {
+    "url": "https://www.gov.uk/statutory-sick-pay",
+    "title": "Statutory Sick Pay (SSP)",
+    "why": "same payment as GB-5c006ca0"
+   },
+   {
+    "url": "https://www.gov.uk/guidance/statutory-sick-pay-manually-calculate-your-employees-payments",
+    "title": "Statutory Sick Pay (SSP)",
+    "why": "same payment as GB-5c006ca0"
+   },
+   {
+    "url": "https://www.gov.uk/government/publications/bereavement-support-payment-claim-form",
+    "title": "Bereavement Support Payment",
+    "why": "same payment as GB-b7b324b9"
+   },
+   {
+    "url": "https://www.gov.uk/funeral-payments",
+    "title": "Funeral Expenses Payment",
+    "why": "same payment as GB-923cfb47"
+   }
+  ],
+  "notes": [],
+  "forum": [
+   {
+    "title": "I&#39;m supposedly eligible for an inheritance from a distant relative. Offer appears to be legitimate",
+    "url": "https://money.stackexchange.com/questions/101935/im-supposedly-eligible-for-an-inheritance-from-a-distant-relative-offer-appear"
+   },
+   {
+    "title": "&#39;Gifting&#39; a house in the UK",
+    "url": "https://money.stackexchange.com/questions/80399/gifting-a-house-in-the-uk"
+   },
+   {
+    "title": "Estate with negative net worth",
+    "url": "https://money.stackexchange.com/questions/9898/estate-with-negative-net-worth"
+   },
+   {
+    "title": "Financial implications of paying off the equity on my parents property",
+    "url": "https://money.stackexchange.com/questions/169684/financial-implications-of-paying-off-the-equity-on-my-parents-property"
+   },
+   {
+    "title": "Locating all the deceased&#39;s assets in the UK",
+    "url": "https://money.stackexchange.com/questions/6840/locating-all-the-deceaseds-assets-in-the-uk"
+   },
+   {
+    "title": "Can an insurance company legally sell an unclaimable policy?",
+    "url": "https://law.stackexchange.com/questions/107793/can-an-insurance-company-legally-sell-an-unclaimable-policy"
+   },
+   {
+    "title": "Is it an offence to photograph a seahorse?",
+    "url": "https://law.stackexchange.com/questions/102754/is-it-an-offence-to-photograph-a-seahorse"
+   },
+   {
+    "title": "Intentional covid transmission - attempted murder?",
+    "url": "https://law.stackexchange.com/questions/57143/intentional-covid-transmission-attempted-murder"
+   },
+   {
+    "title": "What are the Legal obligations of a bicyclist who accidentally scratches one’s empty parked car?",
+    "url": "https://law.stackexchange.com/questions/80030/what-are-the-legal-obligations-of-a-bicyclist-who-accidentally-scratches-one-s-e"
+   },
+   {
+    "title": "What possible penalties can there be for failing to comply with rule 286 of the UK highway code?",
+    "url": "https://law.stackexchange.com/questions/80056/what-possible-penalties-can-there-be-for-failing-to-comply-with-rule-286-of-the"
+   },
+   {
+    "title": "1 year old car is dead, called the car dealer they can fix it only if I can bring it, what should I do?",
+    "url": "https://money.stackexchange.com/questions/87960/1-year-old-car-is-dead-called-the-car-dealer-they-can-fix-it-only-if-i-can-brin"
+   },
+   {
+    "title": "Car insurance (UK) excludes commute to and from work, will not pay on claim during non-commute",
+    "url": "https://money.stackexchange.com/questions/81030/car-insurance-uk-excludes-commute-to-and-from-work-will-not-pay-on-claim-duri"
+   },
+   {
+    "title": "Weird behavior by car insurance - is this legit?",
+    "url": "https://money.stackexchange.com/questions/163134/weird-behavior-by-car-insurance-is-this-legit"
+   },
+   {
+    "title": "Why would I/when should I stick with decreasing term life insurance?",
+    "url": "https://money.stackexchange.com/questions/123322/why-would-i-when-should-i-stick-with-decreasing-term-life-insurance"
+   },
+   {
+    "title": "What&#39;s the reason I can&#39;t have insurance with more than one company?",
+    "url": "https://money.stackexchange.com/questions/52507/whats-the-reason-i-cant-have-insurance-with-more-than-one-company"
+   }
+  ],
+  "crawl": {
+   "by_curl": [],
+   "pages": 350,
+   "characters": 1418241,
+   "sites": 12,
+   "seconds": 30,
+   "whole_page_used": 20,
+   "ended": "closespider_pagecount"
+  },
+  "seconds": 86,
+  "model": {
+   "calls": 44,
+   "in": 86160,
+   "out": 16073,
+   "failed": 0
+  }
+ }
+}

@@ -1,0 +1,2014 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "165N002V01",
+   "name": "Digit Life Group Long Term Plan",
+   "insurer": "go-digit-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-long-term-plan-165n002v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Digit Life Group Long Term Plan",
+     "quote": "Name of Plan | Digit Life Group Long Term Plan UIN | 165N002V01",
+     "clause": "p. 4",
+     "note": "No separate named plan variants are stated; benefit options differ by member and master policy selection."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Master policy indefinite; member coverage 1 month to 480 months for term options, and 5 to 40 years or 10 to 40 years for TROP depending on premium option",
+     "quote": "Policy Term (Coverage Term) | Master policy will continue indefinitely until terminated. At member level, the policy term will be as per Premium Payment Option chosen ... Single Pay | 1 month – 480 months | 5 years – 40 years Limited Pay | 3 months – 480 months | 10 years – 40 years Regular Pay | 2 ...",
+     "clause": "p. 3",
+     "note": "From the sales brochure; coverage term up to 3 years for term insurance and inbuilt optional benefits is stated as ..."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "14(i)(iii), p. 37"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, KYC, death certificate, medical records, accident police records, Certificate of Insurance, lender credit account statement where applicable, and discharge voucher for maturity claims",
+     "quote": "i) Duly completed Claim Form signed by Claimant. ii) KYC document of Insured Member and Claimant ... v) Attested copy of Death Certificate of the Insured Member issued by Indian Government Authority. vi) Medical treatment records (discharge summary / death summary, investigation and treatment ...",
+     "clause": "14, p. 36; 14(i)(i), p. 37; 14(i)(ii), p. 37",
+     "note": "The policy lists different document sets for death, accident, terminal illness, critical illness, disability, cancer, ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days for non-investigative cases; 45 days for investigative cases",
+     "quote": "Turn Around Time (TAT) for claims settlement - 15 days for non- investigative cases and 45 days for investigative cases",
+     "clause": "p. 2",
+     "note": "Stated in the Customer Information Sheet; the policy wording gives the claim process but not this TAT."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide exclusion, self-inflicted injury, drug or alcohol influence, war, aviation, criminal acts, hazardous sports, nuclear and biological/chemical contamination, pre-existing disease and waiting-period exclusions, and outside-India hospitalization for PA benefit",
+     "quote": "where the suicide exclusion clause is applicable ... Intentional self-inflicted injury, attempted suicide / suicide while sane or insane. ... Insured Member being under the influence of drugs, alcohol, narcotics or psychotropic substances ... War, invasion, act of foreign enemy, hostilities ... ...",
+     "clause": "12(b), p. 36; 2, p. 48; 3, p. 48; 4, p. 48; 5, p. 48; 6, p. ",
+     "note": "Exclusions vary by benefit. These are drawn from the suicide clause, critical illness/multi-stage cancer exclusions, ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Grievance Officer at nearest Digit Life branch, life@godigit.com or 9960126126; then Chief Grievance Redressal Officer at lifegro@godigit.com",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address. c) Call 9960126126 from your registered mobile number. ... a) Level 1: In case the complainant is not satisfied with the response, the complainant can escalate ...",
+     "clause": "1, p. 39; 2(a), p. 39"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum ₹10,000 lumpsum per person or ₹100/month income; maximum no limit subject to underwriting",
+     "quote": "Minimum Sum Assured (SA) | Lumpsum Sum Assured per person - ₹10,000 Income Benefit per person (applicable in case of death benefit) - ₹100/ month (provided sum total of income payable is not less than ₹10,000) Maximum Sum Assured (SA) | Death Benefit | No Limit (subject to prevailing underwriting ...",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Lumpsum Sum Assured and/or Income Benefit on death during the member coverage term",
+     "quote": "Death Benefit is the base Benefit under this Master Policy and shall be payable in case of death of the Insured Member. ... In the event of death of the Insured Member during the Member Coverage Term, and provided that the Master Policy/ Insurance Coverage to the Member under this Policy is In ...",
+     "clause": "6.1, p. 18; p. 18; p. 19"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity benefit for Term Insurance; TROP returns total premiums paid at the end of the member coverage term",
+     "quote": "Death Benefit with Term Insurance or if any Inbuilt Optional Benefit is chosen | No Survival / Maturity Benefit shall be payable Death Benefit with Term with Return of Premium (TROP) option | Provided all the due Premiums have been paid and on survival of Member (survival of both lives in case of ...",
+     "clause": "6.5, p. 29"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single premium; Limited Pay 2-479 months or 5-39 years; Regular Pay 2-480 months or 10-40 years",
+     "quote": "Premium Payment Term | Premium Payment Option | Term Insurance under death benefit and inbuilt optional benefits | Term Insurance with Return of Premium (TROP) under death benefit Single Pay | Single Premium Payment | Single Premium Payment Limited Pay | 2 months – 479 months | 5 years – 39 years ...",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Maximum 80 years",
+     "quote": "Maturity Age (as per last birthday) | Minimum - 14 years Maximum - 80 years",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Compulsory schemes: suicide exclusion not applicable; voluntary schemes: within 12 months pays at least 80% of premiums paid or surrender value, whichever is higher",
+     "quote": "a) In case of schemes, where the Insurance Coverage is compulsory, suicide exclusion will not be applicable. ... if the Insured Member commits suicide, whether sane or insane, within 12 (Twelve) months of continuous Insurance Coverage from the Risk Commencement Date or date of Revival, as the case ...",
+     "clause": "12(a), p. 36; 12(b), p. 36",
+     "note": "For joint life cover, the policy says the benefit is paid to the surviving member and coverage terminates for both ..."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Unexpired Risk Premium Value payable on surrender, by formula; TROP discounted value payable if at least first two years' premium is paid in full",
+     "quote": "In case of Surrender of the Master Policy by the Master Policyholder, the Members shall have an option to continue the Insurance Coverage till the end of the respective Member Coverage Term(s). ... Unexpired Risk Premium Value (Surrender Value) for such Members opting to continue the Insurance ...",
+     "clause": "3, p. 30; 3(a), p. 31; 3(b), p. 31",
+     "note": "Exact value depends on benefit option, cover type, expired coverage term, coverage term, current and initial sum ..."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Reduced paid-up after at least first two coverage years' premiums are paid for limited pay options and TROP; regular pay term insurance lapses",
+     "quote": "For regular pay Death Benefit with Term Insurance option and regular pay Inbuilt Optional Benefits, if at any point of time during the Policy Term / Coverage Term, due Premium is not paid within Grace Period, the Master Policy / Member’s Insurance Coverage shall lapse ... if the Premiums are paid ...",
+     "clause": "2, p. 30"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from the due date of first unpaid premium",
+     "quote": "The Company will consider requests to revive Policies / Member’s Insurance Coverage in Lapsed Status / reduced paid-up status within five years from the due date of first unpaid Premium, provided such requests are received within the Policy Term / Member Coverage Term, as applicable. ... The ...",
+     "clause": "4, p. 31"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Inbuilt optional benefits include terminal illness, critical illness, multi-stage cancer, hospitalization and accidental covers",
+     "quote": "Inbuilt Optional Benefits | Terminal Illness (TI) Benefit | Accelerated Terminal Illness Benefit Health Cover Benefit | Accelerated Critical Illness Benefit Additional Critical Illness Benefit Additional Multi-Stage Cancer Benefit Hospitalization Cover Benefit | Additional ...",
+     "clause": "p. 4",
+     "note": "These are described as inbuilt optional benefits, not separate riders. The CIS also states riders opted are not ..."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "Cannot be called in question after 3 years; fraud can be questioned within 3 years with written grounds and materials",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 43; 2, p. 43"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "within 30 days from the date of receipt of Master Policy ... within 15 days (30 days in case the Policy is sourced through distance marketing# mode) from the date of receipt of Master Policy",
+     "clause": "1(a), p. 30; 1(a), p. 30",
+     "note": "The later wording and CIS state 30 days. An earlier wording says: \"within 15 days (30 days in case the Policy is ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly premium frequency; 30 days for other frequencies",
+     "quote": "A Grace Period of 15 days in respect of monthly Premium payment frequency and 30 days in other applicable frequencies from the instalment Premium Due Date shall be provided",
+     "clause": "8, p. 29",
+     "note": "Norm uses the shortest stated grace period; other applicable frequencies get 30 days."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Minimum 14 years; maximum 80 years",
+     "quote": "Entry Age (as per last birthday) | Minimum - 14 years Maximum - 80 years",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Pay, Limited Pay, Regular Pay",
+     "quote": "Premium Payment Option | Term Insurance under death benefit and inbuilt optional benefits | Term Insurance with Return of Premium (TROP) under death benefit Single Pay | 1 month – 480 months | 5 years – 40 years Limited Pay | 3 months – 480 months | 10 years – 40 years Regular Pay | 2 months – 480 ...",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "Yes, TROP returns total premiums paid in lumpsum on survival to the end of member coverage term",
+     "quote": "Term Insurance with Return of Premium (TROP) – Death Benefit shall be payable in the event of death of the Insured Member during the Member Coverage Term, provided all Premiums are paid as and when due. In case of survival of the Member (or survival of both individuals under joint life cover) till ...",
+     "clause": "6.1, p. 18"
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lumpsum, income benefit, or a combination; income may be level or increasing up to 10% p.a.",
+     "quote": "Any one or combination of the following pay out options can be chosen under Death Benefit subject to acceptance by the Company. ... a) Lumpsum Sum Assured: Under this option (if chosen), a lumpsum amount shall be payable following death of Insured Member. ... b) Income Benefit for a specified ...",
+     "clause": "6.1, p. 18; 6.1(a), p. 18; 6.1(b), p. 18"
+    },
+    "terminal_illness": {
+     "label": "Terminal illness benefit",
+     "say": "Optional accelerated terminal illness benefit pays a lump sum early and reduces or terminates the death lumpsum as applicable",
+     "quote": "Accelerated Terminal Illness (TI) Benefit shall be offered under this Inbuilt Optional Benefit and subject to the terms and conditions of this Policy, TI Sum Assured as specified in the Certificate of Insurance/Register of Insured Members shall be payable as lump sum upon the occurrence of Terminal ...",
+     "clause": "6.2.1, p. 19",
+     "note": "This is an inbuilt optional benefit chosen under the master policy/member options."
+    },
+    "increasing_cover": {
+     "label": "Increasing or life-stage cover",
+     "say": "Level, decreasing and flexi cover; increasing income up to 10% p.a. for income benefit",
+     "quote": "a) Level Cover – Under this Coverage Option, Sum Assured shall remain constant throughout the Member Coverage Term b) Decreasing Cover – Under this Coverage Option, Sum Assured as on Risk Commencement Date shall reduce over the Member Coverage Term as per the agreed schedule chosen before Risk ...",
+     "clause": "5, p. 18; 6.1(b), p. 18",
+     "note": "No separate life-stage increase option is stated."
+    },
+    "medicals": {
+     "label": "Medical tests",
+     "say": "No fixed threshold stated; sum assured above the Free Cover Limit may require evidence of insurability",
+     "quote": "Free Cover Limit means the amount of Sum Assured granted on life of the Member without any need for individual underwriting for assessment of risk on account of Benefits offered under this Master Policy. Sum Assured in excess of Free Cover Limit may be accepted subject to evidence of insurability ...",
+     "clause": "22, p. 13",
+     "note": "The actual free cover limit or non-medical limit is shown only as a schedule placeholder."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-long-term-plan-165n002v01/document/5384"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-long-term-plan-165n002v01/document/5401"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-long-term-plan-165n002v01/document/5416"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-long-term-plan-165n002v01/document/5362"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2023-07-01",
+   "summary": "Digit Life Group Long Term Plan is a non-linked, non-participating group pure risk premium life insurance plan with death cover for members of employer-employee and non-employer-employee groups. It offers term insurance or term insurance with return of premium, with optional terminal illness, critical illness, hospitalization and accident benefits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N003V01",
+   "name": "Digit Life Group Micro Term Insurance",
+   "insurer": "go-digit-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-micro-term-insurance-165n003v01",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "14(g)(iii), p. 33"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, KYC, death/medical/accident/disability/hospital documents as applicable; Certificate of Insurance and lender statement where applicable",
+     "quote": "i) Duly completed Claim Form signed by Claimant. ii) KYC document of Insured Member and Claimant ... v) Attested copy of Death Certificate of the Insured Member issued by Indian Government Authority. vi) Medical treatment records (discharge summary / death summary, investigation and treatment ...",
+     "clause": "14, p. 32; 14(g)(i), p. 33",
+     "note": "Documents vary by type of claim, including death, accidental death, critical illness, disability, hospitalization and ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "No maturity under Term Insurance, no benefits in lapsed status, and exclusions for waiting period, pre-existing disease, self-inflicted injury, criminal acts, war, aviation, hazardous sports, nuclear/biological contamination and treatment outside India",
+     "quote": "No survival Benefit or maturity Benefit shall be payable under this option. ... We shall not pay the Death Benefit when the Master Policy / Insurance Coverage to the Member is in Lapsed Status. ... Any covered condition or its signs or symptoms having occurred within the Waiting Period. ... ...",
+     "clause": "6.1, p. 16; p. 16; 2, p. 41; 4, p. 41; 5, p. 41; 7, p. 41; 8",
+     "note": "Many exclusions apply only to inbuilt optional benefits such as critical illness, hospitalization, accidental death, ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Grievance Officer at nearest branch, life@godigit.com or 9960126126; then Chief Grievance Redressal Officer within 8 weeks at lifegro@godigit.com",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address. c) Call 9960126126 from your registered mobile number. ... a) Level 1: In case the complainant is not satisfied with the response, the complainant can escalate ...",
+     "clause": "1, p. 34; 2(a), p. 34"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Chosen lump sum sum assured per member, specified at Risk Commencement Date; maximum subject to underwriting policy",
+     "quote": "Sum Assured means an absolute amount of Benefit which is guaranteed to become payable on the occurrence of Death of Insured Member or other insured events with respect to inbuilt optional Benefits chosen in accordance with the terms and conditions of this Policy and is specified as such in the ...",
+     "clause": "55, p. 13; 6, p. 16; 6.1, p. 16",
+     "note": "The documents do not state a rupee minimum or maximum."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Lump sum sum assured on death during the member coverage term while in force",
+     "quote": "Death Benefit is the base Benefit under this Master Policy and shall be payable in lumpsum in case of death of the Insured Member. ... The Death Benefit amount payable on death for an Insured Member shall be the chosen lumpsum Sum Assured. ... In the event of death of the Insured Member during the ...",
+     "clause": "6.1, p. 16; p. 16; p. 16"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity benefit for Term Insurance; TROP returns total premiums paid at completion of member coverage term",
+     "quote": "Death Benefit with Term Insurance or if any Inbuilt Optional Benefit is chosen | No Survival / Maturity Benefit shall be payable Death Benefit with Term with Return of Premium (TROP) option | Provided all the due Premiums have been paid and on survival of Member (survival of both lives in case of ...",
+     "clause": "6.5, p. 24"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Premium or Regular Pay; exact PPT specified in schedule/certificate/register",
+     "quote": "Premium Payment Term (PPT) means the period in years or months during the Policy Term / Member Coverage Term during which Premiums are payable by the Policyholder / Insured Member under the Policy, as specified in the Master Policy Schedule / Certificate of Insurance / Register of Insured Members. ...",
+     "clause": "47, p. 13; p. 4",
+     "note": "The wording does not state the actual minimum or maximum PPT numbers."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Compulsory schemes: no suicide exclusion; voluntary schemes: within 12 months, at least 80% of total premiums paid or surrender value, whichever is higher",
+     "quote": "a) In case of schemes, where the Insurance Coverage is compulsory, suicide exclusion will not be applicable. ... if the Insured Member commits suicide, whether sane or insane, within 12 (Twelve) months of continuous Insurance Coverage from the Risk Commencement Date or date of Revival, as the case ...",
+     "clause": "12(a), p. 32; 12(b), p. 32",
+     "note": "For joint life cover, the stated respective benefit is payable to the surviving member and coverage terminates for both ..."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Unexpired Risk Premium Value (Surrender Value) payable on surrender; continuing members do not receive it",
+     "quote": "In case of Surrender of the Master Policy by the Master Policyholder, the Members shall have an option to continue the Insurance Coverage till the end of the respective Member Coverage Term(s). ... Unexpired Risk Premium Value (Surrender Value) for such Members opting to continue the Insurance ...",
+     "clause": "3, p. 26; 3(b), p. 27",
+     "note": "The formula varies by benefit option and coverage option; for TROP, a discounted value of A+B is included only if at ..."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No paid-up for regular pay Term Insurance; TROP becomes reduced paid-up after at least first two Coverage Years’ premiums",
+     "quote": "For regular pay Death Benefit with Term Insurance option and regular pay Inbuilt Optional Benefits, if at any point of time during the Policy Term / Coverage Term, due Premium is not paid within Grace Period, the Master Policy / Member’s Insurance Coverage shall lapse on expiry of Grace Period ...",
+     "clause": "2, p. 26",
+     "note": "Reduced Paid-up Sum Assured is calculated as Paid-up factor x Applicable Sum Assured; reduced paid-up survival or ..."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from the due date of first unpaid premium",
+     "quote": "The Company will consider requests to revive Policies / Member’s Insurance Coverage in Lapsed Status / reduced paid-up status within five years from the due date of first unpaid Premium, provided such requests are received within the Policy Term / Member Coverage Term, as applicable. Any agreement ...",
+     "clause": "4, p. 27",
+     "note": "The clause also states the revival interest rate formula and the 2023-24 rate."
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Inbuilt optional benefits: critical illness, hospitalization, accidental death, accidental total and permanent disability, personal accident",
+     "quote": "The Master Policyholder can choose one or more of the following In-Built optional Benefits before Master Policy Commencement Date subject to Our acceptance and Members can choose from such available Inbuilt Optional Benefits under the Master Policy ... Under this Inbuilt Optional Benefit, the ...",
+     "clause": "6.2, p. 17; 6.2.1, p. 17; 6.2.1(a), p. 17; 6.2.1(b), p. 17; ",
+     "note": "The document calls these In-Built optional Benefits, not riders."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "Cannot be called in question after 3 years; fraud or material misstatement can be questioned within 3 years",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 38; 2, p. 38; 6, p. 38; 7, p. 38"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "You have the option to request for cancellation of the Master Policy by returning the original Master Policy Document along with a written request stating the reasons for objection to Us within 30 days from the date of receipt of Master Policy. ... he/she has the option of returning the Certificate ...",
+     "clause": "1(a), p. 26; 1(b), p. 26; 1(a), p. 26; 1(b), p. 26",
+     "note": "The other policy document says: \"within 15 days (30 days in case the Policy is sourced through distance marketing# ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly; 30 days for other applicable frequencies",
+     "quote": "A Grace Period of 15 days in respect of monthly Premium payment frequency and 30 days in other applicable frequencies from the instalment Premium Due Date shall be provided for regular pay Policy / Member’s Insurance Coverage for paying overdue Premium to Us without any penalty/late fee during ...",
+     "clause": "8, p. 25",
+     "note": "Norm uses the shorter monthly grace period; other applicable frequencies have 30 days."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Pay and Regular Pay",
+     "quote": "Single Pay means the Policy / Insurance Coverage in which the Premium for the chosen Policy Term / Member Coverage Term is paid only once at the time before Master Policy Commencement Date / Risk Commencement Date, as applicable. ... Regular Pay means the Premium Payment Term is equal to Policy ...",
+     "clause": "53, p. 13; 50, p. 13"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "Yes, TROP option returns Total Premiums Paid in lump sum on survival to the end of the member coverage term",
+     "quote": "Any one of the following Death Benefit options can be chosen by the Member before Risk Commencement Date: • Term Insurance - Death Benefit shall be payable in the event of death of the Insured Member during the Member Coverage Term, provided all Premiums are paid as and when due and Member’s ...",
+     "clause": "6.1, p. 16"
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump sum death benefit",
+     "quote": "Death Benefit is the base Benefit under this Master Policy and shall be payable in lumpsum in case of death of the Insured Member. ... We will pay an amount to the extent of outstanding loan to the Master Policyholder from the Death Benefit ... The remainder of the Death Benefit, Additional ...",
+     "clause": "6.1, p. 16; 8(a)(viii), p. 28",
+     "note": "Critical illness optional benefits can be taken as regular income over up to 5 years, but the death benefit itself is ..."
+    },
+    "medicals": {
+     "label": "Medical tests",
+     "say": "No fixed test threshold stated; above Free Cover Limit may require evidence of insurability",
+     "quote": "Free Cover Limit means the amount of Sum Assured granted on life of the Member without any need for individual underwriting for assessment of risk on account of Benefits offered under this Master Policy. Sum Assured in excess of Free Cover Limit may be accepted subject to evidence of insurability ...",
+     "clause": "22, p. 12; 3(b), p. 15",
+     "note": "The actual Free Cover Limit and Non-Medical Limit are shown only as blank schedule fields in the wording."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-micro-term-insurance-165n003v01/document/5387"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-micro-term-insurance-165n003v01/document/5396"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2023-07-31",
+   "summary": "Digit Life Group Micro Term Insurance is a non-linked non-participating group pure risk premium micro life insurance plan for EE and NEE groups. Death Benefit is payable as a lump sum sum assured, with Term Insurance or Term Insurance with Return of Premium options and inbuilt optional critical illness, hospitalization and accidental cover benefits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N004V01",
+   "name": "Digit Life Group Term Life Insurance",
+   "insurer": "go-digit-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-term-life-insurance-165n004v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Digit Life Group Term Life Insurance",
+     "quote": "Name of Plan | Digit Life Group Term Life Insurance",
+     "clause": "p. 4"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Master policy continues indefinitely until terminated; member coverage is 1 month to 3 years, 2 or 3 years, or 1 year depending on premium option",
+     "quote": "Policy Term | Master policy will continue indefinitely until terminated. At member level, the coverage term will be as per Premium Payment Option chosen • For Single Premium Option – One Month to Three Years (in multiples of months) • For Regular Premium Option – Two or Three Years • One Year ...",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons. for the Company to condone such delay.",
+     "clause": "14, p. 27"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, KYC, death certificate, medical records, police records for accidental death, medical practitioner certificates, disability documents, Certificate of Insurance and lender credit account statement where applicable",
+     "quote": "In order to register a claim under the Master Policy, the Claimant shall endeavor to inform Us in writing with the following documents (as applicable) along with Bank account details (Cancelled Cheque/copy of pass book with IFSC code) of the Claimant: ... i) Duly completed Claim Form signed by ...",
+     "clause": "14, p. 27",
+     "note": "Documents vary by death, accidental death, terminal illness, critical illness and accidental total and permanent ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days for non-investigative cases and 45 days for investigative cases",
+     "quote": "Turn Around Time (TAT) for claims settlement - 15 days for non- investigative cases and 45 days for investigative cases",
+     "clause": "p. 2",
+     "note": "Stated in the Customer Information Sheet."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide clause for voluntary schemes; CI waiting and survival periods; PED, congenital condition, drug abuse, self-inflicted injury, criminal acts, war, aviation, hazardous sports, nuclear contamination and failure to follow medical advice exclusions",
+     "quote": "a) In case of schemes, where the Insurance Coverage is compulsory, suicide exclusion will not be applicable. ... within 12 (Twelve) months of continuous Insurance Coverage from the Risk Commencement Date or date of Revival or date of Reinstatement ... Claimant shall be entitled to get at least 80% ...",
+     "clause": "12(a), p. 27; 12(b), p. 27; p. 36; 2, p. 37; 4, p. 37; 1, p.",
+     "note": "Several exclusions apply only to optional ADB, ATPD or Critical Illness benefits."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Grievance Officer at nearest Digit Life Branch, life@godigit.com or 9960126126; then Chief Grievance Redressal Officer at lifegro@godigit.com",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address c) Call 9960126126 from your registered mobile number ... In case the complainant is not satisfied with the response, the complainant can escalate the grievance to ...",
+     "clause": "1, p. 29; 2(a), p. 29"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum ₹10,000 lump sum or ₹100/month income benefit; maximum no limit subject to underwriting policy",
+     "quote": "Minimum Sum Assured (SA) | Lumpsum Sum Assured per person - ₹10,000 Income Benefit per person - ₹100/month (provided sum total of income payable is not less than ₹10,000) Maximum Sum Assured (SA) | Death Benefit | No Limit (subject to prevailing underwriting policy of the Company) Optional Benefits ...",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Chosen lump sum sum assured, regular income, or both, payable on death during the member coverage term",
+     "quote": "Death Benefit is the compulsory Benefit under this Master Policy and shall be payable in case of death of the Insured Member. ... In the event of death of the Insured Member during the Member Coverage Term, and provided that the Master Policy/ Insurance Coverage to the Member under this Policy is ...",
+     "clause": "4.1, p. 16; p. 17"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity benefit",
+     "quote": "Survival/Paid-up/Maturity Benefits: There is no survival/paid-up/maturity Benefit payable under this Master Policy.",
+     "clause": "4.5, p. 21"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Pay; 2 or 3 years; or 1 year",
+     "quote": "Premium Payment Term | • For Single Premium Option – Single Pay • For Regular Premium Option – Two or Three Years • One Year Renewable Term – One Year",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Maximum 80 years",
+     "quote": "Maturity Age (as per last birthday) | Minimum - 14 years Maximum - 80 years",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Compulsory schemes: no suicide exclusion; voluntary schemes: within 12 months, at least 80% of total premiums paid or surrender value, whichever is higher",
+     "quote": "a) In case of schemes, where the Insurance Coverage is compulsory, suicide exclusion will not be applicable. ... if the Insured Member commits suicide, whether sane or insane, within 12 (Twelve) months of continuous Insurance Coverage from the Risk Commencement Date or date of Revival or date of ...",
+     "clause": "12(a), p. 27; 12(b), p. 27"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Single Pay: 60% of single premium adjusted for unexpired duration; OYRT: unexpired instalment premium less deductions; Regular Pay: 60% of instalment premium adjusted for unexpired duration",
+     "quote": "In case of Surrender of the Master Policy by the Master Policyholder, the Members shall have an option to continue the Insurance Coverage till the end of the Member Coverage Term. ... Unexpired Risk Premium Value (Surrender Value) for the such Members opting to continue the Insurance Coverage shall ...",
+     "clause": "3, p. 22",
+     "note": "The printed clause also states separate refund treatment for schemes where premiums are paid by the Master Policyholder."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No paid-up benefit",
+     "quote": "Survival/Paid-up/Maturity Benefits: There is no survival/paid-up/maturity Benefit payable under this Master Policy.",
+     "clause": "4.5, p. 21"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within the original policy term or member coverage term from the date of first unpaid premium",
+     "quote": "The Company will consider requests to revive Policies / Member’s Insurance Coverage in Lapsed Status from the date of first unpaid Premium, provided such requests are received within the original Policy Term / Member Coverage Term, as applicable. Any agreement to revive the Policy/ Member’s ...",
+     "clause": "2(a), p. 22"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "In-built optional benefits include ADB, ATPD, accelerated terminal illness, additional or accelerated critical illness; add-ons include spouse cover, voluntary insurance coverage and profit sharing",
+     "quote": "The Master Policyholder can choose one or more of the following in-built optional Benefit before Master Policy Commencement Date or Policy Renewal Date subject to Our acceptance ... Benefit(s) Opted For | Death Benefit + Accelerated Terminal Illness Benefit + Additional Accidental Death ...",
+     "clause": "4.2, p. 17; p. 4",
+     "note": "The CIS says riders opted are not applicable; these are policy in-built optional benefits and add-on benefits, not ..."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "Cannot be called in question after 3 years; fraud or material misstatement grounds only within 3 years, with written grounds",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 33; 2, p. 33; 6, p. 33; 7, p. 33"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "within 30 days from the date of receipt of Master Policy ... within 15 days (30 days in case the Policy is sourced through distance marketing# mode) from the date of receipt of Master Policy",
+     "clause": "1(a), p. 22; 1(a), p. 22",
+     "note": "The newer wording and CIS state 30 days; another wording says 15 days, or 30 days for distance marketing."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days monthly; 30 days other applicable frequencies",
+     "quote": "A Grace Period of 15 days in respect of monthly Premium payment frequency and 30 days in other applicable frequencies from the instalment Premium Due Date shall be provided for one year renewable term (except for annual premium payment frequency in one year renewable term in which Grace Period ...",
+     "clause": "6, p. 21",
+     "note": "No grace period applies for annual premium payment frequency in one-year renewable term."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Minimum 14 years; maximum 80 years",
+     "quote": "Entry Age (as per last birthday) | Minimum - 14 years Maximum - 80 years",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Pay, Regular Pay, One Year Renewable Term",
+     "quote": "Premium Payment Term | • For Single Premium Option – Single Pay • For Regular Premium Option – Two or Three Years • One Year Renewable Term – One Year",
+     "clause": "p. 3",
+     "note": "From the sales brochure."
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "No survival or maturity benefit",
+     "quote": "Survival/Paid-up/Maturity Benefits: There is no survival/paid-up/maturity Benefit payable under this Master Policy.",
+     "clause": "4.5, p. 21"
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump sum, regular income till retirement age, regular income linked to child age, regular income for a specified period, or a combination",
+     "quote": "Any one or combination of the following payout options can be chosen under Death Benefit subject to acceptance by the Company. ... a) Lumpsum Sum Assured : Under this option (if chosen), a lumpsum amount shall be payable following death of Insured Member. ... b) Regular Income till the retirement ...",
+     "clause": "4.1, p. 16; 4.1(a), p. 16; 4.1(b), p. 17; 4.1(c), p. 17; 4.1"
+    },
+    "terminal_illness": {
+     "label": "Terminal illness benefit",
+     "say": "Optional accelerated benefit; TI Sum Assured paid early as lump sum and not in addition to lump sum death benefit",
+     "quote": "Subject to the terms and conditions of this Policy, TI Sum Assured as specified in the Certificate of Insurance/Register of Insured Members shall be payable as lump sum upon the occurrence of Terminal Illness condition in respect of the Insured Member, where such an occurrence happens while the ...",
+     "clause": "4.2.3, p. 18"
+    },
+    "increasing_cover": {
+     "label": "Increasing or life-stage cover",
+     "say": "Sum Assured Reset can increase or decrease death benefit during policy term; income can increase up to 10% per annum",
+     "quote": "Regular Income chosen can be level or increasing with income increasing at specified simple rate of up to 10% per annum. ... Sum Assured Reset Benefit: Provided the Insurance Coverage for the Insured Member is In Force, the lumpsum Sum Assured or regular income amount under Death Benefit for each ...",
+     "clause": "4.1(d), p. 17; 4.3.5, p. 20",
+     "note": "No marriage or childbirth life-stage increase is stated."
+    },
+    "medicals": {
+     "label": "Medical tests",
+     "say": "No medical check-up up to the free cover limit; above it requires evidence of insurability",
+     "quote": "Hassle Free Implementation - No medical check-up is required for the cover up to the free cover limit. ... Free Cover Limit represents the amount of sum assured granted on life of the member without any need for individual underwriting for assessment of risk on account of various benefits offered ...",
+     "clause": "p. 2; p. 12",
+     "note": "From the sales brochure."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-term-life-insurance-165n004v01/document/5389"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-term-life-insurance-165n004v01/document/5402"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-term-life-insurance-165n004v01/document/5365"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-term-life-insurance-165n004v01/document/5367"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2023-09-07",
+   "summary": "Digit Life Group Term Life Insurance is a group pure risk life insurance plan for employer-employee and non-employer-employee groups. It pays death benefit as lump sum or regular income and has optional terminal illness, critical illness, accidental death and accidental total and permanent disability benefits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N005V01",
+   "name": "Digit Glow Term Life Insurance",
+   "insurer": "go-digit-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-term-life-insurance-165n005v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Digit Glow Term Life Insurance",
+     "quote": "Name of Plan | Digit Glow Term Life Insurance",
+     "clause": "p. 6",
+     "note": "No separate named plan variants are stated in the policy wording."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year to 40 years; Limited Pay minimum PPT + 5 years; Regular Pay minimum 3 years",
+     "quote": "Policy Term | Minimum | 1 year | Premium Payment Term + 5 years | 3 years Minimum | 1 year | Premium Payment Term + 5 years | 3 years Maximum | 40 years ... For policies sourced under Point of Sale, minimum policy term allowed will be 5 years",
+     "clause": "p. 2",
+     "note": "From the sales brochure, because the policy wording schedule uses placeholders for the policy term."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "15(d)(iv), p. 17"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, policy document, KYC, death certificate, bank details and claim-specific medical, police, disability or terminal illness documents",
+     "quote": "the Claimant shall endeavor to inform Us in writing with the following documents (as applicable) along with bank account details (Cancelled Cheque/copy of pass book with IFSC code) of the Claimant: ... i) Duly completed Claim Form signed by Claimant. ii) Original Policy Document iii) KYC document ...",
+     "clause": "15, p. 17; 15(d)(iii), p. 17",
+     "note": "The insurer may ask for other or additional documents depending on the cause or nature of the claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days for non-investigative cases and 45 days for investigative cases",
+     "quote": "Turn Around Time (TAT) for claims settlement - 15 days for non- investigative cases and 45 days for investigative cases",
+     "clause": "p. 1",
+     "note": "The policy wording describes claim procedure but does not state a settlement TAT; the CIS does not state the starting ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 12 months; lapse; Point-of-Sale optional benefit restriction; accident benefit exclusions for prior injury, infection, non-accident causes, self-inflicted injury, intoxication, war, armed-force operations, flying, criminal acts, hazardous pursuits and nuclear contamination",
+     "quote": "In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy ... No Benefit shall be payable if the Policy is in lapsed status. ... Inbuilt Optional Benefits are not applicable for Point-of-Sale ...",
+     "clause": "14, p. 17; 2, p. 13; 2, p. 11; 1, p. 26; 2, p. 26; 3, p. 26;",
+     "note": "Most listed accidental exclusions apply to the optional Additional Accidental Death Benefit; similar exclusions apply ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Branch Grievance Officer, life@godigit.com or 9960126126; then Chief Grievance Redressal Officer at lifegro@godigit.com",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address. c) Call 9960126126 from your registered mobile number. ... Level 1: In case the complainant is not satisfied with the response, the complainant can escalate the ...",
+     "clause": "1, p. 19; 2(a), p. 19"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Rs. 2,25,000 to Rs. 1,00,00,000",
+     "quote": "Minimum Sum Assured | 2,25,000 on Death (in Rs.) | (For policies sourced under Point of Sale, Sum Assured on Death would be in the multiple of Rs. 50,000 only) ... Maximum Sum Assured on Death (in Rs.) | 1, (su (F 50 | 00,00,000 bject to prevailing Board approved underwriting policy of Digit Life ...",
+     "clause": "p. 2",
+     "note": "For policies sourced under Point of Sale, Sum Assured on Death would be in the multiple of Rs. 50,000 only."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Lumpsum highest of 105% of Total Premiums Paid, 10 times Annualized Premium, or Sum Assured on Death",
+     "quote": "the Company shall pay the lumpsum Death Benefit as mentioned below to the Claimant after deducting the Premiums, if any due for the Policy Year in which the death has occurred. ... Death Benefit payable shall be the highest of the following: i) 105% (One Hundred Five percent) of Total Premiums Paid ...",
+     "clause": "1, p. 11"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No Survival or Maturity Benefit",
+     "quote": "This Policy does not provide any Survival or Maturity Benefit on survival of the Life Assured.",
+     "clause": "3, p. 12"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Pay; Limited Pay 5, 10, 15 years; Regular Pay equal to policy term",
+     "quote": "Premium Payment Term (PPT) | Single Pay | Limited Pay | Regular Pay Single Pay | Limited Pay | Regular Pay 5, 10, 15 years | 3 years to 40 years (5 to 40 years for policies sourced under Point of Sale) (In case of regular pay, premium payment term will be equal to chosen policy term)",
+     "clause": "p. 2",
+     "note": "From the sales brochure, because the policy wording schedule gives Premium Payment Term as a policy-specific ..."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "85 years; 65 years for Point of Sale",
+     "quote": "Maximum Maturity Age | 85 years (as per last birthday) | 65 years (for policies sourced under Point of Sale)",
+     "clause": "p. 2",
+     "note": "From the sales brochure, because the policy wording schedule does not state maturity age limits."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months: at least 80% of Total Premiums Paid or Unexpired Risk Premium Value, whichever is higher",
+     "quote": "In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or Unexpired Risk Premium ...",
+     "clause": "14, p. 17"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Single Pay and eligible Limited Pay: Unexpired Risk Premium Value; Regular Pay: none",
+     "quote": "For Single Pay Policies, Policy can be terminated any time before the completion of Policy Term and Unexpired Risk Premium Value, if any, shall be payable ... Unexpired Risk Premium Value on Early Termination of Single Pay Policies = 60% x Single Premium amount x (Outstanding Policy Term/Policy ...",
+     "clause": "4, p. 13",
+     "note": "The policy uses the term Early Termination rather than surrender in the benefit formula."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No reduced paid-up benefit",
+     "quote": "This Policy does not have any reduced paid-up benefit.",
+     "clause": "3, p. 13"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from the due date of the first unpaid premium",
+     "quote": "this Policy, if lapsed may be revived for full Benefits before the Policy Maturity Date but within five years from the due date for payment of the first unpaid Premium provided that; ... a written application for Revival/ is received from the Policyholder by the Company, together with evidence of ...",
+     "clause": "5.1, p. 13; 5.1.3, p. 13; 5.1.4, p. 13"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Accelerated Terminal Illness, Additional Accidental Death, and Additional Accidental Total and Permanent Disability benefits",
+     "quote": "Inbuilt Optional Benefits means Accelerated Terminal Illness Benefit, Additional Accidental Death Benefit and Additional Accidental Total and Permanent Disability Benefit ... These are optional Benefits being offered under Digit Glow Term Life Insurance and any one or more of these Benefits can be ...",
+     "clause": "20, p. 9; p. 1",
+     "note": "The policy calls these Inbuilt Optional Benefits, not riders; the CIS states riders opted are not applicable."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "Cannot be questioned after 3 years; within 3 years for fraud or material misstatement with written grounds",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of Revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 23; 2, p. 23; 6, p. 23"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "You have the option to request for cancellation of the Policy by returning the original Policy Document (in case the physical copy of Policy Document was sent to the Policyholder) along with a written request stating the reasons for objection to Us within 30 days from the date of receipt of Policy ...",
+     "clause": "1, p. 13"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days for monthly frequency",
+     "quote": "Except for Single Pay Policies, a` Grace Period of fifteen (15) days from the due date of the first unpaid Premium for Policies with monthly Premium payment frequency and thirty (30) days from the due date of the first unpaid Premium for all other available Premium payment frequencies will be ...",
+     "clause": "6, p. 12",
+     "note": "Not applicable to Single Pay policies; 15 days applies for monthly Premium payment frequency and 30 days for all other ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 65 years",
+     "quote": "Minimum Entry Age | 18 years (as per last birthday) (as per last birthday) Maximum Entry Age (as per last birthday) | 65 | years",
+     "clause": "p. 2",
+     "note": "From the sales brochure, because the policy wording schedule gives entry age as a policy-specific entry."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Pay, Limited Pay and Regular Pay",
+     "quote": "Single Pay Policy means the Policy, where the Premium payment is made only one time in lump sum at the Date of Inception of the Policy. ... Limited Pay Policy means the Policy other than Single Pay Policy, where the Premium is paid for a limited period, which shall be less than the Policy Term ... ...",
+     "clause": "47, p. 10; 26, p. 9; 42, p. 10"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "No; no Survival or Maturity Benefit",
+     "quote": "This Policy does not provide any Survival or Maturity Benefit on survival of the Life Assured.",
+     "clause": "3, p. 12"
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lumpsum",
+     "quote": "the Company shall pay the lumpsum Death Benefit ... the Company shall pay the chosen Inbuilt Optional Benefit/s in lumpsum as specified in the Policy Schedule",
+     "clause": "1, p. 11; 2, p. 11"
+    },
+    "terminal_illness": {
+     "label": "Terminal illness benefit",
+     "say": "Optional accelerated benefit equal to the Death Benefit, paid in lump sum",
+     "quote": "If this Inbuilt Optional Benefit is chosen, Accelerated Terminal Illness Benefit as specified in Policy Schedule shall be payable as lump sum upon the occurrence of Terminal Illness condition in respect of Life Assured during the Policy Term, where such an occurrence happens while the Policy is In ...",
+     "clause": "2.3, p. 11"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-term-life-insurance-165n005v01/document/5405"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-term-life-insurance-165n005v01/document/5366"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-term-life-insurance-165n005v01/document/5358"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-05-07",
+   "summary": "Digit Glow Term Life Insurance is a non-linked non-participating individual pure risk premium life insurance plan with a lumpsum death benefit. It has no survival or maturity benefit, a 30 days free-look period, and optional accelerated terminal illness and accidental benefits chosen at inception for additional premium.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N006V01",
+   "name": "Digit Glow Lite Term Life Insurance",
+   "insurer": "go-digit-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-lite-term-life-insurance-165n006v01",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Digit Glow Lite Term Life Insurance",
+     "quote": "Name of Plan | Digit Glow Lite Term Life Insurance",
+     "clause": "p. 6",
+     "note": "The documents show one named plan."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year to 40 years; Limited Pay minimum is Premium Payment Term + 5 years and POS minimum is 5 years",
+     "quote": "Policy Term | P | Premium ayment Option | Single Pay | Limited Pay | Regular Pay Premium | Single Pay | Limited Pay | Regular Pay Payment Option Policy Term | Minimum | 1 year | Premium Payment Term + 5 years | 3 years Minimum | 1 year | Premium Payment Term + 5 years | 3 years Maximum | 40 years ...",
+     "clause": "p. 2",
+     "note": "From the prospectus eligibility table."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "15(d)(iv), p. 17"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, policy document, KYC, death certificate, medical records, bank details; additional police/accident, disability or terminal illness documents as applicable",
+     "quote": "In order to register a claim under the Policy, the Claimant shall endeavor to inform Us in writing with the following documents (as applicable) along with bank account details (Cancelled Cheque/copy of pass book with IFSC code) of the Claimant: ... i) Duly completed Claim Form signed by Claimant. ...",
+     "clause": "15, p. 17; 15(d)(i), p. 17; 15(d)(ii), p. 17; 15(d)(iii), p.",
+     "note": "The Company may ask for other or additional documents depending on the cause or nature of the claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days for non-investigative cases and 45 days for investigative cases",
+     "quote": "Turn Around Time (TAT) for claims settlement - 15 days for non- investigative cases and 45 days for investigative cases",
+     "clause": "p. 1",
+     "note": "From the CIS; the policy wording gives the claim procedure but does not state a settlement TAT."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 12 months has a limited payout; optional accident benefits exclude pre-cover injury, infection, non-accident causes, self-inflicted injury, intoxication, war/violence, military/police operations, non-passenger flying, criminal acts, hazardous sports and nuclear/biological/chemical contamination",
+     "quote": "In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or Unexpired Risk Premium ...",
+     "clause": "14, p. 17; p. 26; 1, p. 26; 2, p. 26; 3, p. 26; 4, p. 26; 5,",
+     "note": "The accident exclusions apply to the optional Additional Accidental Death Benefit; similar exclusions are printed for ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Branch Grievance Officer / life@godigit.com / 9960126126, then CGRO at lifegro@godigit.com, then IRDAI, then Ombudsman",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address. c) Call 9960126126 from your registered mobile number. ... a) Level 1: In case the complainant is not satisfied with the response, the complainant can escalate ...",
+     "clause": "1, p. 19; 2(a), p. 19; 2(b), p. 19; 2(c), p. 19"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Rs. 25,000 to Rs. 2,00,000; POS minimum Rs. 50,000",
+     "quote": "Minimum Sum Assured | 25,000 on Death (in Rs.) | (50,000 for policies sourced under Point of Sale) ... Maximum Sum Assured | 2,00,000 on Death (in Rs.) | (subject to prevailing Board approved underwriting policy of Digit Life Insurance) (For policies sourced under Point of Sale, Sum Assured on ...",
+     "clause": "p. 2",
+     "note": "From the prospectus eligibility table."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Lump sum highest of 105% of Total Premiums Paid, 10 times Annualized Premium, or Sum Assured on Death",
+     "quote": "Subject to terms and conditions of this Policy and the Policy remaining In-Force as on the date of the death of the Life Assured (after the Risk Commencement Date but before the Policy End Date), the Company shall pay the lumpsum Death Benefit as mentioned below to the Claimant after deducting the ...",
+     "clause": "1, p. 11"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No Survival or Maturity Benefit",
+     "quote": "This Policy does not provide any Survival or Maturity Benefit on survival of the Life Assured.",
+     "clause": "3, p. 12"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Pay; Limited Pay 5, 10, 15 years; Regular Pay 3 to 40 years",
+     "quote": "Premium Payment Term (PPT) | Single Pay | Limited Pay | Regular Pay Single Pay | Limited Pay | Regular Pay 5, 10, 15 years | 3 years to 40 years (5 to 40 years for policies sourced under Point of Sale) (In case of regular pay, premium payment term will be equal to chosen policy term) 3 years to 40 ...",
+     "clause": "p. 2",
+     "note": "From the prospectus eligibility table."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "85 years; 65 years for POS",
+     "quote": "Maximum Maturity Age | 85 years (as per last birthday) | (65 years for policies sourced under Point of Sale)",
+     "clause": "p. 2",
+     "note": "From the prospectus eligibility table."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months: at least 80% of Total Premiums Paid or Unexpired Risk Premium Value, whichever is higher",
+     "quote": "In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or Unexpired Risk Premium ...",
+     "clause": "14, p. 17"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Single Pay and Limited Pay may receive Unexpired Risk Premium Value; Regular Pay: none",
+     "quote": "For Single Pay Policies, Policy can be terminated any time before the completion of Policy Term and Unexpired Risk Premium Value, if any, shall be payable on such Early Termination of the Policy. Unexpired Risk Premium Value on Early Termination of Single Pay Policies = 60% x Single Premium amount ...",
+     "clause": "4, p. 13",
+     "note": "The policy wording uses the term Early Termination rather than surrender."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "No reduced paid-up benefit",
+     "quote": "This Policy does not have any reduced paid-up benefit.",
+     "clause": "3, p. 13"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from the due date of the first unpaid premium",
+     "quote": "Subject to the approval of the Company and the prevailing board approved underwriting policy, this Policy, if lapsed may be revived for full Benefits before the Policy Maturity Date but within five years from the due date for payment of the first unpaid Premium provided that; ... This Policy has ...",
+     "clause": "5.1, p. 13; 5.1.1, p. 13; 5.1.2, p. 13; 5.1.3, p. 13; 5.1.4,"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Inbuilt optional benefits: Accelerated Terminal Illness Benefit, Additional Accidental Death Benefit, Additional Accidental Total and Permanent Disability Benefit",
+     "quote": "Inbuilt Optional Benefits means Accelerated Terminal Illness Benefit, Additional Accidental Death Benefit and Additional Accidental Total and Permanent Disability Benefit as described in Clause 2 of Part C of this Policy Document. These are optional Benefits being offered under Digit Glow Lite Term ...",
+     "clause": "20, p. 9",
+     "note": "These are described as Inbuilt Optional Benefits, not as separate rider documents."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "Cannot be questioned after 3 years; within 3 years only for fraud or material misstatement as stated",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of Revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 23; 2, p. 23; 6, p. 23; 7, p. 23"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days from the date of receipt of Policy Document",
+     "quote": "If You do not agree with the terms and conditions of the Policy, You have the option to request for cancellation of the Policy by returning the original Policy Document (in case the physical copy of Policy Document was sent to the Policyholder) along with a written request stating the reasons for ...",
+     "clause": "1, p. 13"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly; 30 days for all other available premium payment frequencies",
+     "quote": "Except for Single Pay Policies, a` Grace Period of fifteen (15) days from the due date of the first unpaid Premium for Policies with monthly Premium payment frequency and thirty (30) days from the due date of the first unpaid Premium for all other available Premium payment frequencies will be ...",
+     "clause": "6, p. 12",
+     "note": "Grace period is not applicable for Single Pay policies."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 65 years",
+     "quote": "Minimum Entry Age | 18 years (as per last birthday) (as per last birthday) Maximum Entry Age (as per last birthday) | 65 | years Maximum Entry Age | 65 years (as per last birthday)",
+     "clause": "p. 2",
+     "note": "From the prospectus eligibility table."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Pay, Limited Pay, Regular Pay",
+     "quote": "Limited Pay Policy means the Policy other than Single Pay Policy, where the Premium is paid for a limited period, which shall be less than the Policy Term, and Premiums are payable at regular intervals like annually, half yearly, quarterly or monthly. ... Regular Pay Policy means the Policy, where ...",
+     "clause": "26, p. 9; 42, p. 10; 47, p. 10"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "No Survival or Maturity Benefit",
+     "quote": "This Policy does not provide any Survival or Maturity Benefit on survival of the Life Assured.",
+     "clause": "3, p. 12"
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump sum",
+     "quote": "the Company shall pay the lumpsum Death Benefit as mentioned below to the Claimant",
+     "clause": "1, p. 11"
+    },
+    "terminal_illness": {
+     "label": "Terminal illness benefit",
+     "say": "Optional accelerated benefit equal to the Death Benefit, paid as lump sum",
+     "quote": "If this Inbuilt Optional Benefit is chosen, Accelerated Terminal Illness Benefit as specified in Policy Schedule shall be payable as lump sum upon the occurrence of Terminal Illness condition in respect of Life Assured during the Policy Term, where such an occurrence happens while the Policy is In ...",
+     "clause": "2.3, p. 11",
+     "note": "This is an Inbuilt Optional Benefit chosen at policy inception."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-lite-term-life-insurance-165n006v01/document/5404"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-lite-term-life-insurance-165n006v01/document/5368"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-lite-term-life-insurance-165n006v01/document/5364"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-05-07",
+   "summary": "Digit Glow Lite Term Life Insurance is a non-linked non-participating individual pure risk premium micro life insurance plan with death benefit paid as a lump sum. It has no survival or maturity benefit, a 30-day free-look period, and optional inbuilt benefits for accidental death, accidental total and permanent disability and terminal illness.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N007V02",
+   "name": "Digit Glow Plus Term Life Insurance",
+   "insurer": "go-digit-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-plus-term-life-insurance-165n007v02",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Term Insurance; Term Insurance with Return of Premium",
+     "quote": "Variant | Survival / Maturity Benefit Term Insurance | No Survival / Maturity Benefit shall be payable. Policy shall terminate on Policy End Date. Term Insurance with Return of Premium | Provided all the due Premiums have been paid and on survival of Life Assured till Policy End Date, Sum Assured ...",
+     "clause": "3, p. 15"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event; delays need valid reasons",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "15(d)(iv), p. 26"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, policy document, KYC, death certificate, treatment records and bank details; accident, disability and terminal illness claims need additional records",
+     "quote": "along with bank account details (Cancelled Cheque/copy of pass book with IFSC code) of the Claimant: ... i) Duly completed Claim Form signed by Claimant. ii) Original Policy Document iii) KYC document of Life Assured and Claimant iv) Attested copy of Death Certificate of the Life Assured issued by ...",
+     "clause": "15, p. 26; 15(d)(ii), p. 26; 15(d)(iii), p. 26",
+     "note": "Documents vary by claim type. The insurer reserves the right to ask for other or additional documents or information ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 12 months has a limited payout; optional accidental benefits exclude prior injury, infection except accidental wound, non-accidental causes, self-inflicted injury/suicide, intoxication, war, military/police service, most flying, hazardous work, crime, hazardous sports and nuclear/biological/chemical contamination",
+     "quote": "In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or Unexpired Risk Premium ...",
+     "clause": "14, p. 26; 1, p. 35; 2, p. 35; 3, p. 35; 4, p. 35; 5, p. 35;",
+     "note": "The listed accidental exclusions apply to the optional Additional Accidental Death Benefit; the Additional Accidental ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First: Grievance Officer/branch, life@godigit.com or helpline; then Chief Grievance Redressal Officer at lifegro@godigit.com",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address. c) Call 9960126126 /18002962626 from your registered mobile number. ... a) Level 1: In case the complainant is not satisfied with the response, the complainant ...",
+     "clause": "1, p. 27; 2(a), p. 28"
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Lump sum; Single Pay higher of 1.25 times Single Premium or Sum Assured on Death; Limited/Regular Pay highest of 105% of Total Premiums Paid, 10 times Annualized Premium or Sum Assured on Death",
+     "quote": "the Company shall pay the lumpsum Death Benefit as mentioned below to the Claimant after deducting the Inbuilt Terminal Illness Benefit already paid, if any and also after deducting Premiums, if any due for the Policy Year in which the death has occurred. ... For Single Pay Policy, Death Benefit ...",
+     "clause": "1, p. 13"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Term Insurance: no maturity benefit. Term Insurance with Return of Premium: lump sum Sum Assured on Maturity equal to 100% of Total Premiums Paid, excluding optional benefit premium",
+     "quote": "Term Insurance | No Survival / Maturity Benefit shall be payable. Policy shall terminate on Policy End Date. Term Insurance with Return of Premium | Provided all the due Premiums have been paid and on survival of Life Assured till Policy End Date, Sum Assured on Maturity shall be payable as lumpsum ...",
+     "clause": "3, p. 15"
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months: at least 80% of Total Premiums Paid or available Unexpired Risk Premium Value/Surrender Value, whichever is higher",
+     "quote": "In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or Unexpired Risk Premium ...",
+     "clause": "14, p. 26"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Surrender after value is acquired; Term single pay anytime, term limited pay after 3 full years’ premiums for URPV, term regular pay no URPV; ROP single pay immediately and ROP limited/regular after one full year’s premium and one Policy Year",
+     "quote": "Policyholder can Surrender the Policy any time after Policy acquires Surrender / Unexpired Risk Premium Value during the Policy Term. Policy cannot be surrendered after the death of Life Assured. ... Single Pay Policies – Policyholder can exit any time after Policy Commencement Date and before the ...",
+     "clause": "4, p. 20; p. 20",
+     "note": "For the Return of Premium variant, the Surrender Value payable is the higher of Guaranteed Surrender Value or Special ..."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Term Insurance: no reduced paid-up. Return of Premium: reduced paid-up after surrender value is acquired and premiums are unpaid after grace period",
+     "quote": "Term Insurance variant - This variant does not have any reduced paid-up benefit. Term Insurance with Return of Premium variant – If the Policy acquires Surrender Value as specified in Clause 4 of Part D of this Policy Document, then in case of non-payment of further due Premiums by Policyholder by ...",
+     "clause": "3, p. 19"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from the due date of the first unpaid premium, before Policy End Date",
+     "quote": "Subject to the approval of the Company and the prevailing board approved underwriting policy, this Policy, if lapsed or in reduced paidup state may be revived for full Benefits before the Policy End Date but within five years from the due date for payment of the first unpaid Premium provided that; ...",
+     "clause": "5.1, p. 21; 5.1.3, p. 21; 5.1.4, p. 21"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Additional Accidental Death Benefit; Additional Accidental Total and Permanent Disability Benefit",
+     "quote": "Inbuilt Optional Benefits means Additional Accidental Death Benefit and Additional Accidental Total and Permanent Disability Benefit as described in Clause 2 of Part C of this Policy Document. These are optional Benefits being offered under Digit Glow Plus Term Life Insurance and any one or both of ...",
+     "clause": "20, p. 10",
+     "note": "These are described as inbuilt optional benefits, not standalone riders, and must be chosen at policy inception by ..."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After 3 years, policy cannot be questioned on any ground; within 3 years, fraud challenge requires written grounds and materials",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of Revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 31; 2, p. 32"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "If You do not agree with the terms and conditions of the Policy, You have the option to request for cancellation of the Policy by returning the original Policy Document (in case the physical copy of Policy Document was sent to the Policyholder) along with a written request stating the reasons for ...",
+     "clause": "1, p. 19"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days for non-monthly modes; 15 days for monthly mode",
+     "quote": "Except for Single Pay Policies, a` Grace Period of fifteen (15) days from the due date of the first unpaid Premium for Policies with monthly Premium payment frequency and thirty (30) days from the due date of the first unpaid Premium for all other available Premium payment frequencies will be ...",
+     "clause": "9, p. 18",
+     "note": "Single Pay policies do not have a grace period for future premiums. Monthly premium payment frequency has 15 days; ..."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single pay, limited pay or regular pay",
+     "quote": "Limited Pay Policy means the Policy other than Single Pay Policy, where the Premium is paid for a limited period, which shall be less than the Policy Term, and Premiums are payable at regular intervals like annually, half yearly, quarterly or monthly. ... Regular Pay Policy means the Policy, where ...",
+     "clause": "26, p. 10; 44, p. 11; 49, p. 11"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "Yes, via Term Insurance with Return of Premium: 100% of Total Premiums Paid as lump sum on survival; optional benefit premium not returned",
+     "quote": "Term Insurance with Return of Premium | Provided all the due Premiums have been paid and on survival of Life Assured till Policy End Date, Sum Assured on Maturity shall be payable as lumpsum amount to the Claimant. Sum Assured on Maturity shall be equal to 100% of Total Premiums Paid (including ...",
+     "clause": "3, p. 15",
+     "note": "The variant is chosen at the Date of Inception of the Policy and cannot be changed later."
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump sum",
+     "quote": "the Company shall pay the lumpsum Death Benefit as mentioned below to the Claimant ... Subject to terms and conditions of this Policy and Policy remaining In Force at the time of insured event, the Company shall pay the chosen Inbuilt Optional Benefit/s in lumpsum as specified in the Policy ...",
+     "clause": "1, p. 13; 2, p. 13; 3, p. 15"
+    },
+    "terminal_illness": {
+     "label": "Terminal illness benefit",
+     "say": "Yes; accelerated lump sum equal to Death Benefit or Rs. 2 Crore, whichever is lower",
+     "quote": "Inbuilt Accelerated Terminal Illness Benefit as specified in Policy Schedule shall be payable as lump sum upon the occurrence of Terminal Illness condition in respect of Life Assured and subject to acceptance of claim under this Benefit by the Company, where such an occurrence happens during the ...",
+     "clause": "p. 13",
+     "note": "If the Death Benefit is more than Rs. 2 Crore, the terminal illness benefit is limited to Rs. 2 Crore and the policy ..."
+    },
+    "waiver_of_premium": {
+     "label": "Waiver of premium",
+     "say": "Yes, on accepted terminal illness claim where Death Benefit is more than Rs. 2 Crore",
+     "quote": "In case, Death Benefit is more than Rs. 2 Crore - Inbuilt Accelerated Terminal Illness Benefit will be limited to Rs. 2 Crore under the Policy and upon the payment of the claim in respect of Inbuilt Accelerated Terminal Illness Benefit, all future Premiums falling due from the date of diagnosis of ...",
+     "clause": "p. 13",
+     "note": "The document does not state a waiver of premium on accidental disability; it states waiver only in the terminal illness ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-plus-term-life-insurance-165n007v02/document/5392"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2025-08-07",
+   "summary": "Digit Glow Plus Term Life Insurance is a non-linked non-participating individual pure risk life insurance plan with Term Insurance and Term Insurance with Return of Premium variants. It pays the death benefit as a lump sum and includes an accelerated terminal illness benefit payable up to Rs. 2 Crore.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N007V03",
+   "name": "Digit Glow Plus Term Life Insurance",
+   "insurer": "go-digit-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-plus-term-life-insurance-165n007v03",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Term Insurance; Term Insurance with Return of Premium",
+     "quote": "Variant | Survival / Maturity Benefit Term Insurance | No Survival / Maturity Benefit shall be payable. Policy shall terminate on Policy End Date. Term Insurance with Return of Premium | Provided all the due Premiums have been paid and on survival of Life Assured till Policy End Date, Sum Assured ...",
+     "clause": "3, p. 15"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Minimum: 1 year / PPT + 5 years / 3 years for Term Insurance; 15 years / PPT + 5 years (minimum 10 years) / 10 years for Return of Premium. Maximum: 67 years subject to maximum maturity age.",
+     "quote": "Policy Term | Term Insurance Variant Premium Payment Option | Single Pay | Limited Pay | Regular Pay Minimum | 1 year | Premium Payment Term + 5 years | 3 years Maximum | 67 years (subject to maximum maturity age) ... Term Insurance with Return of Premium variant Premium Payment Option | Single Pay ...",
+     "clause": "p. 9; p. 9",
+     "note": "From the sales brochure. For policies sourced under Point of Sale, the maximum policy term is 47 years subject to ..."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event; delay needs valid reasons.",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "15(d)(iv), p. 27"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, policy document, KYC, death certificate, bank details, medical records, and additional accident, disability or terminal illness documents as applicable.",
+     "quote": "In order to register a claim under the Policy, the Claimant shall endeavor to inform Us in writing with the following documents (as applicable) along with bank account details (Cancelled Cheque/copy of pass book with IFSC code) of the Claimant: a) For Death Claim, except death claims arising out of ...",
+     "clause": "15, p. 26; 15(d)(i), p. 26; 15(d)(ii), p. 26; 15(d)(iii), p.",
+     "note": "The Company may call for other or additional documents depending on the cause or nature of the claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days for non-investigative cases; 45 days for investigative cases.",
+     "quote": "Turn Around Time (TAT) for claims settlement - 15 days for non- investigative cases and 45 days for investigative cases",
+     "clause": "p. 1",
+     "note": "Stated in the Customer Information Sheet."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide exclusion and accidental benefit exclusions including pre-cover injury, infection, non-accident death, self-inflicted injury, drugs/alcohol, war, military/police operations, flying, hazardous work, criminal acts, hazardous sports, and nuclear/biological/chemical contamination.",
+     "quote": "Suicide Exclusion: In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or ...",
+     "clause": "14, p. 26; p. 35; 1, p. 35; 2, p. 35; 3, p. 35; 4, p. 35; 5,",
+     "note": "The listed accidental exclusions apply to the optional Additional Accidental Death Benefit; the policy also prints ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Grievance Officer at Digit Life branch, life@godigit.com, or 9960126126 /18002962626; then Chief Grievance Redressal Officer at lifegro@godigit.com.",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address. c) Call 9960126126 /18002962626 from your registered mobile number. ... a) Level 1: In case the complainant is not satisfied with the response, the complainant ...",
+     "clause": "1, p. 28; 2(a), p. 28"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Minimum Rs. 2,25,000; maximum no limit subject to underwriting policy. POS: minimum Rs. 2,50,000 in multiples of Rs. 50,000.",
+     "quote": "Minimum Sum Assured on Death (in Rs.) | 2,25,000 ... Maximum Sum Assured on Death (in Rs.) | No Limit (subject to prevailing Board approved underwriting policy of Digit Life Insurance) ... Minimum Sum Assured on Death (in Rs.) | 2,50,000 (For policies sourced under Point of Sale, Sum Assured on ...",
+     "clause": "p. 9; p. 10",
+     "note": "From the sales brochure."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Single pay: higher of 1.25 times Single Premium or Sum Assured on Death. Limited/regular pay: highest of 105% of Total Premiums Paid, 10 times Annualized Premium, or Sum Assured on Death.",
+     "quote": "Subject to terms and conditions of this Policy and the Policy remaining In Force as on the date of the death of the Life Assured (after the Risk Commencement Date but before the Policy End Date), the Company shall pay the lumpsum Death Benefit as mentioned below to the Claimant after deducting the ...",
+     "clause": "1, p. 13"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Term Insurance: no maturity benefit. Return of Premium: 100% of Total Premiums Paid including underwriting extra premiums, if any, paid as lump sum on survival.",
+     "quote": "Term Insurance | No Survival / Maturity Benefit shall be payable. Policy shall terminate on Policy End Date. Term Insurance with Return of Premium | Provided all the due Premiums have been paid and on survival of Life Assured till Policy End Date, Sum Assured on Maturity shall be payable as lumpsum ...",
+     "clause": "3, p. 15"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Pay; limited pay 3,4,5, 10, 12, 15 years or Pay till 60; regular pay 3 to 67 years for Term Insurance and 10 to 67 years for Return of Premium.",
+     "quote": "Premium Payment Term (PPT) | Term Insurance Variant Single Pay | Limited Pay | Regular Pay Single Pay | 3,4,5, 10, 12, 15 years, Pay till 60 | 3 years to 67 years (In case of regular pay, premium payment term will be equal to chosen policy term) ... Term Insurance with Return of Premium variant ...",
+     "clause": "p. 9; p. 9",
+     "note": "From the sales brochure. For Point of Sale policies, regular pay ranges are lower."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "85 years; POS policies 65 years.",
+     "quote": "Maximum Maturity Age (as per last birthday) | 85 years ... Eligibility Conditions for Policies sourced under Point of Sale Minimum Entry Age (as per last birthday) | 18 years Maximum Entry Age (as per last birthday) | 60 years Minimum Maturity Age (as per last birthday) | 23 years Maximum Maturity ...",
+     "clause": "p. 9; p. 10",
+     "note": "From the sales brochure."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months: at least 80% of Total Premiums Paid or Unexpired Risk Premium Value/Surrender Value, whichever is higher, if policy is in force.",
+     "quote": "Suicide Exclusion: In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or ...",
+     "clause": "14, p. 26"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Term Insurance: URPV for single pay and limited pay after 3 full years; none for regular pay. ROP: surrender value immediately for single premium, after one full year's premium and one policy year for limited/regular; higher of GSV or SSV.",
+     "quote": "Policyholder can Surrender the Policy any time after Policy acquires Surrender / Unexpired Risk Premium Value during the Policy Term. Policy cannot be surrendered after the death of Life Assured. ... For Limited Pay Policies – Policyholder can exit any time after Policy Commencement Date and before ...",
+     "clause": "4, p. 20; p. 20; p. 21"
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Term Insurance: no reduced paid-up benefit. ROP: reduced paid-up after acquiring surrender value and missing premiums; reduced death and maturity benefits apply.",
+     "quote": "Term Insurance variant - This variant does not have any reduced paid-up benefit. Term Insurance with Return of Premium variant – If the Policy acquires Surrender Value as specified in Clause 4 of Part D of this Policy Document, then in case of non-payment of further due Premiums by Policyholder by ...",
+     "clause": "3, p. 19"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from the due date of first unpaid premium; pay arrears with interest/Revival charge, current rate 9.00% p.a.",
+     "quote": "Subject to the approval of the Company and the prevailing board approved underwriting policy, this Policy, if lapsed or in reduced paid-up state may be revived for full Benefits before the Policy End Date but within five years from the due date for payment of the first unpaid Premium provided that; ...",
+     "clause": "5.1, p. 21; 5.1.3, p. 22; 5.1.4, p. 22"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Additional Accidental Death Benefit; Additional Accidental Total and Permanent Disability Benefit.",
+     "quote": "Inbuilt Optional Benefits means Additional Accidental Death Benefit and Additional Accidental Total and Permanent Disability Benefit as described in Clause 2 of Part C of this Policy Document. These are optional Benefits being offered under Digit Glow Plus Term Life Insurance and any one or both of ...",
+     "clause": "20, p. 10",
+     "note": "The policy wording describes these as Inbuilt Optional Benefits rather than riders."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "Cannot be questioned after 3 years; within 3 years fraud or material misstatement rules apply.",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of Revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 32; 2, p. 32; 6, p. 32; 7, p. 32"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "If You do not agree with the terms and conditions of the Policy, You have the option to request for cancellation of the Policy by returning the original Policy Document (in case the physical copy of Policy Document was sent to the Policyholder) along with a written request stating the reasons for ...",
+     "clause": "1, p. 19",
+     "note": "Refund is after deduction of proportionate risk premium, medical examination expenses if any, and stamp duty."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly mode; 30 days for other available premium payment frequencies",
+     "quote": "Except for Single Pay Policies, a` Grace Period of fifteen (15) days from the due date of the first unpaid Premium for Policies with monthly Premium payment frequency and thirty (30) days from the due date of the first unpaid Premium for all other available Premium payment frequencies will be ...",
+     "clause": "9, p. 18",
+     "note": "Grace period does not apply to Single Pay policies."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "18 years to 65 years; POS policies 18 years to 60 years.",
+     "quote": "Minimum Entry Age (as per last birthday) | 18 years Maximum Entry Age (as per last birthday) | 65 years ... Eligibility Conditions for Policies sourced under Point of Sale Minimum Entry Age (as per last birthday) | 18 years Maximum Entry Age (as per last birthday) | 60 years",
+     "clause": "p. 9; p. 10",
+     "note": "From the sales brochure."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Pay, Limited Pay and Regular Pay.",
+     "quote": "Single Pay Policy means the Policy, where the Premium payment is made only one time in lump sum at the Date of Inception of the Policy. ... Limited Pay Policy means the Policy other than Single Pay Policy, where the Premium is paid for a limited period, which shall be less than the Policy Term, and ...",
+     "clause": "49, p. 11; 26, p. 10; 44, p. 11"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "Yes, under Term Insurance with Return of Premium; no under Term Insurance.",
+     "quote": "Term Insurance | No Survival / Maturity Benefit shall be payable. Policy shall terminate on Policy End Date. Term Insurance with Return of Premium | Provided all the due Premiums have been paid and on survival of Life Assured till Policy End Date, Sum Assured on Maturity shall be payable as lumpsum ...",
+     "clause": "3, p. 15",
+     "note": "Premium received for Inbuilt Optional Benefits is not paid back as part of maturity benefit."
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump sum.",
+     "quote": "the Company shall pay the lumpsum Death Benefit as mentioned below to the Claimant ... Inbuilt Accelerated Terminal Illness Benefit as specified in Policy Schedule shall be payable as lump sum upon the occurrence of Terminal Illness condition ... the Company shall pay the chosen Inbuilt Optional ...",
+     "clause": "1, p. 13; p. 13; 2, p. 13"
+    },
+    "terminal_illness": {
+     "label": "Terminal illness benefit",
+     "say": "Yes, inbuilt accelerated benefit; lower of Death Benefit or Rs. 2 Crore.",
+     "quote": "Inbuilt Accelerated Terminal Illness Benefit as specified in Policy Schedule shall be payable as lump sum upon the occurrence of Terminal Illness condition in respect of Life Assured and subject to acceptance of claim under this Benefit by the Company, where such an occurrence happens during the ...",
+     "clause": "p. 13"
+    },
+    "waiver_of_premium": {
+     "label": "Waiver of premium",
+     "say": "Yes, on terminal illness when Death Benefit is more than Rs. 2 Crore.",
+     "quote": "In case, Death Benefit is more than Rs. 2 Crore - Inbuilt Accelerated Terminal Illness Benefit will be limited to Rs. 2 Crore under the Policy and upon the payment of the claim in respect of Inbuilt Accelerated Terminal Illness Benefit, all future Premiums falling due from the date of diagnosis of ...",
+     "clause": "p. 13",
+     "note": "Waiver is linked to terminal illness in the base policy; no separate disability or critical illness waiver is stated."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-plus-term-life-insurance-165n007v03/document/5391"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-plus-term-life-insurance-165n007v03/document/5413"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-plus-term-life-insurance-165n007v03/document/5375"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-glow-plus-term-life-insurance-165n007v03/document/5361"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2025-03-31",
+   "summary": "Digit Glow Plus Term Life Insurance is a non-linked non-participating individual pure risk life insurance plan with Term Insurance and Term Insurance with Return of Premium variants. It includes an inbuilt accelerated terminal illness benefit up to Rs. 2 Crore, a 30-day free-look period, and optional accidental death and accidental total and permanent disability benefits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N008V01",
+   "name": "Digit Life Group Micro Term Life Insurance",
+   "insurer": "go-digit-life-insurance",
+   "category": "term-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-micro-term-life-insurance-165n008v01",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Master policy continues indefinitely until terminated; member coverage term varies by option from 1 month to 120 months, or 5 years to 10 years / 10 years for TROP.",
+     "quote": "Policy Term (Coverage Term) | Master policy will continue indefinitely until terminated. At member level, the policy term will be as per Premium Payment Option chosen ... Single Pay | 1 month - 120 months | 5 years – 10 years Regular Pay | 2 months – 120 months | 10 years",
+     "clause": "p. 2",
+     "note": "From the sales brochure/prospectus; the policy schedule in the wording contains placeholders for the actual scheme."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event; delay may be condoned for valid reasons.",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "13(g)(iii), p. 37"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, KYC, bank details, death certificate/medical records, police records for accidental death, medical/discharge records for CI or hospitalization, disability certificate for disability claims, and Certificate of Insurance where applicable.",
+     "quote": "In order to register a claim under the Master Policy, the Claimant shall endeavor to inform Us in writing with the following documents (as applicable) along with bank account details (Cancelled Cheque/copy of pass book with IFSC code) of the Claimant: ... i) Duly completed Claim Form signed by ...",
+     "clause": "13, p. 36",
+     "note": "The insurer may ask for additional documents depending on the cause or nature of the claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days for non-investigative cases and 45 days for investigative cases.",
+     "quote": "Turn Around Time (TAT) for claims settlement - 15 days for non- investigative cases and 45 days for investigative cases",
+     "clause": "p. 2",
+     "note": "Stated in the CIS; the policy wording describes claim procedure but does not print this TAT."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Main exclusions include suicide exclusion in voluntary schemes within 12 months, waiting periods for CI and hospitalization covers, pre-existing disease, self-inflicted injury, criminal acts, war/riot, aviation, hazardous sports, nuclear/biological contamination, and treatment outside India.",
+     "quote": "where the suicide exclusion clause is applicable, if the Insured Member commits suicide, whether sane or insane, within 12 (Twelve) months ... Waiting Period means a period of 90 days for Accelerated Critical Illness, Additional Critical Illness Benefit (both sub-options under Health Cover Benefit) ...",
+     "clause": "12(b), p. 36; 61, p. 15; 4, p. 45; 5, p. 45; 7, p. 45; 8, p.",
+     "note": "Critical illness, hospitalization, accidental death, ATPD and personal accident benefits have separate detailed ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "First contact Digit Life Grievance Officer / life@godigit.com / 9960126126 or 18002962626; then Chief Grievance Redressal Officer at lifegro@godigit.com.",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address. c) Call 9960126126 / 18002962626 from your registered mobile number. ... a) Level 1: In case the complainant is not satisfied with the response, the complainant ...",
+     "clause": "1, p. 38; 2(a), p. 38"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Death Benefit: ₹5,000 to ₹2,00,000 per person; inbuilt optional benefits: ₹5,000 to ₹2,00,000 per person for each benefit.",
+     "quote": "Minimum Sum Assured (SA) | Death Benefit - ₹5,000 per person Inbuilt Optional Benefit - ₹5,000 per person for each benefit Maximum Sum Assured (SA) | Death Benefit - ₹2,00,000 per person Inbuilt Optional Benefit - ₹ 2,00,000 per person for each benefit Accelerated Benefits shall not exceed sum ...",
+     "clause": "p. 2",
+     "note": "From the sales brochure/prospectus; the policy wording says each member's sum assured is specified in the Certificate ..."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Lump-sum chosen sum assured on death during the member coverage term; prevailing sum assured applies for decreasing or flexi cover.",
+     "quote": "Death Benefit is the base Benefit under this Master Policy and shall be payable in lumpsum in case of death of the Insured Member. ... The Death Benefit amount payable on death for an Insured Member shall be the chosen lumpsum Sum Assured. ... Decreasing and Flexi Cover – Prevailing lumpsum Sum ...",
+     "clause": "6.1, p. 17; p. 17"
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "No maturity benefit for Term Insurance; TROP returns total premiums paid at the end of the member coverage term.",
+     "quote": "Death Benefit with Term Insurance or if any Inbuilt Optional Benefit is chosen | No Survival / Maturity Benefit shall be payable Death Benefit with Term with Return of Premium (TROP) option | Provided all the due Premiums have been paid and on survival of Member (survival of both lives in case of ...",
+     "clause": "6.5, p. 28"
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Pay: single premium; Regular Pay: 2 months to 120 months for Term Insurance/inbuilt optional benefits, 10 years for TROP.",
+     "quote": "Premium Payment Term | Premium Payment Option | Term Insurance under death benefit and inbuilt optional benefits | Term Insurance with Return of Premium (TROP) under death benefit Single Pay | Single Premium Payment | Single Premium Payment Regular Pay | 2 months – 120 months | 10 years",
+     "clause": "p. 2",
+     "note": "From the sales brochure/prospectus."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Maximum maturity age: 80 years.",
+     "quote": "Maturity Age (as per last birthday) | Minimum - 14 years Maximum - 80 years",
+     "clause": "p. 2",
+     "note": "From the sales brochure/prospectus."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Compulsory schemes: suicide exclusion not applicable. Voluntary schemes: within 12 months, at least 80% of total premiums paid or surrender value, whichever is higher.",
+     "quote": "a) In case of schemes, where the Insurance Coverage is compulsory, suicide exclusion will not be applicable. ... if the Insured Member commits suicide, whether sane or insane, within 12 (Twelve) months of continuous Insurance Coverage from the Risk Commencement Date or date of Revival, as the case ...",
+     "clause": "12(a), p. 36; 12(b), p. 36",
+     "note": "In joint life cover, first death by suicide pays the respective benefit to the surviving member and cover terminates ..."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Unexpired Risk Premium Value is payable on surrender as per formulas; Single Pay any time after commencement, Regular Pay after at least one full year's premium and completion of at least one full policy/coverage year.",
+     "quote": "Following Unexpired Risk Premium Value (Surrender Value) shall be payable on Surrender: ... Single Pay Policy/Member’s Insurance Coverage can be surrendered any time after Policy Commencement Date / Risk Commencement Date, as applicable. Unexpired Risk Premium Value shall be payable on such ...",
+     "clause": "3, p. 30; 3(b), p. 31",
+     "note": "The policy contains separate formulas for Term Insurance/inbuilt optional benefits and for TROP."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Reduced paid-up applies only to regular pay TROP after at least one full Coverage Year; Term Insurance and optional benefits lapse with no benefits.",
+     "quote": "For regular pay Death Benefit with Term Insurance option and regular pay Inbuilt Optional Benefits, if at any point of time during the Policy Term / Coverage Term, due Premium is not paid within Grace Period, the Master Policy / Member’s Insurance Coverage shall lapse on expiry of Grace Period ...",
+     "clause": "2, p. 30"
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from the due date of first unpaid premium, during the policy/member coverage term.",
+     "quote": "The Company will consider requests to revive Policies / Member’s Insurance Coverage in Lapsed Status / reduced paid-up status within five years from the due date of first unpaid Premium, provided such requests are received within the Policy Term / Member Coverage Term, as applicable. Any agreement ...",
+     "clause": "4, p. 31"
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Inbuilt optional benefits include critical illness, hospitalization and accident covers; profit-sharing option is also available to the master policyholder.",
+     "quote": "Health Cover Benefit | Accelerated Critical Illness Benefit Additional Critical Illness Benefit Hospitalization Cover Benefit | Additional Lumpsum Hospitalization Benefit Additional Daily Hospitalization Cash Benefit Accidental Cover Benefit | Additional Accidental Death Benefit ...",
+     "clause": "p. 4; 6.3.1, p. 28",
+     "note": "These are inbuilt optional benefits/add-on options under the base group product, not separate riders; the CIS says ..."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After 3 years, no policy can be questioned on any ground; within 3 years, it may be questioned for fraud with written grounds and materials.",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 42; 2, p. 42"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "within 30 days from the date of receipt of Master Policy ... within 30 days from the date of receipt of the Certificate of Insurance",
+     "clause": "1(a), p. 30; 1(b), p. 30",
+     "note": "Applies at both master policy level and member level."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days for other frequencies; 15 days for monthly",
+     "quote": "The Grace Period so granted is fifteen (15) days for monthly Premium payment frequency and thirty (30) days for other available Premium payment frequencies from the respective Premium payment due date.",
+     "clause": "23, p. 13",
+     "note": "15 days applies for monthly premium payment frequency."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Minimum 14 years; maximum 80 years.",
+     "quote": "Entry Age (as per last birthday) | Minimum - 14 years Maximum - 80 years",
+     "clause": "p. 2",
+     "note": "From the sales brochure/prospectus."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium and Regular Premium.",
+     "quote": "Flexibility to choose premium payment options - Single Premium and Regular Premium payment options",
+     "clause": "p. 2"
+    },
+    "return_of_premium": {
+     "label": "Return of premium option",
+     "say": "Yes, TROP option returns total premiums paid at the end of the member coverage term; Term Insurance has no maturity benefit.",
+     "quote": "Term Insurance - Death Benefit shall be payable in the event of death of the Insured Member during the Member Coverage Term, provided all Premiums are paid as and when due and Member’s Insurance Coverage is In Force. No survival Benefit or maturity Benefit shall be payable under this option. • Term ...",
+     "clause": "6.1, p. 17"
+    },
+    "payout_options": {
+     "label": "Payout options",
+     "say": "Lump-sum death benefit.",
+     "quote": "Death Benefit is the base Benefit under this Master Policy and shall be payable in lumpsum in case of death of the Insured Member. ... The Death Benefit amount payable on death for an Insured Member shall be the chosen lumpsum Sum Assured.",
+     "clause": "6.1, p. 17"
+    },
+    "medicals": {
+     "label": "Medical tests",
+     "say": "No individual underwriting up to Free Cover Limit; evidence of insurability may be needed above it.",
+     "quote": "Free Cover Limit means the amount of Sum Assured granted on life of the Member without any need for individual underwriting for assessment of risk on account of Benefits offered under this Master Policy. Sum Assured in excess of Free Cover Limit may be accepted subject to evidence of insurability ...",
+     "clause": "22, p. 13",
+     "note": "The policy schedule has placeholders for Free Cover Limit and Non-Medical Limit, but no fixed amount is printed."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-micro-term-life-insurance-165n008v01/document/5414"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-micro-term-life-insurance-165n008v01/document/5374"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-life-group-micro-term-life-insurance-165n008v01/document/5373"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2025-04-11",
+   "summary": "Digit Life Group Micro Term Life Insurance is a group pure risk micro life insurance plan for Employer-Employee and Non-Employer-Employee groups. It offers lump-sum death cover with Term Insurance or TROP, with inbuilt optional critical illness, hospitalization and accident benefits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N011V03",
+   "name": "Digit Icon",
+   "insurer": "go-digit-life-insurance",
+   "category": "life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v03",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Whole Life Benefit, Lumpsum Benefit, Income Benefit, Income Plus Lumpsum Benefit",
+     "quote": "Variant chosen | Whole Life Benefit | This is how You have chosen to receive Benefits on Life Assured’s survival till Policy Maturity Date. ... Variant chosen | Lumpsum Benefit | This is how You have chosen to receive Benefits on Life Assured’s survival till Policy Maturity Date. ... Variant ...",
+     "clause": "p. 6; p. 6; p. 6; p. 6",
+     "note": "Some documents are for variants with inbuilt optional benefits, but the named benefit variants remain these four."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "17(e)(iv), p. 29"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, original policy document, KYC, death certificate, medical records, accident/police records, CI medical records, discharge voucher and bank details",
+     "quote": "i) Duly completed Claim Form signed by Claimant. ii) Original Policy Document iii) KYC document of Life Assured and Claimant iv) Attested copy of Death Certificate of the Life Assured issued by Indian Government Authority. ... i) Police Records – Attested copy of First Information Report, Panchnama ...",
+     "clause": "17, p. 28; 17(e)(ii), p. 29; 17(e)(iv), p. 29",
+     "note": "The insurer may ask for other or additional documents depending on the cause or nature of the claim."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 12 months; CI waiting and survival periods; pre-existing diseases; self-inflicted injury; attempted suicide; criminal acts; war; nuclear contamination; aviation; hazardous sports; diagnosis/treatment outside India; non-accidental death for ADB",
+     "quote": "Suicide Exclusion: In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or ...",
+     "clause": "16, p. 28; p. 37; 4, p. 37; 7, p. 37; 8, p. 37; 9, p. 37; 10",
+     "note": "Critical illness exclusions apply where Policy Continuance Benefit on Diagnosis of Critical Illness or Senior Citizen ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Grievance Officer/branch, life@godigit.com or 9960126126; then Chief Grievance Redressal Officer at lifegro@godigit.com",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address. c) Call 9960126126 from your registered mobile number. ... a) Level 1: In case the complainant is not satisfied with the response, the complainant can escalate ...",
+     "clause": "1, p. 30; 2(a), p. 30"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Sum Assured on Death = DB multiple × Single Premium / Annualized Premium; 7x, 10x or 15x depending on variant and premium type",
+     "quote": "Where Sum Assured on Death shall be equal to ‘Death Benefit multiple’ (DB multiple) times the Annualized Premium. ... Death Benefit Multiple | 7x and 10x of Annualized Premium ... Where Sum Assured on Death shall be equal to ‘Death Benefit multiple’ (DB multiple) times the Single Premium / ...",
+     "clause": "1(iii), p. 15; p. 16; 1(iii), p. 16",
+     "note": "Default Death Benefit uses age-based DB multiples in Annexure VI; the chosen/default multiple is selected at inception."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Highest of Sum Assured on Death, 105% of Total Premiums Paid, or Surrender Value; special additions where applicable; inbuilt ADB equal to Sum Assured on Death",
+     "quote": "For Single Life (with only one Life Assured under the Policy), the Death Benefit payable shall be the highest of the following: i) Sum Assured on Death plus accrued special additions, if any, OR ii) 105% (One Hundred Five percent) of Total Premiums Paid as on the date of death of the Life Assured, ...",
+     "clause": "1, p. 16; 1, p. 16; 1(i), p. 16; 1(ii), p. 16; 1(iii), p. 16",
+     "note": "Joint Life under Lumpsum has separate first-death and second-death rules."
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Whole Life: 100% of Total Annualized Premiums; Lumpsum: Sum Assured on Maturity + accrued Special Additions; Income: No Maturity Benefit; Income Plus Lumpsum: lumpsum or staggered maturity benefit",
+     "quote": "Under Whole Life Benefit Variant, Sum Assured on Maturity shall be equal to 100% of Total Annualized Premiums payable under the Policy. ... Lumpsum Maturity Benefit shall be equal to Sum Assured on Maturity + accrued Special Additions, if any. ... No Maturity Benefit shall be payable under Income ...",
+     "clause": "5, p. 17; 5.1, p. 18; 5, p. 18; 5, p. 20",
+     "note": "Staggered Maturity Benefit can convert maturity into regular Guaranteed Income after the Policy Maturity Date with a ..."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months: at least 80% of Total Premiums Paid or Surrender Value, whichever is higher",
+     "quote": "Suicide Exclusion: In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or ...",
+     "clause": "16, p. 28"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Single premium: any time after commencement; limited/regular: after first Policy Year with one full year’s premiums paid; higher of GSV or SSV",
+     "quote": "In case of Single Premium Policies, Policy can be surrendered any time after Policy Commencement Date. For Limited Pay and Regular Pay Policies, Policy can be surrendered any time after completion of first Policy Year, provided at least one full year’s Premiums have been paid. ... The Surrender ...",
+     "clause": "2.2, p. 23; 2.2.1, p. 23",
+     "note": "Where triggered, Policy Continuance Benefit on Death, Policy Continuance Benefit on diagnosis of Critical Illness or ..."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Reduced paid-up after one full year’s premiums; factor = Number of Premiums paid / Total number payable",
+     "quote": "If at least one full year’s Premiums have been paid and no further Premiums are paid by the end of Grace Period and the Policy is not surrendered, then the Policy will continue while acquiring the Reduced Paid-up status. ... Where Reduced Paid-up Factor = | Number of Premiums paid Total number of ...",
+     "clause": "2.1, p. 22",
+     "note": "The exact reduced benefits differ by variant and optional benefit."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from the due date of the first unpaid Premium; current revival interest 9.00% p.a.",
+     "quote": "Subject to the approval of the Company and the prevailing board approved underwriting policy, this Policy, if lapsed or in reduced paid- up status, may be revived for full Benefits before the Policy Maturity Date but within five years from the due date for payment of the first unpaid Premium ...",
+     "clause": "3.1, p. 24; 3.1.4, p. 24",
+     "note": "Reduced paid-up policies with Policy Continuance on Diagnosis of Critical Illness or Senior Citizen Health Benefit ..."
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Policy Continuance Benefit on Death, Policy Continuance Benefit on Diagnosis of Critical Illness, Family Income Benefit, Senior Citizen Health Benefit",
+     "quote": "Benefit/s means the Death Benefit, Maturity Benefit, Survival Benefit, Inbuilt Additional Accidental Death Benefit, Surrender Benefit, Optional Benefits like Policy Continuance Benefit on Death, Policy Continuance Benefit on Diagnosis of Critical Illness, Family Income Benefit, Senior Citizen ...",
+     "clause": "11, p. 11",
+     "note": "The policy calls these Optional Benefits, not riders. Availability differs by variant; Family Income Benefit is not in ..."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "No questioning after 3 years; fraud/material misstatement can be questioned within 3 years",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of Revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 34; 2, p. 34; 6, p. 34"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "If You do not agree with the terms and conditions of the Policy, You have the option to request for cancellation of the Policy by returning the original Policy Document (in case the physical copy of Policy Document was sent to the Policyholder) along with a written request stating the reasons for ...",
+     "clause": "1, p. 22",
+     "note": "Refund is after deductions for proportionate risk premium, medical examination expenses if any, and applicable stamp ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly; 30 days for other available premium payment frequencies",
+     "quote": "Grace Period is not applicable for Single Premium Policies, For Limited and Regular Pay Policies, a Grace Period of fifteen (15) days from the due date of the first unpaid Premium for Policies with monthly Premium payment frequency and thirty (30) days from the due date of the first unpaid Premium ...",
+     "clause": "8.7, p. 21",
+     "note": "Not applicable for Single Premium Policies; 30 days applies to non-monthly available premium payment frequencies."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Premium Policy, Limited Pay Policy, Regular Pay Policy",
+     "quote": "Single Premium Policy means the Policy, where the Premium payment is made in lump sum at the Date of Inception of the Policy. ... Limited Pay Policy means the Policy other than Single Premium Policy, where the Premium Payment Term is limited compared to the Policy Term, and Premiums are payable at ...",
+     "clause": "48, p. 15; 25, p. 13; 43, p. 14",
+     "note": "Single Premium appears in the Lumpsum variant; other variants describe Limited and Regular Pay policies."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v03/document/5393"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v03/document/5394"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v03/document/5395"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v03/document/5397"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-10-09",
+   "summary": "Digit Icon is a non-linked non-participating individual life insurance savings plan with Whole Life, Lumpsum, Income and Income Plus Lumpsum benefit variants. It has a 30 day free-look period, 15 or 30 day grace period depending on premium mode, and death benefit rules based on the highest of the policy's stated amounts.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N011V04",
+   "name": "Digit Icon",
+   "insurer": "go-digit-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v04",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Lumpsum Benefit; Income Benefit; Income + Lumpsum Benefit; Whole Life Benefit",
+     "quote": "Variants / Eligibility Conditions | Lumpsum Benefit | Income Benefit | Income + Lumpsum Benefit | Whole Life Benefit",
+     "clause": "p. 2"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "5 to 30 years for Lumpsum single pay; 6 to 30 years for Lumpsum limited pay; equal to PPT for regular pay; PPT+5 to 50 years for Income / Income + Lumpsum; 100 – Entry Age for Whole Life",
+     "quote": "Variants / Eligibility Conditions | Lumpsum Benefit | Income Benefit | Income + Lumpsum Benefit | Whole Life Benefit Premium Payment Term (PPT) (in years) | Single Pay | 1 | Not Available Limited and Regular Pay | 5 / 6 / 7 / 8 / 10 / 12 & 15 | 5 / 6 / 7/ 8 / 10 / 12 Policy Term (in years) | Single ...",
+     "clause": "p. 2",
+     "note": "From the prospectus eligibility table; maximum policy term is subject to the maximum maturity age allowed under Digit ..."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days from the date of insured event",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "17(e)(iv), p. 29"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, policy document, KYC, death certificate, medical records, accident/police/post-mortem papers where applicable, critical illness medical papers, discharge voucher and bank details",
+     "quote": "i) Duly completed Claim Form signed by Claimant. ii) Original Policy Document iii) KYC document of Life Assured and Claimant iv) Attested copy of Death Certificate of the Life Assured issued by Indian Government Authority. v) Medical treatment records (discharge summary / death summary, ...",
+     "clause": "17, p. 28; 17(e)(i), p. 29; 17(e)(ii), p. 29; 17(e)(iii), p.",
+     "note": "The insurer may ask for additional documents depending on the cause or nature of the claim."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days for non-investigative cases and 45 days for investigative cases",
+     "quote": "Turn Around Time (TAT) for claims settlement - 15 days for non- investigative cases and 45 days for investigative cases",
+     "clause": "p. 1",
+     "note": "Stated in the Customer Information Sheet."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 12 months; CI waiting period and pre-existing disease exclusions; drug abuse, self-inflicted injury, criminal acts, war, nuclear contamination, aviation, hazardous sports, treatment outside India and non-accidental death for ADB",
+     "quote": "Suicide Exclusion: In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy ... Any covered condition or its signs or symptoms having occurred and /or was diagnosed, and/or received medical ...",
+     "clause": "16, p. 28; 2, p. 37; 4, p. 37; 3, p. 37; 7, p. 37; 9, p. 37;",
+     "note": "Critical illness exclusions apply only where Policy Continuance Benefit on Diagnosis of Critical Illness or Senior ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Grievance Officer at branch / life@godigit.com / 9960126126/18002962626; then Chief Grievance Redressal Officer at lifegro@godigit.com",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office b) Write to life@godigit.com from Your registered email address. c) Call 9960126126/18002962626 from your registered mobile number. ... a) Level 1: In case the complainant is not satisfied with the response, the complainant can ...",
+     "clause": "1, p. 30; 2(a), p. 30"
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Death benefit multiple of premium: Single Life single premium 10x; limited/regular 7x, 10x, 15x; Whole Life 7x and 10x",
+     "quote": "Where Sum Assured on Death shall be equal to ‘Death Benefit multiple’ (DB multiple) times the Single Premium / Annualized Premium. ... Death Benefit Multiple | Single Life: 10x of Single premium | 7x, 10x,15x of Annualized Premium ... Where Sum Assured on Death shall be equal to ‘Death Benefit ...",
+     "clause": "p. 16; 1(iii), p. 16",
+     "note": "Default death benefit multiples are age-based; actual amounts are specified in the policy schedule."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Highest of Sum Assured on Death, 105% of Total Premiums Paid or Surrender Value; Joint Life first death 1.25 times single premium and second death 10 times single premium plus accrued Special Additions",
+     "quote": "For Single Life (with only one Life Assured under the Policy), the Death Benefit payable shall be the highest of the following: i) Sum Assured on Death plus accrued special additions, if any, OR ii) 105% (One Hundred Five percent) of Total Premiums Paid as on the date of death of the Life Assured, ...",
+     "clause": "1, p. 16; p. 16; 1, p. 16; 1(i), p. 16; 1(ii), p. 16; 1(iii)",
+     "note": "Whole Life and Income variants do not add special additions to Sum Assured on Death; Lumpsum and Income Plus Lumpsum do ..."
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Lumpsum: Sum Assured on Maturity + accrued Special Additions; Income: no maturity benefit; Income Plus Lumpsum: Sum Assured on Maturity with applicable Special Additions or staggered; Whole Life: 100% of total annualized premiums payable",
+     "quote": "Lumpsum Maturity Benefit shall be equal to Sum Assured on Maturity + accrued Special Additions, if any. ... No Maturity Benefit shall be payable under Income Benefit Variant. ... If the Year of Commencement of Guaranteed Income is: | Lumpsum Maturity Benefit payable During the Premium Payment Term ...",
+     "clause": "5.1, p. 18; 5, p. 18; 5.1, p. 20; 5, p. 18",
+     "note": "Staggered Maturity Benefit is available in Lumpsum and Income Plus Lumpsum variants instead of receiving the maturity ..."
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single Pay 1 year; Limited/Regular Pay 5 / 6 / 7 / 8 / 10 / 12 & 15 for Lumpsum; 5 / 6 / 7 / 8 / 10 / 12 for Income, Income + Lumpsum and Whole Life",
+     "quote": "Premium Payment Term (PPT) (in years) | Single Pay | 1 | Not Available Limited and Regular Pay | 5 / 6 / 7 / 8 / 10 / 12 & 15 | 5 / 6 / 7/ 8 / 10 / 12",
+     "clause": "p. 2",
+     "note": "From the prospectus eligibility table; the table columns are Lumpsum Benefit, Income Benefit, Income + Lumpsum Benefit ..."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "Maximum maturity age: 55, 90, 70, 100, 75 or 85 years depending on option",
+     "quote": "Maximum Maturity Age (as per last birthday) | Single Pay (SP): • 55 years for Sum Assured on Death equal to 10 x Single Premium • 90 years for Sum Assured on Death equal to 1.25x-1.5 x Single Premium • Joint Life option: 70 years for older life Limited Pay (LP) and Regular Pay (RP) • Whole Life ...",
+     "clause": "p. 2",
+     "note": "From the prospectus eligibility table."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "Within 12 months: at least 80% of Total Premiums Paid or Surrender Value, whichever is higher",
+     "quote": "Suicide Exclusion: In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or ...",
+     "clause": "16, p. 28"
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Single premium: any time after commencement; limited/regular: after first policy year with one full year's premiums paid; higher of GSV or SSV",
+     "quote": "In case of Single Premium Policies, Policy can be surrendered any time after Policy Commencement Date. For Limited Pay and Regular Pay Policies, Policy can be surrendered any time after completion of first Policy Year, provided at least one full year’s Premiums have been paid. ... The Surrender ...",
+     "clause": "2.2, p. 23; 2.2.1, p. 23",
+     "note": "Surrender is not allowed after death and is not allowed if Policy Continuance Benefit on Death, Policy Continuance ..."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "Reduced paid-up after one full year's premiums paid and later premium unpaid after grace period",
+     "quote": "Non-Forfeiture: If at least one full year’s Premiums have been paid and if any subsequent Premium which is due has not been paid by the end of Grace Period, the Policy will acquire reduced paid-up status and the Policyholder / Claimant will be eligible for Reduced Paid-up Benefit as explained in ...",
+     "clause": "2, p. 22; 2.1, p. 22",
+     "note": "Reduced benefits differ by variant and optional benefit."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within five years from the due date for payment of the first unpaid Premium",
+     "quote": "Subject to the approval of the Company and the prevailing board approved underwriting policy, this Policy, if lapsed or in reduced paid- up status, may be revived for full Benefits before the Policy Maturity Date but within five years from the due date for payment of the first unpaid Premium ...",
+     "clause": "3.1, p. 24; 3.1.4, p. 24",
+     "note": "A reduced paid-up policy with Policy Continuance on Diagnosis of Critical Illness or Senior Citizen Health Benefit ..."
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "Policy Continuance Benefit on Death; Policy Continuance Benefit on Diagnosis of Critical Illness; Family Income Benefit; Senior Citizen Health Benefit",
+     "quote": "Policy Continuance Benefit on Death | Yes NoNot Applicable | In the event the Life Assured dies during the Policy Term ... Policy Continuance Benefit on Diagnosis of Critical Illness | Yes NoNot Applicable | In the event the Life Assured is diagnosed with a Critical Illness Condition ...",
+     "clause": "p. 6; p. 1",
+     "note": "Listed in the policy benefits as benefits that may be Yes, No or Not Applicable. The CIS separately states riders opted ..."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "After 3 years, no policy shall be called in question on any ground whatsoever",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from a) the date of issuance of Policy or b) the date of commencement of risk or c) the date of Revival of Policy or d) the date of rider to the Policy, whichever is later. ... On the ground of ...",
+     "clause": "1, p. 34; 2, p. 34"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "If You do not agree with the terms and conditions of the Policy, You have the option to request for cancellation of the Policy by returning the original Policy Document (in case the physical copy of Policy Document was sent to the Policyholder) along with a written request stating the reasons for ...",
+     "clause": "1, p. 22"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly Premium payment frequency; 30 days for other available Premium payment frequencies",
+     "quote": "Grace Period is not applicable for Single Premium Policies, For Limited and Regular Pay Policies, a Grace Period of fifteen (15) days from the due date of the first unpaid Premium for Policies with monthly Premium payment frequency and thirty (30) days from the due date of the first unpaid Premium ...",
+     "clause": "8.7, p. 21",
+     "note": "Not applicable for Single Premium Policies."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Minimum 0 years, except Whole Life 30 years; maximum 85 years for some Single Pay options and 65 years for Joint Life / Limited Pay / Regular Pay",
+     "quote": "Minimum Entry Age (as per last birthday) | All Variants (except Whole Life Benefit) | 0 year (18 years when Policy Continuance Benefit on Death or Diagnosis of Critical Illness or Family Income Benefit is chosen) Whole Life Benefit | 30 years In case of Joint Life, entry age of one of the two lives ...",
+     "clause": "p. 2",
+     "note": "Point of Sale policies have different maximum entry ages."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single Pay, Limited Pay and Regular Pay",
+     "quote": "Flexibility to decide how long you want to pay – Single Pay, Limited Pay and Regular Pay options",
+     "clause": "p. 2"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v04/document/5359"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v04/document/5363"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v04/document/5369"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-165n011v04/document/5371"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": "2024-02-12",
+   "summary": "Digit Icon is a non-linked, non-participating individual life insurance savings plan with Lumpsum, Income, Income Plus Lumpsum and Whole Life variants. It offers death cover, maturity or guaranteed income depending on the variant, inbuilt accidental death benefit and optional policy continuance, family income and senior citizen health benefits.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "165N011V05",
+   "name": "Digit Icon (with Inbuilt Optional Benefits)",
+   "insurer": "go-digit-life-insurance",
+   "category": "savings-life",
+   "page": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-with-inbuilt-optional-benefits-165n011v05",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Lumpsum Benefit, Income Benefit, Lumpsum plus Income Benefit, Whole Life Benefit",
+     "quote": "Flexibility to decide how do you want to receive the benefits – Lumpsum Benefit, Income Benefit, Lumpsum plus Income Benefit, Whole Life Benefit ... Joint Life Option shall be available for Single Premium Policy only.",
+     "clause": "p. 2; p. 20",
+     "note": "Each variant has its own policy wording. A Joint Life option exists for single premium policies only."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Lumpsum: 5 to 30 years (single pay), 6 to 30 years (limited pay), equal to PPT (regular pay); Whole Life: 100 minus entry age",
+     "quote": "SinglePay | 5to30 | Notapplicable | Notapplicable ... LimitedPay | 6to30 | (PPT+5)to50 | 100 –EntryAge ... RegularPay | Equalto Premium Payment Termchosen ... *Maximum Policy Term will be subject to maximum maturity age allowed under Digit Icon",
+     "clause": "p. 3",
+     "note": "From the sales brochure (prospectus) eligibility table. Income and Income plus Lumpsum variants (limited pay): printed ..."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 90 days of the insured event",
+     "quote": "The claim should be intimated to the Company within a period of 90 days from the date of insured event, to treat the same as a valid claim. However, delay in intimation of claim or submission of documents should be supported by valid reasons for the Company to condone such delay.",
+     "clause": "17(e)(iv), p. 37"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, original policy document, KYC of life assured and claimant, death certificate, medical treatment records, bank details; police records and post mortem report for accidental or unnatural death",
+     "quote": "along with bank account details (Cancelled Cheque/copy of pass book with IFSC code) of the Claimant: ... i) Duly completed Claim Form signed by Claimant. ... ii) Original Policy Document ... iii) KYC document of Life Assured and Claimant ... iv) Attested copy of Death Certificate of the Life ...",
+     "clause": "17, p. 37",
+     "note": "Death claim list shown. Critical Illness and Maturity Benefit claims have their own lists (claim form, medical reports, ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days (non-investigative), 45 days (investigative)",
+     "quote": "TurnAroundTime(TAT)forclaimssetltement -15days ... for non-investigative cases and 45 days for investigative cases",
+     "clause": "p. 2",
+     "note": "From the Customer Information Sheet. It does not say from when the days are counted."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Suicide within 12 months (limited payout); for the accidental death benefit: self-inflicted injury, drugs or alcohol, war, military operations, non-passenger flying, hazardous work and sports, criminal acts, nuclear contamination, infection; for the optional critical illness cover: pre-existing diseases, external congenital conditions, diagnosis outside India",
+     "quote": "Suicide Exclusion: In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy ... Inbuilt Additional Accidental Death Benefit shall not be payable if death occurs from, or is caused by ... ...",
+     "clause": "16, p. 37; p. 49; 4, p. 49; 5, p. 49; 6, p. 49; 7, p. 49; 8,",
+     "note": "The suicide rule applies to the base death benefit. The other life items exclude only the inbuilt Additional Accidental ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Grievance Officer at the nearest branch, life@godigit.com or 9960126126/18002962626; then the Chief Grievance Redressal Officer at lifegro@godigit.com",
+     "quote": "a) Meet your Grievance Officer at Your nearest Digit Life Branch Office ... b) Write to life@godigit.com from Your registered email address. ... c) Call 9960126126/18002962626 from your registered mobile number. ... a) Level 1: In case the complainant is not satisfied with the response, the ...",
+     "clause": "1, p. 39; 2(a), p. 39; 2(b), p. 39",
+     "note": "Level 2: if the Chief Grievance Redressal Officer does not respond within 15 days, the complainant may approach the ..."
+    },
+    "sum_assured": {
+     "label": "Sum assured",
+     "say": "Death Benefit multiple times the premium: 10x Single Premium, or 7x, 10x or 15x Annualized Premium, or a default multiple by entry age",
+     "quote": "Default Death Benefit: Under this option, Sum Assured on Death will be equal to a pre-decided Death Benefit multiple of Single Premium / Annualized Premium, as per the Entry Age. ... DeathBenefitMultiple | SingleLife:10xofSinglepremium | 7x 10x15xofAnnualizedPremium ... Death Benefit Multiple | 7x ...",
+     "clause": "p. 20; 1(iii), p. 18",
+     "note": "Whole Life Benefit variant: chosen multiple 7x or 10x of Annualized Premium only. Default multiples by entry age are in ..."
+    },
+    "death_benefit": {
+     "label": "Death benefit",
+     "say": "Highest of Sum Assured on Death plus special additions, 105% of total premiums paid, or surrender value; plus an extra amount equal to Sum Assured on Death for accidental death",
+     "quote": "the Death Benefit payable shall be the highest of the following: ... i) Sum Assured on Death plus accrued special additions, if any, OR ... ii) 105% (One Hundred Five percent) of Total Premiums Paid as on the date of death of the Life Assured, OR ... iii) Surrender Value applicable as on the date ...",
+     "clause": "1, p. 20; 2, p. 21; p. 20; 15, p. 36",
+     "note": "Joint Life (single premium only): 1.25 times Single Premium on first death, 10 times Single Premium plus special ..."
+    },
+    "maturity_benefit": {
+     "label": "Maturity benefit",
+     "say": "Lumpsum: Sum Assured on Maturity plus Special Additions; Income: none; Income plus Lumpsum: Sum Assured on Maturity; Whole Life: 100% of total annualized premiums",
+     "quote": "Lumpsum Maturity Benefit shall be equal to Sum Assured on Maturity + accrued Special Additions, if any. ... No Maturity Benefit shall be payable under Income Benefit Variant. ... Under Whole Life Benefit Variant, Sum Assured on Maturity shall be equal to 100% of Total Annualized Premiums payable ...",
+     "clause": "5.1, p. 23; 5, p. 22; 5, p. 20; D.1, p. 8",
+     "note": "Lumpsum and Income plus Lumpsum maturity can instead be taken as a Staggered Maturity Benefit (regular income after ..."
+    },
+    "premium_paying_term": {
+     "label": "Premium paying term",
+     "say": "Single pay; or 5, 6, 7, 8, 10, 12 or 15 years (Lumpsum); 5, 6, 7, 8, 10 or 12 years (other variants)",
+     "quote": "Premium PaymentTerm (PPT) (inyears) | SinglePay | 1 | NotAvailable ... Limitedand RegularPay | 5/6/7/8/ 10/12&15 | 5/6/7/8/10/12",
+     "clause": "p. 3",
+     "note": "From the sales brochure (prospectus). Single pay is offered only under the Lumpsum Benefit variant; under regular pay ..."
+    },
+    "maturity_age": {
+     "label": "Maximum maturity age",
+     "say": "100 years (Whole Life); 85 years (other limited/regular pay variants, 75 where income starts in year 1, 2 or 5); single pay 55 or 90 years",
+     "quote": "55 years for Sum Assured on Death equal to 10 x Single Premium ... 90 years for Sum Assured on Death equal to 1.25x-1.5 x Single Premium ... Joint Life option: 70 years for older life ... Limited Pay (LP) and Regular Pay (RP) ... • Whole Life Benefit: 100 years ... • Income Benefit and Income Plus ...",
+     "clause": "p. 2; p. 3",
+     "note": "From the sales brochure (prospectus); ages as per last birthday. Point of Sale policies have lower limits."
+    },
+    "suicide_clause": {
+     "label": "Suicide clause",
+     "say": "At least 80% of total premiums paid or the surrender value, whichever is higher",
+     "quote": "Suicide Exclusion: In case of death of the Life Assured due to suicide within 12 months from the Risk Commencement Date under the Policy or from the date of Revival of the Policy, as applicable, Claimant shall be entitled to at least 80% of the Total Premiums Paid till the date of death or ...",
+     "clause": "16, p. 37",
+     "note": "Joint Life: the rule applies if either life dies by suicide within 12 months, and the policy continues with the ..."
+    },
+    "surrender": {
+     "label": "Surrender value",
+     "say": "Single premium: any time; limited/regular pay: after the first policy year with one full year's premiums paid; higher of guaranteed and special surrender value",
+     "quote": "In case of Single Premium Policies, Policy can be surrendered any time after Policy Commencement Date. For Limited Pay and Regular Pay Policies, Policy can be surrendered any time after completion of first Policy Year, provided at least one full year’s Premiums have been paid. ... In case, Policy ...",
+     "clause": "p. 29; 2.2.1, p. 29",
+     "note": "Guaranteed Surrender Value is a factor that depends on the policy year, multiplied by total premiums paid, less ..."
+    },
+    "paid_up": {
+     "label": "Paid-up value",
+     "say": "After one full year's premiums, benefits continue reduced in proportion to premiums paid",
+     "quote": "Non-Forfeiture: If at least one full year’s Premiums have been paid and if any subsequent Premium which is due has not been paid by the end of Grace Period, the Policy will acquire reduced paid-up status ... Reduced Paid-up Death Benefit– Reduced Paid-Up Death Benefit shall be paid as a lump sum ...",
+     "clause": "2, p. 28; p. 28",
+     "note": "Reduced paid-up death benefit is the highest of (factor x Sum Assured on Death) plus special additions, 105% of total ..."
+    },
+    "revival": {
+     "label": "Revival period",
+     "say": "Within 5 years of the first unpaid premium, before maturity",
+     "quote": "this Policy, if lapsed or in reduced paid- up status, may be revived for full Benefits before the Policy Maturity Date but within five years from the due date for payment of the first unpaid Premium provided that; ... a written application for Revival/ is received from the Policyholder by the ...",
+     "clause": "3.1, p. 30; 3.1.3, p. 31; 3.1.4, p. 31",
+     "note": "Revival interest is the 10-year benchmark G-Sec yield plus 1.5%, rounded up to 25 bps. A reduced paid-up policy with a ..."
+    },
+    "riders_available": {
+     "label": "Riders available",
+     "say": "No riders; optional benefits: Policy Continuance Benefit on Death, Policy Continuance Benefit on Diagnosis of Critical Illness, Family Income Benefit, Senior Citizen Health Benefit",
+     "quote": "Ridersopted ifany , | NotApplicable ... Optional Benefits like Policy Continuance Benefit on Death, Policy Continuance Benefit on Diagnosis of Critical Illness, Family Income Benefit, Senior Citizen Health Benefit",
+     "clause": "p. 1; 11, p. 11",
+     "note": "The CIS shows riders as Not Applicable. The listed items are optional benefits built into the plan, chosen at inception ..."
+    },
+    "section45": {
+     "label": "Claims after 3 years (Section 45)",
+     "say": "No questioning on any ground after 3 years; within 3 years only for fraud or material misstatement",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 years from ... On the ground of fraud, a Policy of Life Insurance may be called in question within 3 years from ... Life insurance Policy can be called in question within 3 years on the ground that ...",
+     "clause": "1, p. 44; 2, p. 44; 6, p. 44",
+     "note": "Counted from the date of issuance, commencement of risk, revival or rider, whichever is later (Annexure I of the policy ..."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "within 30 days from the date of receipt of Policy Document. Upon such Free-Look cancellation, the Company shall refund the Premiums received after deducting proportionate risk premium for the period of Insurance Coverage and expenses incurred on medical examination of Life Assured, if any and ...",
+     "clause": "1, p. 28",
+     "note": "Refund is less proportionate risk premium, medical examination expenses and stamp duty."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days (15 days for monthly premiums)",
+     "quote": "Grace Period is not applicable for Single Premium Policies, For Limited and Regular Pay Policies, a Grace Period of fifteen (15) days from the due date of the first unpaid Premium for Policies with monthly Premium payment frequency and thirty (30) days from the due date of the first unpaid Premium ...",
+     "clause": "8.7, p. 27",
+     "note": "15 days for monthly mode; no grace period for single premium policies."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "0 to 65 years (limited/regular pay); Whole Life from 30; single pay up to 50 or 85 years",
+     "quote": "MinimumEntry Age(asperlast birthday) | AllVariants(except WholeLifeBenefit) | 0year (18yearswhenPolicyContinuanceBenefitonDeathorDiagnosisof CriticalIllnessorFamilyIncomeBenefitischosen) ... WholeLifeBenefit | 30years ... 50 years for Sum Assured on Death equal to 10 x Single Premium ... 85 years ...",
+     "clause": "p. 2",
+     "note": "From the sales brochure (prospectus); ages as per last birthday. For Joint Life, one of the two lives must be at least ..."
+    },
+    "premium_type": {
+     "label": "Premium payment type",
+     "say": "Single, limited or regular pay",
+     "quote": "Flexibility to decide how long you want to pay – Single Pay, Limited Pay and Regular Pay options ... Premium PaymentTerm (PPT) (inyears) | SinglePay | 1 | NotAvailable ... RegularPay | Equalto Premium Payment Termchosen | Notapplicable | Notapplicable",
+     "clause": "p. 2; p. 3",
+     "note": "From the sales brochure (prospectus). The eligibility table shows single pay only for the Lumpsum Benefit variant and ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-with-inbuilt-optional-benefits-165n011v05/document/37048"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-with-inbuilt-optional-benefits-165n011v05/document/37050"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-with-inbuilt-optional-benefits-165n011v05/document/37051"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/go-digit-life-insurance/digit-icon-with-inbuilt-optional-benefits-165n011v05/document/37052"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Digit Icon is a non-linked, non-participating individual savings life insurance plan from Go Digit Life Insurance with Lumpsum, Income, Income plus Lumpsum and Whole Life variants. The death benefit is at least 105% of total premiums paid, an inbuilt accidental death benefit equal to the Sum Assured on Death is added, and optional Policy Continuance, Family Income and Senior Citizen Health benefits can be chosen.",
+   "checked": "2026-12-23"
+  }
+ ]
+}

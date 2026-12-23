@@ -1,0 +1,1609 @@
+{
+ "country": "New Zealand",
+ "cc": "NZ",
+ "language": "en",
+ "made": "2026-12-23",
+ "rules": [
+  {
+   "id": "NZ-0c410701",
+   "version": 1,
+   "event": "death",
+   "payer": "Work and Income",
+   "title": "Funeral Grant",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"The person applying for a Funeral Grant must be able to provide estate details or other information about the person who has died\"",
+    "This may also matter: \"A Funeral Grant can only be used towards reasonable funeral expenses.\"",
+    "This may also matter: \"If the income or asset criteria is not met later, you will have to pay the money back.\"",
+    "This may also matter: \"we won't count the first $2,351.46 of your assets\"",
+    "This may also matter: \"If we've kept their payments going for 28 days, this is also counted as an asset.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "any": [
+       {
+        "fact": "NZ-0c410701_1",
+        "is": true
+       },
+       {
+        "fact": "NZ-0c410701_2",
+        "is": true
+       },
+       {
+        "fact": "NZ-0c410701_3",
+        "is": true
+       },
+       {
+        "fact": "NZ-0c410701_4",
+        "is": true
+       }
+      ]
+     },
+     "no": "The official page says: \"your partner\" or \"your parent or guardian\" or \"your child (if they're under 18), or\" or \"someone over 18 and single (with or without children) who you're arranging a funeral for.\"",
+     "quotes": [
+      "your partner",
+      "your parent or guardian",
+      "your child (if they're under 18), or",
+      "someone over 18 and single (with or without children) who you're arranging a funeral for."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-0c410701_5",
+      "is": true
+     },
+     "no": "The official page says: \"In all cases, the person who died must have normally lived in New Zealand.\"",
+     "quotes": [
+      "In all cases, the person who died must have normally lived in New Zealand."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-0c410701_6",
+      "is": true
+     },
+     "no": "The official page says: \"If the person who's died is your partner or child, your income needs to be under a certain limit.\"",
+     "quotes": [
+      "If the person who's died is your partner or child, your income needs to be under a certain limit."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-0c410701_7",
+      "is": false
+     },
+     "no": "The official page says: \"the assets of the deceased person, and\"",
+     "quotes": [
+      "the assets of the deceased person, and"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-0c410701_8",
+      "is": false
+     },
+     "no": "The official page says: \"your assets, if the person who died was your partner or child.\"",
+     "quotes": [
+      "your assets, if the person who died was your partner or child."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-0c410701_9",
+      "is": false
+     },
+     "no": "The official page says: \"another organisation, e.g. ACC or Veteran's Affairs\"",
+     "quotes": [
+      "another organisation, e.g. ACC or Veteran's Affairs"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-0c410701_10",
+      "is": false
+     },
+     "no": "The official page says: \"prepaid funeral cover.\"",
+     "quotes": [
+      "prepaid funeral cover."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "funeral costs: up to NZD 2,697.43",
+    "parts": [
+     {
+      "value": 2697.43,
+      "currency": "NZD",
+      "kind": "upto",
+      "for": "funeral costs",
+      "quote": "The most you can be paid is $2,697.43."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [
+    "a death certificate (you can order this online here)",
+    "funeral director confirmation, or",
+    "a newspaper death notice.",
+    "the itemised funeral account, and",
+    "if it's already paid, the original receipt and proof of a bank account number for the person who paid it.",
+    "proof of who you are, for example your:"
+   ],
+   "steps": [
+    "You need to complete an application form to apply for a Funeral Grant.",
+    "Drop the completed form and your documents off at one of our service centres, or you can post it in to us."
+   ],
+   "source": {
+    "name": "Funeral Grant | Work and Income",
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/funeral-grant.html",
+    "para": "A Funeral Grant can help with some of the funeral costs of someone who has died.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.workandincome.govt.nz/products/a-z-benefits/funeral-grant.html",
+      "hash": "277f4f72e2ee3c4e"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "277f4f72e2ee3c4e"
+   }
+  },
+  {
+   "id": "NZ-e35c1583",
+   "version": 1,
+   "event": "death",
+   "payer": "the body behind map.workandincome.govt.nz",
+   "title": "Special Disability Allowance",
+   "status": "draft",
+   "flags": [],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "NZ-e35c1583_1",
+      "is": true
+     },
+     "no": "The official page says: \"the partner is getting New Zealand Superannuation, Veterans Pension, Supported Living Payment, Jobseeker Support or a related Emergency Benefit\"",
+     "quotes": [
+      "the partner is getting New Zealand Superannuation, Veterans Pension, Supported Living Payment, Jobseeker Support or a related Emergency Benefit"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-e35c1583_2",
+      "is": true
+     },
+     "no": "The official page says: \"the client is getting Residential Care Subsidy\"",
+     "quotes": [
+      "the client is getting Residential Care Subsidy"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-e35c1583_3",
+      "is": true
+     },
+     "no": "The official page says: \"the client is required to pay a benefit contribution towards their own care\"",
+     "quotes": [
+      "the client is required to pay a benefit contribution towards their own care"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Special Disability Allowance - Map",
+    "url": "https://map.workandincome.govt.nz/map/income-support/extra-help/residential-care-subsidy/special-disability-allowance-01.html",
+    "para": "A Special Disability Allowance is paid to partners living in the community to help with extra costs associated with their partner living in residential care",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://map.workandincome.govt.nz/map/income-support/extra-help/residential-care-subsidy/special-disability-allowance-01.html",
+      "hash": "e41f1a69c94340ef"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "e41f1a69c94340ef"
+   }
+  },
+  {
+   "id": "NZ-d1524d60",
+   "version": 1,
+   "event": "death",
+   "payer": "MSD",
+   "title": "Supported Living Payment terminal benefit",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on deadlines: none against 28 days from death.",
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "This may also matter: \"Supported Living Payment can also continue to be paid for 28 days after the death of a single client who is a:\n- liable person and paying Child Support payments or\n- caregiver getting Unsupported Child's Benefit or Orphan's Benefit\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "NZ-d1524d60_1",
+      "is": true
+     },
+     "no": "The official page says: \"Supported Living Payment can continue to be paid for 28 days after the death of a client\"",
+     "quotes": [
+      "Supported Living Payment can continue to be paid for 28 days after the death of a client"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-d1524d60_4",
+      "is": false
+     },
+     "no": "The official page says: \"If the surviving person or child is entitled to a survivor's grant from ACC there is no entitlement to terminal benefit.\"",
+     "quotes": [
+      "If the surviving person or child is entitled to a survivor's grant from ACC there is no entitlement to terminal benefit."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "fact": "NZ-d1524d60_2",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"when there is a surviving partner or child\"",
+     "quotes": [
+      "when there is a surviving partner or child"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "NZ-d1524d60_3",
+       "is": false
+      }
+     },
+     "say": "The official page says: \"the surviving partner is not entitled to a survivor's grant from ACC\"",
+     "quotes": [
+      "the surviving partner is not entitled to a survivor's grant from ACC"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Death of a client with a partner or child - Map",
+    "url": "https://map.workandincome.govt.nz/map/income-support/main-benefits/supported-living-payment/changes-and-reviews-supported-living-payment/death-of-a-client-with-a-partner-or-child.html",
+    "para": "Supported Living Payment can continue to be paid for 28 days after the death of a client when there is a surviving partner or child, and the surviving partner is not entitled to a survivor's grant from ACC.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://map.workandincome.govt.nz/map/income-support/main-benefits/supported-living-payment/changes-and-reviews-supported-living-payment/death-of-a-client-with-a-partner-or-child.html",
+      "hash": "af34cbba268b0bdf"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "af34cbba268b0bdf"
+   }
+  },
+  {
+   "id": "NZ-6851fbb1",
+   "version": 1,
+   "event": "death",
+   "payer": "MSD",
+   "title": "Supported Living Payment terminal benefit for a single client",
+   "status": "draft",
+   "flags": [
+    "The two readers disagree on deadlines: none against 28 days from death.",
+    "The second reader did not find: Was the deceased client a caregiver getting Unsupported Child's Benefit or Orphan's Benefit?",
+    "This may also matter: \"If the surviving person or child is entitled to a survivor's grant from ACC there is no entitlement to terminal benefit.\""
+   ],
+   "when": {
+    "fact": "death",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "NZ-6851fbb1_1",
+      "is": true
+     },
+     "no": "The official page says: \"after the death of a single client\"",
+     "quotes": [
+      "after the death of a single client"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "NZ-6851fbb1_2",
+         "is": true
+        },
+        {
+         "fact": "NZ-6851fbb1_3",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"liable person and paying Child Support payments or\" or \"caregiver getting Unsupported Child's Benefit or Orphan's Benefit\"",
+     "quotes": [
+      "liable person and paying Child Support payments or",
+      "caregiver getting Unsupported Child's Benefit or Orphan's Benefit"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Death of a client with a partner or child - Map",
+    "url": "https://map.workandincome.govt.nz/map/income-support/main-benefits/supported-living-payment/changes-and-reviews-supported-living-payment/death-of-a-client-with-a-partner-or-child.html",
+    "para": "Supported Living Payment can also continue to be paid for 28 days after the death of a single client who is a:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://map.workandincome.govt.nz/map/income-support/main-benefits/supported-living-payment/changes-and-reviews-supported-living-payment/death-of-a-client-with-a-partner-or-child.html",
+      "hash": "af34cbba268b0bdf"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "af34cbba268b0bdf"
+   }
+  },
+  {
+   "id": "NZ-f5db6b46",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Work and Income",
+   "title": "Child Disability Allowance",
+   "status": "draft",
+   "flags": [
+    "The rule has exceptions inside exceptions. Read the page yourself.",
+    "A deadline starts from something other than the event.",
+    "This may also matter: \"If the child is 16 or over, they may be able to get Supported Living Payment instead.\"",
+    "A time limit applies: \"You have 20 working days from the date you first contact us to complete the application process.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "NZ-f5db6b46_1",
+      "is": true
+     },
+     "no": "The official page says: \"you are the principal carer of the child (or if there is no main carer, you have care of the child for the time being)\"",
+     "quotes": [
+      "you are the principal carer of the child (or if there is no main carer, you have care of the child for the time being)"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f5db6b46_2",
+      "is": true
+     },
+     "no": "The official page says: \"you are a New Zealand citizen or permanent resident\"",
+     "quotes": [
+      "you are a New Zealand citizen or permanent resident"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f5db6b46_3",
+      "is": true
+     },
+     "no": "The official page says: \"the child has been assessed as needing constant care and attention for more than 12 months because of a serious disability\"",
+     "quotes": [
+      "the child has been assessed as needing constant care and attention for more than 12 months because of a serious disability"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f5db6b46_4",
+      "is": true
+     },
+     "no": "The official page says: \"the child or young person is under 18\"",
+     "quotes": [
+      "the child or young person is under 18"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f5db6b46_5",
+      "is": true
+     },
+     "no": "The official page says: \"Both you and the child should also normally live in New Zealand and intend to stay here.\"",
+     "quotes": [
+      "Both you and the child should also normally live in New Zealand and intend to stay here."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f5db6b46_6",
+      "is": false
+     },
+     "no": "The official page says: \"the child you're looking after is in the care of Oranga Tamariki\"",
+     "quotes": [
+      "the child you're looking after is in the care of Oranga Tamariki"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f5db6b46_7",
+      "is": false
+     },
+     "no": "The official page says: \"the child already gets a benefit (unless they get the Orphan's Benefit or Unsupported Child's Benefit)\"",
+     "quotes": [
+      "the child already gets a benefit (unless they get the Orphan's Benefit or Unsupported Child's Benefit)"
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "each child who qualifies: NZD 62.43 a week",
+    "parts": [
+     {
+      "value": 62.43,
+      "currency": "NZD",
+      "kind": "per_week",
+      "for": "each child who qualifies",
+      "quote": "The Child Disability Allowance is $62.43 a week for each child who qualifies."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [
+    "You need to complete the Child Disability Allowance application form.",
+    "Your child's medical or nurse practitioner (e.g. doctor) also needs to complete the medical certificate inside this form, or provide other evidence that the chld meets the medical qualifications for Child Disability Allowance.",
+    "If this is your first time applying for a benefit or ongoing payment, you need to bring your original government-issued ID into a service centre so we can check it."
+   ],
+   "steps": [
+    "Contact us now if you haven't already done so.",
+    "You can bring the completed form into a service centre.",
+    "If you can’t bring the form into a service centre, call us to find out how to get it to us."
+   ],
+   "source": {
+    "name": "Child Disability Allowance | Work and Income",
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/child-disability-allowance",
+    "para": "Child Disability Allowance is a fortnightly payment made to the main carer of a child or young person with a serious disability.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.workandincome.govt.nz/products/a-z-benefits/child-disability-allowance",
+      "hash": "a914d71bc03c6629"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "a914d71bc03c6629"
+   }
+  },
+  {
+   "id": "NZ-f060ed59",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Work and Income",
+   "title": "Disability Allowance",
+   "status": "draft",
+   "flags": [
+    "A deadline starts from something other than the event.",
+    "A time limit applies: \"if you complete your application within 20 working days of that date.\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "NZ-f060ed59_1",
+      "is": true
+     },
+     "no": "The official page says: \"have a disability that is likely to last at least 6 months\"",
+     "quotes": [
+      "have a disability that is likely to last at least 6 months"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f060ed59_2",
+      "is": true
+     },
+     "no": "The official page says: \"have regular, ongoing costs because of your disability that are not fully covered by another agency\"",
+     "quotes": [
+      "have regular, ongoing costs because of your disability that are not fully covered by another agency"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f060ed59_3",
+      "is": true
+     },
+     "no": "The official page says: \"aren't getting a Residential Care Subsidy\"",
+     "quotes": [
+      "aren't getting a Residential Care Subsidy"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f060ed59_4",
+      "is": true
+     },
+     "no": "The official page says: \"are a New Zealand citizen or permanent resident\"",
+     "quotes": [
+      "are a New Zealand citizen or permanent resident"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f060ed59_5",
+      "is": true
+     },
+     "no": "The official page says: \"normally live in New Zealand and intend to stay here.\"",
+     "quotes": [
+      "normally live in New Zealand and intend to stay here."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f060ed59_6",
+      "is": true
+     },
+     "no": "The official page says: \"It also depends on how much you and your partner earn.\"",
+     "quotes": [
+      "It also depends on how much you and your partner earn."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f060ed59_7",
+      "is": true
+     },
+     "no": "The official page says: \"You can apply on behalf of a child if they're 18 or under and financially dependent on you.\"",
+     "quotes": [
+      "You can apply on behalf of a child if they're 18 or under and financially dependent on you."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f060ed59_8",
+      "is": true
+     },
+     "no": "The official page says: \"your income needs to be under the income limits.\"",
+     "quotes": [
+      "your income needs to be under the income limits."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-f060ed59_9",
+      "is": true
+     },
+     "no": "The official page says: \"You can't get a Disability Allowance if you get Board payments from Oranga Tamariki for the child.\"",
+     "quotes": [
+      "You can't get a Disability Allowance if you get Board payments from Oranga Tamariki for the child."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "Disability Allowance: up to NZD 82.85",
+    "parts": [
+     {
+      "value": 82.85,
+      "currency": "NZD",
+      "kind": "upto",
+      "per": "week",
+      "for": "Disability Allowance",
+      "quote": "You can get up to $82.85 a week for Disability Allowance."
+     }
+    ]
+   },
+   "clocks": [],
+   "papers": [
+    "Ask your health practitioner (e.g. your doctor) to complete a Disability Certificate for you.",
+    "You need to provide proof of any costs you’re claiming for, so we know how much to pay you.",
+    "Your doctor needs to complete the 'Disability Allowance Medical Assessment for Medical Alarm' form.",
+    "You'll also need to provide the contract or receipt for the installation/rental of the medical alarm.",
+    "You, your doctor and counsellor also need to complete a Counselling form."
+   ],
+   "steps": [
+    "If you’re already getting payments from us, fill in the Disability Allowance application form:",
+    "apply online through MyMSD, or",
+    "fill out a paper Extra Help application form.",
+    "Ask your health practitioner (e.g. your doctor) to complete a Disability Certificate for you.",
+    "You can get your proof of costs and form (if you applied using a paper form) to us by either:"
+   ],
+   "source": {
+    "name": "Disability Allowance | Work and Income",
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/disability-allowance",
+    "para": "Disability Allowance is a weekly payment for people who have regular, ongoing costs because of a disability.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.workandincome.govt.nz/products/a-z-benefits/disability-allowance",
+      "hash": "87dcaa4db06ca48c"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "87dcaa4db06ca48c"
+   }
+  },
+  {
+   "id": "NZ-efc82fba",
+   "version": 1,
+   "event": "hospital",
+   "payer": "the body behind map.workandincome.govt.nz",
+   "title": "Special Disability Allowance",
+   "status": "draft",
+   "flags": [
+    "This may also matter: \"Special Disability Allowance should be stopped from the first available date if the person receiving it is also admitted to hospital or residential care\"",
+    "This may also matter: \"Following the death of the client in hospital or residential care Special Disability Allowance should be stopped from:\"",
+    "This may also matter: \"Following the death of the partner in the community, Special Disability Allowance is part of the terminal benefit and can continue for 4 weeks\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "NZ-efc82fba_1",
+      "is": true
+     },
+     "no": "The official page says: \"A Special Disability Allowance can be paid to a client who is not in hospital or residential care when:\"",
+     "quotes": [
+      "A Special Disability Allowance can be paid to a client who is not in hospital or residential care when:"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-efc82fba_2",
+      "is": true
+     },
+     "no": "The official page says: \"they are getting a main benefit or pension and\"",
+     "quotes": [
+      "they are getting a main benefit or pension and"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-efc82fba_3",
+      "is": true
+     },
+     "no": "The official page says: \"their partner is a patient in hospital or residential care and\"",
+     "quotes": [
+      "their partner is a patient in hospital or residential care and"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-efc82fba_4",
+      "is": true
+     },
+     "no": "The official page says: \"their partner is getting a reduced rate of benefit or pension due to hospitalisation.\"",
+     "quotes": [
+      "their partner is getting a reduced rate of benefit or pension due to hospitalisation."
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-efc82fba_5",
+      "is": false
+     },
+     "no": "The official page says: \"if a Veteran's Pension client is in hospital for more than 13 weeks their payments are not reduced to the hospital rate and their partner cannot get Special Disability Allowance.\"",
+     "quotes": [
+      "if a Veteran's Pension client is in hospital for more than 13 weeks their payments are not reduced to the hospital rate and their partner cannot get Special Disability Allowance."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [],
+   "steps": [],
+   "source": {
+    "name": "Special Disability Allowance - Map",
+    "url": "https://map.workandincome.govt.nz/map/income-support/extra-help/disability-allowance/special-disability-allowance.html",
+    "para": "A Special Disability Allowance can be paid to a client who is not in hospital or residential care when:",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://map.workandincome.govt.nz/map/income-support/extra-help/disability-allowance/special-disability-allowance.html",
+      "hash": "c36337ed83d25f31"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "c36337ed83d25f31"
+   }
+  },
+  {
+   "id": "NZ-01be12f8",
+   "version": 1,
+   "event": "hospital",
+   "payer": "Work and Income",
+   "title": "Supported Living Payment",
+   "status": "draft",
+   "flags": [
+    "A condition could not be confirmed on the page.",
+    "The two readers disagree on which conditions are alternatives and which must all be met.",
+    "The second reader did not find: Are you applying because you have a health condition, injury or disability?",
+    "The second reader did not find: Are you applying because you are caring full-time for someone?",
+    "The second reader did not find: Are you 16 years or older?",
+    "This may also matter: \"be a New Zealand citizen\"",
+    "This may also matter: \"condition affecting your capacity to work for more than 2 years, or\"",
+    "This may also matter: \"you can't regularly work 15 hours or more a week in open employment\""
+   ],
+   "when": {
+    "fact": "hospital",
+    "is": true
+   },
+   "needs": [
+    {
+     "if": {
+      "fact": "NZ-01be12f8_1",
+      "is": true
+     },
+     "no": "The official page says: \"have lived continuously in NZ for at least 2 years since either:\"",
+     "quotes": [
+      "have lived continuously in NZ for at least 2 years since either:"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-01be12f8_2",
+      "is": true
+     },
+     "no": "The official page says: \"be ordinarily resident in NZ, and\"",
+     "quotes": [
+      "be ordinarily resident in NZ, and"
+     ]
+    },
+    {
+     "if": {
+      "fact": "NZ-01be12f8_3",
+      "is": true
+     },
+     "no": "The official page says: \"be ordinarily resident in New Zealand when you apply.\"",
+     "quotes": [
+      "be ordinarily resident in New Zealand when you apply."
+     ]
+    }
+   ],
+   "stops": [],
+   "doubts": [
+    {
+     "if": {
+      "not": {
+       "any": [
+        {
+         "fact": "NZ-01be12f8_4",
+         "is": true
+        },
+        {
+         "fact": "NZ-01be12f8_5",
+         "is": true
+        }
+       ]
+      }
+     },
+     "say": "The official page says: \"have a health condition, injury, or disability, or\" or \"are caring full-time for someone.\"",
+     "quotes": [
+      "have a health condition, injury, or disability, or",
+      "are caring full-time for someone."
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "NZ-01be12f8_6",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"16 years or older, and\"",
+     "quotes": [
+      "16 years or older, and"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "NZ-01be12f8_7",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"permanently and severely restricted in your ability to work because of a health condition, injury or disability, or\"",
+     "quotes": [
+      "permanently and severely restricted in your ability to work because of a health condition, injury or disability, or"
+     ]
+    },
+    {
+     "if": {
+      "not": {
+       "fact": "NZ-01be12f8_8",
+       "is": true
+      }
+     },
+     "say": "The official page says: \"giving full-time care at home to someone other than your partner, and\"",
+     "quotes": [
+      "giving full-time care at home to someone other than your partner, and"
+     ]
+    }
+   ],
+   "amount": {
+    "kind": "text",
+    "say": "The page gives no amount that we could confirm."
+   },
+   "clocks": [],
+   "papers": [
+    "a medical certificate from your health practitioner",
+    "information that confirms your condition and the impact it has on your ability to work, or",
+    "medical information from the health practitioner of the person you're caring for."
+   ],
+   "steps": [
+    "You can apply online through MyMSD.",
+    "If you are getting another benefit (eg Jobseeker Support), call us on 0800 559 009."
+   ],
+   "source": {
+    "name": "Supported Living Payment | Work and Income",
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/supported-living-payment.html",
+    "para": "Supported Living Payment is a weekly payment to help you if you have, or are caring for someone with, a significant health condition, injury or disability.",
+    "site": "government",
+    "parts": [
+     {
+      "url": "https://www.workandincome.govt.nz/products/a-z-benefits/supported-living-payment.html",
+      "hash": "5b426cca56ff780e"
+     }
+    ],
+    "page_date": null,
+    "read_on": "2026-12-23",
+    "page_hash": "5b426cca56ff780e"
+   }
+  }
+ ],
+ "facts": {
+  "death": {
+   "type": "yesno",
+   "label": "death",
+   "ask": "Has someone died?"
+  },
+  "NZ-0c410701_1": {
+   "type": "yesno",
+   "label": "Is the person who died your partner",
+   "ask": "Is the person who died your partner?",
+   "find": "The official page says: \"your partner\""
+  },
+  "NZ-0c410701_2": {
+   "type": "yesno",
+   "label": "Is the person who died your parent or guardian",
+   "ask": "Is the person who died your parent or guardian?",
+   "find": "The official page says: \"your parent or guardian\""
+  },
+  "NZ-0c410701_3": {
+   "type": "yesno",
+   "label": "Is the person who died your child who is under 18",
+   "ask": "Is the person who died your child who is under 18?",
+   "find": "The official page says: \"your child (if they're under 18), or\""
+  },
+  "NZ-0c410701_4": {
+   "type": "yesno",
+   "label": "Are you arranging the funeral for someone over 18 who is single (with or without children)",
+   "ask": "Are you arranging the funeral for someone over 18 who is single (with or without children)?",
+   "find": "The official page says: \"someone over 18 and single (with or without children) who you're arranging a funeral for.\""
+  },
+  "NZ-0c410701_5": {
+   "type": "yesno",
+   "label": "Did the person who died normally live in New Zealand",
+   "ask": "Did the person who died normally live in New Zealand?",
+   "find": "The official page says: \"In all cases, the person who died must have normally lived in New Zealand.\""
+  },
+  "NZ-0c410701_6": {
+   "type": "yesno",
+   "label": "If the person who died is your partner or child, is your income under the limit for your situation",
+   "ask": "If the person who died is your partner or child, is your income under the limit for your situation?",
+   "find": "The official page says: \"If the person who's died is your partner or child, your income needs to be under a certain limit.\""
+  },
+  "NZ-0c410701_7": {
+   "type": "yesno",
+   "label": "Can the reasonable funeral expenses be met from the deceased person's assets",
+   "ask": "Can the reasonable funeral expenses be met from the deceased person's assets?",
+   "find": "The official page says: \"the assets of the deceased person, and\""
+  },
+  "NZ-0c410701_8": {
+   "type": "yesno",
+   "label": "If the person who died was your partner or child, can the reasonable funeral expenses be met from your assets",
+   "ask": "If the person who died was your partner or child, can the reasonable funeral expenses be met from your assets?",
+   "find": "The official page says: \"your assets, if the person who died was your partner or child.\""
+  },
+  "NZ-0c410701_9": {
+   "type": "yesno",
+   "label": "Are funeral costs covered by another organisation, such as ACC or Veteran's Affairs",
+   "ask": "Are funeral costs covered by another organisation, such as ACC or Veteran's Affairs?",
+   "find": "The official page says: \"another organisation, e.g. ACC or Veteran's Affairs\""
+  },
+  "NZ-0c410701_10": {
+   "type": "yesno",
+   "label": "Are funeral costs covered by prepaid funeral cover",
+   "ask": "Are funeral costs covered by prepaid funeral cover?",
+   "find": "The official page says: \"prepaid funeral cover.\""
+  },
+  "NZ-e35c1583_1": {
+   "type": "yesno",
+   "label": "Is the partner in the community getting New Zealand Superannuation, Veterans Pension, Supported Living Payment, Jobseeker Support or a related Emergency Benefit",
+   "ask": "Is the partner in the community getting New Zealand Superannuation, Veterans Pension, Supported Living Payment, Jobseeker Support or a related Emergency Benefit?",
+   "find": "The official page says: \"the partner is getting New Zealand Superannuation, Veterans Pension, Supported Living Payment, Jobseeker Support or a related Emergency Benefit\""
+  },
+  "NZ-e35c1583_2": {
+   "type": "yesno",
+   "label": "Is the client getting Residential Care Subsidy",
+   "ask": "Is the client getting Residential Care Subsidy?",
+   "find": "The official page says: \"the client is getting Residential Care Subsidy\""
+  },
+  "NZ-e35c1583_3": {
+   "type": "yesno",
+   "label": "Is the client required to pay a benefit contribution towards their own care",
+   "ask": "Is the client required to pay a benefit contribution towards their own care?",
+   "find": "The official page says: \"the client is required to pay a benefit contribution towards their own care\""
+  },
+  "NZ-d1524d60_1": {
+   "type": "yesno",
+   "label": "Was the deceased client getting Supported Living Payment",
+   "ask": "Was the deceased client getting Supported Living Payment?",
+   "find": "The official page says: \"Supported Living Payment can continue to be paid for 28 days after the death of a client\""
+  },
+  "NZ-d1524d60_2": {
+   "type": "yesno",
+   "label": "Is there a surviving partner or child",
+   "ask": "Is there a surviving partner or child?",
+   "find": "The official page says: \"when there is a surviving partner or child\""
+  },
+  "NZ-d1524d60_3": {
+   "type": "yesno",
+   "label": "Is the surviving partner entitled to a survivor's grant from ACC",
+   "ask": "Is the surviving partner entitled to a survivor's grant from ACC?",
+   "find": "The official page says: \"the surviving partner is not entitled to a survivor's grant from ACC\""
+  },
+  "NZ-d1524d60_4": {
+   "type": "yesno",
+   "label": "Is the surviving person or child entitled to a survivor's grant from ACC",
+   "ask": "Is the surviving person or child entitled to a survivor's grant from ACC?",
+   "find": "The official page says: \"If the surviving person or child is entitled to a survivor's grant from ACC there is no entitlement to terminal benefit.\""
+  },
+  "NZ-6851fbb1_1": {
+   "type": "yesno",
+   "label": "Was the deceased client single",
+   "ask": "Was the deceased client single?",
+   "find": "The official page says: \"after the death of a single client\""
+  },
+  "NZ-6851fbb1_2": {
+   "type": "yesno",
+   "label": "Was the deceased client a liable person paying Child Support payments, or a caregiver getting Unsupported Child's Benefit or Orphan's Benefit",
+   "ask": "Was the deceased client a liable person paying Child Support payments, or a caregiver getting Unsupported Child's Benefit or Orphan's Benefit?",
+   "find": "The official page says: \"liable person and paying Child Support payments or\""
+  },
+  "NZ-6851fbb1_3": {
+   "type": "yesno",
+   "label": "Was the deceased client a caregiver getting Unsupported Child's Benefit or Orphan's Benefit",
+   "ask": "Was the deceased client a caregiver getting Unsupported Child's Benefit or Orphan's Benefit?",
+   "find": "The official page says: \"caregiver getting Unsupported Child's Benefit or Orphan's Benefit\""
+  },
+  "hospital": {
+   "type": "yesno",
+   "label": "hospital",
+   "ask": "Is or was someone ill, hurt or in hospital?"
+  },
+  "NZ-f5db6b46_1": {
+   "type": "yesno",
+   "label": "Are you the principal carer of the child (or, if there is no main carer, do you have care of the child for the time being)",
+   "ask": "Are you the principal carer of the child (or, if there is no main carer, do you have care of the child for the time being)?",
+   "find": "The official page says: \"you are the principal carer of the child (or if there is no main carer, you have care of the child for the time being)\""
+  },
+  "NZ-f5db6b46_2": {
+   "type": "yesno",
+   "label": "Are you a New Zealand citizen or permanent resident",
+   "ask": "Are you a New Zealand citizen or permanent resident?",
+   "find": "The official page says: \"you are a New Zealand citizen or permanent resident\""
+  },
+  "NZ-f5db6b46_3": {
+   "type": "yesno",
+   "label": "Has the child been assessed as needing constant care and attention for more than 12 months because of a serious disability",
+   "ask": "Has the child been assessed as needing constant care and attention for more than 12 months because of a serious disability?",
+   "find": "The official page says: \"the child has been assessed as needing constant care and attention for more than 12 months because of a serious disability\""
+  },
+  "NZ-f5db6b46_4": {
+   "type": "yesno",
+   "label": "Is the child or young person under 18",
+   "ask": "Is the child or young person under 18?",
+   "find": "The official page says: \"the child or young person is under 18\""
+  },
+  "NZ-f5db6b46_5": {
+   "type": "yesno",
+   "label": "Do you and the child normally live in New Zealand and intend to stay here",
+   "ask": "Do you and the child normally live in New Zealand and intend to stay here?",
+   "find": "The official page says: \"Both you and the child should also normally live in New Zealand and intend to stay here.\""
+  },
+  "NZ-f5db6b46_6": {
+   "type": "yesno",
+   "label": "Is the child you're looking after in the care of Oranga Tamariki",
+   "ask": "Is the child you're looking after in the care of Oranga Tamariki?",
+   "find": "The official page says: \"the child you're looking after is in the care of Oranga Tamariki\""
+  },
+  "NZ-f5db6b46_7": {
+   "type": "yesno",
+   "label": "Does the child already get a benefit other than the Orphan's Benefit or Unsupported Child's Benefit",
+   "ask": "Does the child already get a benefit other than the Orphan's Benefit or Unsupported Child's Benefit?",
+   "find": "The official page says: \"the child already gets a benefit (unless they get the Orphan's Benefit or Unsupported Child's Benefit)\""
+  },
+  "NZ-f060ed59_1": {
+   "type": "yesno",
+   "label": "Does the person have a disability that is likely to last at least 6 months",
+   "ask": "Does the person have a disability that is likely to last at least 6 months?",
+   "find": "The official page says: \"have a disability that is likely to last at least 6 months\""
+  },
+  "NZ-f060ed59_2": {
+   "type": "yesno",
+   "label": "Does the person have regular, ongoing costs because of the disability that are not fully covered by another agency",
+   "ask": "Does the person have regular, ongoing costs because of the disability that are not fully covered by another agency?",
+   "find": "The official page says: \"have regular, ongoing costs because of your disability that are not fully covered by another agency\""
+  },
+  "NZ-f060ed59_3": {
+   "type": "yesno",
+   "label": "Is the person not getting a Residential Care Subsidy",
+   "ask": "Is the person not getting a Residential Care Subsidy?",
+   "find": "The official page says: \"aren't getting a Residential Care Subsidy\""
+  },
+  "NZ-f060ed59_4": {
+   "type": "yesno",
+   "label": "Is the person a New Zealand citizen or permanent resident",
+   "ask": "Is the person a New Zealand citizen or permanent resident?",
+   "find": "The official page says: \"are a New Zealand citizen or permanent resident\""
+  },
+  "NZ-f060ed59_5": {
+   "type": "yesno",
+   "label": "Does the person normally live in New Zealand and intend to stay here",
+   "ask": "Does the person normally live in New Zealand and intend to stay here?",
+   "find": "The official page says: \"normally live in New Zealand and intend to stay here.\""
+  },
+  "NZ-f060ed59_6": {
+   "type": "yesno",
+   "label": "Is the person's income (and their partner's income) under the income limits",
+   "ask": "Is the person's income (and their partner's income) under the income limits?",
+   "find": "The official page says: \"It also depends on how much you and your partner earn.\""
+  },
+  "NZ-f060ed59_7": {
+   "type": "yesno",
+   "label": "If applying for a child, is the child 18 or under and financially dependent on the applicant",
+   "ask": "If applying for a child, is the child 18 or under and financially dependent on the applicant?",
+   "find": "The official page says: \"You can apply on behalf of a child if they're 18 or under and financially dependent on you.\""
+  },
+  "NZ-f060ed59_8": {
+   "type": "yesno",
+   "label": "If applying for a child, is the applicant's income under the income limits",
+   "ask": "If applying for a child, is the applicant's income under the income limits?",
+   "find": "The official page says: \"your income needs to be under the income limits.\""
+  },
+  "NZ-f060ed59_9": {
+   "type": "yesno",
+   "label": "Is the person not getting Board payments from Oranga Tamariki for the child",
+   "ask": "Is the person not getting Board payments from Oranga Tamariki for the child?",
+   "find": "The official page says: \"You can't get a Disability Allowance if you get Board payments from Oranga Tamariki for the child.\""
+  },
+  "NZ-efc82fba_1": {
+   "type": "yesno",
+   "label": "Are you not in hospital or residential care",
+   "ask": "Are you not in hospital or residential care?",
+   "find": "The official page says: \"A Special Disability Allowance can be paid to a client who is not in hospital or residential care when:\""
+  },
+  "NZ-efc82fba_2": {
+   "type": "yesno",
+   "label": "Are you getting a main benefit or pension",
+   "ask": "Are you getting a main benefit or pension?",
+   "find": "The official page says: \"they are getting a main benefit or pension and\""
+  },
+  "NZ-efc82fba_3": {
+   "type": "yesno",
+   "label": "Is your partner a patient in hospital or residential care",
+   "ask": "Is your partner a patient in hospital or residential care?",
+   "find": "The official page says: \"their partner is a patient in hospital or residential care and\""
+  },
+  "NZ-efc82fba_4": {
+   "type": "yesno",
+   "label": "Is your partner getting a reduced rate of benefit or pension due to hospitalisation",
+   "ask": "Is your partner getting a reduced rate of benefit or pension due to hospitalisation?",
+   "find": "The official page says: \"their partner is getting a reduced rate of benefit or pension due to hospitalisation.\""
+  },
+  "NZ-efc82fba_5": {
+   "type": "yesno",
+   "label": "Is your partner a Veteran's Pension client who has been in hospital for more than 13 weeks",
+   "ask": "Is your partner a Veteran's Pension client who has been in hospital for more than 13 weeks?",
+   "find": "The official page says: \"if a Veteran's Pension client is in hospital for more than 13 weeks their payments are not reduced to the hospital rate and their partner cannot get Special Disability Allowance.\""
+  },
+  "NZ-01be12f8_1": {
+   "type": "yesno",
+   "label": "Have you lived continuously in NZ for at least 2 years since becoming a citizen, permanent resident, or getting a residence class visa",
+   "ask": "Have you lived continuously in NZ for at least 2 years since becoming a citizen, permanent resident, or getting a residence class visa?",
+   "find": "The official page says: \"have lived continuously in NZ for at least 2 years since either:\""
+  },
+  "NZ-01be12f8_2": {
+   "type": "yesno",
+   "label": "Are you ordinarily resident in NZ",
+   "ask": "Are you ordinarily resident in NZ?",
+   "find": "The official page says: \"be ordinarily resident in NZ, and\""
+  },
+  "NZ-01be12f8_3": {
+   "type": "yesno",
+   "label": "Are you ordinarily resident in New Zealand when you apply",
+   "ask": "Are you ordinarily resident in New Zealand when you apply?",
+   "find": "The official page says: \"be ordinarily resident in New Zealand when you apply.\""
+  },
+  "NZ-01be12f8_4": {
+   "type": "yesno",
+   "label": "Are you applying because you have a health condition, injury or disability",
+   "ask": "Are you applying because you have a health condition, injury or disability?",
+   "find": "The official page says: \"have a health condition, injury, or disability, or\""
+  },
+  "NZ-01be12f8_5": {
+   "type": "yesno",
+   "label": "Are you applying because you are caring full-time for someone",
+   "ask": "Are you applying because you are caring full-time for someone?",
+   "find": "The official page says: \"are caring full-time for someone.\""
+  },
+  "NZ-01be12f8_6": {
+   "type": "yesno",
+   "label": "Are you 16 years or older",
+   "ask": "Are you 16 years or older?",
+   "find": "The official page says: \"16 years or older, and\""
+  },
+  "NZ-01be12f8_7": {
+   "type": "yesno",
+   "label": "Are you permanently and severely restricted in your ability to work because of a health condition, injury or disability, or totally blind",
+   "ask": "Are you permanently and severely restricted in your ability to work because of a health condition, injury or disability, or totally blind?",
+   "find": "The official page says: \"permanently and severely restricted in your ability to work because of a health condition, injury or disability, or\""
+  },
+  "NZ-01be12f8_8": {
+   "type": "yesno",
+   "label": "Are you giving full-time care at home to someone other than your partner",
+   "ask": "Are you giving full-time care at home to someone other than your partner?",
+   "find": "The official page says: \"giving full-time care at home to someone other than your partner, and\""
+  }
+ },
+ "listed": [
+  "acc.co.nz"
+ ],
+ "basis": {
+  "acc.co.nz": "Wikidata Q4672556"
+ },
+ "leads": [
+  {
+   "title": "Funeral Grant",
+   "event": "death",
+   "url": "https://www.workandincome.govt.nz/products/a-z-benefits",
+   "quote": "A Funeral Grant can help with some of the funeral costs of someone who has died."
+  },
+  {
+   "title": "Funeral Grant",
+   "event": "death",
+   "url": "https://map.workandincome.govt.nz/map/income-support/extra-help/funeral-grant/definition-of-assets-01.html",
+   "quote": "Any assets of the deceased person, the surviving partner (if any), or the parent (if a deceased child) should be considered when assessing entitlement to a Funeral Grant."
+  },
+  {
+   "title": "Funeral Grant",
+   "event": "death",
+   "url": "https://map.workandincome.govt.nz/map/income-support/main-benefits/supported-living-payment/changes-and-reviews-supported-living-payment/death-of-a-client-with-a-partner-or-child.html",
+   "quote": "The person responsible for the cost of the funeral may also be able to get a Funeral Grant."
+  }
+ ],
+ "report": {
+  "country": "New Zealand",
+  "cc": "NZ",
+  "started": "2026-12-23T13:00:21.194Z",
+  "sites": [],
+  "refused": [
+   {
+    "url": "https://www.health.govt.nz/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.acc.co.nz/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.health.govt.nz/your-health/services-and-support/health-care-services/hospital-services",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.acc.co.nz/for-providers/lodging-a-claim/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.mbie.govt.nz/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.acc.co.nz/im-injured/what-we-cover/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.acc.co.nz/im-injured/what-we-cover/road-accidents/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.acc.co.nz/im-injured/what-we-cover/work-injuries/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.acc.co.nz/im-injured/what-we-cover/serious-injury/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.nzta.govt.nz/",
+    "why": "no readable text (it may need a browser)"
+   },
+   {
+    "url": "https://www.healthnz.govt.nz/",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.govt.nz/browse/health/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.govt.nz/browse/benefits/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/surviving-spouse-or-partner.html",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.govt.nz/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.justice.govt.nz/tribunals/accident-compensation/decisions/?Filter_Jurisdiction=795",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.govt.nz/browse/family-and-whanau/death-and-bereavement/",
+    "why": "Ignoring non-200 response"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2026-NZREADT-41-Complaints-Assessment-Committee-2304-v-Brown-26-August-2026.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2026-NZREAD-47-KN-LD-v-CAC-2302-Brownlee-Ors-16-September-2026.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2026-NZREADT-50-KC-v-Pinkerton-Mischefski-19-October-2026.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2025-NZREADT-08-OQ-v-Knowles-Maclean-21-March-2025.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2026-NZREADT-05-EG-U-Ltd-v-Unka-28-January-2026.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2026-NZREADT-32-QU-Ors-v-Collins-Ors-26-June-2026.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2026-NZREADT-33-NI-Ors-v-Mathis-Ors-3-July-2026.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2026-NZREADT-20-KQ-v-McDonald-30-April-2026.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2023-NZREADT-12-KD-DX-v-Donaldson-31-May-2023.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2023-NZREADT-23-ZI-v-CAC-2107-17-August-2023.pdf",
+    "why": "Forbidden by robots.txt"
+   },
+   {
+    "url": "https://www.justice.govt.nz/assets/Documents/Decisions/2023-NZREADT-33-CAC-2102-v-LL-04-December-2023.pdf",
+    "why": "Forbidden by robots.txt"
+   }
+  ],
+  "pages": [
+   {
+    "url": "https://www.ird.govt.nz/employing-staff/payday-filing/non-standard-filing-of-employment-information/lump-sum-payments",
+    "title": "Lump sum payments",
+    "kind": "government",
+    "dated": null,
+    "hash": "6d11bd96e31b96d1",
+    "cut": false,
+    "sent": 8708,
+    "of": 8708,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/disability-allowance",
+    "title": "Disability Allowance | Work and Income",
+    "kind": "government",
+    "dated": null,
+    "hash": "87dcaa4db06ca48c",
+    "cut": false,
+    "sent": 7327,
+    "of": 7327,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/funeral-grant.html",
+    "title": "Funeral Grant | Work and Income",
+    "kind": "government",
+    "dated": null,
+    "hash": "277f4f72e2ee3c4e",
+    "cut": false,
+    "sent": 4877,
+    "of": 4877,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.ird.govt.nz/working-for-families/all-about-working-for-families",
+    "title": "All about Working for Families",
+    "kind": "government",
+    "dated": null,
+    "hash": "ab9467a6fbb9942a",
+    "cut": true,
+    "sent": 6926,
+    "of": 14411,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/child-disability-allowance",
+    "title": "Child Disability Allowance | Work and Income",
+    "kind": "government",
+    "dated": null,
+    "hash": "a914d71bc03c6629",
+    "cut": false,
+    "sent": 3033,
+    "of": 3033,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/rural-assistance",
+    "title": "Rural Assistance Payments | Work and Income",
+    "kind": "government",
+    "dated": null,
+    "hash": "95489f315f04a173",
+    "cut": false,
+    "sent": 4175,
+    "of": 4175,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits",
+    "title": "A-Z benefits and payments | Work and Income",
+    "kind": "government",
+    "dated": null,
+    "hash": "a952fa32c38a05c5",
+    "cut": true,
+    "sent": 8816,
+    "of": 14096,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.ird.govt.nz/income-tax/income-tax-for-individuals/types-of-individual-income/backdated-lump-sum-payments-from-acc-msd-va",
+    "title": "Backdated lump sum payments from ACC, MSD and Veterans' Affairs",
+    "kind": "government",
+    "dated": null,
+    "hash": "88e446b6bffa9976",
+    "cut": true,
+    "sent": 8457,
+    "of": 10386,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/supported-living-payment.html",
+    "title": "Supported Living Payment | Work and Income",
+    "kind": "government",
+    "dated": null,
+    "hash": "5b426cca56ff780e",
+    "cut": false,
+    "sent": 6634,
+    "of": 6634,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/mainstream-programmes",
+    "title": "Mainstream programmes | Work and Income",
+    "kind": "government",
+    "dated": null,
+    "hash": "5f4ba5a658135649",
+    "cut": false,
+    "sent": 6622,
+    "of": 6622,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.justice.govt.nz/tribunals/real-estate-agents/",
+    "title": "Real estate agents | New Zealand Ministry of Justice",
+    "kind": "government",
+    "dated": null,
+    "hash": "d91808138ae103b2",
+    "cut": true,
+    "sent": 9052,
+    "of": 43123,
+    "schemes": 0
+   },
+   {
+    "url": "https://map.workandincome.govt.nz/map/income-support/extra-help/residential-care-subsidy/special-disability-allowance-01.html",
+    "title": "Special Disability Allowance - Map",
+    "kind": "government",
+    "dated": null,
+    "hash": "e41f1a69c94340ef",
+    "cut": false,
+    "sent": 2191,
+    "of": 2191,
+    "schemes": 1
+   },
+   {
+    "url": "https://www.ird.govt.nz/student-loans/living-in-new-zealand-with-a-student-loan/repaying-my-student-loan-when-i-am-self-employed-or-earn-other-income/interim-student-loan-repayments",
+    "title": "Interim student loan repayments",
+    "kind": "government",
+    "dated": null,
+    "hash": "cc026700c037cd22",
+    "cut": false,
+    "sent": 2008,
+    "of": 2008,
+    "schemes": 0
+   },
+   {
+    "url": "https://map.workandincome.govt.nz/map/income-support/main-benefits/supported-living-payment/changes-and-reviews-supported-living-payment/death-of-a-client-with-a-partner-or-child.html",
+    "title": "Death of a client with a partner or child - Map",
+    "kind": "government",
+    "dated": null,
+    "hash": "af34cbba268b0bdf",
+    "cut": false,
+    "sent": 3618,
+    "of": 3618,
+    "schemes": 2
+   },
+   {
+    "url": "https://www.ird.govt.nz/employing-staff/deductions-from-other-payments",
+    "title": "Deductions from other payments",
+    "kind": "government",
+    "dated": null,
+    "hash": "bdecd84b0daff230",
+    "cut": false,
+    "sent": 5376,
+    "of": 5376,
+    "schemes": 0
+   },
+   {
+    "url": "https://map.workandincome.govt.nz/map/income-support/extra-help/disability-allowance/special-disability-allowance.html",
+    "title": "Special Disability Allowance - Map",
+    "kind": "government",
+    "dated": null,
+    "hash": "c36337ed83d25f31",
+    "cut": false,
+    "sent": 2433,
+    "of": 2433,
+    "schemes": 1
+   },
+   {
+    "url": "https://map.workandincome.govt.nz/map/income-support/extra-help/funeral-grant/definition-of-assets-01.html",
+    "title": "Definition of assets - Map",
+    "kind": "government",
+    "dated": null,
+    "hash": "e97c7181c2d0dec5",
+    "cut": false,
+    "sent": 3526,
+    "of": 3526,
+    "schemes": 0
+   },
+   {
+    "url": "https://www.ird.govt.nz/working-for-families/changes",
+    "title": "Changes to your family situation, income and working hours",
+    "kind": "government",
+    "dated": null,
+    "hash": "5741d8d3b849a625",
+    "cut": true,
+    "sent": 2422,
+    "of": 10067,
+    "schemes": 0
+   }
+  ],
+  "dropped": [
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/supported-living-payment.html",
+    "title": "Supported Living Payment",
+    "why": "the question has a number that the quote lacks",
+    "what": "condition",
+    "quote": "be a New Zealand citizen"
+   },
+   {
+    "url": "https://www.workandincome.govt.nz/products/a-z-benefits/supported-living-payment.html",
+    "title": "Supported Living Payment",
+    "why": "the question has a number that the quote lacks",
+    "what": "condition",
+    "quote": "18 years or older and do not have a dependent child, or"
+   }
+  ],
+  "notes": [],
+  "forum": [
+   {
+    "title": "Driver&#39;s liability for friend passenger&#39;s losses in an accident",
+    "url": "https://law.stackexchange.com/questions/36597/drivers-liability-for-friend-passengers-losses-in-an-accident"
+   },
+   {
+    "title": "Not at fault vehicle accident - can I refuse to allow the car to be written off?",
+    "url": "https://law.stackexchange.com/questions/102482/not-at-fault-vehicle-accident-can-i-refuse-to-allow-the-car-to-be-written-off"
+   }
+  ],
+  "crawl": {
+   "by_curl": [],
+   "pages": 348,
+   "characters": 1342436,
+   "sites": 5,
+   "seconds": 64,
+   "whole_page_used": 26,
+   "ended": "closespider_pagecount"
+  },
+  "seconds": 112,
+  "model": {
+   "calls": 30,
+   "in": 52628,
+   "out": 6837,
+   "failed": 0
+  }
+ }
+}

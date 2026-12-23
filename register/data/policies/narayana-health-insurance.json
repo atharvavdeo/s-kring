@@ -1,0 +1,844 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "NHIHLGP26042V022526",
+   "name": "Arya Group Health Insurance",
+   "insurer": "narayana-health-insurance",
+   "category": "group-health",
+   "page": "https://indiainsurances.com/policy/narayana-health-insurance/arya-group-health-insurance-nhihlgp26042v022526",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year / 2 years / 3 years",
+     "quote": "Policy Tenure | 1 year / 2 years / 3 years (basis option selection)",
+     "clause": "p. 37"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
+     "quote": "Within 24 hours from the date of emergency hospitalization required or before the Insured Person’s discharge from Hospital, whichever is earlier. ... At least 48 hours prior to admission in Hospital in case of a planned Hospitalization.",
+     "clause": "10.4, p. 22"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, ID proof, admission prescription, original itemised bills, receipts, discharge summary, investigation reports, OT notes or surgeon certificate, implant invoice, MLR/FIR if applicable, NEFT and cancelled cheque, KYC above Rs 1 Lakh, legal heir certificate if applicable, and any other relevant document",
+     "quote": "i) Duly Completed claim form ... ii) Photo Identity proof of the patient ... iii) Medical practitioner’s prescription advising admission ... iv) Original bills with itemized break-up ... v) Payment receipts ... vi) Discharge summary including complete medical history of the patient along with other ...",
+     "clause": "10.4, p. 22"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; 45 days if investigation is needed",
+     "quote": "The Company shall settle or reject a claim, as the case may be, within 15 days from the date of receipt of last necessary document. ... it shall initiate and complete such an investigation at the earliest in any case not later than 30 days from the date of receipt of last necessary document. In ...",
+     "clause": "11.1, p. 23; 11.3, p. 23",
+     "note": "For delay, the policy states interest at 2% above the bank rate."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED, specified disease/procedure and 30-day waiting periods, plus standard exclusions such as investigation, rest cure, obesity, change of gender, cosmetic surgery, adventure sports, breach of law, excluded providers, substance abuse, refractive error, sterility/infertility and maternity",
+     "quote": "• Pre-existing Disease (Code-Excl01) ... • Specific Disease/Procedure waiting period (Code-Excl02) ... • 30-Day Waiting Period (Code-Excl03) ... • Investigation & Evaluation (Code-Excl04) ... • Rest Cure, rehabilitation, and respite care (Code-Excl05) ... • Obesity/ Weight Control (Code-Excl06): ...",
+     "clause": "p. 32; Excl13, p. 32"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer Support, then grievance email, then Grievance Redressal Officer",
+     "quote": "Step 1: Call the Customer Support at +91 9821 034071 or email us at support@narayanahealth.insurance Senior citizens may call at 1800-203-0234 or email us at seniorcitizencare@narayanahealth.insurance for priority assistance. Step 2: If the issue is not resolved in Step 1 and the customer wants to ...",
+     "clause": "13.24, p. 29"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first Policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered. ... 30-Day Waiting Period (days) | Zero / 30 days (basis Underwriting Policy and selection of Optional ...",
+     "clause": "7.1.3, p. 16; Row 13, p. 37",
+     "note": "The policy schedule shows the 30-day waiting period can be Zero / 30 days basis underwriting policy and selection of ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer. ... Pre-existing Disease Waiting Period (years) | Zero / 1 Year / 2 ...",
+     "clause": "7.1.1, p. 15; Row 14, p. 37",
+     "note": "The policy schedule shows PED waiting period options of Zero / 1 Year / 2 Years / 3 Years basis underwriting policy and ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first Policy with us. ... Specific Disease / Procedure Waiting Period (years) | Zero / 1 Year / 2 Years (basis ...",
+     "clause": "7.1.2, p. 16; Row 15, p. 37",
+     "note": "The policy schedule shows specific disease/procedure waiting period options of Zero / 1 Year / 2 Years basis ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Listed illnesses and surgical procedures include pancreatitis, gall bladder diseases, cirrhosis, cataract/lens/retina disorders, perineal/perianal abscesses, osteoarthritis/osteoporosis, fibroids, non infective arthritis, urogenital calculus, stomach/duodenum ulcer, GERD, fissure/fistula/haemorrhoids, prostate hyperplasia, pilonidal sinus, benign tumours/cysts/nodules/polyps, PCOD, sinusitis/rhinitis, skin tumours, tonsillitis and listed surgeries such as hernia and varicose vein surgery",
+     "quote": "i) Pancreatitis ... ii) Diseases of gall bladder including cholecystitis ... iii) All forms of Cirrhosis ... iv) Cataract and other disorders of lens and Retina ... v) Perineal Abscesses ... vi) Osteoarthritis and osteoporosis ... vii) Fibroids (fibromyoma) ... viii) Non infective Arthritis ... ix) ...",
+     "clause": "7.1.2, p. 16"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "60 months",
+     "quote": "After completion of sixty (60) continuous months under this policy no look back would be applied. ... This period of 60 months is called the moratorium period. ... After the expiry of the Moratorium Period no claim under this policy shall be contestable except for proven fraud and permanent ...",
+     "clause": "9, p. 21",
+     "note": "The wording also states the 60 continuous months applies from the date of enhancement for enhanced limits."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Can port to other insurers with waiting-period credit",
+     "quote": "The Insured Person will have the option to port the Policy to other insurers as per extant Guidelines related to portability. ... at least 30 days before, but not earlier than 60 days from the policy renewal date as per IRDAI guidelines related to Portability. ... the proposed Insured Person will ...",
+     "clause": "13.14, p. 26"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Permanent exclusions include Excl04 to Excl18 and product-specific exclusions such as non-network treatment outside allowed scenarios, suicide/self-injury/substance-related treatment, RMO/surcharges/service charges, circumcision, conflict and disaster, external congenital anomaly, dental/oral treatment except accident, hormone replacement therapy, eyewear, ambulatory devices, STIs other than HIV/AIDS, sleep disorders, unrecognized physician or hospital, artificial life maintenance after brain de",
+     "quote": "• Investigation & Evaluation (Code-Excl04) ... • Rest Cure, rehabilitation, and respite care (Code-Excl05) ... • Obesity/ Weight Control (Code-Excl06): ... • Change-of-Gender treatments (Code-Excl07): ... • Cosmetic or Plastic Surgery (Code-Excl08) ... • Hazardous or Adventure sports (Code-Excl09) ...",
+     "clause": "p. 32; Excl12, p. 32; Excl13, p. 32; p. 32"
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "All medical treatment for the purpose of this insurance will have to be taken in India only.",
+     "clause": "13.8, p. 24"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The insured shall be allowed a period of thirty days from the date of receipt of the Policy to review the terms and conditions of the Policy, and to return the same if not acceptable.",
+     "clause": "13.18, p. 27",
+     "note": "Applies at inception of the policy and not on renewals or at the time of porting."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days for monthly mode",
+     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where premium payment mode is monthly and thirty days in all other cases. ... Options | Instalment Premium Option | Grace period applicable Option 1 | Multi-Year / Yearly | 30 days Option 2 | ...",
+     "clause": "2.1.15, p. 2; 13.23, p. 28",
+     "note": "For renewal, the renewal clause states the policy can be renewed within the Grace Period of 30 days to maintain ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Children: more than 3 months and less than 25 years; adults: 18 years and above",
+     "quote": "Insured Person's dependent children who are more than 3 months and less than 25 years of Age on the commencement of the Policy Period ... Adult means individuals with 18 years of age and above. Children must be a dependent of the primary proposer and 25 years of age.",
+     "clause": "2.2.8, p. 6; Row 4, p. 30",
+     "note": "Maximum adult entry age is not stated in the clauses provided."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Deferred Initial Health Check-up / Examination",
+     "quote": "Sn. | Optional Coverage (Hospitalization) | Coverage Criteria ... 1 | Deferred Initial Health Check-up / Examination | Yes (Medical and Lifestyle Information and Declaration at pre Policy Issuance with Health Check-Up / Examination post Policy Issuance), OR No (Health Check-Up exists in Advance or ...",
+     "clause": "p. 38; Row 1, p. 38"
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "No during renewal grace; yes if premium is paid in instalments",
+     "quote": "Coverage is not available during the grace period. ... If Premium is paid in instalments, then coverage will be available during the grace period also.",
+     "clause": "13.15, p. 27; 13.23, p. 28"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "No limit, at actuals at Verified Provider Network; Private Room at Non-Network",
+     "quote": "Room Rent Type and Limit | No limit, at actuals at Verified Provider Network, Private Room at Non-Network (for applicable cases of admission)",
+     "clause": "Row 3, p. 37"
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Excluded, except ectopic pregnancy and miscarriage due to accident",
+     "quote": "a) Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during Hospitalization) except ectopic pregnancy; b) Expenses towards miscarriage (unless due to an Accident) and lawful medical termination of pregnancy during the Policy Period.",
+     "clause": "7.1.18, p. 18"
+    },
+    "ped_cover_group": {
+     "label": "Pre-existing diseases",
+     "say": "Not day one by default; 36 months, with Zero / 1 Year / 2 Years / 3 Years variants",
+     "quote": "Expenses related to the treatment of a pre-existing disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer. ... Pre-existing Disease Waiting Period (years) | Zero / 1 Year / 2 ...",
+     "clause": "7.1.1, p. 15; Row 14, p. 37"
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Cashless at listed Verified Provider Network; non-network in specified cases",
+     "quote": "Cashless admission facility shall be extended to the Insured Person in case of at the listed Verified Provider Network in Annexure 2 for the coverage as defined under the Benefits in this document. ... Cashless admission facility shall be extended to the Insured Person in case of planned admissions ...",
+     "clause": "10.1, p. 21; 10.2, p. 21; 10.3, p. 22",
+     "note": "For non-network planned cases, the cited clause refers to Section 5(b) and 5(d); for emergency non-network cases, it ..."
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "Company/TPA (if applicable)",
+     "quote": "Notice with full particulars shall be sent to the Company/TPA (if applicable) as under: ... Any other relevant document required by Company/TPA for assessment of the claim",
+     "clause": "10.4, p. 22",
+     "note": "No specific third-party administrator is named in the clauses provided."
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, Family floater basis",
+     "quote": "Base Sum Insured for Hospitalization Cover: INR 25 Lacs / 50 Lacs / 1 Crore / Unlimited Individual / Multi-Individual/ Family floater basis with Sum Insured shared amongst all ... In case of Family Floater Policy, Sum Insured means the Sum Insured is shared amongst the primary insured and his/her ...",
+     "clause": "Row 4, p. 30; 2.2.28, p. 7"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/arya-group-health-insurance-nhihlgp26042v022526/document/12808"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Arya Group Health Insurance is a health indemnity group product with hospitalization cover in India. It offers Base Sum Insured options of INR 25 Lacs, INR 50 Lacs, INR 1 Crore or Unlimited, with policy tenure options of 1 year, 2 years or 3 years.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "NHIHLGP27046V042627",
+   "name": "Narayana Group Health Insurance",
+   "insurer": "narayana-health-insurance",
+   "category": "group-health",
+   "page": "https://indiainsurances.com/policy/narayana-health-insurance/narayana-group-health-insurance-nhihlgp27046v042627",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year; multi-year coverage up to a maximum of 3 Years",
+     "quote": "Policy Tenure | 1 year ... The Insured Person may choose to pay Premium for multi years for coverage upto a maximum of 3 Years.",
+     "clause": "p. 68; 14.16, p. 49",
+     "note": "The multi-year premium clause appears under general terms for non-employer-employee group type."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
+     "quote": "Notice with full particulars shall be sent to the Company/TPA (if applicable) as under: i) Within 24 hours from the date of emergency hospitalization required or before the Insured Person’s discharge from Hospital, whichever is earlier. ii) At least 48 hours prior to admission in Hospital in case ...",
+     "clause": "10.4, p. 44"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, ID proof, prescription advising admission, bills, receipts, discharge summary, investigation reports, surgery notes, implant invoice, MLR/FIR, NEFT and cancelled cheque, KYC above Rs 1 Lakh, legal heir certificate and any other relevant document",
+     "quote": "The reimbursement claim is to be supported with the following documents and submitted within the prescribed time limit. i) Duly Completed claim form ii) Photo Identity proof of the patient iii) Medical practitioner’s prescription advising admission iv) Original bills with itemized break-up v) ...",
+     "clause": "10.4, p. 44"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from last necessary document; investigation cases within 45 days",
+     "quote": "The Company shall settle or reject a claim, as the case may be, within 15 days from the date of receipt of last necessary document. ... where the circumstances of a claim warrant an investigation in the opinion of the Company, it shall initiate and complete such an investigation at the earliest in ...",
+     "clause": "11.1, p. 46; 11.3, p. 46; 11.4, p. 46"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED, specified disease/procedure and 30-day waiting exclusions, plus investigation, rest cure, obesity, change-of-gender, cosmetic surgery, hazardous sports, breach of law, excluded providers, substance abuse, health hydros, refractive error, infertility and maternity exclusions",
+     "quote": "Standard Exclusions (applicable to Health Insurance indemnity coverage and Hospital Daily Cash) a. Pre-existing Disease (Code-Excl01) b. Specific Disease/Procedure waiting period (Code- Excl02) c. 30-Day Waiting Period (Code-Excl03) d. Investigation & Evaluation (Code-Excl04) e. Rest Cure, ...",
+     "clause": "p. 59"
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer Support, then grievance@narayanahealth.insurance, then Grievance Redressal Officer at gro@narayanahealth.insurance",
+     "quote": "Step 1: Call the Customer Support at +91 9821 034071 or email us at support@narayanahealth.insurance Senior citizens may call at 1800-203-0234 or email us at seniorcitizencare@narayanahealth.insurance for priority assistance. Step 2: If the issue is not resolved in Step 1 and the customer wants to ...",
+     "clause": "14.24, p. 51"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first Policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered. ... On availing this option, 30-Day Waiting Period listed under Section 8.1.3. shall stand modified to ...",
+     "clause": "8.1.3, p. 39; 4.1, p. 17",
+     "note": "Accident claims are excepted if covered. The 30-Day Waiting Period Modification Option can change this to the period ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer. ... On availing this option, Waiting Period listed under Section 8.1.1 ...",
+     "clause": "8.1.1, p. 38; 4.3, p. 17",
+     "note": "Pre-Existing Waiting Period Modification Option can change the waiting period from 3 years to the period mentioned in ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first Policy with us. ... On availing this option, Specific Disease / Procedure Waiting Period listed under ...",
+     "clause": "8.1.2, p. 38; 4.2, p. 17",
+     "note": "This exclusion does not apply to claims arising due to an Accident. The Specific Diseases / Procedures Waiting Period ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Listed illnesses and surgical procedures include pancreatitis, gall bladder disease, cirrhosis, cataract, osteoarthritis, fibroids, kidney/urinary stones, GERD, fissure/fistula, prostate hyperplasia, sinusitis/rhinitis, tonsillitis, hernia, D&C, disc surgery, genito-urinary surgery, varicose vein surgery and prostate surgery",
+     "quote": "List of specific diseases/procedures is provided below: Illnesses i) Pancreatitis ii) Diseases of gall bladder including cholecystitis iii) All forms of Cirrhosis iv) Cataract and other disorders of lens and Retina v) Perineal Abscesses vi) Osteoarthritis and osteoporosis vii) Fibroids (fibromyoma) ...",
+     "clause": "8.1.2, p. 38"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "Five continuous Years",
+     "quote": "After completion of Five continuous Year of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud. This period of Five continuous ...",
+     "clause": "9, p. 43",
+     "note": "Applies including portability and migration; for enhanced sum insured, the period applies from the date of enhancement ..."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Can port to other insurers; apply at least 30 days before and not earlier than 60 days from renewal; waiting-period credit is given",
+     "quote": "The Insured Person will have the option to port the Policy to other insurers as per extant Guidelines related to portability. The Insured Person will have the option to port the Policy to other insurers by applying to such Insurer to port the entire policy along with all the members of the family, ...",
+     "clause": "14.14, p. 48; 14.14(a), p. 49"
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "Employer group pricing reviewed annually on experience basis; renewal is not denied because of claims",
+     "quote": "a) Renewal shall not be denied on the ground that the insured had made a claim or claims in the preceding policy years. ... i) The premium rates or loadings for the product would not be changed without approval from Authority. However the performance of the product will be reviewed annually and ...",
+     "clause": "14.15, p. 49; 15.15(i), p. 54",
+     "note": "The experience-basis pricing clause is under employer-employee group terms; the document does not state an individual ..."
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Investigation & Evaluation (Code-Excl04); Rest Cure, rehabilitation, and respite care (Code-Excl05); Obesity/ Weight Control (Code-Excl06); Change-of-Gender treatments (Code-Excl07); Cosmetic or Plastic Surgery (Code-Excl08); Hazardous or Adventure sports (Code-Excl09); Breach of law (Code-Excl10); Excluded Providers (Code-Excl11); Treatment for, alcoholism, drug or substance abuse or any addictive condition and consequences thereof (Code-Excl12); Treatments received in heath hydros, nature cure",
+     "quote": "d. Investigation & Evaluation (Code-Excl04) e. Rest Cure, rehabilitation, and respite care (Code- Excl05) f. Obesity/ Weight Control (Code-Excl06): g. Change-of-Gender treatments (Code-Excl07): h. Cosmetic or Plastic Surgery (Code-Excl08) i. Hazardous or Adventure sports (Code-Excl09) j. Breach of ...",
+     "clause": "p. 59",
+     "note": "Excl01 to Excl03 are waiting periods and are not included here. The cited clause also refers to Section 8.2, Section ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "All medical treatment for the purpose of this insurance will have to be taken in India only.",
+     "clause": "14.8, p. 47"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "thirty days",
+     "quote": "The insured shall be allowed a period of thirty days from the date of receipt of the Policy to review the terms and conditions of the Policy, and to return the same if not acceptable.",
+     "clause": "14.18, p. 50",
+     "note": "Applicable at inception of the Policy, not on renewals or at the time of porting."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days for Monthly",
+     "quote": "Options | Instalment Premium Option | Grace period applicable Option 1 | Multi-Year / Yearly | 30 days Option 2 | Half-yearly | 30 days Option 3 | Quarterly | 30 days Option 4 | Monthly | 15 days",
+     "clause": "14.23, p. 51",
+     "note": "For instalment premium, coverage is available during the grace period. The renewal clause also says coverage is not ..."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Optional hospitalization covers, deductibles/co-pay/buffer, domiciliary/terrorism/refractive/capping/bereavement covers and optional base covers such as PA, TTD, hospital daily cash, loss of income, child education, mortal remains, funeral, emergency medical expenses, compassionate visit, convalescence, burns and broken bones",
+     "quote": "All coverages under Section 4. ‘Optional Coverage (Hospitalization)’ are optional in nature. ... On availing this option, 30-Day Waiting Period listed under Section 8.1.3. shall stand modified ... On availing this option, Specific Disease / Procedure Waiting Period listed under Section 8.1.2 shall ...",
+     "clause": "4, p. 17; 4.1, p. 17; 4.2, p. 17; 4.3, p. 17; 4.4, p. 17; 4.",
+     "note": "Optional base covers are additionally listed in the CIS as Personal Accident Benefit, Temporary Total Disablement, Post ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Available during grace for instalment premiums; not available for renewal/non-instalment unpaid period",
+     "quote": "2 If Premium is paid in instalments, then coverage will be available during the grace period also. ... At the end of the Policy Period, the policy shall terminate and can be renewed within the Grace Period of 30 days to maintain continuity of benefits without Break in Policy. Coverage is not ...",
+     "clause": "14.23, p. 51; 14.15, p. 49"
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Excluded unless optional Maternity Benefit is opted; if opted, covered up to the schedule limit with schedule-specified waiting period",
+     "quote": "Maternity (Code-Excl18) ... Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during Hospitalization) except ectopic pregnancy; ... On availing this option, we will indemnify Maternity Expenses incurred by the Insured Person under ...",
+     "clause": "8.1.18, p. 41; 8.1.18(a), p. 41; 4.10, p. 19",
+     "note": "Maternity Benefit is optional and supersedes Excl18 only to the extent of coverage provided under that benefit."
+    },
+    "ped_cover_group": {
+     "label": "Pre-existing diseases",
+     "say": "Not from day one by default; 36 months unless modified",
+     "quote": "Expenses related to the treatment of a pre-existing disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer. ... On availing this option, Waiting Period listed under Section 8.1.1 ...",
+     "clause": "8.1.1, p. 38; 4.3, p. 17"
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Cashless at listed Network Providers; possible for eligible non-network planned/emergency cases subject to arrangements",
+     "quote": "Cashless admission facility shall be extended to the Insured Person in case of at the listed Network Provider for the coverage as defined under the Benefits in this document. ... Cashless admission facility shall be extended to the Insured Person in case of planned admissions in such cases. ... We ...",
+     "clause": "10.1, p. 43; 10.2, p. 44; 10.3, p. 44",
+     "note": "For network cashless pre-authorization, the insured must produce Digital Health Card or Certificate of Insurance or ..."
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes",
+     "quote": "Family Floater Policy means a Policy described as such in the Policy Schedule where the family members (two or more) named in the Policy Schedule are insured under this Policy. ... In case of Family Floater Policy, Sum Insured means the Sum Insured is shared amongst the primary insured and his/her ...",
+     "clause": "2.2.11, p. 6; 2.2.32, p. 7"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/narayana-group-health-insurance-nhihlgp27046v042627/document/12809"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Narayana Group Health Insurance is a group health indemnity product with base hospitalization cover in India and optional hospitalization, personal accident and other benefit covers. The base sum insured range is INR 50,000 to INR 1 Crore, and base waiting periods are 30 days for illnesses, 36 months for pre-existing diseases and 24 months for specified diseases unless modified as allowed by the policy.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "NHIHLIP27047V022627",
+   "name": "Arya Health Insurance",
+   "insurer": "narayana-health-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/narayana-health-insurance/arya-health-insurance-nhihlip27047v022627",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Plan 1 (Arya) and Plan 2 (Arya Plus)",
+     "quote": "PRODUCT BENEFITS | Plan 1 (Arya) - Arya (Access to ...",
+     "clause": "Annexure 1, p. 53"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year / 2 years / 3 years",
+     "quote": "Policy Tenure | 1 year / 2 years / 3 years (basis option ...",
+     "clause": "p. 53"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge; planned: at least 48 hours before admission",
+     "quote": "i) Within 24 hours from the date of emergency ...",
+     "clause": "10.5, p. 34",
+     "note": "At Preferred and Verified Provider Network, no intimation ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, ID proof, admission prescription, itemised original bills, receipts, discharge summary, investigation reports, surgery notes where applicable, implant invoice, MLR/FIR where applicable, NEFT/cancelled cheque, KYC above Rs 1 Lakh, legal heir certificate where applicable, and any other relevant document",
+     "quote": "i) Duly Completed claim form ii) Photo Identity proof of ...",
+     "clause": "10.5, p. 34"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from receipt of intimation; reimbursement processing within 15 days from receipt of request",
+     "quote": "The Company shall settle or reject a claim, as the case may ...",
+     "clause": "11.1, p. 35; 10.5, p. 34",
+     "note": "For cashless claims, the policy also states one hour for ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED waiting period, specified disease/procedure waiting period, 30-day waiting period, investigation and evaluation, rest cure/rehabilitation/respite care, change of gender, cosmetic surgery, hazardous sports, breach of law, excluded providers, substance abuse, sterility/infertility, maternity, OPD except Value Added Services, and non-medical expenses unless covered",
+     "quote": "7.1.1 Pre-existing Disease (Code-Excl01) ... 7.1.2 ...",
+     "clause": "7.1.1, p. 27; 7.1.2, p. 27; 7.1.3, p. 28; 7.1.4, p. 28; 7.1."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer Support → grievance@narayanahealth.insurance → Grievance Redressal Officer → Bima Bharosa / Insurance Ombudsman",
+     "quote": "Step 1: Call the Customer Support at +91 9821 034071 or ...",
+     "clause": "13.24, p. 40"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 ...",
+     "clause": "7.1.3, p. 28; Row 13, p. 53",
+     "note": "May be Zero or 30 days based on underwriting policy and ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing disease ...",
+     "clause": "7.1.1, p. 27; Row 14, p. 54",
+     "note": "May be Zero / 1 Year / 2 Years / 3 Years based on ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of the listed Conditions, ...",
+     "clause": "7.1.2, p. 27; Row 15, p. 54",
+     "note": "May be Zero / 1 Year / 2 Years based on underwriting policy ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Listed illnesses and surgeries include pancreatitis, gall bladder disease, cirrhosis, cataract/lens/retina disorders, abscesses, osteoarthritis/osteoporosis, fibroids, non-infective arthritis, stones, ulcers, GERD, haemorrhoids/fissure/fistula, benign prostate hyperplasia, benign tumours/cysts/nodules/polyps, PCOD, sinusitis/rhinitis, skin tumours, tonsillitis, hernia and listed ENT, gynaecology, urogenital, disc, varicose vein and prostate surgeries",
+     "quote": "Illnesses i) Pancreatitis ii) Diseases of gall bladder ...",
+     "clause": "7.1.2, p. 27"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "Five continuous years",
+     "quote": "After completion of Five continuous years under this policy ...",
+     "clause": "9, p. 32",
+     "note": "After expiry, no claim is contestable except proven fraud ..."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Can port to other insurers with continuity credit for waiting periods",
+     "quote": "The Insured Person will have the option to port the Policy ...",
+     "clause": "13.14, p. 38; 13.14(a), p. 38"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Permanent exclusions include Excl04 to Excl18 and product-specific exclusions such as external congenital anomaly, dental/oral treatment except accident, hormone replacement therapy, sleep disorders, acupressure/acupuncture/magnetic therapies, and OPD except Value Added Services",
+     "quote": "7.1.4 Investigation & Evaluation (Code-Excl04) ... 7.1.5 ...",
+     "clause": "7.1.4, p. 28; 7.1.5, p. 28; 7.1.6, p. 28; 7.1.7, p. 29; 7.1.",
+     "note": "Excl01 to Excl03 are waiting-period exclusions and are not ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only; optional Global Health Cover for emergency treatment outside India",
+     "quote": "All medical treatment for the purpose of this insurance ...",
+     "clause": "13.8, p. 36; 4.2, p. 17",
+     "note": "Global Health Cover is optional and subject to its own ..."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "thirty days",
+     "quote": "The insured shall be allowed a period of thirty days from ...",
+     "clause": "13.18, p. 39",
+     "note": "Applicable at inception of the policy and not on renewals ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days for monthly mode",
+     "quote": "Options | Instalment Premium Option | Grace period ...",
+     "clause": "13.23, p. 40",
+     "note": "Monthly instalment premium option has a 15-day grace ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Principal beneficiary: from 18 years; dependent children: 3 months to 25 years",
+     "quote": "The entry ages for the principal beneficiary of Certificate ...",
+     "clause": "2, p. 1",
+     "note": "From the prospectus; the policy wording did not state the ..."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Deferred Initial Health Check-up / Examination, Global Health Cover, AccumulatePlus, Revive, Access to Other Provider Network, Enhance Post-Hospitalization Expenses, Non-Medical Expenses Cover and Personal Accident",
+     "quote": "1 | Deferred Initial Health Check-up / Examination | ...",
+     "clause": "Row 1, p. 54; Row 2, p. 54; Row 3, p. 54; Row 4, p. 55; Row ",
+     "note": "Some benefits are in-built or not covered depending on the ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Coverage available during the grace period",
+     "quote": "2 If Premium is paid in instalments, then coverage will be ...",
+     "clause": "13.23, p. 40; 13.15, p. 39"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "Preferred/Verified Provider Network: at actuals; Other/eligible Non-Network: base private room",
+     "quote": "3 | Room Rent Type and Limit | Preferred Provider Network – ...",
+     "clause": "Row 3, p. 53",
+     "note": "Plan 1 has no planned access to Other Provider Network ..."
+    },
+    "room_category": {
+     "label": "Room category allowed",
+     "say": "Any room category at Preferred/Verified; Private Room/base private room at Other/eligible Non-Network",
+     "quote": "a) any Room Category subject to availability at actuals at ...",
+     "clause": "3.1(a), p. 9; 3.1(b), p. 9; 3.1(c), p. 9"
+    },
+    "icu_limit": {
+     "label": "ICU limit",
+     "say": "Covered under inpatient care; no separate ICU limit stated",
+     "quote": "The Medical Expenses incurred are Reasonable and Customary ...",
+     "clause": "3.1(b), p. 9; 3.1(c), p. 9"
+    },
+    "proportionate_deduction": {
+     "label": "Proportionate deduction",
+     "say": "Yes, for higher-than-Private Room at Other/eligible Non-Network providers; not where differential billing is not used",
+     "quote": "If the Insured Person chooses to get admitted in higher ...",
+     "clause": "3.1(c), p. 9; 3.1(d), p. 10"
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "No co-pay except non-intimation co-pay of 30%, 15%, 20% or 10% in specified provider/intimation cases",
+     "quote": "For all types of benefits and its coverage under this ...",
+     "clause": "p. 25; 6(a), p. 25; 6(b), p. 25; 6(c), p. 26"
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "Aggregate deductible: Nil / INR 25,000 / INR 50,000 / INR 1,00,000 / INR 2,00,000 / INR 3,00,000 / INR 4,00,000 / INR 5,00,000",
+     "quote": "The Insured Person shall bear an amount equal to the ...",
+     "clause": "3.16, p. 14; Row 2, p. 53",
+     "note": "Aggregate Deductible is on an annual aggregate basis and ..."
+    },
+    "disease_sublimits": {
+     "label": "Disease or procedure sub-limits",
+     "say": "Surrogate Mother hospitalization: INR 5 Lacs; Oocyte Donor hospitalization: INR 5 Lacs",
+     "quote": "18 | In-patient Hospitalization of Surrogate Mother | Upto ...",
+     "clause": "Row 18, p. 54; Row 19, p. 54"
+    },
+    "pre_hospitalisation": {
+     "label": "Pre-hospitalisation cover",
+     "say": "60 days",
+     "quote": "We will not be liable to pay Pre-hospitalization Medical ...",
+     "clause": "3.2(b), p. 10",
+     "note": "Pre-hospitalization expenses are on reimbursement basis ..."
+    },
+    "post_hospitalisation": {
+     "label": "Post-hospitalisation cover",
+     "say": "180 days",
+     "quote": "5 | Post-hospitalization Expenses | Preferred Provider ...",
+     "clause": "Row 5, p. 53",
+     "note": "Plan 2 shows Other Provider Network at 90 days. Section 3.3 ..."
+    },
+    "day_care": {
+     "label": "Day-care treatments",
+     "say": "Covered; all listed in Annexure 3, but not limited to the list",
+     "quote": "The Medical Expenses incurred are Reasonable and Customary ...",
+     "clause": "3.3(b), p. 11; 3.3(c), p. 11; 3.3(d), p. 11"
+    },
+    "domiciliary": {
+     "label": "Treatment at home",
+     "say": "Covered at Preferred Provider Network only when the patient cannot be moved/admitted or no hospital room is available",
+     "quote": "The Company shall indemnify the Medical Expenses incurred ...",
+     "clause": "3.8, p. 12",
+     "note": "The policy lists excluded conditions for domiciliary ..."
+    },
+    "ayush": {
+     "label": "AYUSH treatment",
+     "say": "Covered up to Sum Insured in a recognized AYUSH Hospital",
+     "quote": "We will indemnify the Medical Expenses incurred on the ...",
+     "clause": "3.10, p. 13"
+    },
+    "modern_treatments": {
+     "label": "Modern treatments",
+     "say": "Covered as inpatient or day care, including robotic surgeries, oral chemotherapy, immunotherapy and listed modern treatments",
+     "quote": "The following procedures / treatments will be covered ...",
+     "clause": "3.11, p. 13"
+    },
+    "organ_donor": {
+     "label": "Organ donor expenses",
+     "say": "Covered for living organ donor inpatient harvesting expenses",
+     "quote": "We will indemnify the Medical Expenses incurred for a ...",
+     "clause": "3.5, p. 11",
+     "note": "Donor pre- and post-hospitalization, screening not during ..."
+    },
+    "ambulance": {
+     "label": "Ambulance cover",
+     "say": "Road ambulance covered up to policy schedule; emergency air ambulance covered up to Sum Insured, subject to conditions",
+     "quote": "We will indemnify the Reasonable and Customary Charges for ...",
+     "clause": "3.6, p. 11; 3.6(e), p. 12; 3.7, p. 12"
+    },
+    "restoration": {
+     "label": "Restoration of sum insured",
+     "say": "Optional Revive: restores up to Base Sum Insured for subsequent claims, unlimited times per policy year",
+     "quote": "In the event of complete or partial utilization of the Base ...",
+     "clause": "4.4, p. 18",
+     "note": "Annexure 1 shows Revive as Optional Yes / No, and if yes ..."
+    },
+    "consumables": {
+     "label": "Consumables and non-medical items",
+     "say": "Consumables covered under inpatient expenses; List-I non-medical expenses covered only if Non-Medical Expenses Cover is opted or in-built",
+     "quote": "vi. Intravenous fluids, blood transfusion, injection ...",
+     "clause": "3.1(c), p. 9; 3.12, p. 13; 4.8, p. 19"
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Maternity excluded; surrogate mother complications covered up to INR 5 Lac",
+     "quote": "• Maternity (Code-Excl18) Please note: In-Patient ...",
+     "clause": "p. 44; p. 48",
+     "note": "The cited wording does not state a separate maternity ..."
+    },
+    "newborn": {
+     "label": "Newborn baby cover",
+     "say": "No newborn delivery cover stated; newborn delivery expenses are excluded",
+     "quote": "Any expenses incurred on delivery of the newborn (either ...",
+     "clause": "3.14, p. 14; 3.15, p. 14"
+    },
+    "health_checkup": {
+     "label": "Health check-up",
+     "say": "One annual Base Package for insured persons aged 18 years or above",
+     "quote": "The Insured Person is eligible for an annual health checkup ...",
+     "clause": "3.9, p. 13; 3.9(a), p. 13; 3.9(c), p. 13",
+     "note": "Any unutilized Health checkup cannot be carried forward to ..."
+    },
+    "opd": {
+     "label": "Out-patient (OPD) cover",
+     "say": "OPD not reimbursed except Value Added Services discounts",
+     "quote": "Any expenses incurred on Out Patient treatment, except ...",
+     "clause": "7.2.19, p. 32; 8, p. 32"
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Cashless at Preferred/Verified networks; Other Provider Network if opted/in-built; eligible Non-Network cases subject to conditions",
+     "quote": "Cashless admission facility shall be extended to the ...",
+     "clause": "10.1, p. 33; 10.2, p. 33; Section 5, p. 33; 10.4, p. 34"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "Company/TPA (if applicable)",
+     "quote": "Notice with full particulars shall be sent to the ...",
+     "clause": "10.5, p. 34"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, Family Floater Policy available",
+     "quote": "Family Floater Policy means a Policy described as such in ...",
+     "clause": "2.2.8, p. 6; 2.2.28, p. 7"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/arya-health-insurance-nhihlip27047v022627/document/12806"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/arya-health-insurance-nhihlip27047v022627/document/12804"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/arya-health-insurance-nhihlip27047v022627/document/12803"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/arya-health-insurance-nhihlip27047v022627/document/12807"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Arya Health Insurance is a health indemnity policy with Plan 1 (Arya) and Plan 2 (Arya Plus), offered with base sum insured options of INR 25 Lacs, INR 50 Lacs, INR 1 Crore or Unlimited. It covers hospitalization mainly through Preferred and Verified Provider Networks, with Arya Plus adding Other Provider Network access, and has 60 days pre-hospitalization and up to 180 days post-hospitalization cover subject to plan and provider conditions.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "NHIHLIP27049V072627",
+   "name": "Narayana Aditi",
+   "insurer": "narayana-health-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/narayana-health-insurance/narayana-aditi-nhihlip27049v072627",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "Plan 1, Plan 2, Plus, Prime, Aadi and Aadi Plus",
+     "quote": "Plan 1 | Plan 2 | Plus | Prime | Aadi | Aadi Plus",
+     "clause": "p. 56"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1 year / 2 years / 3 years",
+     "quote": "Policy Tenure | 1 year / 2 years / 3 years (basis option selection) | 1 year / 2 years / 3 years (basis option selection) | 1 year / 2 years / 3 years (basis option selection) | 1 year / 2 years / 3 years (basis option selection) | 1 year / 2 years / 3 years (basis option selection) | 1 year / 2 ...",
+     "clause": "p. 56"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge; planned: at least 48 hours before admission",
+     "quote": "Notice with full particulars shall be sent to the Company/TPA (if applicable) as under: i) Within 24 hours from the date of emergency hospitalization required or before the Insured Person’s discharge from Hospital, whichever is earlier. ii) At least 48 hours prior to admission in Hospital in case ...",
+     "clause": "p. 37",
+     "note": "For Other Provider Network and eligible non-network cases, the wording also states 48-hours prior intimation for ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, patient photo ID, admission prescription, original itemized bills, receipts, discharge summary, diagnostic reports, OT notes/surgeon certificate, implant sticker/invoice, MLR/FIR if applicable, NEFT and cancelled cheque, proposer KYC, legal heir/succession certificate if applicable, and any other relevant document",
+     "quote": "i) Duly Completed claim form ii) Photo Identity proof of the patient iii) Medical practitioner’s prescription advising admission iv) Original bills with itemized break-up v) Payment receipts vi) Discharge summary including complete medical history of the patient along with other details. vii) ...",
+     "clause": "p. 37"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Settle or reject within 15 days from receipt of intimation",
+     "quote": "The Company shall settle or reject a claim, as the case may be, within 15 days from the date of receipt of intimation. ... The claim will be processed within 15 days from the date of receipt of request from Insured member by Us.",
+     "clause": "12.1, p. 38; p. 37",
+     "note": "If payment is delayed, the policy says interest is payable from receipt of intimation to payment at 2% above the bank ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Pre-existing Disease; Specific Disease/Procedure waiting period; 30-Day Waiting Period; standard exclusions including Investigation & Evaluation, Rest Cure, Obesity/Weight Control, Change-of-Gender treatments, Cosmetic or Plastic Surgery, Hazardous sports, Breach of law, Excluded Providers, substance abuse, Sterility/Infertility and Maternity; Global Health Cover: Any Planned treatments",
+     "quote": "Standard Exclusions • Pre-existing Disease (Code-Excl01) • Specific Disease/Procedure waiting period (Code-Excl02) • 30-Day Waiting Period (Code-Excl03) • Investigation & Evaluation (Code-Excl04) • Rest Cure, rehabilitation, and respite care (Code-Excl05) • Obesity/ Weight Control (Code-Excl06): • ...",
+     "clause": "p. 47; p. 50",
+     "note": "The listed Global Health Cover exclusion applies to Global Health Cover (Emergency Treatments Only)."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer Support → grievance@narayanahealth.insurance → Grievance Redressal Officer at gro@narayanahealth.insurance → Bima Bharosa or Insurance Ombudsman",
+     "quote": "Step 1: Call the Customer Support at +91 9821 034071 or email us at support@narayanahealth.insurance ... Step 2: If the issue is not resolved in Step 1 and the customer wants to make a further suggestion or a complaint, they can email us at grievance@narayanahealth.insurance Step 3: If the customer ...",
+     "clause": "14.24, p. 44",
+     "note": "Senior citizens are given separate priority assistance contact details in Step 1."
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first Policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered. ... 30-Day Waiting Period (Excl-03) shall be subject to change from 30 days to nil, or remain the same ...",
+     "clause": "8.1.3, p. 30; 4.1(c), p. 14; 4.1(c), p. 15",
+     "note": "For certain health-check options and underwriting outcomes, the 30-Day Waiting Period may become nil or not applicable ..."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a pre-existing disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first policy with insurer. ... there may be exclusions concerning Pre-existing diseases for the ...",
+     "clause": "8.1.1, p. 29; 4.1(a)(ii), p. 14",
+     "note": "Under health checkup / medical examination outcomes, pre-existing disease exclusions may range from 0 year to a maximum ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first Policy with us. ... Specific Disease / Procedure Waiting Period (Excl-02) shall be subject to change from ...",
+     "clause": "8.1.2, p. 30; 4.1(b), p. 14; 4.1(b), p. 15",
+     "note": "The waiting period may change to 12 months or nil, or be not applicable, depending on health checkup option and ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Listed illnesses and procedures include pancreatitis, gall bladder disease, cirrhosis, cataract, arthritis, urogenital calculus, GERD, piles/fissure/fistula, prostate hyperplasia, benign tumours, PCOD, sinusitis/rhinitis, tonsillitis, hernia, D&C, varicose vein surgery and prostate surgery.",
+     "quote": "List of specific diseases/procedures is provided below: Illnesses i) Pancreatitis ii) Diseases of gall bladder including cholecystitis iii) All forms of Cirrhosis iv) Cataract and other disorders of lens and Retina v) Perineal Abscesses vi) Osteoarthritis and osteoporosis vii) Fibroids (fibromyoma) ...",
+     "clause": "8.1.2, p. 30"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "Five continuous years",
+     "quote": "After completion of Five continuous years under this policy no look back would be applied. ... This period of Five years is called the moratorium period. ... After the expiry of the Moratorium Period no claim under this policy shall be contestable except for proven fraud and permanent exclusions ...",
+     "clause": "10, p. 35",
+     "note": "The policy wording also says Five continuous years applies from the date of enhancement for enhanced sums insured."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Yes, port to another insurer with accrued waiting-period credits",
+     "quote": "The Insured Person will have the option to port the Policy to other insurers as per extant Guidelines related to portability. ... at least 30 days before, but not earlier than 60 days from the policy renewal date ... The waiting periods specified in Pre-existing Diseases Excl01 (Section 8.1.1), ...",
+     "clause": "14.14, p. 41; 14.14(a), p. 41",
+     "note": "Portability benefit is offered to the extent of previous sum insured and accrued bonus as part of the base sum insured, ..."
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Excl04 to Excl18, plus Global Health Cover exclusions such as Any Planned treatments, medical treatment taken outside India if that is a reason for the journey, and Oncological (Cancer) diseases",
+     "quote": "Investigation & Evaluation (Code-Excl04) • Rest Cure, rehabilitation, and respite care (Code-Excl05) • Obesity/ Weight Control (Code-Excl06): • Change-of-Gender treatments (Code-Excl07): • Cosmetic or Plastic Surgery (Code-Excl08) • Hazardous or Adventure sports (Code-Excl09) • Breach of law ...",
+     "clause": "p. 47; p. 50",
+     "note": "Excl17 and Excl18 have exceptions for specified oocyte donor and surrogate mother hospitalization claims. The ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only, unless otherwise specified for specific benefits",
+     "quote": "All medical treatment for the purpose of this insurance will have to be taken in India only. ... Geographical Coverage | India only, unless other specified otherwise for Specific Benefit(s) | India only, unless other specified otherwise for Specific Benefit(s) | India only, unless other specified ...",
+     "clause": "14.8, p. 39; p. 56",
+     "note": "Global Health Cover is an optional cover for emergency medical expenses diagnosed and incurred outside India."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "thirty days",
+     "quote": "The insured shall be allowed a period of thirty days from the date of receipt of the Policy to review the terms and conditions of the Policy, and to return the same if not acceptable.",
+     "clause": "14.18, p. 42",
+     "note": "Free look applies at policy inception and not on renewals or at the time of porting."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days; 15 days for monthly mode",
+     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where premium payment mode is monthly and thirty days in all other cases. ... Options | Instalment Premium Option | Grace period applicable Option 1 | Multi-Year / Yearly | 30 days Option 2 | ...",
+     "clause": "2.1.19, p. 3; 14.23, p. 43",
+     "note": "For monthly premium mode the grace period is 15 days; for multi-year/yearly, half-yearly and quarterly it is 30 days."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Principal: from 18 years; dependent children: 3 months to 25 years",
+     "quote": "The entry ages for the principal beneficiary of Certificate of Insurance is from 18 years (last birthday). The range of entry ages for dependent children are from 3 months to 25 years.",
+     "clause": "2(c), p. 1",
+     "note": "Adult maximum entry age is not stated in the cited eligibility clause."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Optional covers include domiciliary hospitalization, global emergency cover, room category modification, non-medical expenses cover, emergency air ambulance, AccumulatePlus, Revive, daily deductible, enhanced provider access, personal accident, child education, repatriation, funeral expenses, hospital daily cash and waiver of aggregate deductible",
+     "quote": "The Covers listed below are optional covers. An optional cover is applicable to an Insured Person only if it is specified in the Policy Schedule to be in force for that Insured Person ... Domiciliary Hospitalizatio n | Optional | Optional ... Global Health Cover (Emergency Only) | Not covered | Not ...",
+     "clause": "4, p. 14; p. 57; p. 61; 5.3, p. 25; 4.5, p. 17",
+     "note": "Availability differs by plan, and some benefits are inbuilt in some plans rather than optional. The schedule says ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Coverage shall be available during the grace period",
+     "quote": "At the end of the Policy Period, the policy shall terminate and can be renewed within the Grace Period of 30 days to maintain continuity of benefits without Break in Policy. Coverage shall be available during the grace period. ... If Premium is paid in instalments, then coverage will be available ...",
+     "clause": "14.15, p. 42; 14.23, p. 43; 2.1.19, p. 3",
+     "note": "There is an internal wording note saying that for non-instalment premium payment, coverage shall not be available for ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/narayana-aditi-nhihlip27049v072627/document/12802"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/narayana-aditi-nhihlip27049v072627/document/12801"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/narayana-aditi-nhihlip27049v072627/document/12799"
+    },
+    {
+     "kind": "brochure",
+     "url": "https://indiainsurances.com/policy/narayana-health-insurance/narayana-aditi-nhihlip27049v072627/document/12800"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "Narayana Aditi is a health insurance indemnity policy with plan variants Plan 1, Plan 2, Plus, Prime, Aadi and Aadi Plus. It offers base hospitalization sum insured options from INR 5 Lac to INR 1 Crore, policy tenure choices of 1, 2 or 3 years, and medical treatment in India unless a specific benefit says otherwise.",
+   "checked": "2026-12-23"
+  }
+ ]
+}

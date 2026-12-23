@@ -1,0 +1,1003 @@
+{
+ "credit": {
+  "name": "IndiaInsurances",
+  "url": "https://indiainsurances.com",
+  "terms": "https://indiainsurances.com/terms"
+ },
+ "policies": [
+  {
+   "uin": "PRUHLGP27037V012627",
+   "name": "PRUHealth Group",
+   "insurer": "prudential-hcl-health-insurance",
+   "category": "group-health",
+   "page": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-group-pruhlgp27037v012627",
+   "read": "once",
+   "facts": {
+    "policy_term": {
+     "label": "Policy term",
+     "say": "Under 1 year, 1 year or multi-year, as set in the schedule",
+     "quote": "except for those policies with tenure of less than a year. ... refund proportionate premium for unexpired Policy Period/Coverage Period , if the term of Policy up to one year ... in respect of policies with term more than 1 year",
+     "clause": "6.1.1, p. 37; 6.1.2(i), p. 37; 6.1.2(ii), p. 37",
+     "note": "The policy period is the one in the schedule or certificate; the longest term is not printed."
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 24 hours of emergency admission; 48 hours before planned admission",
+     "quote": "a) Within 24 hours from the date of Emergency Hospitalization required or before the Insured Person 's discharge from Hospital, whichever is earlier. ... b) At least 48 hours prior to admission in Hospital in case of a planned Hospitalization.",
+     "clause": "6.2.7(a), p. 42; 6.2.7(b), p. 42",
+     "note": "Reimbursement claims for hospitalisation, day care or pre-hospitalisation are due within 30 days of discharge, ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Discharge summary, original bills and receipts, investigation reports, pharmacy bills, KYC and bank details",
+     "quote": "DischargeSummary | No | Mandatory ... OriginalHospitalFinalBill | Yes | Mandatory ... Break -up of the Hospital bill | Yes | Mandatory ... Originalcashpaidreceipts/cashmemo | Yes | Mandatory ... Consultationnotes/paper ... Consultationbills ... Investigationreports | No | Mandatory ... ...",
+     "clause": "6.2.7(a), p. 43",
+     "note": "The table marks which documents are mandatory for in-patient, day care and pre/post claims; optional covers add their ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from claim submission; cashless: 1 hour, discharge 3 hours",
+     "quote": "i) Settlement of Claims (other than cashless) shall be settled within 15 days from submission of Claim ... ii) In the case of delay in the payment of a Claim , the Company shall be liable to pay interest from the date of receipt of Claim intimation till the date of payment of Claim at a rate of 2% ...",
+     "clause": "6.1.9(i), p. 39; 6.1.9(ii), p. 39; 6.2.7(a), p. 43",
+     "note": "Investigations, if any, are to be conducted within 15 days."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Waiting periods (30 days, 24 months listed conditions, pre-existing per schedule), diagnostics-only admissions, cosmetic surgery, addiction, infertility, maternity, war, self-harm, OPD-type treatment, dental, treatment abroad",
+     "quote": "Pre-Existing Diseases: (Code- Excl01) ... i) Expenses related to the treatment of a Pre-Existing Disease (PED) and its direct complications shall be excluded until the expiry of years/ months as specified in the Policy Schedule/Certificate of Insurance ... 1 | Pre-Existing Disease | ...",
+     "clause": "5.1.1, p. 32; 5.1.1(i), p. 32; p. 60; 5.1.2, p. 32; 5.1.3, p",
+     "note": "Several exclusions can be waived for extra premium under the Waiver Of Exclusion Cover (for example adventure sports, ..."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Insurer (1800-268-2000, customersupport@prudentialhealth.in), then resolutiondesk@prudentialhealth.in, then gro@prudentialhealth.in, then Bima Bharosa or the Ombudsman",
+     "quote": "Website: www.prudentialhealth.in Toll-Free Number: 1800-268-2000 Email: customersupport@prudentialhealth.in Senior Citizens: Senior citizens may write to us at seniorcitizen@prudentialhealth.in ... If the Insured Person/Policyholder is not satisfied with the resolution provided, they may escalate ...",
+     "clause": "6.1.8, p. 39"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "i) Expenses related to the treatment of any Illness within 30 days from the first Policy Start Date shall be excluded except Claims arising due to an Accident , provided the same are covered. ii) This exclusion shall not, however, apply if the Insured Person has continuous coverage for more than 12 ...",
+     "clause": "5.1.3, p. 33",
+     "note": "The waiting periods annexure lets the group modify it within 0 to 90 days."
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "3 years (the group can shorten it)",
+     "quote": "1 | Pre-Existing Disease | 3Yearssincedateofinceptionofthecover | 0 -36 Months",
+     "clause": "p. 60",
+     "note": "Exclusion Excl01 itself says 'until the expiry of years/ months as specified in the Policy Schedule/Certificate of ..."
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "i) Expenses related to the treatment of the listed conditions, surgeries/ treatments shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first Policy with Us . This exclusion shall not be applicable for Claim arising due to an Accident",
+     "clause": "5.1.2, p. 32",
+     "note": "The waiting periods annexure lets the group modify it within 0 to 24 months. If a listed condition is pre-existing, the ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Cataract, glaucoma, ENT conditions, gynaecological conditions, arthritis and spine disorders, joint replacement, stones, piles, hernia, prostate, skin diseases, benign lumps, varicose veins, Parkinson's and Alzheimer's",
+     "quote": "1 | Eye | Cataract | CataractSurgery ... Glaucoma | GlaucomaSurgery ... RefractiveErrorCorrection | CorrectionSurgery ... 2 | EarNoseThroat | Sinusitis | Medical&SurgicalTreatment ... Rhinitis Tonsillitis & Adenitis Tympanitis & Non-Traumatic Perforation ... Deviated Nasal Septum ... Otitis Media ...",
+     "clause": "5.1.2, p. 32",
+     "note": "The table is printed with spaces squeezed out of many words."
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "60 months",
+     "quote": "After completion of 60 continuous months of coverage (including Portability and Migration ) in health insurance Policy , no Policy and Claim shall be contestable by the Insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud.",
+     "clause": "6.1.10, p. 39",
+     "note": "For an enhanced sum insured, the 60 months run from the enhancement, on the enhanced amount."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Yes; apply 30 to 60 days before renewal; waiting-period credit kept",
+     "quote": "The Insured Person will have the option to port the Policy to other insurers by applying to such Insurer to port the entire Policy along with all the members of the family, if any, at least 30 days before, but not earlier than 60 days from the Policy Renewal date. If such Insured Person is ...",
+     "clause": "6.1.13, p. 40",
+     "note": "Migration to another Prudential HCL product is also allowed (apply at least 30 days before renewal). A fresh maternity ..."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading based on individual claims",
+     "quote": "ii) Renewal shall not be denied on the ground that the Insured Person had made a Claim or Claims in the preceding Policy Years ... vi) No loading shall apply on Renewals based on individual Claims experience vii) Insurer shall not resort to fresh underwriting unless there is an increase in Sum ...",
+     "clause": "6.1.3, p. 37",
+     "note": "Risk loadings can apply from the start based on declared health, habits and pre-policy check-up results, and renewal ..."
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Excl04 to Excl18 standard exclusions, plus war, self-harm and substance-related injury, preventive care, external congenital conditions, dental, external devices, listed advanced procedures, treatment abroad",
+     "quote": "Investigation & Evaluation: (Code-Excl04) ... Rest Cure, Rehabilitation and respite care: (Code- Excl05) ... Obesity/ Weight Control: (Code- Excl06) ... Change-of-Gender treatments: (Code-Excl07) ... Cosmetic or plastic Surgery: (Code-Excl08) ... Hazardous or Adventure sports: (Code-Excl09) ... ...",
+     "clause": "5.1.4, p. 33; 5.1.5, p. 34; 5.1.6, p. 34; 5.1.7, p. 34; 5.1.",
+     "note": "Some exclusions can be waived for extra premium (Waiver Of Exclusion Cover, Annexure VI), and optional covers supersede ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only",
+     "quote": "5. The geographical scope of this Policy applies to events limited to India and treatment taken by the Insured Person within the geographic limits of India. All admitted or payable Claims will only be settled in India in Indian Rupee ... Treatment taken outside India, unless specified to be covered ...",
+     "clause": "4(d), p. 10; 5.2.7, p. 36"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Insured Person shall be allowed free look period of 30 days from date of receipt of the Policy document, whether received electronically or otherwise, to review the terms and conditions of the Policy , and to return the same if not acceptable.",
+     "clause": "6.1.1, p. 37",
+     "note": "The wording applies it to new individual health insurance policies of a year or more, not renewals or porting. Refunds ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days (15 days for monthly premiums)",
+     "quote": "can be renewed within the Grace Period of 15 days where premium payment mode is monthly and 30 days in all other cases to maintain continuity of benefits without Break-In Policy .",
+     "clause": "6.1.3, p. 37"
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Modern treatment, organ donor, ambulances, maternity and newborn, infertility and surrogacy, consumables, palliative care, exclusion waivers, corporate buffers, daily cash, loss of pay, OPD benefits and more",
+     "quote": "4.1.2.1 Modern Treatment Cover ... 4.1.2.2 Organ Donor Expenses Cover ... 4.1.2.3 Road Ambulance Cover ... 4.1.2.4 Medi Cab Cover ... 4.1.2.5 Air Ambulance Cover ... 4.1.2.6 Maternity Expense Cover ... 4.1.2.7 Pre-Post Natal Maternity Expenses ... 4.1.2.8 Maternity Cover for Complicated Pregnancy ...",
+     "clause": "4.1.2.1, p. 13; 4.1.2.2, p. 13; 4.1.2.3, p. 14; 4.1.2.4, p. ",
+     "note": "Cost-sharing and limiting options are also optional: Disease Specific Sublimits, Co-Payment, Aggregate or Per Claim ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Renewal: no cover; instalments: covered",
+     "quote": "Coverage is not available during the Grace Period (unless the Premium is paid in instalments) ... ii) The Policy will be in force during such Grace Period and any Claims arising during the Grace Period will be payable subject to Policy terms and conditions",
+     "clause": "6.1.3, p. 37; 6.1.17, p. 41"
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Optional only; up to four pregnancies in a lifetime; 3-year waiting period as standard",
+     "quote": "Maternity Expenses: (Code-Excl18) ... We will pay for the Maternity Expenses incurred during the Coverage Period , as specified in the Policy Schedule/Certificate of Insurance , for a maximum of four pregnancies or lawful terminations during the lifetime of the female Insured Person ... ii) This ...",
+     "clause": "5.1.18, p. 35; 4.1.2.6, p. 15; p. 60",
+     "note": "Pre and post natal care and complicated pregnancy are separate optional covers. Pre and post hospitalisation do not ..."
+    },
+    "ped_cover_group": {
+     "label": "Pre-existing diseases",
+     "say": "No, 3 years wait as standard, which the group can set from 0 to 36 months",
+     "quote": "Clause | WaitingPeriod | Optionstomodify 1 | Pre-Existing Disease | 3Yearssincedateofinceptionofthecover | 0 -36 Months ... Expenses related to the treatment of a Pre-Existing Disease (PED) and its direct complications shall be excluded until the expiry of years/ months as specified in the Policy ...",
+     "clause": "p. 60; 5.1.1(i), p. 32",
+     "note": "The exclusion itself points to the period in the Policy Schedule or Certificate of Insurance; the waiting periods ..."
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Yes, at network hospitals with pre-authorisation",
+     "quote": "a) For Cashless Settlement Cashless treatment is only available at a Network Provider (List of Network Providers is available at Our website). ... must request preauthorization at least 48 hours before a planned Hospitalization and ... in case of an Emergency situation, within 24 hours of ...",
+     "clause": "6.2.7(a), p. 43",
+     "note": "Pre-hospitalisation, post-hospitalisation and daily hospital cash are reimbursement only."
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "Insurer's in-house claims team",
+     "quote": "Prior to taking treatment and/ or incurring Medical Expenses at a Network Provider You ... contact Us or Our in-house Claim processing team accompanied with full particulars",
+     "clause": "6.2.7(a), p. 43",
+     "note": "The wording defines TPAs and network providers enlisted by a TPA but does not name one."
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, individual or floater",
+     "quote": "b) In an Individual Policy , the Sum Insured shall apply separately to each Insured Person . In a Floater Policy , the Sum Insured shall apply collectively to all Insured Persons covered under the Policy",
+     "clause": "4(b), p. 9"
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-group-pruhlgp27037v012627/document/39485"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "PRUHealth Group is a group health policy from Prudential HCL Health Insurance, for treatment in India, whose sections (hospitalisation, daily hospital cash, loss of pay and out-patient) can be chosen separately, with an individual or floater sum insured set in the schedule. Its hospitalisation section covers in-patient, AYUSH, day care, home care and domiciliary treatment and in-patient mental illness, with standard waiting periods of 30 days, 24 months for listed conditions and 3 years for pre-existing diseases.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "PRUHLIP27035V012627",
+   "name": "PRUHealth Edge",
+   "insurer": "prudential-hcl-health-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-edge-pruhlip27035v012627",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "PRUHealth Protect; PRUHealth Edge; PRUHealth Signature",
+     "quote": "I) PRUHealth Protect II) PRUHealth Edge III) PRUHealth ...",
+     "clause": "1.3, p. 1"
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1/2/3/4/5 years",
+     "quote": "The Policy will be issued for a period of 1/2/3/4/5 years. ...",
+     "clause": "1.1, p. 1"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge; planned: at least 48 hours before admission; reimbursement: 30 days from discharge; post-hospitalisation: 15 days from completion",
+     "quote": "Within 24 hours from the date of emergency Hospitalization ...",
+     "clause": "10(a), p. 52; 10(b), p. 52; 10(c), p. 52"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Discharge Summary, hospital bills and receipts, investigation reports, pharmacy bills, prescriptions, implant sticker/invoice, OT notes, KYC, bank details and other listed documents",
+     "quote": "Name of the Document | Original Copy | Inpatient | Day Care ...",
+     "clause": "10(a), p. 53"
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "Within 15 days from submission of Claim; reimbursement processed within 15 days of receipt of Claim with claim form and documents",
+     "quote": "Settlement of Claims (other than cashless) shall be settled ...",
+     "clause": "p. 48; 10(b), p. 53",
+     "note": "For delayed payment, the policy says interest is payable ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Waiting periods plus standard and specific exclusions including investigation/evaluation, rest cure, change of gender, cosmetic surgery, hazardous sports, breach of law, excluded providers, sterility/infertility, maternity, war, self-harm and treatment outside India",
+     "quote": "Expenses related to the treatment of a Pre-Existing Disease ...",
+     "clause": "Excl01, p. 41; Excl02, p. 41; Excl03, p. 43; Excl04, p. 43; "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Company touchpoints/branch, then Grievance Redressal Team, then GRO",
+     "quote": "In case of any grievance, the Insured Person/Policyholder ...",
+     "clause": "p. 48"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any Illness within 30 ...",
+     "clause": "Excl03, p. 43"
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "36 months",
+     "quote": "Expenses related to the treatment of a Pre-Existing Disease ...",
+     "clause": "Excl01, p. 41"
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of the listed conditions, ...",
+     "clause": "Excl02, p. 41"
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Listed eye, ENT, gynaecology, orthopaedic/rheumatological, gastroenterology, urogenital, skin, general surgery and neurology conditions",
+     "quote": "List of specified diseases/ procedures: Sr. No | Body ...",
+     "clause": "Excl02, p. 41"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "60 continuous months",
+     "quote": "After completion of 60 continuous months of coverage ...",
+     "clause": "p. 49"
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Allowed; apply 30 to 60 days before renewal and carry continuity credits",
+     "quote": "The Insured Person will have the option to port the Policy ...",
+     "clause": "p. 49"
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Yes, no maximum cover ceasing age on renewal",
+     "quote": "There is no maximum cover ceasing age on renewal.",
+     "clause": "1.5(I), p. 1"
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience",
+     "quote": "No loading shall apply on Renewals based on individual ...",
+     "clause": "10(vi), p. 47"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Medical exclusions include routine examinations and health check-ups, circumcisions unless medically required, outpatient-manageable conditions, preventive care and vaccinations, nutritional and electrolyte supplements unless necessary for a covered claim, external congenital conditions, stem cell therapy except specified bone marrow transplant use, dental/oral treatment except accident hospitalisation, AYUSH except under AYUSH Cover, and any accepted underwriting permanent exclusions.",
+     "quote": "1. All routine examinations and Health Check-ups except as ...",
+     "clause": "p. 45; p. 51",
+     "note": "Underwriting-specific permanent exclusions apply only if ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only; claims settled in India in Indian Rupee / relevant converted value of Indian Rupee",
+     "quote": "The geographical scope of this Policy applies to events ...",
+     "clause": "4(d), p. 14",
+     "note": "Some optional covers also say they apply only in India."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days from date of receipt of the Policy document",
+     "quote": "The Insured Person shall be allowed free look period of 30 ...",
+     "clause": "p. 46"
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly; 30 days in all other cases",
+     "quote": "The Grace Period for payment of the premium for all types ...",
+     "clause": "2.1(b), p. 2",
+     "note": "The shortest grace period is 15 days for monthly mode; it ..."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Adults: 18 to 99 years; dependent child: 5 years minimum on individual, 91 days minimum on family floater, up to 25 years",
+     "quote": "Individual Policy: The minimum entry age for adult is 18 ...",
+     "clause": "1.4, p. 1; 1.5, p. 1"
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "The policy lists optional additional covers from Day 1 Instant Increase of Cover through Discount on Health Services",
+     "quote": "The covers listed below are optional additional covers and ...",
+     "clause": "p. 22; p. 22; p. 22; p. 23; p. 23; p. 24; p. 24; p. 24; p. 2"
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Renewal grace: no cover unless instalments; instalment premium: cover continues during grace period",
+     "quote": "Coverage is not available during the Grace Period (unless ...",
+     "clause": "p. 47; p. 50"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "Any Room Except Suite",
+     "quote": "2 | Room Rent Eligibility | Single Private AC room | Any ...",
+     "clause": "Row 2, p. 77",
+     "note": "The cited table columns are PRUHealth Protect, PRUHealth ..."
+    },
+    "room_category": {
+     "label": "Room category allowed",
+     "say": "Any Room Except Suite",
+     "quote": "2 | Room Rent Eligibility | Single Private AC room | Any ...",
+     "clause": "Row 2, p. 77",
+     "note": "The cited table columns are PRUHealth Protect, PRUHealth ..."
+    },
+    "icu_limit": {
+     "label": "ICU limit",
+     "say": "Covered up to Sum Insured",
+     "quote": "3 | ICU Care | Covered up to Sum Insured | Covered up to ...",
+     "clause": "Row 3, p. 77"
+    },
+    "proportionate_deduction": {
+     "label": "Proportionate deduction",
+     "say": "Yes, for higher room rent/category; not applicable for ICU charges",
+     "quote": "If the Insured Person is admitted in a room with Room Rent ...",
+     "clause": "p. 14"
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "None unless opted/applicable; optional co-payment as specified in Policy Schedule; PruSelect outside network: 20%",
+     "quote": "any applicable Deductible and/or Co-payment has been ...",
+     "clause": "4(b), p. 13; p. 25; p. 25",
+     "note": "Optional co-payment choices in the prospectus plan table ..."
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "None unless optional Annual Aggregate Deductible is chosen; aggregate basis for all admissible hospitalisation claims during the Policy Year",
+     "quote": "any applicable Deductible and/or Co-payment has been ...",
+     "clause": "4(b), p. 13; p. 24",
+     "note": "Optional deductible amounts shown in the prospectus are INR ..."
+    },
+    "disease_sublimits": {
+     "label": "Disease or procedure sub-limits",
+     "say": "None unless optional Modification of Disease specific Sub-limits is chosen",
+     "quote": "5.17 Modification of Disease specific Sub-limits ... We ...",
+     "clause": "p. 26",
+     "note": "These are optional sub-limits under Modification of Disease ..."
+    },
+    "pre_hospitalisation": {
+     "label": "Pre-hospitalisation cover",
+     "say": "60 days",
+     "quote": "6 | Pre-Hospitalization Medical Expenses | Covered for 60 ...",
+     "clause": "Row 6, p. 77",
+     "note": "The cited table columns are PRUHealth Protect, PRUHealth ..."
+    },
+    "post_hospitalisation": {
+     "label": "Post-hospitalisation cover",
+     "say": "180 days",
+     "quote": "7 | Post-Hospitalization Medical Expenses | Covered for 180 ...",
+     "clause": "Row 7, p. 77",
+     "note": "This cover is reimbursement only under the wording."
+    },
+    "day_care": {
+     "label": "Day-care treatments",
+     "say": "Covered up to Sum Insured; includes but not limited to IV chemotherapy, radiotherapy and haemodialysis",
+     "quote": "We will pay for the Medical Expenses incurred in respect of ...",
+     "clause": "p. 15; Row 4, p. 77"
+    },
+    "domiciliary": {
+     "label": "Treatment at home",
+     "say": "Covered up to Sum Insured; written medical advice and at least 3 consecutive days",
+     "quote": "We will pay for the Medical Expenses incurred in respect of ...",
+     "clause": "p. 17",
+     "note": "The same clause lists exclusions for this cover including ..."
+    },
+    "ayush": {
+     "label": "AYUSH treatment",
+     "say": "Covered up to Sum Insured for PRUHealth Edge; Government Recognized AYUSH Hospital or AYUSH Day Care Centre",
+     "quote": "We will pay for the Medical Expenses incurred in respect of ...",
+     "clause": "p. 18; Row 12, p. 77"
+    },
+    "modern_treatments": {
+     "label": "Modern treatments",
+     "say": "Covered up to Sum Insured",
+     "quote": "We will pay for the Medical Expenses incurred in respect of ...",
+     "clause": "p. 15; Row 5, p. 77",
+     "note": "The cited table columns are PRUHealth Protect, PRUHealth ..."
+    },
+    "organ_donor": {
+     "label": "Organ donor expenses",
+     "say": "Covered up to Sum Insured for organ donor hospitalisation for harvesting",
+     "quote": "We will pay for the Medical Expenses incurred in respect of ...",
+     "clause": "p. 18; Row 13, p. 77",
+     "note": "Optional Donor Plus Cover, if opted, supersedes Organ Donor ..."
+    },
+    "ambulance": {
+     "label": "Ambulance cover",
+     "say": "Road ambulance: Network covered up to Sum Insured; outside network up to INR 5000 per Hospitalisation",
+     "quote": "We will pay for the expenses incurred on availing road ...",
+     "clause": "p. 19; Row 14, p. 77",
+     "note": "Air Ambulance is an optional cover."
+    },
+    "restoration": {
+     "label": "Restoration of sum insured",
+     "say": "Unlimited times Restoration of 100% Base Sum Insured in a policy year; from 2nd claim onwards; same illness covered",
+     "quote": "8 | Restoration | Unlimited times Restoration of 100% Base ...",
+     "clause": "Row 8, p. 77; p. 16",
+     "note": "The cited table columns are PRUHealth Protect, PRUHealth ..."
+    },
+    "consumables": {
+     "label": "Consumables and non-medical items",
+     "say": "Base covers allowable consumables; optional Hospital Essentials covers listed non-medical expenses",
+     "quote": "Anaesthesia, blood, oxygen, operation theatre charges, ...",
+     "clause": "p. 14; p. 24",
+     "note": "Hospital Essentials Cover is optional and applies only if ..."
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Optional; up to Rs 50,000 / Rs 100,000 / Rs 2,00,000; waiting period 24, 36 or 48 months; maximum two pregnancies or lawful terminations",
+     "quote": "Medical treatment expenses traceable to childbirth ...",
+     "clause": "Excl18, p. 44; p. 27; p. 28",
+     "note": "Optional cover only; available when both the female insured ..."
+    },
+    "newborn": {
+     "label": "Newborn baby cover",
+     "say": "Optional; newborn hospitalisation for 90 days from birth; vaccination during first 365 days",
+     "quote": "We will pay for Medical Expenses incurred for ...",
+     "clause": "p. 27; p. 28",
+     "note": "Newborn hospitalisation limit is Rs 50,000 if maternity sum ..."
+    },
+    "mental_illness": {
+     "label": "Mental illness",
+     "say": "Covered under In-Patient Care for medical illness, stress, anxiety, depression or mental-health-impacting condition",
+     "quote": "Treatment of the Insured Person during the Policy Period , ...",
+     "clause": "p. 14"
+    },
+    "health_checkup": {
+     "label": "Health check-up",
+     "say": "Once during the Policy Year for each insured aged 18 years and above; PRUHealth Edge: Package 1",
+     "quote": "We will facilitate a Health Check-up once during the Policy ...",
+     "clause": "p. 20"
+    },
+    "opd": {
+     "label": "Out-patient (OPD) cover",
+     "say": "Optional Cashless OPD: INR 2500 / INR 5000 / INR 10,000 OPD limits",
+     "quote": "We will facilitate the OPD services for the Insured Person ...",
+     "clause": "p. 31",
+     "note": "Cashless OPD within Prudential network is an optional cover ..."
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Available at Network Provider; pre-authorisation 48 hours planned or 24 hours emergency",
+     "quote": "Cashless treatment is only available at a Network Provider ...",
+     "clause": "10(a), p. 52"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "Insurer / in-house Claim processing team",
+     "quote": "Prior to taking treatment and/ or incurring Medical ...",
+     "clause": "10(a), p. 52"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, Family Floater basis is available",
+     "quote": "The policy can be purchased on an Individual basis or a ...",
+     "clause": "1.2, p. 1",
+     "note": "Family floater can cover self, legally married spouse and ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-edge-pruhlip27035v012627/document/14635"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-edge-pruhlip27035v012627/document/14634"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-edge-pruhlip27035v012627/document/39481"
+    },
+    {
+     "kind": "cis",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-edge-pruhlip27035v012627/document/39479"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "PRUHealth Edge is a health indemnity policy available on an individual or family floater basis with Edge sum insured options from 2L to 1 Cr. It has a 30-day initial waiting period, 36-month pre-existing disease waiting period, 24-month specified disease waiting period, 60 days of pre-hospitalisation cover and 180 days of post-hospitalisation cover.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "PRUHLIP27036V012627",
+   "name": "PRUHealth Guardian",
+   "insurer": "prudential-hcl-health-insurance",
+   "category": "health-indemnity",
+   "page": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-guardian-pruhlip27036v012627",
+   "read": "once",
+   "facts": {
+    "plan_variants": {
+     "label": "Plans and variants",
+     "say": "PRUHealth Guardian",
+     "quote": "PRUHealth Guardian",
+     "clause": "p. 1",
+     "note": "No other named plan variant is stated in the provided ..."
+    },
+    "policy_term": {
+     "label": "Policy term",
+     "say": "1/2/3/4/5 years",
+     "quote": "The Policy will be issued for a period of 1/2/3/4/5 years.",
+     "clause": "1.1, p. 1"
+    },
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
+     "quote": "Within 24 hours from the date of emergency Hospitalization ...",
+     "clause": "10(a), p. 41; 10(b), p. 41"
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Discharge summary, hospital final bill, bill break-up, receipts, consultation papers, investigation bills and reports, pharmacy bills, prescriptions, implant sticker/invoice, OT notes, KYC and bank details",
+     "quote": "Name of the Document | Original Copy | Inpatient | Day Care ...",
+     "clause": "10(a), p. 42",
+     "note": "Optional covers may require additional documents."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from submission of claim; reimbursement processed within 15 days of receipt of claim with form and documents",
+     "quote": "Settlement of Claims (other than cashless) shall be settled ...",
+     "clause": "p. 38; 10(b), p. 42"
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED 24 months, specified disease/procedure 24 months, 30-day illness waiting, investigation/evaluation, rest cure, change of gender, cosmetic surgery, hazardous sports, breach of law, excluded providers, unproven treatments, sterility/infertility, maternity, war, suicide and treatment outside India",
+     "quote": "Expenses related to the treatment of a Pre-Existing Disease ...",
+     "clause": "Excl01, p. 30; Excl02, p. 30; Excl03, p. 32; Excl04, p. 32; "
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Company touchpoints, then Grievance Redressal Team at resolutiondesk@prudentialhealth.in, then GRO at gro@prudentialhealth.in",
+     "quote": "In case of any grievance, the Insured Person/Policyholder ...",
+     "clause": "p. 37"
+    },
+    "initial_waiting": {
+     "label": "Initial waiting period",
+     "say": "30 days",
+     "quote": "Expenses related to the treatment of any Illness within 30 ...",
+     "clause": "Excl03, p. 32"
+    },
+    "ped_waiting": {
+     "label": "Pre-existing disease waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of a Pre-Existing Disease ...",
+     "clause": "Excl01, p. 30"
+    },
+    "specific_waiting": {
+     "label": "Specific illness waiting period",
+     "say": "24 months",
+     "quote": "Expenses related to the treatment of the listed conditions, ...",
+     "clause": "Excl02, p. 30",
+     "note": "An optional cover can reduce this waiting period if ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Cataract, glaucoma, ENT conditions, female genito-urinary benign conditions, joint and spine disorders, gall bladder/biliary stones, GI disorders, urinary stones, BPH, hernia, hydrocele, skin diseases, benign tumours, varicose veins, Parkinson's, Alzheimer's or dementia",
+     "quote": "List of specified diseases/ procedures: Sr. No | Body ...",
+     "clause": "Excl02, p. 30"
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "60 continuous months",
+     "quote": "After completion of 60 continuous months of coverage ...",
+     "clause": "p. 38",
+     "note": "For enhanced sum insured, 60 continuous months applies from ..."
+    },
+    "portability": {
+     "label": "Portability",
+     "say": "Can port to other insurers with accrued continuity benefits",
+     "quote": "The Insured Person will have the option to port the Policy ...",
+     "clause": "p. 38"
+    },
+    "lifelong_renewal": {
+     "label": "Lifelong renewal",
+     "say": "Yes, no maximum cover ceasing age on renewal",
+     "quote": "There is no maximum cover ceasing age on renewal .",
+     "clause": "p. 1"
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading on renewals based on individual claims experience",
+     "quote": "No loading shall apply on Renewals based on individual ...",
+     "clause": "10(vi), p. 36"
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Excl04 to Excl18 plus war, suicide/intentional self-harm, illegal acts, alcohol/drug injury, unlicensed practitioners and treatment outside India",
+     "quote": "Excl04 Investigation & Evaluation: (Code-Excl04) ... Excl05 ...",
+     "clause": "Excl04, p. 32; Excl05, p. 32; Excl06, p. 32; Excl07, p. 32; ",
+     "note": "The policy wording body under Excl06 appears to repeat the ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "India only, unless specified otherwise under the policy",
+     "quote": "The geographical scope of this Policy applies to events ...",
+     "clause": "4(d), p. 14"
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Insured Person shall be allowed free look period of 30 ...",
+     "clause": "p. 35",
+     "note": "Applicable on new individual health insurance policies, ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "15 days for monthly mode; 30 days in all other cases",
+     "quote": "The Grace Period for payment of the premium for all types ...",
+     "clause": "2.1(b), p. 2",
+     "note": "The norm uses the shorter grace period."
+    },
+    "eligibility_entry_age": {
+     "label": "Entry age",
+     "say": "Adult: 18 to 99 years; dependent child: 5 to 25 years for individual, 91 days to 25 years for family floater",
+     "quote": "Individual Policy: The minimum entry age for adult is 18 ...",
+     "clause": "p. 1; p. 1"
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Double your Cover after 7 Years, Air Ambulance, Hospital Essentials, waiting-period reduction, annual aggregate deductible, co-payment, room rent modification, Prudential Select Network, Child Protect, Second Medical Opinion, sub-limit modification, advanced health check-up, cashless OPD, chronic management, medical equipment, personal accident, Cancer Guard, cancer screening, healthy discount and health-services discounts",
+     "quote": "The covers listed below are optional additional covers and ...",
+     "clause": "p. 20; p. 21; p. 21; p. 22; p. 22; p. 22; p. 22; p. 22; p. 2",
+     "note": "These covers apply only if additional premium is received ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Not available during renewal grace period unless premium is paid in instalments; instalment grace-period claims are payable subject to terms",
+     "quote": "Coverage is not available during the Grace Period (unless ...",
+     "clause": "p. 36; p. 39"
+    },
+    "room_rent": {
+     "label": "Room rent limit",
+     "say": "Single private or shared AC room",
+     "quote": "Hospitalisation & ICU cover for illness, injury & surgery | ...",
+     "clause": "p. 2",
+     "note": "From the sales brochure. The policy wording applies ..."
+    },
+    "room_category": {
+     "label": "Room category allowed",
+     "say": "Single private or shared AC room",
+     "quote": "single private or shared AC room",
+     "clause": "p. 2",
+     "note": "From the sales brochure."
+    },
+    "icu_limit": {
+     "label": "ICU limit",
+     "say": "ICU/ICCU expenses covered up to the Sum Insured",
+     "quote": "We will pay for the following Medical Expenses incurred in ...",
+     "clause": "p. 14"
+    },
+    "proportionate_deduction": {
+     "label": "Proportionate deduction",
+     "say": "Yes; proportional share of associated medical expenses if higher room is used, not applicable to ICU charges",
+     "quote": "If the Insured Person is admitted in a room with Room Rent ...",
+     "clause": "p. 14"
+    },
+    "copay": {
+     "label": "Co-payment",
+     "say": "Mandatory co-payment as per schedule; sales brochure says 20% on eligible claims",
+     "quote": "The Insured Person shall bear a Co-Payment percentage of ...",
+     "clause": "p. 20; p. 3; p. 22",
+     "note": "The 20% mandatory co-payment figure is from the sales ..."
+    },
+    "deductible": {
+     "label": "Deductible",
+     "say": "None stated for base cover; optional annual aggregate deductible if opted",
+     "quote": "In case Annual Aggregate Deductible is opted as mentioned ...",
+     "clause": "p. 22",
+     "note": "Optional cover only; deductible amount is as mentioned in ..."
+    },
+    "disease_sublimits": {
+     "label": "Disease or procedure sub-limits",
+     "say": "Disease-specific limits apply for knee replacement, cataract, hernia, hysterectomy, BPH, renal stones, cerebrovascular/cardiovascular disorders, cancer, other renal disorders and bone breakage",
+     "quote": "S.No. | Listed Illness/ conditions/ Treatment | Sub-Limit ...",
+     "clause": "p. 20",
+     "note": "Applicable if disease-specific sub-limits apply under the ..."
+    },
+    "pre_hospitalisation": {
+     "label": "Pre-hospitalisation cover",
+     "say": "30 days",
+     "quote": "Pre-hospitalisation expenses covered up to 30 days for ...",
+     "clause": "p. 2",
+     "note": "From the sales brochure. The policy wording says the number ..."
+    },
+    "day_care": {
+     "label": "Day-care treatments",
+     "say": "Covered up to Sum Insured, including IV chemotherapy, radiotherapy and haemodialysis",
+     "quote": "We will pay for the Medical Expenses incurred in respect of ...",
+     "clause": "p. 15"
+    },
+    "domiciliary": {
+     "label": "Treatment at home",
+     "say": "Domiciliary hospitalisation covered if advised in writing and for at least 3 consecutive days; Home Care requires pre-authorisation",
+     "quote": "The Domiciliary hospitalisation has commenced on the ...",
+     "clause": "p. 16; p. 17",
+     "note": "Domiciliary hospitalisation excludes listed conditions such ..."
+    },
+    "ayush": {
+     "label": "AYUSH treatment",
+     "say": "Covered up to Policy Schedule limit at Government Recognized AYUSH Hospital or AYUSH Day Care Centre",
+     "quote": "We will pay for the Medical Expenses incurred in respect of ...",
+     "clause": "p. 18"
+    },
+    "modern_treatments": {
+     "label": "Modern treatments",
+     "say": "Covered up to Sum Insured/Policy Schedule limit for listed modern treatments",
+     "quote": "We will pay for the Medical Expenses incurred in respect of ...",
+     "clause": "p. 15"
+    },
+    "ambulance": {
+     "label": "Ambulance cover",
+     "say": "Road ambulance up to Policy Schedule limit; air ambulance optional in India",
+     "quote": "We will pay for the expenses incurred on availing road ...",
+     "clause": "p. 18; p. 21",
+     "note": "Air Ambulance is an optional cover and is cashless only."
+    },
+    "restoration": {
+     "label": "Restoration of sum insured",
+     "say": "Conflicting: wording says 100% restoration for same or unrelated illness except PRUHealth Classic; prospectus says only unrelated claims",
+     "quote": "We will automatically restore 100% of the Base Sum Insured ...",
+     "clause": "p. 16; p. 7",
+     "note": "The policy wording answer is shown. Prospectus says: 'Such ..."
+    },
+    "consumables": {
+     "label": "Consumables and non-medical items",
+     "say": "Allowable consumables covered; Annexure I non-medical items only with optional Hospital Essentials Cover",
+     "quote": "Anaesthesia, blood, oxygen, operation theatre charges, ...",
+     "clause": "p. 14; p. 22",
+     "note": "Hospital Essentials Cover is optional."
+    },
+    "maternity": {
+     "label": "Maternity cover",
+     "say": "Not covered, except ectopic pregnancy; miscarriage excluded unless due to an Accident",
+     "quote": "1. Medical treatment expenses traceable to childbirth ...",
+     "clause": "Excl18, p. 33"
+    },
+    "newborn": {
+     "label": "Newborn baby cover",
+     "say": "Not from birth stated; family floater dependent child minimum entry age is 91 days",
+     "quote": "Family Floater Policy: The minimum entry age for adult is ...",
+     "clause": "p. 1"
+    },
+    "mental_illness": {
+     "label": "Mental illness",
+     "say": "In-patient mental health-related treatment covered under In-Patient Care",
+     "quote": "Treatment of the Insured Person during the Policy Period , ...",
+     "clause": "p. 14",
+     "note": "Domiciliary hospitalisation excludes all psychiatric or ..."
+    },
+    "health_checkup": {
+     "label": "Health check-up",
+     "say": "Once during the Policy Year for each insured person aged 18 years and above, cashless only",
+     "quote": "We will facilitate a Health Check-up once during the Policy ...",
+     "clause": "p. 19",
+     "note": "Advanced Prudential Health Check up is an optional cover ..."
+    },
+    "opd": {
+     "label": "Out-patient (OPD) cover",
+     "say": "Base: unlimited virtual consultations; optional Cashless OPD: INR 2500/5000/10,000 OPD limits",
+     "quote": "There shall be no maximum limit on the number of Virtual ...",
+     "clause": "p. 18; p. 25",
+     "note": "Cashless OPD within Prudential network is optional."
+    },
+    "cashless": {
+     "label": "Cashless treatment",
+     "say": "Available only at Network Providers; 1 hour pre-authorisation response and final authorisation within three hours of discharge request",
+     "quote": "Cashless treatment is only available at a Network Provider ...",
+     "clause": "10(a), p. 41"
+    },
+    "claims_handled_by": {
+     "label": "Claims handled by",
+     "say": "Insurer / in-house Claim processing team",
+     "quote": "you , | must contact Us or Our in-house Claim processing ...",
+     "clause": "10(a), p. 41"
+    },
+    "family_floater": {
+     "label": "Family floater available",
+     "say": "Yes, Family Floater basis available",
+     "quote": "The policy can be purchased on an Individual basis or a ...",
+     "clause": "p. 1",
+     "note": "Up to 6 members can be covered under the Family Floater ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-guardian-pruhlip27036v012627/document/14637"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-guardian-pruhlip27036v012627/document/39483"
+    },
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-guardian-pruhlip27036v012627/document/39484"
+    },
+    {
+     "kind": "prospectus",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-guardian-pruhlip27036v012627/document/14638"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "PRUHealth Guardian is an indemnity health insurance policy available on individual and family floater basis with sum insured options of 5L, 7.5L, 10L, 15L and 25L. It has 30 days initial waiting period, 24 months PED and specified disease waiting periods, and restoration of 100% of base sum insured with a conflict between policy wording and prospectus on same-illness use.",
+   "checked": "2026-12-23"
+  },
+  {
+   "uin": "PRUPAGP27038V012627",
+   "name": "PRUHealth Group Accident Protect Health",
+   "insurer": "prudential-hcl-health-insurance",
+   "category": "personal-accident",
+   "page": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-group-accident-protect-health-prupagp27038v012627",
+   "read": "once",
+   "facts": {
+    "claim_intimation": {
+     "label": "Claim intimation deadline",
+     "say": "Within 10 days of the accident (hospitalisation: 24 hours after emergency admission, 48 hours before planned)",
+     "quote": "within 10 days from the date of occurrence of such Accident ... Within 24 hours from the date of emergency Hospitalisation required or before the Insured Person's discharge from Hospital, whichever is earlier. ... At least 48 hours prior to admission in Hospital in case of a planned Hospitalisation",
+     "clause": "4.2.7(e), p. 29; 4.2.7(e)(i), p. 29; 4.2.7(e)(ii), p. 30",
+     "note": "Delay is condoned on merits where it was for reasons beyond the claimant's control. Reimbursement claims for ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "ID proof, signed claim form, FIR and medico-legal certificate if any, income proof, plus death or disability papers",
+     "quote": "Photo Identity Proof - Voter ID, Passport, PAN Card, Driving License, Ration Card, Aadhar, or any other proof accepted by the KYC norms as approved by Us and which is admissible in court of law. Duly completed and signed claim form in original as prescribed by Us. Copy of FIR/Panchnama/Police ...",
+     "clause": "p. 30",
+     "note": "Each optional cover has its own extra documents listed in the same table; the insurer may call for any document case by ..."
+    },
+    "claim_settlement_time": {
+     "label": "Claim settlement time promised",
+     "say": "15 days from submission of claim documents",
+     "quote": "We shall settle the claim within 15 days from the date of submission of necessary claim documents In the case of delay in the payment of a claim, the Company shall be liable to pay interest to the policyholder from date of submission of necessary claim documents to the date of payment of claim at a ...",
+     "clause": "4.2.7(b), p. 30",
+     "note": "Clause 4.1.9 also says claims other than cashless are settled within 15 days from submission of the claim, with ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Pre-existing conditions (unless the accident is the sole cause), suicide, war, crime, intoxication, pregnancy, flying, adventure sports, hazardous jobs, nuclear risks",
+     "quote": "Any Claim to the extent caused by, contributed to or aggravated by a Pre-Existing Disease, pre-existing Injury or pre-existing disability, except where the covered Accident is the sole and direct cause of the claimed loss. ... Suicide or attempted suicide, intentional self-inflicted Injury ... ...",
+     "clause": "3.3, p. 22",
+     "note": "These apply to every benefit unless stated otherwise. No illness waiting periods: the cover is for accidents only."
+    },
+    "grievance": {
+     "label": "Grievance route",
+     "say": "Customer support (1800-268-2000, customersupport@prudentialhealth.in), then resolutiondesk@prudentialhealth.in, then GRO gro@prudentialhealth.in",
+     "quote": "Toll-Free Number: 1800-268-2000 Email: customersupport@prudentialhealth.in ... escalate the matter by writing to the Grievance Redressal Team at resolutiondesk@prudentialhealth.in In case the Insured Person/Policyholder is still not satisfied with the resolution provided by the Grievance Redressal ...",
+     "clause": "4.1.8, p. 26",
+     "note": "Senior citizens: seniorcitizen@prudentialhealth.in. Bima Bharosa portal and, after 30 days, the Insurance Ombudsman."
+    },
+    "moratorium": {
+     "label": "Moratorium period",
+     "say": "60 months",
+     "quote": "After completion of 60 continuous months of coverage (including Portability and Migration ) in health insurance Policy , no Policy and Claim shall be contestable by the Insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud.",
+     "clause": "4.1.10, p. 27",
+     "note": "For an enhanced sum insured, the 60 months count from the enhancement on the enhanced part only."
+    },
+    "claim_loading": {
+     "label": "Premium loading after claims",
+     "say": "No loading for individual claims",
+     "quote": "Renewal shall not be denied on the ground that the | had made a Claim or Claims in the preceding Policy Years . ... No loading shall apply on Renewals based on individual Claims experience.",
+     "clause": "4.1.3(a), p. 24",
+     "note": "Terms and premium rates may be revised for the product with Product Management Committee approval, with at least 90 ..."
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "The wording's list of accident exclusions (no Excl codes)",
+     "quote": "Pre-Existing Disease, pre-existing Injury or pre-existing disability, except where the covered Accident is the sole and direct cause ... Suicide or attempted suicide, intentional self-inflicted Injury ... Strokes, fits or convulsions which affect the entire body. ... Diseases spread through an ...",
+     "clause": "3.3, p. 22",
+     "note": "Section 3.3 Specific Exclusions apply to every benefit unless expressly stated otherwise; some optional covers ..."
+    },
+    "territory": {
+     "label": "Where it covers",
+     "say": "Worldwide for accidents; expense benefits only for expenses in India",
+     "quote": "Cover under this Policy applies to an Accident occurring anywhere in the world during the Insured Person's Coverage Period ... are payable only for expenses incurred in India, even if the Accident occurred outside India. ... All lump-sum Benefits are payable regardless of where the Accident occurred",
+     "clause": "p. 8",
+     "note": "Air ambulance is within India only; legal expense support only for proceedings in India."
+    },
+    "free_look": {
+     "label": "Free-look period",
+     "say": "30 days",
+     "quote": "The Free Look Period shall be applicable on new health insurance policies, except for those policies with tenure of less than a year. ... free look period of 30 days from date of receipt of the Policy document",
+     "clause": "4.1.1, p. 24",
+     "note": "Not for policies with a tenure of less than a year, renewals or porting. Refund less medical examination, stamp duty ..."
+    },
+    "grace_period": {
+     "label": "Grace period",
+     "say": "30 days (15 days for monthly premiums)",
+     "quote": "Grace Period of (15) fifteen days in case of monthly premium policies, and a period of 30 days in case of other than monthly premium policies",
+     "clause": "4.1.15, p. 28",
+     "note": "The renewal clause gives the same 15 days monthly / 30 days otherwise."
+    },
+    "optional_covers": {
+     "label": "Optional covers",
+     "say": "Section 3.2 optional covers, from temporary total disablement to accidental medical expense",
+     "quote": "3.2.1 Temporary Total Disablement ... 3.2.2 Accidental Hospitalisation cover ... 3.2.3 Accidental Pre Hospitalisation ... 3.2.4 Accidental Post Hospitalisation ... 3.2.5 Accidental OPD ... 3.2.6 Child Education Cover ... 3.2.7 Children Marriage Allowance ... 3.2.8 Emergency Road Ambulance Cover ... ...",
+     "clause": "3.2.1, p. 12; 3.2.2, p. 12; 3.2.3, p. 13; 3.2.4, p. 13; 3.2.",
+     "note": "An optional cover applies only with at least one base cover in force and when the schedule shows it. Accidental ..."
+    },
+    "grace_cover": {
+     "label": "Cover during the grace period",
+     "say": "Yes for instalment premiums; not at renewal",
+     "quote": "The Policy will be in force during such Grace Period and any Claims arising during the Grace Period will be payable subject to Policy terms and conditions. ... Coverage is not available during the Grace Period (unless the Premium is paid in instalments).",
+     "clause": "4.1.15, p. 28; 4.1.3(a), p. 24"
+    },
+    "accidental_death": {
+     "label": "Accidental death",
+     "say": "Sum insured for accidental death (per schedule), if death within 365 days of the accident",
+     "quote": "We will pay the Sum Insured for accidental death, as specified in the Policy Schedule/Certificate of Insurance , in the event of demise of the Insured Person solely and directly due to an Accident which occurs during the Insured Person's Coverage Period . The Sum Insured is payable if the death ...",
+     "clause": "3.1.1, p. 9",
+     "note": "A base cover. Where a Capital Sum Insured applies, amounts already paid for total or partial disability are deducted. ..."
+    },
+    "permanent_total_disability": {
+     "label": "Permanent total disability",
+     "say": "100% of the PTD sum insured (per schedule), within 365 days",
+     "quote": "We will pay the Sum Insured applicable for Permanent Total Disability, as specified in the Policy Schedule/ Certificate of Insurance , if the | suffers from any type of Permanent Total Disability listed in the table below, within 365 days ... 1 | Totalandirrecoverablelossofsightofbotheyes . | 100% ...",
+     "clause": "p. 10; Row 1, p. 10",
+     "note": "A base cover. The table also lists one hand and one foot, sight of one eye with a limb, hearing and speech ..."
+    },
+    "permanent_partial_disability": {
+     "label": "Permanent partial disability",
+     "say": "Table: hand, foot or eye 50%; one ear 20%; four fingers and thumb 40%; thumb 25%",
+     "quote": "We will pay the percentage of the Sum Insured applicable for Permanent Partial Disability, as specified in the Policy Schedule /Certificate of Insurance , if the Insured Person suffers from any type of Permanent Partial Disability listed in the table below, within 365 days ... Oneentirehand | 50% ...",
+     "clause": "p. 10",
+     "note": "A base cover. Disabilities not listed are assessed by a specialist, capped at the comparable listed loss. Total PPD ..."
+    },
+    "temporary_total_disability": {
+     "label": "Temporary total disability",
+     "say": "Optional: weekly amount per schedule, up to 104 weeks",
+     "quote": "We will pay the weekly amount specified in the Policy Schedule/ Certificate of Insurance if the Insured Person suffers an Injury arising out of an Accident , which temporarily and totally disables the Insured Person ... subject to an overall maximum of 104 weeks. ... The weekly amount payable shall ...",
+     "clause": "3.2.1, p. 12",
+     "note": "Part weeks paid proportionately; hairline fractures not paid."
+    },
+    "accident_medical": {
+     "label": "Accident medical expenses",
+     "say": "Optional: accidental hospitalisation in India up to the schedule limit",
+     "quote": "We shall pay the Medical Expenses incurred for the Insured Person's treatment due to an Injury arising out of an Accident , up to the limit specified in the Policy Schedule/ Certificate of Insurance ... the Hospitalisation is in India",
+     "clause": "3.2.2, p. 12",
+     "note": "Other optional covers: Accidental Pre/Post Hospitalisation, Accidental OPD, and Accidental Medical Expense (after an ..."
+    },
+    "occupation_classes": {
+     "label": "Occupation rules",
+     "say": "Some hazardous occupations excluded; a riskier change of profession must be endorsed",
+     "quote": "Any change of profession after inception of the Policy which results in the enhancement of Our risk under the Policy, if not accepted and endorsed by Us on the Policy Schedule/Certificate of Insurance . ... Working in underground mines, tunnelling or explosives, or involving electrical installation ...",
+     "clause": "3.3, p. 22",
+     "note": "No occupation classes or rating by occupation are printed. Off-duty policemen and armed security guards are also ..."
+    }
+   },
+   "documents": [
+    {
+     "kind": "wording",
+     "url": "https://indiainsurances.com/policy/prudential-hcl-health-insurance/pruhealth-group-accident-protect-health-prupagp27038v012627/document/39482"
+    }
+   ],
+   "first_seen": "2026-12-23",
+   "approved": null,
+   "summary": "PRUHealth Group Accident Protect is a group accident policy in which each insured person takes at least one of Accidental Death, Permanent Total Disability and Permanent Partial Disability, with amounts set in the Policy Schedule or Certificate of Insurance. Accidents are covered anywhere in the world, but expense-reimbursing benefits pay only for expenses incurred in India, and optional covers include temporary total disablement (up to 104 weeks), accidental hospitalisation, broken bones, burns and coma.",
+   "checked": "2026-12-23"
+  }
+ ]
+}
