@@ -1,4 +1,4 @@
-// Builds engine/words.js: how the 22 official languages of India (and English) write days,
+// Builds engine/words.js: how the 22 official languages of India, English, French and Spanish write days,
 // months, yes, no and money units. Run: npm run words
 // CLDR lists come from Unicode's language data inside Node. YES_NO_CLDR was read from
 // cldr-json, cldr-misc-full/main/*/posix.json, on 23 December 2026. EXTRA holds everyday and
@@ -43,6 +43,19 @@ for (const l of LOCALES) {
   for (const n of [1, 5]) for (const p of new Intl.NumberFormat(l, { style: "currency", currency: "INR", currencyDisplay: "name" }).formatToParts(n)) if (p.type === "currency") for (const x of p.value.split(/\s+/)) if (!/^(indian|भारतीय|ભારતીય|ভারতীয়)$/i.test(x)) add(lists.rupee, x);
   const [yes, no] = YES_NO_CLDR[l] || []; if (yes) { add(lists.yes, yes); add(lists.no, no); }
 }
+// French and Spanish, for people in Canada and the USA. Only full month names: "ago" is short for August
+// in Spanish, and "3 days ago" is English.
+for (const l of ["fr", "es"]) {
+  const rel = new Intl.RelativeTimeFormat(l, { numeric: "auto" }); [0, -1, -2].forEach((n, i) => add(lists[`day${i}`], rel.format(n, "day")));
+  for (let m = 1; m <= 12; m++) { const name = clean(new Intl.DateTimeFormat(l, { month: "long", timeZone: "UTC" }).format(Date.UTC(2026, m - 1, 5))).toLowerCase(); for (const x of new Set([name, name.normalize("NFD").replace(/\p{M}/gu, "")])) { if (months[x] && months[x] !== m) throw new Error(`${x} is two months`); months[x] = m; } }
+}
+for (const x of ["oui", "ouais", "sí", "si", "vrai", "claro"]) add(lists.yes, x);
+for (const x of ["non", "jamais", "nunca"]) add(lists.no, x);
+for (const x of ["je ne sais pas", "je sais pas", "aucune idée", "no sé", "no se", "no lo sé", "no lo se", "ni idea"]) add(lists.unknown, x);
+for (const x of ["aujourdhui", "ce matin", "ce soir", "esta mañana", "esta noche"]) add(lists.day0, x);
+for (const x of ["hier soir", "anoche"]) add(lists.day1, x);
+for (const x of ["avant hier", "antier"]) add(lists.day2, x);
+for (const x of ["matin", "soir", "au soir", "au matin", "por la mañana", "por la tarde", "por la noche"]) add(lists.time, x);
 for (const [m, names] of Object.entries(MONTHS_EXTRA)) for (const n of names.split(" ")) { const x = clean(n); if (months[x] && months[x] !== Number(m)) throw new Error(`${x} is two months`); months[x] = Number(m); }
 // One word must never mean two different things.
 for (const group of [["day0", "day1", "day2", "time"], ["yes", "no"], ["thousand", "lakh", "crore", "rupee"]]) {

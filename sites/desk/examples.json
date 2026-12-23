@@ -1,0 +1,167 @@
+{
+ "recorded": "2026-12",
+ "model": "deepseek-v4.1-flash",
+ "items": [
+  {
+   "lang": "en",
+   "title": "Hit on my scooter",
+   "country": "IN",
+   "facts": {
+    "crash": true,
+    "crash_date": "2026-12-20",
+    "other_vehicle_involved": true,
+    "other_vehicle_known": true,
+    "victim_role": "owner_driver",
+    "injury": "grievous",
+    "police_told": true,
+    "death": false,
+    "hospital": false
+   },
+   "turns": [
+    [
+     "user",
+     "A car hit my scooter on 20 December 2026. My leg is broken. I have the car's number and I told the police."
+    ],
+    [
+     "assistant",
+     "I've noted the crash on 20 December 2026, your broken leg, and that police were told.\n\n**Urgent:** Please check the page to confirm how I read it.\n\nTwo results look likely for you: treatment up to ₹1.5 lakh, and a fixed ₹2,50,000 whoever was at fault — for that, give police your victim's form (Form VI) by 18 February 2027.\n\nOne question: was ESI cut from your salary? Your salary slip shows \"ESI\" or \"ESIC\", or you have an ESI (Pehchan) card."
+    ],
+    [
+     "user",
+     "What should I do first?"
+    ],
+    [
+     "assistant",
+     "Your leg first. If it still needs a doctor or the fracture needs follow-up, get treatment — for that, **Road accident treatment of up to ₹1,50,000** is likely owed to you.\n\nThen, called out on the page for you:\n\n- **Fixed payment, whoever was at fault — ₹2,50,000.** Give the police your victim's form (Form VI), best by **18 February 2027**.\n- **Copies of your accident papers from the police** — no money, but every claim needs them.\n\nI still need one answer: was ESI cut from your salary?"
+    ]
+   ]
+  },
+  {
+   "lang": "hi",
+   "title": "पिताजी का बैंक खाता",
+   "country": "IN",
+   "facts": {
+    "death": true,
+    "death_date": "2026-11-12",
+    "death_cause": "natural",
+    "bank_account": true,
+    "bank_total": 300000,
+    "bank_nominee": true,
+    "nominee_alive": true,
+    "hospital": false,
+    "crash": false
+   },
+   "turns": [
+    [
+     "user",
+     "मेरे पिताजी की मौत 12 नवंबर 2026 को बीमारी से हुई। उनके बैंक खाते में 3 लाख रुपये हैं और नॉमिनी मेरी माँ हैं।"
+    ],
+    [
+     "assistant",
+     "आपके पिताजी के लिए मुझे बहुत खेद है।\n\nअभी तक कोई राशि या तारीख तय नहीं हुई है; बैंक के खाते वाले मामले में कुछ और बातें पूछनी हैं। खाते में 3 लाख रुपये और नॉमिनी के रूप में आपकी माँ का होना दर्ज हो गया है। बैंक का नाम व सही पता भी काम आएगा। क्या पिताजी के पास इनमें से कुछ था — बैंक लॉकर, जीवन बीमा, PMJJBY या PMSBY की कटौती, पीएफ, ESI, NPS, अटल पेंशन योजना, डाकघर या PPF बचत, या शेयर/म्यूचुअल फंड?"
+    ],
+    [
+     "user",
+     "बैंक को कौन से काग़ज़ देने होंगे?"
+    ],
+    [
+     "assistant",
+     "जो काग़ज़ बैंक माँगेगा, उसकी सूची अभी तैयार नहीं है, क्योंकि कोई राशि अभी तय नहीं हुई है।\n\nसबसे पहले बैंक का नाम बताइए ताकि वहाँ का मामला खुल सके। साथ ही बताइए कि पिताजी के पास इनमें से कुछ था या नहीं — बैंक लॉकर, जीवन बीमा, PMJJBY या PMSBY की कटौती, पीएफ, ESI, NPS, अटल पेंशन योजना, डाकघर या PPF बचत, या शेयर/म्यूचुअल फंड।"
+    ]
+   ]
+  },
+  {
+   "lang": "ta",
+   "title": "அப்பாவின் வங்கிக் கணக்கு",
+   "country": "IN",
+   "facts": {
+    "death": true,
+    "death_date": "2026-12-10",
+    "death_cause": "natural",
+    "bank_account": true,
+    "bank_nominee": true,
+    "nominee_alive": true,
+    "hospital": false,
+    "crash": false
+   },
+   "turns": [
+    [
+     "user",
+     "என் அப்பா 10 டிசம்பர் 2026 அன்று நோயால் இறந்தார். அவருக்கு வங்கிக் கணக்கு இருந்தது. நாமினி என் அம்மா."
+    ],
+    [
+     "assistant",
+     "உங்கள் தந்தை இறந்ததற்கு வருந்துகிறேன். 10 டிசம்பர் 2026, இயற்கை மரணம், வங்கிக் கணக்கு, நாமினி அம்மா — இவற்றைப் பதிவு செய்துள்ளேன்; பக்கத்தில் சரிபார்க்கவும்.\n\nவங்கிக் கணக்கின் பணம் பற்றி இன்னும் முடிவு எதுவும் இல்லை; சில விவரங்கள் தேவை.\n\nஇவற்றில் எவை அவரிடம் இருந்தன — வங்கிப் பெட்டகம், ஆயுள் காப்பீடு, PMJJBY, PMSBY, வருங்கால வைப்பு நிதி, ESI, NPS, அடல் பென்ஷன் யோஜனா, தபால் அல்லது PPF சேமிப்பு, பங்குகள் அல்லது மியூச்சுவல் ஃபண்ட்?"
+    ],
+    [
+     "user",
+     "அடுத்து நான் என்ன செய்ய வேண்டும்?"
+    ],
+    [
+     "assistant",
+     "இப்போது ஆவணப் பட்டியல் இல்லை, ஏனெனில் இன்னும் எந்த முடிவும் திறக்கப்படவில்லை. அதற்கு முதல் விவரங்கள் தேவை.\n\nஅடுத்ததாக, உங்கள் தந்தையிடம் இவற்றில் ஏதேனும் இருந்ததா — வங்கிப் பெட்டகம், ஆயுள் காப்பீடு, PMJJBY அல்லது PMSBY பிரீமியம் வங்கிக் கணக்கிலிருந்து கழிக்கப்பட்டதா, வருங்கால வைப்பு நிதி, ESI, NPS, அடல் பென்ஷன் யோஜனா, தபால்/PPF சேமிப்பு, பங்குகள் அல்லது மியூச்சுவல் ஃபண்ட்? தெரியாதவை \"தெரியாது\" எனச் சொல்லலாம்."
+    ]
+   ]
+  },
+  {
+   "lang": "fr",
+   "title": "Décès de ma mère",
+   "country": "CA",
+   "facts": {
+    "death": true,
+    "death_date": "2026-11-28",
+    "hospital": false,
+    "crash": false,
+    "paid_funeral": true,
+    "cpp_paid": true
+   },
+   "turns": [
+    [
+     "user",
+     "Nous vivons au Canada. Ma mère est décédée le 28 novembre 2026. Elle avait cotisé au RPC et j'ai payé les obsèques."
+    ],
+    [
+     "assistant",
+     "Je suis désolé pour votre mère. Le Canada est maintenant le pays du dossier, et son décès le 28 novembre 2026 est noté. Vérifiez que la lecture vous convient.\n\nPour l'instant, aucun résultat n'est affiché : il reste des questions à compléter avant de savoir ce qui pourrait être dû pour la cotisation au RPC et pour les obsèques que vous avez payées.\n\nUne question : un refus de demande vous a-t-il été signifié (non, ou oui — assurance-emploi, invalidité RPC, assurance vie ou santé) ? La lettre de décision le dit."
+    ],
+    [
+     "user",
+     "Que dois-je demander, et avant quand ?"
+    ],
+    [
+     "assistant",
+     "C'est noté : vous avez payé les obsèques et elle a cotisé au RPC.\n\nJe ne peux pas encore vous dire quoi demander ni avant quelle date : aucune échéance ni aucun montant n'est affiché tant que les questions de base ne sont pas complétées.\n\nUne question pour avancer : a-t-elle travaillé surtout au Québec ? Le Québec a son propre régime, le RRQ."
+    ]
+   ]
+  },
+  {
+   "lang": "es",
+   "title": "Mi esposo era veterano",
+   "country": "US",
+   "facts": {
+    "death": true,
+    "death_date": "2026-12-01",
+    "hospital": false,
+    "crash": false
+   },
+   "turns": [
+    [
+     "user",
+     "Vivo en Estados Unidos. Mi esposo murió el 1 de diciembre de 2026. Era veterano y vivíamos juntos."
+    ],
+    [
+     "assistant",
+     "Lamento mucho su pérdida. Ahora aplican las reglas de Estados Unidos.\n\nCon lo que ha dicho, ya aparece un resultado posible: una búsqueda gratuita de cuentas y pólizas perdidas a través de las oficinas estatales de bienes no reclamados (\"posible\", sin monto todavía).\n\nPara seguir: ¿qué parentesco tiene usted con la persona que murió? Las opciones son cónyuge que vivía con él, cónyuge que vivía aparte, divorciada, hija, u otra."
+    ],
+    [
+     "user",
+     "¿Qué debo pedir primero?"
+    ],
+    [
+     "assistant",
+     "Por ahora solo hay un resultado posible: la búsqueda gratuita de cuentas y pólizas perdidas en las oficinas estatales de bienes no reclamados, con \"lo que se encuentre\" como monto. No hay fechas límite todavía.\n\nPara esa búsqueda hace falta un papel: **el nombre completo de su esposo y todos los estados donde vivió.** Está en la lista de documentos en la página.\n\n¿Tiene a mano esos datos?"
+    ]
+   ]
+  }
+ ]
+}

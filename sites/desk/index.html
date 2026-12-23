@@ -34,6 +34,7 @@
 <symbol id="i-ask" viewBox="0 0 24 24"><path d="M4 6.500A2.500 2.500 0 0 1 6.500 4h11A2.500 2.500 0 0 1 20 6.500v7a2.500 2.500 0 0 1-2.500 2.500H11l-5 4v-4.100A2.500 2.500 0 0 1 4 13.500zM8.500 10h.1M12 10h.1M15.500 10h.1"/></symbol>
 <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></symbol>
 <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4 8.500 8.500 0 1 0 20 14.500z"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3"/></symbol>
 <symbol id="i-new" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
 <symbol id="i-close" viewBox="0 0 24 24"><path d="m6.500 6.500 11 11M17.500 6.500l-11 11"/></symbol>
 <symbol id="i-call" viewBox="0 0 24 24"><path d="M6.500 3.500h3l1.500 4.500-2 1.500a12 12 0 0 0 5.500 5.500l1.500-2 4.500 1.500v3a2 2 0 0 1-2.200 2A16.500 16.500 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></symbol>
@@ -68,7 +69,7 @@
       <button type="button" class="event" data-glass="32" data-event="hospital"><i class="dots heartbeat"></i><b>A hospital stay</b><span>Bills, delays, refused claims</span></button>
       <button type="button" class="event" data-glass="32" data-event="death"><i class="dots breathe"></i><b>A death</b><span>Bank, insurance, pension</span></button>
     </div>
-    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell the assistant instead</button></p>
+    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell the assistant instead</button> <button type="button" class="quiet by-voice" data-speak><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span>Answer by voice</span></button></p>
     <p id="start-status" role="status"></p>
   </section>
 
@@ -156,6 +157,7 @@
   <a href="#lookup" id="dock-lookup"><svg class="i" aria-hidden="true"><use href="#i-look"/></svg><span>Look up</span></a>
   <button type="button" id="talk" data-talk aria-controls="assistant" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-ask"/></svg><span>Ask</span></button>
 </nav>
+<div id="voice" class="voice" role="status" hidden><i class="dots" aria-hidden="true"></i><p><b id="voice-state"></b><span id="voice-heard" dir="auto"></span></p><button type="button" id="voice-stop">Stop</button></div>
 <section id="assistant" data-glass="28" class="assistant" aria-labelledby="assistant-heading">
   <div class="head"><h2 id="assistant-heading" tabindex="-1">Assistant</h2><button type="button" class="round" id="talk-new" aria-label="New chat"><svg class="i" aria-hidden="true"><use href="#i-new"/></svg></button><button type="button" class="round" id="talk-set" aria-label="Assistant settings" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-set"/></svg></button><button type="button" class="round" id="talk-close" aria-label="Close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button></div>
   <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
@@ -166,6 +168,12 @@
       <div data-ns-slot="settings"></div>
       <div data-ns-slot="agents"></div>
       <div id="own-key" hidden><h3>You are using your own key</h3><p>It stays in this browser and goes only to the provider you chose.</p><button type="button" id="own-key-off">Remove my key</button></div>
+      <div class="voice-set"><h3>Voice</h3>
+        <label class="check"><input type="checkbox" id="voice-free" class="switch"><span>Talk hands-free: it sends what you say and reads the reply aloud</span></label>
+        <p><label for="voice-lang">I speak</label><select id="voice-lang"><option value="page">The page's language</option></select></p>
+        <form id="rime-form"><label for="rime-key">A more natural voice, from Rime (English, Hindi, French, Spanish)</label><div><input id="rime-key" type="password" autocomplete="off" spellcheck="false" placeholder="Your own Rime key"><button type="submit">Use it</button></div></form>
+        <p id="rime-status" role="status"></p><button type="button" id="rime-off" hidden>Remove my Rime key</button>
+        <p>To hear you, your browser may send the sound to its maker, such as Google or Apple. This site keeps no sound. With a Rime key, the replies go to Rime to be read.</p></div>
       <div class="assistant-note"><h3>Leave out names and account numbers</h3><p>Your messages and case details go to the AI provider in the settings. If you write in an Indian script and use the free model, some replies, but not your messages, also go to Sarvam to be translated.</p></div>
     </div>
   </div>

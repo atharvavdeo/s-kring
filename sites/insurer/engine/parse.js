@@ -63,7 +63,7 @@ export function dayWordIn(raw) {
 
 // past: the event must already have happened. future dates are refused.
 export function readDate(raw, { today, past = true, oldestYears = 15 } = {}) {
-  const text = clean(raw).toLowerCase().replace(/(\d)(st|nd|rd|th)\b/g, "$1")
+  const text = clean(raw).toLowerCase().replace(/(\d)(st|nd|rd|th|er|re|ro|º)(?=[\s,]|$)/g, "$1")
     .replace(/(\d)[- ]?(শে|ই|রা|ঠা|ನೇ|వ|ஆம்|ஆம் தேதி|ம் தேதி|ம்|ആം|മ)(?=[\s,]|$)/g, "$1").replace(/[,،।۔]/g, " ").replace(/['’ʼ]/g, "").replace(/\s+/g, " ").trim();
   if (!text) return bad("Nothing was entered.");
   if (saysDontKnow(text)) return { status: "unknown" };
@@ -123,7 +123,7 @@ export function readDate(raw, { today, past = true, oldestYears = 15 } = {}) {
     return choose(options.map(value => ({ value, label: show(value) })), "That date can be read two ways. Which one is it?");
   }
   // Words: "12 nov 2026", "nov 12 2026", "12-nov-26", "12 november"
-  const tokens = text.split(/[\s\-/.]+/).filter(t => t && !/^(on|the|of|ko|को)$/.test(t));
+  const tokens = text.split(/[\s\-/.]+/).filter(t => t && !/^(on|the|of|ko|को|le|la|el|du|de|del|al|au)$/.test(t));
   const months = tokens.map(monthOf).filter(Boolean);
   const numbers = tokens.filter(t => /^\d+$/.test(t)).map(Number);
   if (months.length === 1 && tokens.length === numbers.length + 1) {

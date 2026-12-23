@@ -1,7 +1,8 @@
 // Mounts the assistant inside the existing page. Load it with:
 //   <script type="module" src="site.js"></script>
 // The page needs the mount markup from assistant-section.html.
-import { desk } from "./js/page.js";
+import { desk, voice } from "./js/page.js";
+import { Demo, VIEW_ONLY, viewOnly } from "./js/demo.js";
 
 /**
  * Boots the browser runtime in the page's assistant section.
@@ -52,6 +53,11 @@ export class AssistantMount {
       AssistantMount.defaultConsent = booted.engine.onConsent;
       booted.engine.onConsent = AssistantMount.consent;
       AssistantMount.arrange();
+      if (await viewOnly(booted.engine)) {
+        await AssistantMount.showExamples();
+        status.textContent = VIEW_ONLY;
+        return booted.engine;
+      }
       const needsKey = AssistantMount.needsKey(booted.engine);
       status.textContent = needsKey
         ? "Assistant needs your AI provider key. Add it in AI model settings."
@@ -66,6 +72,18 @@ export class AssistantMount {
       console.error("Assistant startup failed", error);
       return null;
     }
+  }
+
+  /**
+   * Without a model behind it, the chat shows recorded examples and sends nothing.
+   */
+  static async showExamples() {
+    const [examples, { EnterKey }] = await Promise.all([
+      fetch(new URL("examples.json", import.meta.url)).then((r) => r.json()),
+      import("./runtime/enter-key.js"),
+    ]);
+    AssistantMount.demo = new Demo({examples, sends: (event) => EnterKey.sendsMessage(event)});
+    AssistantMount.demo.start();
   }
 
   /**
@@ -90,10 +108,10 @@ export class AssistantMount {
     const box = document.querySelector("#agent-app");
     const done = new WeakMap();
     let timer = 0;
-    desk.lastWords = () => [...box.querySelectorAll(".ns-msg.user")].at(-1)?.textContent || "";
+    desk.lastWords = () => [...box.querySelectorAll(".ns-msg.user:not(.example)")].at(-1)?.textContent || "";
     const check = async () => {
-      const said = [...box.querySelectorAll(".ns-msg.user")].map((m) => m.textContent).join("\n");
-      for (const reply of [...box.querySelectorAll(".ns-msg.bot")].slice(1)) {
+      const said = [...box.querySelectorAll(".ns-msg.user:not(.example)")].map((m) => m.textContent).join("\n");
+      for (const reply of [...box.querySelectorAll(".ns-msg.bot:not(.example)")].slice(1)) {
         const text = reply.textContent;
         if (!text.trim() || done.get(reply) === text) {
           continue;
@@ -113,6 +131,10 @@ export class AssistantMount {
         }
       }
     };
+    if (voice) {
+      // A spoken reply includes the same warning a reader would see.
+      voice.check = check;
+    }
     new MutationObserver(() => {
       clearTimeout(timer);
       timer = setTimeout(check, 1500);
@@ -151,6 +173,17 @@ export class AssistantMount {
     }
     document.querySelector("#agent-app .ns-inputbar")?.before(starters);
     document.querySelector("#ns-input")?.setAttribute("placeholder", "Say what happened");
+    if (voice) {
+      const mic = document.createElement("button");
+      mic.type = "button";
+      mic.className = "ns-mic";
+      mic.dataset.mic = "";
+      mic.setAttribute("aria-label", "Speak");
+      mic.setAttribute("aria-pressed", "false");
+      mic.append(document.querySelector("#start .by-voice svg").cloneNode(true));
+      mic.addEventListener("click", () => voice.dictate());
+      document.querySelector("#ns-send")?.before(mic);
+    }
   }
 
   /**

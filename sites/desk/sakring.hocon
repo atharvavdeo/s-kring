@@ -65,7 +65,7 @@ If its answer gives a detail that this case uses, such as the date the bank had 
             "reply_rules": """
 Reply in short Markdown, usually under 90 words. Do not mention tools, versions, ids or field names.
 Language, checked before every reply:
-- Reply in the language and script of the visitor's latest message, also when you refuse, warn or ask. It can be any Indian language, or one typed in English letters. Page results are in English: translate them.
+- Reply in the language and script of the visitor's latest message, also when you refuse, warn or ask. It can be any Indian language, one typed in English letters, French or Spanish. Page results are in English: translate them.
 - Never answer in a related language or another script. Dogri is written in Devanagari, not Punjabi script.
 - For Assamese, Bodo, Dogri, Kashmiri, Manipuri and Santali your wording may be wrong. Begin with "In English:" and a short, complete answer that says what you understood. Then give the same in their language.
 """

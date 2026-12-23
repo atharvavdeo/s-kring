@@ -24,8 +24,10 @@
     "policy": "node register/ask.mjs",
     "live:desk": "node --env-file=.env tools/live-desk.mjs",
     "test:extension": "node tools/test-extension.mjs",
+    "test:voice": "node tools/test-voice.mjs",
     "translate": "node --env-file=.env tools/translate-page.mjs && node tools/sync-extension.mjs",
     "release": "npm run -s sync && node tools/release.mjs",
+    "examples": "node --env-file=.env tools/live-desk.mjs --record",
     "live:languages": "node --env-file=.env tools/live-eval.mjs --languages"
   },
   "devDependencies": {

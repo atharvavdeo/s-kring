@@ -3,6 +3,7 @@ import { Desk, EMERGENCY, GOVERNMENT_LISTS, ASK_HOSPITAL, PRIVATE } from "./desk
 import { NOTE } from "./now.js";
 import { PAGE_LANGUAGES, PageLanguage } from "./languages.js";
 import { store } from "./store.js";
+import { mount as mountVoice } from "./voice.js";
 import { PACKS } from "../engine/packs/index.js";
 import { show } from "../engine/dates.js";
 
@@ -38,7 +39,7 @@ country.addEventListener("change", () => {
 });
 // The page's language. Only the choice is kept, and only in this browser.
 const language = $("language"), remember = v => { try { localStorage.setItem("sakring-language", v); } catch { /* private window */ } };
-const tongue = new PageLanguage({ root: document.body, skip: "#agent-app, #print, .letter, #language, #to-english, script, style, blockquote", load: l => fetch(new URL(`../languages/${l}.json`, import.meta.url)).then(r => { if (!r.ok) throw new Error("no translation"); return r.json(); }).then(j => j.text), onChange: l => { language.value = l; $("menu-words").textContent = l === "en" ? "" : PAGE_LANGUAGES[l]; $("translated").hidden = l === "en"; } });
+const tongue = new PageLanguage({ root: document.body, skip: "#agent-app, #voice-heard, #print, .letter, #language, #to-english, script, style, blockquote", load: l => fetch(new URL(`../languages/${l}.json`, import.meta.url)).then(r => { if (!r.ok) throw new Error("no translation"); return r.json(); }).then(j => j.text), onChange: l => { language.value = l; $("menu-words").textContent = l === "en" ? "" : PAGE_LANGUAGES[l]; $("translated").hidden = l === "en"; } });
 const speak = async l => { try { await tongue.set(l); remember(l); } catch { language.value = tongue.lang; $("start-status").textContent = "That language could not be loaded. Check your connection and try again."; } };
 language.append(make("option", { value: "en", textContent: "English" }), ...Object.entries(PAGE_LANGUAGES).map(([id, name]) => make("option", { value: id, textContent: name, lang: id })));
 language.addEventListener("change", () => speak(language.value));
@@ -71,6 +72,10 @@ new MutationObserver(() => { const now = $("assistant-status").textContent; $("a
 // Pills that show one part of a page at a time.
 const seg = (box, parts, now, pick) => { const had = box.contains(document.activeElement); box.replaceChildren(...parts.map(([id, words, note]) => make("button", { type: "button", "aria-pressed": String(id === now), on: () => pick(id) }, words, note ? make("small", { textContent: note, "aria-hidden": "true" }) : null))); if (had) box.querySelector('[aria-pressed="true"]')?.focus(); };
 
+// ---- by voice, where the browser can listen
+export const voice = mountVoice({ pageLang: () => tongue.lang, country: () => desk.country, languages: PAGE_LANGUAGES });
+const mic = () => { if (!voice) return null; const b = make("button", { type: "button", className: "by-voice", "data-speak": "" }); b.classList.add("quiet"); b.append(document.querySelector("#start .by-voice svg").cloneNode(true), make("span", { textContent: "Answer by voice" })); return b; };
+
 // ---- one question at a time
 let editing = null, drawnAsk = "";
 function drawAsk(force) {
@@ -89,13 +94,13 @@ function drawAsk(force) {
   else if (q.kind === "things") {
     const boxes = q.things.map(t => { const box = make("input", { type: "checkbox", value: t.fact }); return make("label", {}, box, make("span", {}, make("b", { textContent: t.label }), t.find ? make("i", { textContent: t.find }) : null)); });
     const go = rest => () => desk.stock(boxes.map(b => b.firstChild).filter(b => b.checked).map(b => b.value), rest).then(() => $("ask-heading")?.focus());
-    body = [head("Which of these did they have?"), make("p", { textContent: "Tick what you are sure of. For the rest, tell us if you are unsure, and we will say where to look." }), make("div", { className: "things tiles two" }, ...boxes), make("p", { className: "row" }, button("I'm not sure about the rest", go("unsure")), button("They had none of the rest", go("no"), "quiet"))];
+    body = [head("Which of these did they have?"), make("p", { textContent: "Tick what you are sure of. For the rest, tell us if you are unsure, and we will say where to look." }), make("div", { className: "things tiles two" }, ...boxes), make("p", { className: "row" }, button("I'm not sure about the rest", go("unsure")), button("They had none of the rest", go("no"), "quiet"), mic())];
   } else {
     const box = make("input", { id: "ask-input", "aria-labelledby": "ask-heading", autocomplete: "off", inputmode: ["int"].includes(q.type) ? "numeric" : undefined, placeholder: { date: "For example 12 November 2026", money: desk.country === "IN" ? "For example 85,000 or 1.2 lakh" : "For example 12,500", months: "For example 4 years", hours: "For example 3 hours" }[q.type] });
     const typed = make("form", { className: "typed" }, box, make("button", { type: "submit", textContent: "Next" })); typed.addEventListener("submit", e => { e.preventDefault(); send(box.value); });
     const picks = q.type === "yesno" ? [["yes", "Yes"], ["no", "No"]] : q.options?.map(o => [o.id, o.label]);
     body = [head(q.ask), picks ? make("p", { className: `picks ${picks.some(([, words]) => words.length > 26) ? "long" : ""}` }, ...picks.map(([v, words]) => button(words, () => send(v)))) : typed, status,
-      make("p", { className: "row small" }, button("I don't know", () => send("don't know"), "quiet"), editing ? button("Keep my answer", () => { editing = null; drawAsk(true); }, "quiet") : button("Skip for now", () => { desk.skip(q.fact); $("ask-heading")?.focus(); }, "quiet")),
+      make("p", { className: "row small" }, button("I don't know", () => send("don't know"), "quiet"), editing ? button("Keep my answer", () => { editing = null; drawAsk(true); }, "quiet") : button("Skip for now", () => { desk.skip(q.fact); $("ask-heading")?.focus(); }, "quiet"), mic()),
       q.find ? make("p", { className: "find", textContent: q.find }) : null];
   }
   $("ask").replaceChildren(...body.filter(Boolean), make("p", { className: "left", id: "ask-left", textContent: leftWords(left) }));
