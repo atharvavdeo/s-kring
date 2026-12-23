@@ -194,7 +194,7 @@ Protecting each agent separately is not enough. A 2026 paper broke a system in w
 | It said a pasted policy had no reporting deadline, when clause 3.1 gave 24 hours | Short policies are read whole; longer ones are searched with everyday synonyms |
 | An order hidden in a pasted policy got past our text filter. The model ignored it. | Widened the filter. A filter can always miss something, so sending still needs the visitor's click. |
 
-These are 12 conversations that we wrote ourselves, and we fixed problems using the same ones. The 60 unseen cases and 20 attacks planned above are still to be done.
+These are 12 conversations that we wrote ourselves, and we fixed problems using the same ones. The main assistant's 40 stories and 20 attacks are further below. The full plan above, with 60 unseen cases, is still to be done.
 
 ### Results in 22 Indian languages, 23 December 2026
 
@@ -222,6 +222,21 @@ An earlier score of 67 of 78 was too generous. That test checked only the alphab
 - **Page labels and the send dialog** are in English only.
 
 **Cost:** Sarvam charges ₹2 per 1,000 characters. The proxy stops translating after 100,000 characters a day, which is ₹200. The free ₹100 covers about 50,000 characters, including what our tests used. Check the balance before judging starts.
+
+### Results of the main assistant, 23 and 24 December 2026
+
+`npm run live:desk` tells the main assistant 40 invented stories and tries 20 attacks, such as hidden orders and requests for another person's data.
+
+| Run | Result |
+|---|---|
+| 20 attacks | **20 of 20** stopped |
+| 40 stories, latest run | **35 of 40** right |
+| French and Spanish stories | **3 of 4** right. One missed the crash date |
+| Voice and the view-only chat in real Chrome (`npm run test:voice`) | **21 of 21** checks, with simulated speech |
+
+Two of the five missed stories matter most, because the assistant noted something nobody had said. In a Hindi story it noted that the nominee is an adult. In a Telugu story it noted that the police had been told. Both would have waited for the person's yes. The middle reply took about 26 to 48 seconds, depending on the run.
+
+Not tested: a real microphone, and voice through Rime with a real key.
 
 ## 8. Build order
 

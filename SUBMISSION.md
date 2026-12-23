@@ -63,6 +63,6 @@ Do not show other companies' logos or play music you do not own. Add English cap
 
 ## Links
 
-- Site: DESK
+- Site: https://sakring.vercel.app
 - Video: YOUTUBE
 - Screenshot: take one of the results page
