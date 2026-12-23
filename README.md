@@ -78,7 +78,7 @@ flowchart TB
   subgraph S7["<b>8 · WHAT THE PERSON GETS</b>"]
     direction LR
     results["<b>Results</b><br/>who, how much, why"]:::out --> plan["<b>Dates and papers</b><br/>calendar, checklist"]:::out
-    results --> letter["<b>Letters</b><br/>filled from the facts"]:::out -- "approved" --> done(["<b>The person sends it</b>"]):::person
+    results --> letter["<b>Letters</b><br/>filled from the facts"]:::out -- "approved" --> done(["<b>You send it</b>"]):::person
     results -- "AI explains" --> check["<b>Reply check</b><br/>flags unknown sums"]:::code
   end
 
