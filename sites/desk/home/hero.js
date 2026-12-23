@@ -4,10 +4,11 @@ const RX = 356, RY = 262, GLOBE = 548, DOWN = 698; // the banner's own measures
 const LAND = [[-1.9, .95, .30, 5], [-.75, .72, .36, 4], [.5, .98, .27, 6], [1.55, .74, .38, 5], [2.75, .9, .33, 4]];
 
 export function hero(canvas, box) {
-  let turn = .02, spin = 0, held = null, tilt = 0, lean = 0, wind = 0, blow = 0, sx = 0, sy = 0, k = 1, wide = true, drops = [], bits = [], begun = calm.matches ? 9 : 0;
+  const acts = box.querySelector(".acts"); let top = 74, turn = .02, spin = 0, held = null, tilt = 0, lean = 0, wind = 0, blow = 0, sx = 0, sy = 0, k = 1, wide = true, drops = [], bits = [], begun = calm.matches ? 9 : 0;
   const place = (w, h) => {
     wide = w >= 900; k = wide ? Math.min(w * .248 / RX, h * .40 / RY) : Math.min(w * .40 / RX, h * .44 / RY);
     sx = wide ? w * .73 : w / 2; sy = h - 165 * k - (wide ? h * .165 : h * .13);
+    top = wide ? 74 : acts.offsetTop + acts.offsetHeight + 6;
     const n = Math.round(clamp(w / 26, 20, 58)); while (drops.length < n) drops.push(fresh(w, h, true)); drops.length = n;
   };
   const fresh = (w, h, any) => { const z = Math.random(); return { x: Math.random() * (w + 260) - 130, y: any ? Math.random() * h : -30 - Math.random() * 160, z, s: mix(4.5, 9.5, z), v: mix(250, 430, z) }; };
@@ -35,7 +36,7 @@ export function hero(canvas, box) {
     if (held === null) { spin += (.10 - spin) * Math.min(1, dt * 1.1); turn += spin * dt; }
     blow += (wind - blow) * Math.min(1, dt * 2); lean += (tilt - lean) * Math.min(1, dt * 4);
     const rx = mix(26, RX, u), ry = mix(400, RY, u), rise = ease(b / 1.1), hem = sy + (1 - rise) * h * .34, foot = 176;
-    // ---- rain
+    // ---- rain, kept clear of the words and the menu
     const cos = Math.cos(lean), sin = Math.sin(lean), clear = wide ? w * .47 : 0;
     for (const d of drops) {
       d.y += d.v * dt; d.x += blow * d.v * dt; const gone = () => Object.assign(d, fresh(w, h));
@@ -43,7 +44,7 @@ export function hero(canvas, box) {
       if (u > .5 && uy < 8 && (ux / (rx + 6)) ** 2 + (uy / (ry + 6)) ** 2 < 1) { if (dt) splash(d.x, d.y, ux < 0 ? -1 : 1, C.rain); gone(); continue; }
       if (lx ** 2 + (ly - DOWN) ** 2 < (GLOBE - 6) ** 2) { if (dt) splash(d.x, d.y, Math.random() < .5 ? -1 : 1, "#bfe0dc"); gone(); continue; }
       if (d.y > h + 30) { gone(); continue; }
-      const seen = clamp((d.y - 74) / 50) * (wide ? clamp((d.x - clear) / (w * .07)) : 1); // clear of the words and the menu if (seen > .02) { ctx.globalAlpha = seen; tear(ctx, d.x, d.y, d.s, -Math.atan(blow), C.rain); }
+      const seen = clamp((d.y - top) / 40) * (wide ? clamp((d.x - clear) / (w * .07)) : 1); if (seen > .02) { ctx.globalAlpha = seen; tear(ctx, d.x, d.y, d.s, -Math.atan(blow), C.rain); }
     }
     ctx.globalAlpha = 1;
     // ---- the world
