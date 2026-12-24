@@ -143,7 +143,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-08-19",
    "summary": "Aviva Accidental Casualty Non-Linked Rider is a non-linked rider that can be attached to individual base policies at inception and cannot be bought in isolation. It pays the rider sum assured on accidental death, with rider sum assured from Rs.1,00,000/- to Rs. 50,00,000/- per life and no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122B036V02",
@@ -285,7 +285,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-07-22",
    "summary": "Aviva New Critical Illness Non-Linked Rider is a critical illness rider attached to a base policy and cannot be bought in isolation. It covers 49 critical illnesses, with a 30-day survival period, a 90-day waiting period and rider sum assured from Rs.1,00,000/- to Rs.50,00,000/- per life.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122B037V02",
@@ -410,7 +410,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-07-22",
    "summary": "This is a non-linked rider that can only be attached with a base product and pays the Rider Sum Assured as a lump sum on covered critical illness after 30 days survival. It has no death, maturity or surrender benefit, a 90-day waiting period, and Rider Sum Assured limits of Rs.1,00,000/- to Rs.50,00,000/- per life.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122B038V02",
@@ -510,7 +510,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-07-22",
    "summary": "This is a one-year renewable group critical illness rider for employer-employee groups covering 21 Critical Illnesses. It pays a fixed lump sum equal to the Critical Illness Benefit Rider Sum Insured after the insured member survives the 30 day survival period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122B038V03",
@@ -652,7 +652,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-10-30",
    "summary": "Aviva Group New Critical Illness Non-Linked Rider is a non-linked non-participating one year renewable group health insurance rider that pays the insured member's sum insured for covered critical illnesses after the waiting and survival period conditions. It has a 30-day free-look period, no maturity benefit and no surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122B039V01",
@@ -789,7 +789,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-10-30",
    "summary": "Aviva Group Accidental Death Benefit Non-Linked Rider is a one year renewable group rider for employer-employee groups covering death due to an Accident. It pays a fixed lump sum equal to the Accidental Death Benefit Sum Insured, with entry age 18 to 74 years and sum assured Rs. 50,000 to Rs. 200,00,000 per life.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122B040V01",
@@ -912,7 +912,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-10-30",
    "summary": "Aviva Group Accidental Total & Permanent Disability Non-Linked Rider is a one year renewable group rider covering employer-employee groups for total and permanent disability due to an accident. It has entry ages 18 to 74 years, sum assured Rs. 50,000 to Rs. 100,00,000 per life, and no survival, maturity or surrender benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122B041V01",
@@ -1043,7 +1043,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a one-year renewable group critical illness rider with CI Essential, CI Plus and CI Comprehensive options. It pays a fixed lump sum equal to the rider sum insured for covered critical illnesses, subject to a 90-day waiting period and a 30-day survival period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122G140V01",
@@ -1315,7 +1315,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-03",
    "summary": "Aviva Group Gratuity Advantage is a group unit-linked plan in which an employer or gratuity trust funds employees' gratuity, with five group funds and an additional death benefit equal to each member's sum assured. It is a one-year contract renewable every year, needs at least 10 members and a minimum contribution of 1 lakh at inception, and charges a Fund Management Charge of 0.80% p.a.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122L091V03",
@@ -1423,7 +1423,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-03",
    "summary": "Aviva New Group Leave Encashment Plan is a group unit-linked plan in which an employer funds employees' leave encashment through six group funds, and pays an additional Rs. 10,000 on a member's death while in service. It is a one-year contract renewable every year, open to employees aged 18 to 70, with a minimum contribution of Rs. 100,000 at inception and a Fund Management Charge of 0.80% a year.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122L111V03",
@@ -1600,7 +1600,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-02-01",
    "summary": "Aviva Affluence is an individual unit-linked non-participating life insurance plan with limited or regular premium payment. It has a five-year lock-in period, eight fund options, a yearly premium payment frequency and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122L137V02",
@@ -1799,7 +1799,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-02-01",
    "summary": "Aviva Fortune Plus is a unit linked non-participating individual life insurance plan with single, limited and regular premium options. It has a 5 year lock-in period, eight unit linked fund options, and optional Accidental Death Benefit and Waiver of Premium Benefit covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122L144V02",
@@ -2610,7 +2610,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-02-19",
    "summary": "Aviva Annuity Plus is a non-participating, non-linked single premium immediate annuity plan with seven annuity options and monthly, quarterly, half-yearly or yearly payouts. The minimum purchase price is ₹25,000 and the free-look period is 15 days, or 30 days for distance marketing subject to the stated restriction.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N067V03",
@@ -2754,7 +2754,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-05-15",
    "summary": "Aviva Corporate Life Plus is a group term life insurance policy with an annual renewable master policy. It pays the Sum Assured on death of a member, with entry ages 18 to 69 years and cover ceasing at age 70 years last birthday on a policy anniversary.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N080V02",
@@ -2876,7 +2876,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-05-15",
    "summary": "Aviva Group Life Protect is a single-premium group life insurance product for borrowers, credit-card holders and recurring-deposit holders. Individual membership runs from 1 to 30 years, entry age is 18 to 60 years, and cover can be flat or monthly decreasing.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N102V02",
@@ -2973,7 +2973,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-03",
    "summary": "Aviva New Traditional Employee Benefit Plan is a group non-linked savings plan in which an employer or trust funds gratuity and leave encashment benefits through a Policy Account credited with a guaranteed Minimum Floor Rate of 1% p.a. plus declared additional interest. It needs at least 10 members aged 18 to 74 and a minimum contribution of 1 lakh at inception, and can be surrendered any time without a surrender charge.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N112V02",
@@ -3124,7 +3124,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-11-08",
    "summary": "Aviva Credit Assure is a yearly renewable group term life insurance plan. The sum assured for each member can be a flat amount or outstanding loan amount, with per-member sum assured from 5,000 to 10,00,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N116V01",
@@ -3296,7 +3296,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-08-24",
    "summary": "Aviva Group Credit Life is a non-linked, non-participating group term insurance plan for borrowers and depositors under a master policyholder. It offers single and limited premium options with death cover and inbuilt terminal illness or accidental total permanent disability benefit options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N132V03",
@@ -3568,7 +3568,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-01-27",
    "summary": "Aviva Life Saral Jeevan Bima is a non-linked, non-participating individual pure risk life insurance plan with life cover from ₹5,00,000 to ₹25,00,000 and policy term from 5 to 40 years. It pays the death benefit as a lump sum, has no maturity benefit, and has a 45 day waiting period where non-accidental death pays only premiums received excluding taxes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N138V03",
@@ -3737,7 +3737,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-05-19",
    "summary": "Aviva Saral Pension is a whole-life immediate annuity with life and joint-life return-of-purchase-price options. It has a 30-day free-look period, loan after six months, and surrender after six months only on specified critical illness.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N141V03",
@@ -3883,7 +3883,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-10-30",
    "summary": "Aviva New Group Term Life is a non-linked, non-participating group term plan that pays the Sum Assured as a lump sum on a covered member's death, offered as a Short Term Plan (1 to 11 months, single premium) or a One Year Renewable Group Term Assurance plan. Members can join between ages 18 and 79 with cover to age 80, no surrender or maturity benefit is payable, and four group riders can be added to the one-year plan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N143V01",
@@ -4023,7 +4023,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-09-23",
    "summary": "Aviva Group Micro Insurance Plan is a non-linked non-participating group term micro insurance plan with single premium. It pays the sum assured as a lump sum on death, has no maturity benefit, and the cover term is 3 to 60 months.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N146V03",
@@ -4341,7 +4341,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-10-30",
    "summary": "Aviva Pravasi Bhartiya Jeevan Bima Yojana is a non-linked, non-participating single premium group term life insurance plan for emigrants going overseas for employment. It pays the Sum Assured as a lump sum on death during the cover term and pays no maturity amount.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N148V02",
@@ -4544,7 +4544,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Aviva Signature 3D Term Plan is a non-linked, non-participating individual pure risk life insurance plan with 3D Pure Term, 3D Accelerated, 3D Family Plus and 3D TROP options. It pays sum assured on death, while 3D Accelerated includes an accelerated terminal illness benefit and 3D TROP pays a maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N149V01",
@@ -4711,7 +4711,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-08-25",
    "summary": "Aviva New Corporate Life is a non-linked non-participating group term life insurance plan with an annual contract. It pays the Sum Assured on death and has no maturity benefit or surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N151V01",
@@ -5401,7 +5401,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Aviva Affinity Group Term Life is a non-linked, non-participating group pure risk life insurance plan with Short Term, OYRGTA and Long Term plan variants. It pays the sum assured on death, has no maturity benefit, and riders are not available.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N161V01",
@@ -5916,7 +5916,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-27",
    "summary": "Aviva Bharat Parivar Vikas Yojana is an individual non-linked, participating life insurance plan with Option-A and Option-B and policy terms of 15, 20, 25 or 30 years. The death benefit is the higher of Death Sum Assured or 105% of total premiums paid, with vested bonuses and Terminal Bonus if any, and the Maturity Sum Assured is also paid on the Maturity Date without bonuses.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N180V01",
@@ -6095,7 +6095,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-10",
    "summary": "Aviva Bharat Bal Vikas Yojana is an individual non-linked, non-participating savings life insurance plan with policy terms of 12, 15, 20, 25 or 30 years. It pays the highest of the stated death benefit amounts on death and the maturity sum assured on survival to the end of the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N181V01",
@@ -6444,7 +6444,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Aviva Secure Nest Annuity Plan is an immediate annuity policy with a whole life policy term and single premium payment. It offers annuity options including life annuity, guaranteed-period annuities, increasing annuity, joint life options and return of purchase price options, with no surrender value or loan facility.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "122N183V01",

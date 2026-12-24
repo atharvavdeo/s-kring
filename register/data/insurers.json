@@ -4,7 +4,7 @@
   "url": "https://indiainsurances.com",
   "terms": "https://indiainsurances.com/terms"
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "insurers": {
   "aic": {
    "slug": "aic",
@@ -89,7 +89,7 @@
     }
    ],
    "contacts": [],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "acko-general-insurance": {
    "slug": "acko-general-insurance",
@@ -270,7 +270,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "bajaj-general-insurance": {
    "slug": "bajaj-general-insurance",
@@ -505,7 +505,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "bharti-axa-general-insurance": {
    "slug": "bharti-axa-general-insurance",
@@ -587,7 +587,7 @@
     }
    ],
    "contacts": [],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "cholamandalam-ms-general-insurance": {
    "slug": "cholamandalam-ms-general-insurance",
@@ -840,7 +840,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "ecgc": {
    "slug": "ecgc",
@@ -953,7 +953,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "generali-central-insurance": {
    "slug": "generali-central-insurance",
@@ -1143,7 +1143,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "go-digit-general-insurance": {
    "slug": "go-digit-general-insurance",
@@ -1423,7 +1423,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "hdfc-ergo-general-insurance": {
    "slug": "hdfc-ergo-general-insurance",
@@ -1636,7 +1636,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "icici-lombard-general-insurance": {
    "slug": "icici-lombard-general-insurance",
@@ -1835,7 +1835,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "iffco-tokio-general-insurance": {
    "slug": "iffco-tokio-general-insurance",
@@ -2052,7 +2052,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "indusind-general-insurance": {
    "slug": "indusind-general-insurance",
@@ -2296,7 +2296,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "kiwi-general-insurance": {
    "slug": "kiwi-general-insurance",
@@ -2357,7 +2357,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "kshema-general-insurance": {
    "slug": "kshema-general-insurance",
@@ -2518,7 +2518,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "liberty-general-insurance": {
    "slug": "liberty-general-insurance",
@@ -2645,7 +2645,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "magma-general-insurance": {
    "slug": "magma-general-insurance",
@@ -2835,7 +2835,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "national-insurance": {
    "slug": "national-insurance",
@@ -3007,7 +3007,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "navi-general-insurance": {
    "slug": "navi-general-insurance",
@@ -3179,7 +3179,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "new-india-assurance": {
    "slug": "new-india-assurance",
@@ -3342,7 +3342,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "oriental-insurance": {
    "slug": "oriental-insurance",
@@ -3622,7 +3622,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "raheja-qbe-general-insurance": {
    "slug": "raheja-qbe-general-insurance",
@@ -3902,7 +3902,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "royal-sundaram-general-insurance": {
    "slug": "royal-sundaram-general-insurance",
@@ -4047,7 +4047,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "sbi-general-insurance": {
    "slug": "sbi-general-insurance",
@@ -4264,7 +4264,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "shriram-general-insurance": {
    "slug": "shriram-general-insurance",
@@ -4436,7 +4436,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "tata-aig-general-insurance": {
    "slug": "tata-aig-general-insurance",
@@ -4617,7 +4617,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "united-india-insurance": {
    "slug": "united-india-insurance",
@@ -4825,7 +4825,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "universal-sompo-general-insurance": {
    "slug": "universal-sompo-general-insurance",
@@ -5096,7 +5096,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "zuno-general-insurance": {
    "slug": "zuno-general-insurance",
@@ -5235,7 +5235,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "zurich-kotak-general-insurance": {
    "slug": "zurich-kotak-general-insurance",
@@ -5442,7 +5442,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "aditya-birla-health-insurance": {
    "slug": "aditya-birla-health-insurance",
@@ -5632,7 +5632,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "care-health-insurance": {
    "slug": "care-health-insurance",
@@ -5912,7 +5912,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "galaxy-health-insurance": {
    "slug": "galaxy-health-insurance",
@@ -6067,7 +6067,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "manipal-cigna-health-insurance": {
    "slug": "manipal-cigna-health-insurance",
@@ -6266,7 +6266,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "narayana-health-insurance": {
    "slug": "narayana-health-insurance",
@@ -6404,7 +6404,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "niva-bupa-health-insurance": {
    "slug": "niva-bupa-health-insurance",
@@ -6603,7 +6603,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "prudential-hcl-health-insurance": {
    "slug": "prudential-hcl-health-insurance",
@@ -6673,7 +6673,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "star-health-and-allied-insurance": {
    "slug": "star-health-and-allied-insurance",
@@ -6845,7 +6845,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "acko-life-insurance": {
    "slug": "acko-life-insurance",
@@ -6936,7 +6936,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "aditya-birla-sunlife-insurance": {
    "slug": "aditya-birla-sunlife-insurance",
@@ -7135,7 +7135,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "ageas-federal-life-insurance": {
    "slug": "ageas-federal-life-insurance",
@@ -7316,7 +7316,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "aviva-life-insurance": {
    "slug": "aviva-life-insurance",
@@ -7551,7 +7551,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "axis-max-life-insurance": {
    "slug": "axis-max-life-insurance",
@@ -7732,7 +7732,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "bajaj-life-insurance": {
    "slug": "bajaj-life-insurance",
@@ -7985,7 +7985,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "bandhan-life-insurance": {
    "slug": "bandhan-life-insurance",
@@ -8103,7 +8103,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "bharti-life-insurance": {
    "slug": "bharti-life-insurance",
@@ -8320,7 +8320,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "canara-hsbc-life-insurance": {
    "slug": "canara-hsbc-life-insurance",
@@ -8528,7 +8528,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "creditaccess-life-insurance": {
    "slug": "creditaccess-life-insurance",
@@ -8719,7 +8719,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "edelweiss-life-insurance": {
    "slug": "edelweiss-life-insurance",
@@ -8873,7 +8873,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "exide-life-insurance": {
    "slug": "exide-life-insurance",
@@ -8916,7 +8916,7 @@
     }
    ],
    "contacts": [],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "generali-central-life-insurance": {
    "slug": "generali-central-life-insurance",
@@ -9034,7 +9034,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "go-digit-life-insurance": {
    "slug": "go-digit-life-insurance",
@@ -9237,7 +9237,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "hdfc-life-insurance": {
    "slug": "hdfc-life-insurance",
@@ -9409,7 +9409,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "icici-life-insurance": {
    "slug": "icici-life-insurance",
@@ -9527,7 +9527,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "indiafirst-life-insurance": {
    "slug": "indiafirst-life-insurance",
@@ -9753,7 +9753,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "indusind-nippon-life-insurance": {
    "slug": "indusind-nippon-life-insurance",
@@ -9943,7 +9943,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "kotak-mahindra-life-insurance": {
    "slug": "kotak-mahindra-life-insurance",
@@ -10124,7 +10124,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "lic": {
    "slug": "lic",
@@ -10260,7 +10260,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "pnb-metlife-insurance": {
    "slug": "pnb-metlife-insurance",
@@ -10468,7 +10468,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "pramerica-life-insurance": {
    "slug": "pramerica-life-insurance",
@@ -10631,7 +10631,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "sbi-life-insurance": {
    "slug": "sbi-life-insurance",
@@ -10794,7 +10794,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "sahara-life-insurance": {
    "slug": "sahara-life-insurance",
@@ -10935,7 +10935,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "shriram-life-insurance": {
    "slug": "shriram-life-insurance",
@@ -11098,7 +11098,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "star-union-dai-ichi-life-insurance": {
    "slug": "star-union-dai-ichi-life-insurance",
@@ -11234,7 +11234,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   "tata-aia-life-insurance": {
    "slug": "tata-aia-life-insurance",
@@ -11388,7 +11388,7 @@
      "seen": "2026-10-20"
     }
    ],
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   }
  }
 }

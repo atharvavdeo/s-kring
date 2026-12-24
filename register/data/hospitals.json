@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "insurers": {
   "acko-general-insurance": {
    "name": "Acko General Insurance",
@@ -13,7 +13,7 @@
    "full": "Aditya Birla Health Insurance Co. Ltd.",
    "website": "https://www.adityabirlahealthinsurance.com/",
    "list": null,
-   "why": "the site did not answer"
+   "why": "no hospital list linked from the home page"
   },
   "bajaj-general-insurance": {
    "name": "Bajaj General Insurance",
@@ -41,7 +41,8 @@
    "full": "Cholamandalam MS General Insurance Company Limited",
    "website": "https://www.cholainsurance.com/",
    "list": "https://www.cholainsurance.com/cashless-hospitals",
-   "words": "Cashless Hospitals"
+   "words": "Cashless Hospitals",
+   "why": "the site answered 502"
   },
   "galaxy-health-insurance": {
    "name": "Galaxy Health Insurance",
@@ -61,8 +62,8 @@
    "name": "Go Digit General Insurance",
    "full": "Go Digit General Insurance Limited",
    "website": "https://www.godigit.com/",
-   "list": "https://www.godigit.com/health-insurance/anywhere-cashless-hospitals",
-   "words": "Anywhere Cashless Hospitals"
+   "list": null,
+   "why": "the site answered 403"
   },
   "hdfc-ergo-general-insurance": {
    "name": "HDFC ERGO General Insurance",
@@ -97,7 +98,7 @@
    "full": "Kiwi General Insurance Limited",
    "website": "https://www.kiwiinsurance.com/",
    "list": null,
-   "why": "no hospital list linked from the home page"
+   "why": "the site answered 403"
   },
   "kshema-general-insurance": {
    "name": "Kshema General Insurance",
@@ -139,21 +140,23 @@
    "full": "National Insurance Company Limited",
    "website": "https://nationalinsurance.nic.co.in/",
    "list": "https://nationalinsurance.nic.co.in/key-links/our-networks/ppn-hospitals",
-   "words": "Network Hospitals our-network-tray"
+   "words": "Network Hospitals our-network-tray",
+   "why": "the site did not answer"
   },
   "navi-general-insurance": {
    "name": "Navi General Insurance",
    "full": "Navi General Insurance Limited",
    "website": "https://www.naviinsurance.com/",
-   "list": "https://navi.com/insurance/network-hospitals",
-   "words": "Hospital List"
+   "list": null,
+   "why": "the site answered 403"
   },
   "new-india-assurance": {
    "name": "New India Assurance",
    "full": "The New India Assurance Company Limited",
    "website": "https://www.newindia.co.in/",
    "list": "https://www.newindia.co.in/hospitals-list",
-   "words": ""
+   "words": "",
+   "why": "the site was too slow"
   },
   "niva-bupa-health-insurance": {
    "name": "Niva Bupa Health Insurance",
@@ -201,8 +204,8 @@
    "name": "Shriram General Insurance",
    "full": "Shriram General Insurance Company Limited",
    "website": "https://www.shriramgi.com/",
-   "list": null,
-   "why": "the site did not answer"
+   "list": "https://www.shriramgi.com/list-of-hospital",
+   "words": "List of Hospitals"
   },
   "star-health-and-allied-insurance": {
    "name": "Star Health & Allied Insurance",
@@ -222,8 +225,8 @@
    "name": "United India Insurance",
    "full": "United India Insurance Company Limited",
    "website": "https://www.uiic.co.in/",
-   "list": "https://uiic.co.in/web/tpa-ppn-network-hospitals",
-   "words": "PPN Network Hospitals"
+   "list": null,
+   "why": "the site answered 403"
   },
   "universal-sompo-general-insurance": {
    "name": "Universal Sompo General Insurance",
@@ -243,8 +246,8 @@
    "name": "Zurich Kotak General Insurance",
    "full": "Zurich Kotak General Insurance Company (India) Limited",
    "website": "https://www.zurichkotak.com/",
-   "list": "https://www.zurichkotak.com/network-locator/cashless-hospitals",
-   "words": "Hospital Locator"
+   "list": null,
+   "why": "the site answered 403"
   }
  }
 }

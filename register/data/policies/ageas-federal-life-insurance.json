@@ -157,7 +157,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-04-24",
    "summary": "Ageas Federal Life Insurance Linked Accident Care Rider is a linked, non-participating, individual, pure risk premium life insurance rider with Accidental Death Benefit and Comprehensive Benefit options. It pays 100% of Rider Sum Assured for accidental death, 200% for accidental death in airplane or train accidents, has no maturity benefit, and has a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135A038V01",
@@ -299,7 +299,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-11-07",
    "summary": "Ageas Federal Life Insurance Linked Critical Shield Rider is a linked individual health pure risk rider that pays the Rider Sum Assured in a lump sum on diagnosis of a covered critical illness after the waiting period and survival period. It has CRITICAL PROTECT and CRITICAL PROTECT PLUS options and entry age is 18 years to 65 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135B033V01",
@@ -466,7 +466,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-04",
    "summary": "Ageas Federal Life Insurance Group Accidental Rider is a non-linked, non-participating, group pure risk premium life insurance rider offering accidental death, disability, EMI Support and Comprehensive Benefit options. It has no maturity or survival benefit, a 30-day free-look period, and no loan or paid-up value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135B034V01",
@@ -615,7 +615,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-04",
    "summary": "Ageas Federal Life Insurance Accident Care Rider is a non-linked individual pure risk premium life insurance rider that pays for accidental death and specified accident-related conditions. It has Accidental Death Benefit and Comprehensive Benefit options, with 200% of Rider Sum Assured for death in an Airplane or Train Accident and no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135B035V01",
@@ -775,7 +775,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-04",
    "summary": "This is a non-linked individual health pure risk life insurance rider with Critical Protect and Critical Protect Plus variants covering 30 or 50 critical illnesses. It pays the rider sum assured in a lump sum after a 90-day waiting period and a 30-day survival period, with no death or maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135B039V01",
@@ -926,7 +926,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a non-linked individual pure risk life/health insurance rider that waives future premiums on death, critical illness, or both, depending on the rider option. The rider has a 5 to 20 year term, entry age 18 to 65 years, a 30 day free-look period, and no surrender value, paid-up value, maturity benefit or loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135G090V01",
@@ -1100,7 +1100,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-07-20",
    "summary": "This is a one-year renewable, non-linked, non-participating group pure risk life insurance plan with Rs. 2,00,000 death sum assured per member. It has no maturity benefit, no surrender value, no policy loan, and a 30-day lien period for non-accidental death.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135L047V06",
@@ -1283,7 +1283,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Ageas Federal Wealth Gain Insurance Plan is a unit linked, non-participating, individual life insurance plan with 10, 15 and 20 year policy term options. It pays the higher of death sum assured, fund value or 105% of total premiums paid on death, and pays fund value including guaranteed loyalty additions on maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135L052V04",
@@ -1496,7 +1496,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-11-07",
    "summary": "Ageas Federal Life Insurance Smart Growth Plan is a unit linked, non-participating individual life insurance plan with Option 1 – Prime and Option 2 – Plus death benefit choices. It has a 5-year lock-in, policy terms of 10/15/20/25 years, and 12 unit-linked fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135L082V02",
@@ -1664,7 +1664,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-11-10",
    "summary": "Ageas Federal Life Insurance Wealthsurance Growth Insurance Plan SP II is a single premium, non-participating, unit linked, individual life insurance plan. It has fixed policy terms of 6, 10, 15, 20 or 25 years, a 5-year lock-in period and a death benefit of the higher of death sum assured, fund value or 105% of the single premium paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135L089V02",
@@ -1859,7 +1859,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-02-01",
    "summary": "Ageas Federal Life Insurance Platinum Wealth Builder Plan is a unit linked, non-participating, individual life insurance plan with a 5-year lock-in period. It offers death benefit as the higher of death sum assured less applicable partial withdrawals or fund value, and maturity benefit as fund value inclusive of wealth boosters, loyalty additions and return of charges.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135L100V01",
@@ -2042,7 +2042,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-11-09",
    "summary": "Ageas Federal Life Insurance Golden Years Pension Plan is a Unit Linked, Non-Participating, Individual Pension Plan with Classic Option and Golden Waiver of Premium Option. It has a 5-year lock-in, a 30-day free-look period, and death and maturity benefits linked to fund value and total premiums paid as applicable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135L101V01",
@@ -2222,7 +2222,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-04-24",
    "summary": "Ageas Federal Life Insurance ProGrow Plan is a non-participating linked life individual savings insurance plan with policy terms from 15 to 40 years and premium paying terms from 6 to 15 years. It pays death benefit as Sum Assured on Death plus top-up sum assured, if any, plus fund value, and has a 5-year lock-in with 12 unit-linked fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N040V03",
@@ -2394,7 +2394,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "This is a non-linked non-participating term insurance plan with Pure Protection and Return of Premium on Maturity options. The policy term is 10 to 30 years, entry age is 18 to 60 years, and the return of premium option pays 100% of Total Premiums paid on survival to maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N048V09",
@@ -2554,7 +2554,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-04",
    "summary": "Ageas Federal Life Insurance Guaranteed Wealth Plan is a non-linked, non-participating life insurance savings plan with Lumpsum Benefit and Regular Income Benefit options. Policy terms are 14 or 20 years, premiums are yearly for 7 or 10 years, and death benefit is based on the highest of the listed death sum assured measures.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N050V05",
@@ -2733,7 +2733,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Guaranteed Income Plan is a non-linked, non-participating individual savings life insurance plan with Income and Endowment options. Income option pays guaranteed annual payouts from the end of the 6th to 10th policy year, while Endowment pays a maturity sum assured at maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N071V02",
@@ -2848,7 +2848,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-11-06",
    "summary": "Ageas Federal Life Insurance Guaranteed Savings Plan is a non-linked, non-participating, single premium endowment plan with a policy term of 7 or 10 years. It provides a death benefit based on the highest of 125% of single premium, maturity sum assured and 10 times the single premium, and pays a guaranteed maturity lump sum at the end of the term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N073V04",
@@ -3028,7 +3028,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-04",
    "summary": "This is a non-linked, participating, individual life savings insurance plan with policy terms of 12, 15 or 20 years. It pays guaranteed annual payouts near maturity and, on death, pays the death sum assured immediately, waives future premiums and continues future benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N077V01",
@@ -3212,7 +3212,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-10",
    "summary": "Ageas Federal Life Insurance Life Advantage Plus Plan is a non-linked, participating individual savings life insurance plan with policy terms of 11, 15 or 20 years and yearly or half-yearly premiums. On maturity it pays the Maturity Sum Assured plus vested maturity boosters and bonuses, and on death it pays the higher of the stated death benefit formula and 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N079V01",
@@ -3375,7 +3375,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-02-10",
    "summary": "Ageas Federal Life Insurance Saral Jeevan Bima is a non-linked non-participating individual pure risk premium life insurance plan with sum assured from Rs. 5,00,000 to Rs. 25,00,000. It pays death benefit as a lump sum and has no maturity benefit, no surrender value, no paid-up benefit and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N080V02",
@@ -3533,7 +3533,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "Ageas Federal Life Insurance Saral Pension is a single premium, non-linked, non-participating, individual immediate annuity plan with whole of life policy term. It offers single-life or joint-life annuity with return of 100% of purchase price, a minimum purchase price of Rs. 1,50,000 subject to minimum annuity payout, and no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N081V02",
@@ -3669,7 +3669,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-09-02",
    "summary": "Ageas Federal Life Insurance Group Loan Secure Plan II is a single premium group pure risk life insurance plan for loan borrowers. It offers single, joint or proportionate loan-linked cover with level or reducing death benefit, no maturity benefit and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N083V05",
@@ -3840,7 +3840,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "This is a non-linked, non-participating individual savings life insurance plan with Short Term Income, Long Term Income and Lifelong Income options. It provides Guaranteed Regular Income during the income payout period, a Guaranteed Maturity Booster at maturity and a lump-sum death benefit during the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N085V02",
@@ -3995,7 +3995,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "Ageas Federal Life Insurance Criti Care Plan is a non-linked, non-participating individual health insurance plan covering 30 critical illnesses with lump-sum Sum Assured after the waiting period and a 30-day survival period. It has no death benefit, no maturity benefit, no paid-up value and no policy loans.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N086V03",
@@ -4147,7 +4147,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "This is a non-linked, non-participating group life pure risk premium micro insurance plan with Single Premium and One Year Renewable Term variants. It pays a lump sum death benefit while cover is in force, with no maturity benefit, no paid-up value and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N087V03",
@@ -4270,7 +4270,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Ageas Federal Life Insurance Group Credit Shield Plan II is a single premium, non-linked, non-participating group pure risk life insurance plan for loan liabilities. Cover term is 1 month to 240 months, death sum assured at inception is Rs.10,000 to Rs.30,00,00,000 per member, and there is no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N088V02",
@@ -4451,7 +4451,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-25",
    "summary": "Ageas Federal Life Insurance iSecure Plan is a non-linked, non-participating individual pure risk premium and savings life insurance plan with Life Cover and Life Cover With Return of Premium options. Death benefit is paid as a lump sum, and the return of premium option pays total premiums paid on maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N091V03",
@@ -4637,7 +4637,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-10",
    "summary": "Ageas Federal Life Insurance Group Term Life Plan II is a non-linked, non-participating group life pure risk premium insurance plan with Single Premium, One Year Renewable Term and Regular Premium variants. It pays the death benefit in lumpsum, has no maturity benefit, and has minimum sum assured of Rs.10,000 with no limit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N092V01",
@@ -4806,7 +4806,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-07-01",
    "summary": "Ageas Federal Life Insurance Group Home Secure Plan is a non-linked, non-participating group pure risk premium life plan for borrowers of home, plot or loan against property loans. It provides level or reducing loan-linked death benefit options, has no maturity or survival benefit, and gives a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N098V05",
@@ -5005,7 +5005,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Ageas Federal Life Insurance MAGIC Savings Plan is a non-linked non-participating savings life insurance plan with five variants, Mega Lumpsum, Absolute Income, Guaranteed Income with Lumpsum, Immediate Income and Consistent Money Back, paid by single premium or over 5 to 12 years for a policy term of up to 25 years. Maturity is paid as a lump sum or as regular income built from premiums paid, yearly Guaranteed Additions and an Income Booster, and the death benefit is the higher of a Life Cover Multiple of the premium and premiums paid plus Guaranteed Additions.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N099V01",
@@ -5191,7 +5191,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Ageas Federal Life Insurance Super Cash Plan is a non-linked, participating individual savings life insurance plan. It provides guaranteed income from the first policy year, guaranteed boosters every 5 years, a lump sum maturity benefit, and death cover during the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N102V01",
@@ -5392,7 +5392,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-15",
    "summary": "Ageas Federal Life Insurance Super Protect Plan has Life Cover and Life Cover with Return of Premium variants, with entry ages 18 to 65 years and maximum maturity age 85 years. It pays death benefit as a lump sum by default with income or combination payout options, and the ROP variant pays 100% of total premiums paid at maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N104V01",
@@ -5559,7 +5559,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Ageas Federal Life Insurance Super Protect Plus Plan has two plan options: Life Cover with Terminal Illness and Life Cover with Terminal Illness and Return of Premium. It offers death benefit payout as lump sum, regular monthly income, or a combination, with entry ages from 18 years to up to 65 years depending on premium option.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N121V01",
@@ -5735,7 +5735,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-04",
    "summary": "This is a non-linked participating individual savings life insurance plan with Super Income and Super Booster options. It offers policy terms from 15 to 40 years, premium paying terms of 6, 8, 10 and 12 pay, and a free-look period of 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N122V01",
@@ -5879,7 +5879,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-11-07",
    "summary": "Ageas Federal Life Insurance Easy Save Plan is a non-linked, non-participating, individual savings life insurance plan with Lumpsum and Income variants. It has a 30 day free-look period, grace period of 30 days for yearly and half-yearly modes and 15 days for monthly mode, and policy loans after acquisition of surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   },
   {
    "uin": "135N123V01",
@@ -6076,7 +6076,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Ageas Federal Life Insurance Retire Smart Plan is a non-linked non-participating individual general annuity plan with immediate and deferred annuity options. It offers single life and joint life annuities, return of purchase price options, early return of premiums at milestone ages, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-24"
   }
  ]
 }
