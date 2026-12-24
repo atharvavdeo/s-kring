@@ -18,6 +18,7 @@ After a death, a hospital stay or a road crash, families miss money because it s
 - Säkring Babu, the main agent, works for the family. Bima Didi (insurer), Gaadi Bhaiya (transport office) and Khata Kaka (bank) run on their own sites. He asks them only after the visitor agrees.
 - Every visitor can chat without a key. Our proxy pays for a DeepSeek model, with limits per visitor and per day. When the free messages run out, plain code behind the same address picks each agent's next step, so the network still runs.
 - A visitor's own key never reaches our server. It goes straight to their provider.
+- A visitor adds their own insurance policy as a PDF, a scan or a photo. It is read in the browser. DeepSeek can tidy an unclear scan, with names and long numbers covered first, and code accepts a value only if the paper shows it. The visitor checks each line. The policy then fills forms and letters.
 - The assistant reads a PDF form the visitor adds, tells them how to fill each box, fills what they already said and gives the PDF back. The file stays in the browser.
 - A record shows who did what, and can trace a wrong answer to its cause.
 - Sentry reports errors, slow pages and simple counts. A filter removes anything the person said, and visitors can switch it off.
@@ -56,6 +57,7 @@ Each institution's agent answers for itself, and one agent works for the family.
 - Scrapy and Trafilatura, for the scout
 - Sentry, for error reports
 - pdf-lib and PDF.js, for reading and filling forms
+- Tesseract, for reading scans and photos in the browser
 
 ## Video: under two minutes, in your own voice
 

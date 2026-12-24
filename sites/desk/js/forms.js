@@ -11,7 +11,8 @@ export function inWords(n) {
 }
 export function valuesOf(desk) {
   const v = desk.case.values, d = desk.details, day = f => v[f] ? show(v[f]) : "", refund = desk.case.run?.results?.find(r => r.rule === "FRAUD-SMALL")?.amount?.min;
-  return { name: d.name, phone: d.phone, address: d.address, person: d.person, place: d.place, police: d.police, my_vehicle: d.my_vehicle, other_vehicle: d.other_vehicle, my_policy: d.my_policy, today: show(desk.today),
+  const c = desk.coverFor?.(), p = c?.values || {};
+  return { name: d.name, phone: d.phone, address: d.address, person: d.person, place: d.place, police: d.police, my_vehicle: d.my_vehicle || p.vehicle, other_vehicle: d.other_vehicle, my_policy: d.my_policy || p.policy_no, insurer: p.insurer, plan: p.plan, sum: p.sum ? p.sum.toLocaleString("en-IN") : "", member_no: p.member_no, period: p.start && p.end ? `${show(p.start)} to ${show(p.end)}` : "", today: show(desk.today),
     death_date: day("death_date"), crash_date: day("crash_date"), fraud_date: day("fraud_date"), pay_date: day("pay_date"), age: v.age_at_death ? String(v.age_at_death) : "", cause: v.death_cause ? desk.say("death_cause", v.death_cause) : "", dead: !!v.death, refund: refund ? refund.toLocaleString("en-IN") : "", refund_words: refund ? inWords(refund) : "" };
 }
 
@@ -31,6 +32,11 @@ const BOXES = [
   [/date of (?:the )?(?:transaction|fraud|debit)/i, "fraud_date", "Copy it from the bank's message."],
   [/(?:reference|complaint|acknowledg\w+|fir|report).{0,14}(?:no|number)/i, null, "Copy the number from the message or the receipt."],
   [/policy.{0,8}(?:no|number)|certificate.{0,8}(?:no|number)/i, "my_policy", "Copy it from the first page of the policy."],
+  [/(?:member|health card|card|uhid|customer).{0,6}(?:id\b|no\b|number)/i, "member_no", "Copy it from the health card."],
+  [/period of (?:insurance|cover)|policy period/i, "period", "Copy both dates from the first page of the policy."],
+  [/sum (?:insured|assured)|\bidv\b/i, "sum", "Copy it from the first page of the policy."],
+  [/name of (?:the )?(?:insurer|insurance company)|insurance company|^insurer\b/i, "insurer", "Write the company's full name, as on the policy."],
+  [/(?:name of (?:the )?)?(?:policy|plan|product) name|name of (?:the )?(?:policy|plan|product)\b/i, "plan", "Copy it from the first page of the policy."],
   [/(?:vehicle|registration).{0,10}(?:no|number)/i, "my_vehicle", "Copy it from the number plate or the RC."],
   [/police station/i, "police", "The police station where the accident was reported."],
   [/hospital|medical officer|doctor/i, null, "Copy the name and address from the hospital bill."],

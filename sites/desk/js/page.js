@@ -5,6 +5,7 @@ import { PAGE_LANGUAGES, PageLanguage, say as inWords } from "./languages.js";
 import { Guide } from "./guide.js";
 import { store } from "./store.js";
 import { Papers } from "./papers.js";
+import { Policies } from "./policies.js";
 import { mount as mountVoice, textLang } from "./voice.js";
 import { PACKS } from "../engine/packs/index.js";
 import { show } from "../engine/dates.js";
@@ -45,13 +46,16 @@ const known = {}, words = l => known[l] ? Promise.resolve(known[l]) : fetch(new 
 // The talk without a model: the same one for the chat and for "Answer by voice". It answers in the language it is spoken to in.
 export const guide = new Guide(desk, { number: () => EMERGENCY[desk.country], go: v => open_view(v, false), tr: t => known[guide.lang] && inWords(t, known[guide.lang], guide.lang) || t,
   tune: async (t, chosen) => { const l = chosen && chosen !== "page" ? chosen : textLang(t, guide.lang); if (l === "en" && !chosen) return; if (PAGE_LANGUAGES[l]) try { await words(l); } catch { return; } guide.lang = PAGE_LANGUAGES[l] ? l : "en"; } }); guide.lang = "en";
-const tongue = new PageLanguage({ root: document.body, skip: "#agent-app, #voice-heard, #print, #letter, .box label, .box input, #form-heading, #language, #to-english, script, style, blockquote", load: words, onChange: l => { guide.lang = l; language.value = l; $("menu-words").textContent = l === "en" ? "" : PAGE_LANGUAGES[l]; $("translated").hidden = l === "en"; } });
+const tongue = new PageLanguage({ root: document.body, skip: "#agent-app, #voice-heard, #print, #letter, .form:not(.own) .box label, .box input, .said, #form-heading, #language, #to-english, script, style, blockquote", load: words, onChange: l => { guide.lang = l; language.value = l; $("menu-words").textContent = l === "en" ? "" : PAGE_LANGUAGES[l]; $("translated").hidden = l === "en"; } });
 const speak = async l => { try { await tongue.set(l); remember(l); } catch { language.value = tongue.lang; $("start-status").textContent = "That language could not be loaded. Check your connection and try again."; } };
 language.append(make("option", { value: "en", textContent: "English" }), ...Object.entries(PAGE_LANGUAGES).map(([id, name]) => make("option", { value: id, textContent: name, lang: id })));
 language.addEventListener("change", () => speak(language.value));
 $("to-english").addEventListener("click", () => speak("en"));
 // PDF forms, letters and the family copy. Each line of the family copy that has a saved translation is shown in the page's language.
 export const papers = new Papers(desk, { inPageLanguage: t => tongue.lang === "en" ? null : t.split("\n").map(l => { const [, mark, rest] = l.match(/^(\s*-?\s*)(.*)$/); return mark + (rest.split(/(?<=[.:]) /).map(x => inWords(x, tongue.words, tongue.lang) || x).join(" ")); }).join("\n") });
+// The person's own policies, from a PDF, a photo or typed.
+export const policies = new Policies(desk, { load, onSaved: r => open_view(r.waiting || !desk.started ? "case" : view) }); papers.policies = policies;
+$("add-policy").addEventListener("click", () => policies.start());
 // ---- one view at a time. The address holds the view, so Back works.
 const VIEWS = { home: "start", now: "now", ask: "ask", results: "money", dates: "dates", papers: "papers", lookup: "lookup", case: "record" };
 let view = "home", begun = false;
@@ -167,7 +171,7 @@ function drawWaiting() {
   $("waiting-list").replaceChildren(...w.map(x => make("li", {}, make("span", { textContent: x.label }), x.status === "choose" ? make("span", { className: "row small" }, ...x.options.map(o => button(o.label, () => desk.pickWaiting(x.fact, o.value), "pick"))) : make("b", { textContent: x.say }), button("Not right", () => desk.drop(x.fact), "quiet"))));
 }
 const ACTIONS = { fact_proposed: "noted", fact_confirmed: "confirmed", rules_run: "Rules were worked out", approvals_cancelled: "Approvals were cancelled, because a detail changed", approved: "approved a letter", filed: "Marked as sent, matching the approved letter", file_refused: "Stopped: the letter did not match what was approved", explained: "wrote a reply", rule_flagged: "said a rule looks wrong", rule_back_on: "switched a rule back on" };
-const WHO = { user: "You", model: "Säkring Babu, with AI", guide: "Säkring Babu", engine: "Engine", gatekeeper: "Gatekeeper" };
+const WHO = { user: "You", model: "Säkring Babu, with AI", guide: "Säkring Babu", document: "Your policy", engine: "Engine", gatekeeper: "Gatekeeper" };
 function drawRecord() {
   const say = e => { const about = desk.facts[e.detail.fact]?.label || desk.pack.rules.find(r => r.id === e.detail.rule)?.title, words = ACTIONS[e.action] || e.action; return [...(/^[a-z]/.test(words) ? [WHO[e.owner] || e.owner, " ", words] : [words]), ...(about ? [": ", about] : []), ...(e.action === "explained" && e.outcome !== "ok" ? [", ", "part of it was marked as unchecked"] : []), "."]; };
   $("record-list").replaceChildren(...desk.recorder.events.filter(e => e.action !== "fact_proposed" || e.owner !== "user").slice(-60).reverse().map(e => make("li", {}, make("span", {}, ...say(e)), ["rules_run", "explained", "file_refused"].includes(e.action) ? button("Find the cause", () => { const f = desk.trace(e.id); $("record-status").textContent = f ? `${f.what} Who: ${f.who.toLowerCase()}. ${f.fix}` : "Nothing went wrong at or before this step."; }, "quiet tiny") : null)));
@@ -215,7 +219,7 @@ let jumped = null;
 function draw() {
   document.body.dataset.country = desk.country; if (!desk.started) $("sample-note").hidden = true; $("try-sample").hidden = desk.started;
   country.value = desk.country; const india = desk.country === "IN", on = live(), g = desk.groups();
-  $("danger").querySelector("span").textContent = `Call ${EMERGENCY[desk.country]}`; $("danger").querySelector("b").textContent = EMERGENCY[desk.country]; $("danger").href = `tel:${EMERGENCY[desk.country]}`; $("dock-lookup").hidden = !india; $("rime-form").hidden = india; $("dock-results").hidden = !on; $("dock-case").hidden = !on && !desk.told().length;
+  $("danger").querySelector("span").textContent = `Call ${EMERGENCY[desk.country]}`; $("danger").querySelector("b").textContent = EMERGENCY[desk.country]; $("danger").href = `tel:${EMERGENCY[desk.country]}`; $("dock-lookup").hidden = !india; $("rime-form").hidden = india; $("dock-results").hidden = !on; $("dock-case").hidden = (!on && !desk.told().length) && !desk.covers.length; $("add-policy").hidden = $("mine-heading").hidden = $("mine-list").hidden = !india;
   // When the assistant opens something, show it once.
   if (desk.shown && desk.shown !== jumped) { const to = { now: "now", papers: "papers", policy: "lookup", hospital: "lookup" }[desk.shown] || "results"; if (to === "results") opened.add(desk.shown); if (to === "lookup") part = desk.shown; view = to; history.replaceState(null, "", `#${to}`); }
   // Told to the assistant and confirmed from the first page: go on to the results.
@@ -228,7 +232,7 @@ function draw() {
   drawWaiting(); if (view === "ask") drawAsk(); else drawnAsk = "";
   if (view === "results") drawMoney(); if (view === "dates") drawDates(); if (view === "papers") drawPapers(); if (view === "now") drawNow(); if (view === "lookup") { fillLookup(); drawLookup(); drawPolicy(); }
   if (view === "case") {
-    const told = desk.told(); $("told-list").hidden = !told.length; $("told-count").textContent = told.length ? "" : "Nothing here yet."; $("case-print").hidden = $("clear").hidden = !told.length;
+    const told = desk.told(); $("told-list").hidden = !told.length; $("told-count").textContent = told.length ? "" : desk.covers.length ? "" : "Nothing here yet."; $("case-print").hidden = $("clear").hidden = !told.length && !desk.covers.length; $("case-pdf").hidden = $("case-print").hidden = !told.length; $("mine-list").replaceChildren(...policies.tiles());
     $("told-list").replaceChildren(...told.map(t => make("li", {}, make("button", { type: "button", className: "tile answer", "aria-label": `Change ${t.label}, now ${t.say}`, on: () => change(t.fact) }, make("small", { textContent: t.label }), make("b", { textContent: t.say }), make("i", { textContent: "Change" })))));
     $("also").replaceChildren(...(desk.started ? [["death", "Someone also died"], ["hospital", "Someone is also in hospital"], ["crash", "There was also a crash"], ["bank_trouble", "A bank also holds my money"]].filter(([e]) => desk.events.includes(e) && desk.case.values[e] !== true).map(([e, words]) => button(words, async () => { await desk.also(e); open_view("ask"); }, "quiet")) : []));
     drawRecord();
@@ -310,8 +314,8 @@ $("try-sample").addEventListener("click", async () => {
   if (desk.country !== "IN") desk.setCountry("IN"); await desk.begin(["crash"]); for (const [f, v] of Object.entries(SAMPLE)) await desk.answer(f, v);
   $("sample-note").hidden = false; open_view("results"); talk(true); const i = document.querySelector("#ns-input"); if (i) { i.value = ASK_OFFICE; i.dispatchEvent(new Event("input", { bubbles: true })); }
 });
-$("sample-off").addEventListener("click", async () => { await desk.clear(); $("sample-note").hidden = true; open_view("home"); });
-$("clear").addEventListener("click", async () => { if (!confirm("Delete your answers, letters and saved case from this browser? This cannot be undone.")) return; editing = null; await desk.clear(); $("record-status").textContent = ""; open_view("home"); });
+$("sample-off").addEventListener("click", async () => { await desk.clear({ leaveCovers: true }); $("sample-note").hidden = true; open_view("home"); });
+$("clear").addEventListener("click", async () => { if (!confirm("Delete your answers, letters, policies and saved case from this browser? This cannot be undone.")) return; editing = null; await desk.clear(); $("record-status").textContent = ""; open_view("home"); });
 
 view = allowed(location.hash.slice(1)); draw();
 desk.restore().then(() => { if (desk.started && view === "home") open_view("results", false); }).catch(() => {});

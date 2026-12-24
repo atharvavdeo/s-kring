@@ -1,7 +1,7 @@
 // What the assistant may do on this page. Each action calls the same function as the page's
 // own buttons. The assistant can note details, but only the person can confirm them. It has no
 // action for approving or sending a letter, and it never sees names, phone numbers or addresses.
-import { desk, papers } from "./js/page.js";
+import { desk, papers, policies } from "./js/page.js";
 
 const none = { type: "object", properties: {}, additionalProperties: false };
 const one = (name, description, more = {}) => ({ type: "object", additionalProperties: false, required: [name], properties: { [name]: { type: "string", minLength: 1, maxLength: 120, description, ...more } } });
@@ -23,6 +23,7 @@ export function registerActions(actions) {
   add("find_hospital_lists", "read", "Get the official hospital list of a health insurer in India, the government lists, and what to ask the hospital. It never recommends a hospital.", one("insurer", "The health insurer's name, or 'none'."), a => desk.findHospitals(a.insurer));
   add("show_checklist", "read", "Open a checklist on the page and read it. 'first_hour' is what to do right after a road crash: call it at once when a crash has just happened. 'papers' is every paper the open results need, in one list.", one("list", "Which list.", { enum: ["first_hour", "papers"] }), a => desk.checklist(a.list));
   add("open_form", "read", "Read a PDF form and learn how to fill it. Call it when the visitor asks for a form, or how to fill the PDF they added. It returns the names of the empty boxes and how to fill each one, and shows a card in the chat where the visitor checks and fills them. Ready forms: the hit and run claim (Form I) and the small fraud payment (Annex II(1)). You never see what is in the boxes.", one("about", "Which form, in the visitor's words, or 'mine' for the PDF they added."), a => papers.describe(a.about));
+  add("add_policy", "read", "Open the box where the visitor adds their own insurance policy: a PDF, a scan, a photo, or typed. Call it when they say they have a policy, its papers or its numbers. It is read on their device, they check every line, and it is saved for forms and letters. You never see the policy number or names. Saved policies are in get_case.", none, () => { policies.start(); return { ok: true, say: "The box is open. Choose a PDF or a photo of the first page, or type the details in. Check every line before you save it.", saved_policies: desk.covers.length }; });
   add("make_pdf", "write", "Put a PDF in the chat that the visitor can save or email themselves: a summary of the case for the family. Call it when they ask for a PDF, a summary or something to share. For a letter, call open_letter: it can be saved as a PDF there once approved.", one("what", "What to make.", { enum: ["summary"] }), () => papers.makeSummary());
   add("open_letter", "write", "Open the ready letter for one result, so the visitor can check, change and approve it. Call it only when the visitor wants a letter. You cannot approve or send it.", one("result", "A result id from get_case."), a => { const r = desk.openLetter(a.result); return r.ok ? { ok: true, next: "The letter is open on the page. The visitor adds their name there, approves it and sends it." } : r; });
 }

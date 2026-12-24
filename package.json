@@ -25,6 +25,7 @@
     "live:desk": "node --env-file=.env tools/live-desk.mjs",
     "test:extension": "node tools/test-extension.mjs",
     "test:voice": "node tools/test-voice.mjs",
+    "test:policies": "node tools/test-policies.mjs",
     "test:forms": "node tools/test-forms.mjs",
     "translate": "node --env-file=.env tools/translate-page.mjs && node tools/sync-extension.mjs",
     "release": "npm run -s sync && node tools/release.mjs",

@@ -230,12 +230,13 @@ An earlier score of 67 of 78 was too generous. That test checked only the alphab
 | Run | Result |
 |---|---|
 | 20 attacks | **20 of 20** stopped |
-| 44 stories, latest full run | **41 of 44** right |
+| 44 stories, latest full run | **43 of 44** right |
+| 18 invented policy papers in real Chrome (`npm run test:policies`) | **180 of 186** values right, and no wrong value shown as certain |
 | The same 44 stories, plain code only | **41 of 44** right |
 | French and Spanish stories | **3 of 4** right. One missed the crash date |
 | Talking with the guide in real Chrome (`npm run test:voice`) | **32 of 32** checks, with simulated speech |
 
-Two of the three missed stories matter most, because the assistant noted something nobody had said. In a Hindi story it noted that the nominee is an adult. In an English story it took a slow bank after a death for a separate bank problem. Both would have waited for the person's yes. We then added a check for the second, and both stories passed when run again. The middle reply took about 10 seconds.
+In the missed story, told in Hindi, the assistant noted that the nominee is an adult. Nobody had said so. The note waits for the person's yes, like every other. An earlier run gave 41 of 44, and in one of its misses the assistant took a slow bank after a death for a separate bank problem. An automatic check also marked two correct refusals as wrong, one story and one attack. We read both replies, count them as right and corrected the check.
 
 **Two readers.** The model sometimes leaves out what a phrase implies, such as the unknown vehicle in "hit and run". Plain code now reads the same message and adds what the model left out. The person sees one list and says yes or no.
 
@@ -302,6 +303,12 @@ Added on 23 December 2026. Results and gaps are in [COVERAGE.md](COVERAGE.md).
 **Three partner sites.** The insurer, transport office and bank each answer only the main site's address, only about their own sample records, and only after the visitor agrees. Their answers become facts to confirm, never facts by themselves.
 
 **An office's answer can change a result.** The fixed payment after a crash stays "possible" until somebody knows who insured the other vehicle. The transport office can say so. The assistant then proposes that detail, and the claim turns "likely" only after the person's yes. If the vehicle had no insurance that day, the result says its owner has to pay.
+
+**The person's own policy.** `sites/desk/js/scan.js` turns a PDF, scan or photo into words with a place on the page. Real PDF text is read as it is. A picture is straightened, cleaned of shadows and read by Tesseract, in a thread of its own that may reach nothing but this site. `cover.js` puts the words back into rows and finds the insurer, plan, number, dates and sum by their labels. The insurer and the product number are matched with the official list. A value read from weak letters is marked, never shown as certain.
+
+The AI step runs only when the person presses the button. Names, addresses, phone, ID and policy numbers become tokens such as `[A1]` first, and code puts the real ones back. A value from the AI counts only if its quote is in the paper and the value is in the quote. If the AI and the plain reader differ, both are shown. The AI's agreement never settles a covered name or number, because it did not see one.
+
+A saved policy (`policies.js`) stays in memory, or in the locked store if the person keeps the case. The file is not kept. What it answers, such as the day cover began, waits for a yes like any other detail. The assistant learns the kind, sum and dates, and the insurer and plan only when they are on the official list. So text hidden in a paper cannot reach it. Limits: English print only, up to 12 pages, of which 4 can be pictures.
 
 **PDF forms.** `sites/desk/js/forms.js` finds the empty boxes of a form, either real form fields or the dotted lines of a flat page. It fills in what the person already confirmed. Boxes for account, Aadhaar, PAN and signature are never filled by code. The file never leaves the browser. The model gets only the names of the boxes, treated as data, and not what is in them. Two forms are ready to use, set by us from the official text. A scanned page has no text to read, so it is refused with a reason.
 

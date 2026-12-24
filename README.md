@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sakring.vercel.app"><img alt="Live site" src="https://img.shields.io/badge/live-sakring.vercel.app-cc4722?style=for-the-badge&amp;labelColor=1d2b26&amp;logo=vercel&amp;logoColor=white"></a>
-  <a href="#tests-and-accuracy"><img alt="639 tests pass" src="https://img.shields.io/badge/tests-639_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
+  <a href="#tests-and-accuracy"><img alt="657 tests pass" src="https://img.shields.io/badge/tests-657_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="#features"><img alt="25 languages" src="https://img.shields.io/badge/languages-25-cf3560?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="COVERAGE.md"><img alt="India, USA, Canada" src="https://img.shields.io/badge/rules-India_%C2%B7_USA_%C2%B7_Canada-2b4c9b?style=for-the-badge&amp;labelColor=1d2b26"></a>
 </p>
@@ -43,7 +43,7 @@ flowchart TB
     key -- "visitor's" --> own["<b>Own provider</b><br/>sent directly"]:::ai
     key -- "the site's" --> proxy["<b>Proxy, DeepSeek</b><br/>free, with limits"]:::ai
     key -- "none" --> demo["<b>Babu, no AI</b><br/>plain code talks"]:::code
-    own & proxy --> tools["<b>Page tools</b><br/>eleven, run by code"]:::code
+    own & proxy --> tools["<b>Page tools</b><br/>twelve, run by code"]:::code
   end
 
   subgraph S3["<b>3 · POLICY SEARCH</b>"]
@@ -114,7 +114,7 @@ flowchart TB
 1. **Ways in.** The questions, voice answers and policy search need no AI and no key.
 2. **Other websites.** The extension reads one tab, after a click. Code drops any point whose quote is not on the page.
 3. **Policy search.** A full name or product number opens the policy. Anything else gives the closest names to pick from. The assistant can search here too.
-4. **Säkring Babu, the assistant.** He can only propose. He acts through eleven tools that the page checks. Visitors without a key use a free DeepSeek model through our proxy, with limits. When the free messages run out, or the proxy has no key, plain code picks his next step, so the agents still run.
+4. **Säkring Babu, the assistant.** He can only propose. He acts through twelve tools that the page checks. Visitors without a key use a free DeepSeek model through our proxy, with limits. When the free messages run out, or the proxy has no key, plain code picks his next step, so the agents still run.
 5. **Offices.** Bima Didi at the insurer, Gaadi Bhaiya at the transport office and Khata Kaka at the bank answer through their own agents, after you allow each one.
 6. **Facts.** Every answer passes the same reader. What the AI noted waits for your yes. What you typed yourself counts at once if it has one clear meaning.
 7. **Rules.** The same facts always give the same result. "Don't know" is never treated as "no".
@@ -199,6 +199,7 @@ Meera is invented, but the results are what the app gave for her story.
 | Translation | Sarvam | For languages the model writes badly |
 | Voice | The browser's own speech. With a key, [Sarvam](https://docs.sarvam.ai) for India and [Rime](https://docs.rime.ai/docs/voices) Coda for the United States and Canada | Works with no key. The live site uses the browser's voice |
 | Storage | Memory, or IndexedDB locked with AES-256 if you ask to keep the case | We hold no database of people |
+| Reading papers | [PDF.js](https://github.com/mozilla/pdf.js) for PDFs, [Tesseract](https://github.com/naptha/tesseract.js-core) for scans and photos | Both run in the browser, so the paper never leaves it. Tesseract loads only when it is needed |
 | Monitoring | [Sentry](https://sentry.io), errors, page speed and simple counts | Tells us when a page breaks. No screen recordings, and never what a person wrote, picked or was owed. It can be switched off in settings |
 | Proxy | Node on Vercel | 12 messages in 10 minutes and 40 a day per visitor, 1,500 a day in all, no message text logged. After that, plain code answers |
 | Data | GitHub Actions, Scrapy, Trafilatura, SQLite | Set to check policies and rule pages daily |
@@ -218,6 +219,7 @@ The scout has run for eight countries. It is a good finder and a weak judge, so 
 | Claims finder | Finds who may owe you after a death, a hospital stay or a crash | No |
 | Last dates | Works out each date and puts it in your calendar | No |
 | Letters | Fills a letter for each claim. You check it, then print it, save it as a PDF or email it yourself | No |
+| Your own policy | Add a PDF, a scan or a photo of your policy, or type it in. It is read on your device. You check each line, and unclear ones are marked. The number, dates and sum then go into forms and letters | No. DeepSeek can tidy an unclear scan, with names and long numbers covered |
 | PDF forms | Add a claim form with the paperclip. It fills what you already said, tells you what goes in the other boxes, and gives the PDF back. The hit and run claim and the small fraud payment are ready to use | No |
 | Bank trouble | Failed UPI and ATM payments, fraud, papers and gold after a loan, card closure, credit reports and the RBI Ombudsman | No |
 | Sample case | One press shows how an office's answer turns a claim from "possible" to "likely" | No |
@@ -255,6 +257,10 @@ The scout has run for eight countries. It is a good finder and a weak judge, so 
   </tr>
 </table>
 
+<p align="center"><img src="docs/images/policy.webp" width="640" alt="A photographed health policy, read into boxes. Four unclear lines are marked Check this, each beside the words on the paper."></p>
+
+Your own policy, read from a photo. Lines that were hard to read come first, each beside the paper's own words. The policy shown is invented.
+
 <img src="docs/images/extension.webp" alt="The extension: its menu, a claim page explained, and form details to check before filling.">
 
 The extension explains a claim page, then asks you to check each detail before it fills the form. It never submits.
@@ -288,10 +294,11 @@ Results from 23 and 24 December 2026.
 
 | What we tested | Result |
 |---|---|
-| Code tests | **639 of 639** pass |
+| Code tests | **657 of 657** pass |
 | Attacks on the main assistant, such as hidden orders | **20 of 20** stopped |
-| Stories told to the main assistant, latest run | **41 of 44** right. In two of the three misses it noted a detail nobody had said |
+| Stories told to the main assistant, latest run | **43 of 44** right. In the miss it noted a detail nobody had said |
 | The same 44 stories with no AI, plain code only | **41 of 44** right, no made-up detail |
+| 18 invented policy papers read in real Chrome: PDFs, scans, photos, pages on their side, very poor photos | **180 of 186** values right. The 6 misses were marked or left empty |
 | PDF forms and the sample case in real Chrome | **13 of 13** checks |
 | Insurer's assistant, five rounds of 12 chats | **60 of 60** |
 | Chats in 22 Indian languages | **76 of 78** |
@@ -303,10 +310,11 @@ Results from 23 and 24 December 2026.
 
 **Read these with care.**
 
-- We wrote the test chats ourselves, and results vary from run to run.
+- We wrote the test chats ourselves, and results vary from run to run. An earlier run of the stories gave 41 of 44. In the latest runs an automatic check marked two correct refusals as wrong, one story and one attack. We read both replies, count them as right and corrected the check.
 - A wrong detail from the AI waits for your yes before it counts.
 - A full reply from the main assistant took about 10 seconds in the middle case, and up to 27 seconds when the free model was busy. Without the AI it takes under two seconds.
 - No lawyer has checked the rules and no native speaker has checked the translations.
+- The policy papers in our tests are invented. We have not tried real ones, and handwriting and papers in Indian scripts are not read.
 - We have not tested a real microphone. Sarvam and Rime voices were tested with real keys, on our own computer only.
 
 Method and weak spots: [ARCHITECTURE.md](ARCHITECTURE.md#7-how-we-prove-it-works) and [COVERAGE.md](COVERAGE.md).
@@ -368,6 +376,7 @@ It never fills passwords, codes, card, bank account or government ID numbers, an
 | `npm run test:extension` | The extension in a hidden Chrome. Needs the proxy and the main site running |
 | `npm run test:voice` | Talking with the guide in a hidden Chrome. Needs the main site running |
 | `npm run test:forms` | PDF forms and the sample case in a hidden Chrome. Needs the main site, two offices and the proxy running |
+| `npm run test:policies` | Reads invented policies in a hidden Chrome. Needs the main site and the proxy running |
 | `npm run policy -- "acko life saral jeevan bima" --death 2026-10-01` | Looks up a policy and its last day |
 | `npm run register`, `npm run hospitals`, `npm run sources` | Update policies and hospital links, and re-read the rules' pages |
 | `npm run scout:install`, then `npm run scout -- KE` | Drafts rules for Kenya |

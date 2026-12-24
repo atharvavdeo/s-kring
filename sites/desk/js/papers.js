@@ -68,8 +68,14 @@ export class Papers {
   save(f) { save(f); }
   // The paperclip beside the message box. A PDF can also be dropped on the chat.
   clip(icon) {
-    const pick = make("input", { type: "file", accept: "application/pdf,.pdf", hidden: true, tabIndex: -1, "aria-label": "Choose a PDF form" }), clip = make("button", { type: "button", className: "ns-clip", "aria-label": "Add a PDF form", title: "Add a PDF form", on: () => pick.click() }, icon), app = document.getElementById("agent-app");
-    const got = async f => { if (!f) return; clip.disabled = true; const r = await this.take(f); clip.disabled = false; if (r.ok) { this.card(); const i = document.getElementById("ns-input"); if (i && !i.value) { i.value = "How do I fill in this form?"; i.focus(); } } else { this.shown?.remove(); this.shown = make("p", { className: "paper-no", role: "status", textContent: r.reason }); this.#put(this.shown); } };
+    const pick = make("input", { type: "file", accept: "application/pdf,.pdf,image/*", hidden: true, tabIndex: -1, "aria-label": "Choose a form or a policy" }), clip = make("button", { type: "button", className: "ns-clip", "aria-label": "Add a form or a policy", title: "Add a form or a policy", on: () => pick.click() }, icon), app = document.getElementById("agent-app");
+    const tell = words => { this.shown?.remove(); this.shown = make("p", { className: "paper-no", role: "status", textContent: words }); this.#put(this.shown); };
+    // A policy opens its own drawer. Any other PDF is taken as a form.
+    const got = async f => {
+      if (!f) return; clip.disabled = true; let own = null; if (this.policies) { tell("Reading it on this device…"); own = await this.policies.look(f).catch(() => null); this.shown?.remove(); } clip.disabled = false;
+      if (own?.policy) return; if (own && !own.pdf) return tell(own.reason);
+      clip.disabled = true; const r = await this.take(f); clip.disabled = false; if (r.ok) { this.card(); const i = document.getElementById("ns-input"); if (i && !i.value) { i.value = "How do I fill in this form?"; i.focus(); } } else tell(r.reason);
+    };
     pick.addEventListener("change", () => { got(pick.files[0]); pick.value = ""; });
     app.addEventListener("dragover", e => { if ([...e.dataTransfer.types].includes("Files")) { e.preventDefault(); app.classList.add("drop"); } }); app.addEventListener("dragleave", () => app.classList.remove("drop")); app.addEventListener("drop", e => { if (!e.dataTransfer.files.length) return; e.preventDefault(); app.classList.remove("drop"); got(e.dataTransfer.files[0]); });
     return [pick, clip];

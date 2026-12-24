@@ -13,12 +13,14 @@ const COMMON = {
 // Other sites load the bridge in a hidden frame, so only that folder may be framed.
 // Code an assistant is given runs in the sandbox worker, which gets no network at all.
 export const RULES = [
-  { source: "/((?!bridge/|runtime/sandbox-worker\\.js).*)", headers: { ...COMMON, "Content-Security-Policy": `${PAGE}; frame-ancestors 'none'` } },
+  { source: "/((?!bridge/|runtime/sandbox-worker\\.js|ocr/worker\\.js).*)", headers: { ...COMMON, "Content-Security-Policy": `${PAGE}; frame-ancestors 'none'` } },
   { source: "/bridge/(.*)", headers: { ...COMMON, "Content-Security-Policy": PAGE } },
+  // The scan reader is WebAssembly. Only its own thread may run that, and it can reach nothing but this site.
+  { source: "/ocr/worker.js", headers: { ...COMMON, "Content-Security-Policy": "default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'" } },
   { source: "/runtime/sandbox-worker.js", headers: { ...COMMON, "Content-Security-Policy": "default-src 'none'; script-src blob:; connect-src 'none'; worker-src 'none'" } },
 ];
 // The files that never change under one name may be kept for a year. Everything else is checked each time.
-export const KEEP = { source: "/(fonts|dots|icons)/(.*)", headers: { "Cache-Control": "public, max-age=604800, stale-while-revalidate=2592000" } };
+export const KEEP = { source: "/(fonts|dots|icons|ocr)/(.*)", headers: { "Cache-Control": "public, max-age=604800, stale-while-revalidate=2592000" } };
 export const headersFor = path => RULES.find(r => new RegExp(`^${r.source}$`).test(path)).headers;
 
 // The app lives at /app. The landing page is at the root. Most hosts drop ".html" by themselves; Vercel needs this line.

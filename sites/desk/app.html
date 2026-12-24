@@ -83,7 +83,7 @@
       <button type="button" class="event" data-glass="32" data-event="death"><i class="dots breathe"></i><b>A death</b><span>Bank, insurance, pension</span></button>
       <button type="button" class="event wide" data-glass="32" data-event="bank_trouble"><i class="dots breathe"></i><b>Money stuck with a bank</b><span>Failed UPI, fraud, papers after a loan</span></button>
     </div>
-    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell Säkring Babu instead</button> <button type="button" class="quiet" id="try-sample">Try a sample case</button> <button type="button" class="quiet by-voice" data-speak><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span>Answer by voice</span></button></p>
+    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell Säkring Babu instead</button> <button type="button" class="quiet" id="add-policy">Add my policy</button> <button type="button" class="quiet" id="try-sample">Try a sample case</button> <button type="button" class="quiet by-voice" data-speak><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span>Answer by voice</span></button></p>
     <p id="start-status" role="status"></p>
   </section>
 
@@ -151,6 +151,8 @@
     <p id="told-count" class="lead"></p>
     <ul id="told-list" class="told tiles two"></ul>
     <div id="also" class="row"></div>
+    <h2 id="mine-heading">My policies</h2>
+    <ul id="mine-list" class="mine tiles two" aria-labelledby="mine-heading"></ul>
     <div class="tile saved"><label class="check"><span>Keep my case on this device. Anyone who uses this browser could open it.</span><input type="checkbox" class="switch" id="keep"></label>
       <p class="row"><button type="button" id="case-pdf">Save as PDF</button> <button type="button" class="quiet" id="case-print">Print my case</button> <button type="button" class="quiet" id="clear">Delete it</button></p>
       <p id="record-status" role="status"></p></div>

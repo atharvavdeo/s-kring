@@ -124,6 +124,7 @@ function babu(turn, { tr, tool }) {
   const why = last("website_explain_result"); if (why) return why.result.ok === false ? tell(out, tr(why.result.reason)) : tell(out, tr(why.result.words), (why.result.steps || []).length ? why.result.steps.slice(0, 4).map((x, i) => `${i + 1}. ${tr(x)}`).join("\n") : "", why.result.letter ? tr("Shall I open the ready letter?") : "");
   const letter = last("website_open_letter"); if (letter) return tell(out, letter.result.ok ? tr("The letter is open on the page. Add your name, check it and send it. I cannot send it for you.") : tr(letter.result.reason));
   const pdf = last("website_make_pdf"); if (pdf) return tell(out, tr(pdf.result.ok ? pdf.result.say : pdf.result.reason));
+  const own = last("website_add_policy"); if (own) return tell(out, tr(own.result.ok ? own.result.say : own.result.reason));
   const form = last("website_open_form"); if (form) return tell(out, form.result.ok ? [tr(form.result.say), ...(form.result.fill?.length ? [form.result.fill.slice(0, 6).map(f => `- **${tr(f.box)}**${f.how ? `: ${tr(f.how)}` : ""}`).join("\n")] : [])] : tr(form.result.reason));
   const policy = last("website_open_policy"); if (policy) return policy.result.ok === false ? tell(out, tr(policy.result.reason)) : tell(out, `**${policy.result.policy}** (${policy.result.insurer})`, policy.result.points.slice(0, 5).map(p => `- **${p.about}**: ${sentence(p.say)}${p.clause ? ` (${p.clause})` : ""}`).join("\n"), tr("An AI read the policy paper. The policy's own words are on the page."));
   const picks = last("website_find_policy"); if (picks?.result.ok && picks.result.options.length === 1 && tool("website_open_policy")) return call("website_open_policy", { uin: picks.result.options[0].uin });
@@ -139,6 +140,8 @@ function babu(turn, { tr, tool }) {
   const uins = [...before.matchAll(/^(\d+)\. .*\(([A-Z0-9/-]{8,})\)$/gm)], [chosen] = uins.length ? numbersIn(text, uins.length) : [];
   if (chosen) return call("website_open_policy", { uin: uins[chosen - 1][2] });
   const wants = k => ASK[k].test(t), story = tale(), event = story.some(d => ["death", "crash", "hospital", "work_accident", "bank_trouble"].includes(d.detail)), one = about(text, results);
+  // "I have a health policy" is an answer. "I have it as a PDF" or "add my policy" asks for the box where a policy is added.
+  if (!event && tool("website_add_policy") && /\b(add|upload|save|attach|scan)\b.{0,20}\b(my|our|his|her|a|the|this) .{0,24}\b(policy|insurance)\b|\b(policy|insurance)\b.{0,30}\b(pdf|photo|picture|scan(ned)?|soft copy)\b|\b(pdf|photo|picture|scan(ned)?|soft copy)\b.{0,24}\b(policy|insurance)\b/.test(t) && !/\b(refus\w*|reject\w*|claim|form)\b/.test(t)) return call("website_add_policy", {});
   if (event || (story.length && !(wants("much") || wants("dates") || wants("papers") || wants("letter") || wants("form")))) return call("website_note_details", { details: story });
   // A quick offer can end a larger claim. The rule says how, and it gives the free legal aid number.
   const larger = wants("settle") && (results.find(r => r.id === "NO-FAULT") || results.find(r => r.id === "TRIBUNAL")); if (larger) return call("website_explain_result", { result: larger.id });

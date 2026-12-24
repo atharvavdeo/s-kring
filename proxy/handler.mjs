@@ -46,7 +46,7 @@ async function startOf(reply, wait) {
 }
 
 // perVisitor: messages in ten minutes. perVisitorDay and perDay: messages in a day. A message is what a person sends, not each call it needs.
-// The counts live in memory. A host may run several copies, so the host's own rate limit is set as well (docs in proxy/README.md).
+// The counts live in memory. A host may run several copies, so set the host's own rate limit as well (see proxy/README.md).
 export function createHandler({ baseUrl, apiKey, model, publicModel, origins, perVisitor = 12, perVisitorDay = 40, perDay = 1500, extra = {}, translate = null, speak = null, fetcher = fetch, now = Date.now, firstWords = FIRST_WORDS, pauses = [900, 2200] }) {
   const visits = new Map();
   let day = "", used = 0;

@@ -29,12 +29,13 @@ test("bank trouble is read from ordinary words", () => {
 });
 
 // What the assistant's tools gave back, as the runtime sends it.
-const tools = ["website_get_case", "website_note_details", "website_open_form", "website_make_pdf", "website_explain_result", "palash_vehicle_desk"].map(name => ({ type: "function", function: { name } }));
+const tools = ["website_get_case", "website_note_details", "website_open_form", "website_add_policy", "website_make_pdf", "website_explain_result", "palash_vehicle_desk"].map(name => ({ type: "function", function: { name } }));
 const did = (name, args, result) => [{ role: "assistant", tool_calls: [{ id: name, type: "function", function: { name, arguments: JSON.stringify(args) } }] }, { role: "tool", tool_call_id: name, content: typeof result === "string" ? result : JSON.stringify(result) }];
 const CASE = { country: "India", confirmed: [{ detail: "crash", value: "Yes" }, { detail: "other_vehicle_known", value: "Yes" }, { detail: "crash_date", value: "20 December 2026" }], waiting_for_visitor: [], results: [{ id: "NO-FAULT", title: "Fixed payment, whoever was at fault", state: "possible", amount: "₹2,50,000" }], details_you_can_note: { crash: "Road crash (yes/no)" } };
 const step = (say, ...done) => nextStep({ tools, messages: [{ role: "system", content: "rules" }, { role: "user", content: say }, ...did("website_get_case", {}, CASE), ...done.flat()] });
 test("without an AI, code still opens a form and makes the summary", () => {
   assert.equal(step("Give me the hit and run claim form").call.name, "website_open_form"); assert.equal(step("How do I fill in this form?").call.name, "website_open_form"); assert.equal(step("make a pdf for my family").call.name, "website_make_pdf");
+  for (const words of ["I have my policy as a PDF", "add my health policy", "I have a scanned copy of the policy"]) assert.equal(step(words).call?.name, "website_add_policy", words); for (const words of ["The insurer refused my claim, I have a policy", "My father died, he had a life policy", "I have a health policy"]) assert.notEqual(step(words).call?.name, "website_add_policy", words);
   assert.match(step("make a pdf for my family", did("website_make_pdf", { what: "summary" }, { ok: true, say: "The PDF is on the card in this chat." })).text, /card in this chat/);
 });
 test("without an AI, the transport office's answer is offered as a detail, and only a yes counts", () => {
