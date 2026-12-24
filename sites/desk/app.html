@@ -46,21 +46,22 @@
 <symbol id="i-new" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
 <symbol id="i-close" viewBox="0 0 24 24"><path d="m6.500 6.500 11 11M17.500 6.500l-11 11"/></symbol>
 <symbol id="i-call" viewBox="0 0 24 24"><path d="M6.500 3.500h3l1.500 4.500-2 1.500a12 12 0 0 0 5.500 5.500l1.500-2 4.500 1.500v3a2 2 0 0 1-2.200 2A16.500 16.500 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></symbol>
+<symbol id="i-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c5 5 5 12 0 17M12 3.500c-5 5-5 12 0 17"/></symbol>
 <symbol id="i-set" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol></svg>
 <canvas id="water" class="water" aria-hidden="true"></canvas>
 <header class="top">
   <a class="brand" href="#home" translate="no"><svg class="fuse" aria-hidden="true"><use href="#i-fuse"/></svg><span>säkring</span></a>
   <a class="danger" id="danger"><svg class="i" aria-hidden="true"><use href="#i-call"/></svg><span></span><b aria-hidden="true" translate="no"></b></a>
+  <label class="round tongue"><svg class="i" aria-hidden="true"><use href="#i-world"/></svg><span id="language-now" aria-hidden="true">English</span><span id="language-short" aria-hidden="true">EN</span><select id="language" aria-label="Page language"></select></label>
   <button type="button" class="round" id="theme" aria-label="Dark mode" aria-pressed="false"><svg class="i moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i sun" aria-hidden="true"><use href="#i-sun"/></svg></button>
-  <details class="menu" id="menu"><summary class="round" aria-label="Settings"><svg class="i" aria-hidden="true"><use href="#i-set"/></svg><span id="menu-words"></span></summary><div>
-    <p><label for="language">Page language</label><select id="language"></select></p>
+  <details class="menu" id="menu"><summary class="round" aria-label="Settings"><svg class="i" aria-hidden="true"><use href="#i-set"/></svg></summary><div>
     <p><label for="country">Country</label><select id="country"></select></p>
     <div class="looks" role="group" aria-label="Colours and style"><button type="button" data-look-is="umbrella" aria-pressed="false"><i></i><span>Umbrella</span></button><button type="button" data-look-is="glass" aria-pressed="false"><i></i><span>Glass</span></button></div>
     <label class="check"><input type="checkbox" id="motion" class="switch" checked><span>Moving background</span></label>
     <label class="check"><input type="checkbox" id="reports" class="switch"><span>Send error reports<small>Reports never contain your answers.</small></span></label>
     <a class="star" href="https://github.com/atharvavdeo/s-kring" rel="noopener" target="_blank"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg><span>Star on GitHub</span></a>
   </div></details>
-  <aside class="look-note" aria-label="Colours and style"><p><b>Like this look?</b><span>Change it any time in settings.</span></p><div><button type="button" id="look-swap">Switch</button><button type="button" id="look-keep">Keep</button></div></aside>
+  <aside class="look-note" aria-label="Language and look"><p class="pick-tongue"><label for="language-2">Language</label><select id="language-2"></select><button type="button" id="language-hint" hidden></button></p><p class="pick-look"><b>Colours and style</b><button type="button" id="look-swap">Switch</button></p><button type="button" id="look-keep">Looks good</button></aside>
 </header>
 <p id="offline" class="translated" role="alert" hidden>You are offline. First steps and your answers still work.</p>
 <p id="translated" class="translated" hidden><span>Translated by a machine. If it looks wrong, trust the English.</span> <button type="button" id="to-english" lang="en" dir="ltr">English</button></p>
@@ -112,6 +113,8 @@
     <div id="more" class="folds"></div>
   </section>
 
+  <section data-view="claim" id="one" class="one" aria-labelledby="one-heading" hidden></section>
+
   <section data-view="dates" id="dates" aria-labelledby="dates-heading" hidden>
     <div class="head"><h1 id="dates-heading" tabindex="-1">Dates</h1><button type="button" id="calendar">Add to my calendar</button></div>
     <div id="dateline"></div>
@@ -120,6 +123,7 @@
   <section data-view="papers" id="papers" aria-labelledby="papers-heading" hidden>
     <h1 id="papers-heading" tabindex="-1">Papers to gather</h1>
     <p class="lead">Tick what you have.</p>
+    <p id="papers-status" role="status"></p>
     <ul id="papers-list" class="tiles two"></ul>
   </section>
 
@@ -149,10 +153,14 @@
   <section data-view="case" id="record" aria-labelledby="record-heading" hidden>
     <h1 id="record-heading" tabindex="-1">My case</h1>
     <p id="told-count" class="lead"></p>
-    <ul id="told-list" class="told tiles two"></ul>
-    <div id="also" class="row"></div>
+    <h2 id="stand-heading">Where it stands</h2>
+    <ul id="stand-list" class="tiles" aria-labelledby="stand-heading"></ul>
+    <h2 id="gallery-heading">Papers and photos</h2>
+    <ul id="gallery" class="slots tile" aria-labelledby="gallery-heading"></ul>
     <h2 id="mine-heading">My policies</h2>
     <ul id="mine-list" class="mine tiles two" aria-labelledby="mine-heading"></ul>
+    <div class="folds"><details id="told-heading"><summary>My answers</summary><ul id="told-list" class="told tiles two" aria-label="My answers"></ul></details></div>
+    <div id="also" class="row"></div>
     <div class="tile saved"><label class="check"><span>Keep my case on this device. Anyone who uses this browser could open it.</span><input type="checkbox" class="switch" id="keep"></label>
       <p class="row"><button type="button" id="case-pdf">Save as PDF</button> <button type="button" class="quiet" id="case-print">Print my case</button> <button type="button" class="quiet" id="clear">Delete it</button></p>
       <p id="record-status" role="status"></p></div>

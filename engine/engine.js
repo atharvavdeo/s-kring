@@ -20,7 +20,7 @@ export function runRules({ values, unknowns = [], today, rules = RULES, facts = 
 
 function runRule(rule, v, unknowns, clashing, today, FACTS) {
   const base = { rule: rule.id, version: rule.version, title: rule.title, payer: rule.payer, event: rule.event, urgent: !!rule.urgent, source: rule.source };
-  const done = (state, more) => ({ ...base, state, relevant: true, reasons: [], ask: [], doubts: [], used: [], amount: null, clocks: [], ...more });
+  const done = (state, more) => ({ ...base, state, relevant: true, reasons: [], ask: [], doubts: [], unsure: [], used: [], amount: null, clocks: [], ...more });
 
   const gate = test(rule.when, v, today);
   if (gate.value === false) return done("ruled_out", { relevant: false });
@@ -43,15 +43,16 @@ function runRule(rule, v, unknowns, clashing, today, FACTS) {
   // Rules never start from "don't know" plus an unasked question; the question comes first.
   if (ask.length) return done("need_fact", { ask, waiting: ask.filter(f => clashing.has(f)), used: [...used] });
 
-  const doubts = [], extra = new Set(), later = new Set();
-  for (const f of notKnown) doubts.push(`You don't know: ${FACTS[f].label.toLowerCase()}. ${FACTS[f].find || ""}`.trim());
+  // unsure: which detail would settle a doubt, so the page can offer to answer it.
+  const doubts = [], unsure = [], extra = new Set(), later = new Set(), unknown = f => { const say = `You don't know: ${FACTS[f].label.toLowerCase()}. ${FACTS[f].find || ""}`.trim(); if (!doubts.includes(say)) { doubts.push(say); unsure.push({ fact: f, say }); } };
+  notKnown.forEach(unknown);
   for (const doubt of rule.doubts) {
     const r = test(doubt.if, v, today);
     if (r.value === true) { doubts.push(doubt.say); r.why.forEach(f => used.add(f)); }
     if (r.value === null) for (const f of r.missing) {
-      if (unknowns.has(f)) doubts.push(`You don't know: ${FACTS[f].label.toLowerCase()}. ${FACTS[f].find || ""}`.trim());
+      if (unknowns.has(f)) unknown(f);
       // `open` says what is missing, so the claim can already show as possible while the question is still to come.
-      else if (doubt.open) { later.add(f); if (!doubts.includes(doubt.open)) doubts.push(doubt.open); }
+      else if (doubt.open) { later.add(f); if (!doubts.includes(doubt.open)) { doubts.push(doubt.open); unsure.push({ fact: f, say: doubt.open }); } }
       else extra.add(f);
     }
   }
@@ -60,15 +61,18 @@ function runRule(rule, v, unknowns, clashing, today, FACTS) {
 
   const money = workOut(rule, v, today);
   // Never leave the amount silently blank when it turns on something the person does not know.
-  const unsure = money.amount ? [] : money.ask.filter(f => unknowns.has(f));
-  const blocked = money.blocked || (unsure.length ? `The amount depends on something you don't know yet: ${unsure.map(f => `${FACTS[f].label.toLowerCase()}. ${FACTS[f].find || ""}`.trim()).join(" ")}` : undefined);
+  const blank = money.amount ? [] : money.ask.filter(f => unknowns.has(f));
+  const blocked = money.blocked || (blank.length ? `The amount depends on something you don't know yet: ${blank.map(f => `${FACTS[f].label.toLowerCase()}. ${FACTS[f].find || ""}`.trim()).join(" ")}` : undefined);
   const clocks = rule.clocks.filter(c => !(c.unless && v[c.unless]) && (!c.only || test(c.only, v, today).value === true)).map(c => clock(c, v, today, FACTS));
+  // How well we know the rule itself. The person cannot change that, so it is marked as a note.
+  const known = doubts.length;
   if (rule.status === "partly") doubts.push("We have read only part of the official text for this.");
   if (rule.status === "unverified") doubts.push("We have not read an official text for this.");
   if (rule.status === "draft") doubts.push("A program drafted this from the official page. No person has checked it yet.", ...(rule.flags || []));
+  for (const say of doubts.slice(known)) unsure.push({ note: true, say });
   const state = rule.status === "verified" && !doubts.length ? "likely" : "possible";
   return done(state, {
-    doubts, used: [...used], amount: money.amount, amount_blocked: blocked, amount_ask: [...money.ask.filter(f => !unknowns.has(f)), ...later],
+    doubts, unsure, used: [...used], amount: money.amount, amount_blocked: blocked, amount_ask: [...money.ask.filter(f => !unknowns.has(f)), ...later],
     clocks, papers: rule.papers, steps: rule.steps, tip: rule.tip });
 }
 

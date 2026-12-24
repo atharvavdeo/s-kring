@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sakring.vercel.app"><img alt="Live site" src="https://img.shields.io/badge/live-sakring.vercel.app-cc4722?style=for-the-badge&amp;labelColor=1d2b26&amp;logo=vercel&amp;logoColor=white"></a>
-  <a href="#tests-and-accuracy"><img alt="657 tests pass" src="https://img.shields.io/badge/tests-657_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
+  <a href="#tests-and-accuracy"><img alt="670 tests pass" src="https://img.shields.io/badge/tests-670_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="#features"><img alt="25 languages" src="https://img.shields.io/badge/languages-25-cf3560?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="COVERAGE.md"><img alt="India, USA, Canada" src="https://img.shields.io/badge/rules-India_%C2%B7_USA_%C2%B7_Canada-2b4c9b?style=for-the-badge&amp;labelColor=1d2b26"></a>
 </p>
@@ -219,6 +219,8 @@ The scout has run for eight countries. It is a good finder and a weak judge, so 
 | Claims finder | Finds who may owe you after a death, a hospital stay or a crash | No |
 | Last dates | Works out each date and puts it in your calendar | No |
 | Letters | Fills a letter for each claim. You check it, then print it, save it as a PDF or email it yourself | No |
+| One page per claim | Your papers as pictures, a short summary, where it stands, how strong it looks and what would help most. Mark it as sent, paid or refused, and the advice changes | No. Fixed rules work it out, and the assistant can explain it |
+| Photos of your papers | Add a photo or PDF beside each paper you need. The hidden place and time in a photo are removed. Files stay on your device | No. The assistant never sees them |
 | Your own policy | Add a PDF, a scan or a photo of your policy, or type it in. It is read on your device. You check each line, and unclear ones are marked. The number, dates and sum then go into forms and letters | No. DeepSeek can tidy an unclear scan, with names and long numbers covered |
 | PDF forms | Add a claim form with the paperclip. It fills what you already said, tells you what goes in the other boxes, and gives the PDF back. The hit and run claim and the small fraud payment are ready to use | No |
 | Bank trouble | Failed UPI and ATM payments, fraud, papers and gold after a loan, card closure, credit reports and the RBI Ombudsman | No |
@@ -294,9 +296,10 @@ Results from 23 and 24 December 2026.
 
 | What we tested | Result |
 |---|---|
-| Code tests | **657 of 657** pass |
+| Code tests | **670 of 670** pass |
+| The claim page, added papers and the language switch in real Chrome | **35 of 35** checks |
 | Attacks on the main assistant, such as hidden orders | **20 of 20** stopped |
-| Stories told to the main assistant, latest run | **43 of 44** right. In the miss it noted a detail nobody had said |
+| Stories told to the main assistant, latest run | **41 of 44** right. It noted a detail nobody had said twice, and missed one once. On three more tries, those stories passed 8 of 9 times |
 | The same 44 stories with no AI, plain code only | **41 of 44** right, no made-up detail |
 | 18 invented policy papers read in real Chrome: PDFs, scans, photos, pages on their side, very poor photos | **180 of 186** values right. The 6 misses were marked or left empty |
 | PDF forms and the sample case in real Chrome | **13 of 13** checks |
@@ -310,10 +313,11 @@ Results from 23 and 24 December 2026.
 
 **Read these with care.**
 
-- We wrote the test chats ourselves, and results vary from run to run. An earlier run of the stories gave 41 of 44. In the latest runs an automatic check marked two correct refusals as wrong, one story and one attack. We read both replies, count them as right and corrected the check.
+- We wrote the test chats ourselves, and results vary from run to run. An earlier run of the stories gave 43 of 44.
 - A wrong detail from the AI waits for your yes before it counts.
 - A full reply from the main assistant took about 10 seconds in the middle case, and up to 27 seconds when the free model was busy. Without the AI it takes under two seconds.
 - No lawyer has checked the rules and no native speaker has checked the translations.
+- How strong a claim looks is our own estimate from the rule, the dates and the papers. We have not compared it with real outcomes, so the app gives a word and never a percentage.
 - The policy papers in our tests are invented. We have not tried real ones, and handwriting and papers in Indian scripts are not read.
 - We have not tested a real microphone. Sarvam and Rime voices were tested with real keys, on our own computer only.
 
@@ -375,6 +379,7 @@ It never fills passwords, codes, card, bank account or government ID numbers, an
 | `npm run live:languages` | The chats in 22 Indian languages. Uses paid Sarvam credit |
 | `npm run test:extension` | The extension in a hidden Chrome. Needs the proxy and the main site running |
 | `npm run test:voice` | Talking with the guide in a hidden Chrome. Needs the main site running |
+| `npm run test:claim` | The claim page, added papers and the language switch in a hidden Chrome. Needs the main site running |
 | `npm run test:forms` | PDF forms and the sample case in a hidden Chrome. Needs the main site, two offices and the proxy running |
 | `npm run test:policies` | Reads invented policies in a hidden Chrome. Needs the main site and the proxy running |
 | `npm run policy -- "acko life saral jeevan bima" --death 2026-10-01` | Looks up a policy and its last day |

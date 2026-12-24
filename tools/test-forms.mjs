@@ -43,7 +43,7 @@ async function forms() {
 async function sample() {
   const c = await chrome(out), total = "return $('#money')?.innerText.includes('Fixed amounts')||false";
   await c.size(1360, 850); await c.visit(`${site}/app`, 5000);
-  await c.run("$('#try-sample').click()"); await nap(1800);
+  for (let i = 0; i < 60 && await c.run("return !$('#sample-note').hidden&&!!$('#ns-input')?.value") !== true; i++) { if (i % 20 === 0) await c.run("if($('#sample-note').hidden)$('#try-sample').click()"); await nap(500); }
   const first = await c.run(total), words = await c.run("return $('#ns-input').value");
   check("the sample case says it is a sample, and fills in the first question", await c.run("return !$('#sample-note').hidden") && /Gaadi Bhaiya/.test(words), words);
   const r = await c.say(words, { limit: 80 });

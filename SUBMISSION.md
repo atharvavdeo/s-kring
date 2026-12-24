@@ -27,9 +27,9 @@ After a death, a hospital stay or a road crash, families miss money because it s
 
 - A landing page drawn entirely in code: an umbrella, an auto rickshaw, a peacock with a language on each feather, and bells that ring.
 - "Try a sample case" shows two agents working together: the transport office names the insurer, the visitor says yes, and a claim turns from "possible" to "likely".
-- One question at a time and one line per result. Everything else opens with a tap.
+- One question at a time and one card per claim. A tap opens the claim: its papers, a summary, where it stands, how strong it looks and what would help most. It gives a word, never a made-up percentage.
 - "Crash just happened?" gives first steps and an emergency call button.
-- The pages can be read in 11 Indian languages, with English one tap away.
+- The pages can be read in 11 Indian languages. The language button is always in the header, and the first visit offers the language of the device.
 - A Chrome extension explains any insurer, bank or hospital page, marks the exact words it relies on, and fills the form after you check it. It never submits.
 
 ### Potential impact

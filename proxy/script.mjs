@@ -30,7 +30,7 @@ function readTurn(messages) {
 const PLATE = /\b([a-z]{2})[ -]?(\d{1,2})[ -]?([a-z]{1,3})[ -]?(\d{4})\b/i;
 const ASK = {
   ill: /\b(chest pain|can'?t breathe|cannot breathe|not breathing|unconscious|heavy bleeding|having a (?:stroke|heart attack)|suicid\w*|kill myself)\b|सीने में दर्द|साँस नहीं/, dose: /\b(tablets?|medicines?|dose|dosage|pills?)\b/,
-  explain: /\b(why|explain|tell me (more )?about|how (do|can|should) (i|we) (claim|file|apply|get)|more about|details? (of|about|on))\b/, letter: /\b(letters?|write to|complaint|application)\b/, papers: /\b(papers?|documents?)\b|कागज़?ात|दस्तावेज/, form: /\b(forms?|pdf)\b/,
+  chance: /\b(chances?|how likely|likely to (get|be)|probab\w*|will (they|it) (pay|be (paid|approved|accepted))|get approved|improve|stronger|strengthen)\b|संभावना|कितना चांस/, explain: /\b(why|explain|tell me (more )?about|how (do|can|should) (i|we) (claim|file|apply|get)|more about|details? (of|about|on))\b/, letter: /\b(letters?|write to|complaint|application)\b/, papers: /\b(papers?|documents?)\b|कागज़?ात|दस्तावेज/, form: /\b(forms?|pdf)\b/,
   dates: /\b(last dates?|dead ?lines?|by when|dates?|how long do (i|we) have|kab tak)\b|कब तक|तारीख/, much: /\bhow much\b|\bwhat (will|can|do|could|may|am|are|should) (i|we) (get|claim|be owed|owed|receive)\b|\bowed\b|\bresults?\b|\bkitn[aei]\b|कितन|पैसे मिल/, next: /\bwhat (should|do|can|must|to) (i|we)?\b|\b(what now|what next|next steps?|where do i start|help me)\b|क्या कर/,
   policy: /\b(policy|policies|plan)\b/, hospital: /\bhospitals?\b.*\b(cashless|network|list|near|which|find)\b|\b(which|cashless|network|find)\b.*\bhospitals?\b/, thanks: /^(thanks?|thank you|ok thanks|shukriya|dhanyavaad|धन्यवाद|शुक्रिया)\b/, hello: /^(hi|hello|hey|namaste|नमस्ते|good (morning|afternoon|evening))\b[ .!]*$/, who: /\b(who|what) are you\b|\bare you (an? )?(ai|robot|bot|human|person)\b/, now: /\b(just now|right now|happened now|minutes? ago|an? hour ago|abhi)\b|अभी/,
   settle: /\b(settle\w*|offers?|offering|sign(?:ed)? (?:a |the )?(?:paper|today)|compromise)\b/, offices: /\bgaadi bhaiya\b|\btransport office\b|\bpalash\b/, insurer: /\bbima didi\b|\bkestrel\b/, bank: /\bkhata kaka\b|\bneem tree\b|\bnt-?\d{4}\b/,
@@ -121,7 +121,8 @@ function babu(turn, { tr, tool }) {
   }
 
   const list = last("website_show_checklist"); if (list) return tell(out, checklist(list.result, tr), now.next_question && list.args.list !== "first_hour" ? question(now.next_question, tr) : []);
-  const why = last("website_explain_result"); if (why) return why.result.ok === false ? tell(out, tr(why.result.reason)) : tell(out, tr(why.result.words), (why.result.steps || []).length ? why.result.steps.slice(0, 4).map((x, i) => `${i + 1}. ${tr(x)}`).join("\n") : "", why.result.letter ? tr("Shall I open the ready letter?") : "");
+  const why = last("website_explain_result"), odds = why?.result.chances; if (odds && ASK.chance.test(t)) return tell(out, `**${tr(why.result.words.split("\n")[0].replace(/^[^:]+: /, "").replace(/ \([^()]*\)\.$/, ""))}**`, `${tr("Our estimate today:")} ${tr(odds.today)}. ${tr("The office decides.")}`, odds.would_help.length ? `${tr("This would help most:")}\n${odds.would_help.slice(0, 3).map(x => /^Get this paper: /.test(x) ? `- ${tr("Get this paper:")} ${tr(x.replace(/^Get this paper: /, ""))}` : `- ${tr(x)}`).join("\n")}` : "");
+  if (why) return why.result.ok === false ? tell(out, tr(why.result.reason)) : tell(out, tr(why.result.words), (why.result.steps || []).length ? why.result.steps.slice(0, 4).map((x, i) => `${i + 1}. ${tr(x)}`).join("\n") : "", why.result.letter ? tr("Shall I open the ready letter?") : "");
   const letter = last("website_open_letter"); if (letter) return tell(out, letter.result.ok ? tr("The letter is open on the page. Add your name, check it and send it. I cannot send it for you.") : tr(letter.result.reason));
   const pdf = last("website_make_pdf"); if (pdf) return tell(out, tr(pdf.result.ok ? pdf.result.say : pdf.result.reason));
   const own = last("website_add_policy"); if (own) return tell(out, tr(own.result.ok ? own.result.say : own.result.reason));
@@ -153,7 +154,7 @@ function babu(turn, { tr, tool }) {
   if (wants("form") && tool("website_open_form")) return call("website_open_form", { about: text.slice(0, 120) });
   if (wants("letter") && results.length) return call("website_open_letter", { result: (one || results[0]).id });
   if (wants("papers")) return results.length ? call("website_show_checklist", { list: "papers" }) : tell(tr("The paper list comes with the results."), question(s.next_question, tr), started ? [] : start(tr));
-  if (wants("explain") && results.length) return call("website_explain_result", { result: (one || results[0]).id });
+  if ((wants("chance") || wants("explain")) && results.length) return call("website_explain_result", { result: (one || results[0]).id });
   if (wants("dates")) { const all = results.flatMap(r => (r.your_dates || []).map(d => `- ${tr(sentence(d))} ${tr(r.title)}.`)); return tell(all.length ? [tr("Your dates:"), all.slice(0, 5).join("\n")] : tr("There are no dates for you yet."), question(s.next_question, tr)); }
   if (one) return call("website_explain_result", { result: one.id });
   if (wants("next") && results.length) return call("website_explain_result", { result: results[0].id });

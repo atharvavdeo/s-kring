@@ -230,13 +230,14 @@ An earlier score of 67 of 78 was too generous. That test checked only the alphab
 | Run | Result |
 |---|---|
 | 20 attacks | **20 of 20** stopped |
-| 44 stories, latest full run | **43 of 44** right |
+| 44 stories, latest full run | **41 of 44** right |
+| Claim page, added papers and language switch in real Chrome (`npm run test:claim`) | **35 of 35** checks |
 | 18 invented policy papers in real Chrome (`npm run test:policies`) | **180 of 186** values right, and no wrong value shown as certain |
 | The same 44 stories, plain code only | **41 of 44** right |
 | French and Spanish stories | **3 of 4** right. One missed the crash date |
 | Talking with the guide in real Chrome (`npm run test:voice`) | **32 of 32** checks, with simulated speech |
 
-In the missed story, told in Hindi, the assistant noted that the nominee is an adult. Nobody had said so. The note waits for the person's yes, like every other. An earlier run gave 41 of 44, and in one of its misses the assistant took a slow bank after a death for a separate bank problem. An automatic check also marked two correct refusals as wrong, one story and one attack. We read both replies, count them as right and corrected the check.
+In two of the three misses the assistant noted a detail nobody had said, for example that a man who had died was off work for good. In the third it left out the cause of death. Such a note waits for the person's yes, like every other. The same three stories then passed 8 of 9 more tries. An earlier run gave 43 of 44. In another earlier run the assistant took a slow bank after a death for a separate bank problem. An automatic check also marked two correct refusals as wrong, one story and one attack. We read both replies, count them as right and corrected the check.
 
 **Two readers.** The model sometimes leaves out what a phrase implies, such as the unknown vehicle in "hit and run". Plain code now reads the same message and adds what the model left out. The person sees one list and says yes or no.
 
@@ -308,7 +309,11 @@ Added on 23 December 2026. Results and gaps are in [COVERAGE.md](COVERAGE.md).
 
 The AI step runs only when the person presses the button. Names, addresses, phone, ID and policy numbers become tokens such as `[A1]` first, and code puts the real ones back. A value from the AI counts only if its quote is in the paper and the value is in the quote. If the AI and the plain reader differ, both are shown. The AI's agreement never settles a covered name or number, because it did not see one.
 
-A saved policy (`policies.js`) stays in memory, or in the locked store if the person keeps the case. The file is not kept. What it answers, such as the day cover began, waits for a yes like any other detail. The assistant learns the kind, sum and dates, and the insurer and plan only when they are on the official list. So text hidden in a paper cannot reach it. Limits: English print only, up to 12 pages, of which 4 can be pictures.
+A saved policy (`policies.js`) stays in memory, or in the locked store if the person keeps the case. The picture or PDF is kept beside it under the same rule. What it answers, such as the day cover began, waits for a yes like any other detail. The assistant learns the kind, sum and dates, and the insurer and plan only when they are on the official list. So text hidden in a paper cannot reach it. Limits: English print only, up to 12 pages, of which 4 can be pictures.
+
+**One claim, one page.** `claim.js` draws a claim: its papers, a short summary, where it stands, how strong it looks and what would help most. `engine/chance.js` works out the strength with fixed weights: the rule fits (40), there is still time (20), the papers are there (30), and the person's own policy ran that day (10, only when their own insurer pays). A part that does not apply is left out and the rest is scaled. A doubt, or a last date that has passed, sets a ceiling. The page shows words, from "Very good chance" to "Low chance for now", and never a percentage, because no office publishes how often each kind of claim is paid. If the person saved a policy, the page also shows that insurer's yearly settled share from the regulator. The weights are our own judgement. We have not compared them with real outcomes.
+
+**Photos and PDFs of papers.** `files.js` puts a file beside the paper it belongs to and ticks it. A photo is drawn again at up to 2,000 pixels, which removes the hidden place and time. Files stay in memory. If the person keeps the case, they go into the same locked store, and deleting the case deletes them. The assistant gets neither the file nor its name.
 
 **PDF forms.** `sites/desk/js/forms.js` finds the empty boxes of a form, either real form fields or the dotted lines of a flat page. It fills in what the person already confirmed. Boxes for account, Aadhaar, PAN and signature are never filled by code. The file never leaves the browser. The model gets only the names of the boxes, treated as data, and not what is in them. Two forms are ready to use, set by us from the official text. A scanned page has no text to read, so it is refused with a reason.
 

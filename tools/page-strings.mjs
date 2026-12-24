@@ -24,7 +24,7 @@ export async function pageStrings({ only } = {}) {
   }
   // Quoted words in the scripts. Pieces of a template are taken one by one, as the page shows them.
   for (const t of (await readFile(new URL("extension/panel.html", root), "utf8")).replace(/<head[\s\S]*?<\/head>/, "").split(/<[^>]+>/)) raw.add(t);
-  for (const f of ["extension/panel.js", "extension/lib/details.js", ...(panel ? [] : ["sites/desk/js/page.js", "sites/desk/js/voice.js", "sites/desk/js/demo.js", "sites/desk/js/gift.js", "sites/desk/js/forms.js", "sites/desk/js/papers.js", "sites/desk/js/cover.js", "sites/desk/js/scan.js", "sites/desk/js/policies.js", "sites/desk/js/guide.js", "proxy/script.mjs", "sites/desk/js/desk.js", "engine/amounts.js", "engine/engine.js", "engine/parse.js", "engine/dates.js"])]) {
+  for (const f of ["extension/panel.js", "extension/lib/details.js", ...(panel ? [] : ["sites/desk/js/page.js", "sites/desk/js/voice.js", "sites/desk/js/demo.js", "sites/desk/js/gift.js", "sites/desk/js/forms.js", "sites/desk/js/papers.js", "sites/desk/js/cover.js", "sites/desk/js/scan.js", "sites/desk/js/policies.js", "sites/desk/js/files.js", "sites/desk/js/claim.js", "engine/chance.js", "sites/desk/js/guide.js", "proxy/script.mjs", "sites/desk/js/desk.js", "engine/amounts.js", "engine/engine.js", "engine/parse.js", "engine/dates.js"])]) {
     const code = (await readFile(new URL(f, root), "utf8")).replace(/^\s*(\/\/|import ).*$/gm, "");
     for (const m of code.matchAll(/"((?:[^"\\\n]|\\.)*)"/g)) raw.add(m[1].replace(/\\"/g, '"'));
     for (const m of code.matchAll(/`((?:[^`\\]|\\.)*)`/g)) if (!m[1].includes("\\n")) raw.add(m[1].replace(/\$\{(?:[^{}]|\{[^{}]*\})*\}/g, "7"));
