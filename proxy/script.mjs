@@ -5,6 +5,7 @@ import { PACKS } from "../engine/packs/index.js";
 import { read } from "../engine/parse.js";
 import { todayInIndia } from "../engine/dates.js";
 import { dateIn, numbersIn, pieceFor, plainYesNo, readStory, thingsIn } from "../sites/desk/js/story.js";
+import { guideAbout } from "../sites/desk/js/guides.js";
 
 const textOf = c => typeof c === "string" ? c : Array.isArray(c) ? c.map(x => x?.text || "").join(" ") : "";
 const parse = s => { try { return JSON.parse(s); } catch { return s; } };
@@ -35,6 +36,10 @@ const ASK = {
   policy: /\b(policy|policies|plan)\b/, hospital: /\bhospitals?\b.*\b(cashless|network|list|near|which|find)\b|\b(which|cashless|network|find)\b.*\bhospitals?\b/, thanks: /^(thanks?|thank you|ok thanks|shukriya|dhanyavaad|धन्यवाद|शुक्रिया)\b/, hello: /^(hi|hello|hey|namaste|नमस्ते|good (morning|afternoon|evening))\b[ .!]*$/, who: /\b(who|what) are you\b|\bare you (an? )?(ai|robot|bot|human|person)\b/, now: /\b(just now|right now|happened now|minutes? ago|an? hour ago|abhi)\b|अभी/,
   settle: /\b(settle\w*|offers?|offering|sign(?:ed)? (?:a |the )?(?:paper|today)|compromise)\b/, offices: /\bgaadi bhaiya\b|\btransport office\b|\bpalash\b/, insurer: /\bbima didi\b|\bkestrel\b/, bank: /\bkhata kaka\b|\bneem tree\b|\bnt-?\d{4}\b/,
 };
+// "How do I ...", a policy that cannot be found, and the three windows the page can open.
+const HOW = /\b(how|which|what) (do|can|should|to|photos?|pictures?|must)\b|\btips\b|कैसे|\bkaise\b/, STRONG = /\b(strengthen|stronger|improve|better)\b.{0,30}\b(policy|policies|cover|insurance)\b|\b(policy|policies|cover|insurance)\b.{0,30}\b(strengthen|stronger|improve|better)\b/;
+const LOST = /\b(lost|forgotten|misplaced|can'?t find|cannot find|half[- ]remember\w*|(don'?t|do not) (know|remember) (which|what|the name))\b.{0,60}\b(policy|policies|insurance|insurer|company)\b|\b(policy|policies|insurance)\b.{0,40}\b(lost|missing|forgotten|cannot be found|can'?t find)\b|\b(called|named) [^.?]{0,30}\bsomething\b|\b(lic|insurance|policy) something\b/;
+const BOXES = [["reminders", /\b(remind(er|ers)?)\b|\bemail me (when|before)\b|याद दिला/], ["family_member", /\badd\b.{0,20}\b(family|wife|husband|mother|father|son|daughter|brother|sister|parents?|relative)\b/], ["share", /\bwhats ?app\b|\btelegram\b/]];
 const COUNTRY = [["US", /\b(the us\b|in us\b|usa|estados unidos|états-unis|u\.s\.a?\.?|united states|america|texas|california|florida|new york)\b/], ["CA", /\b(canada|ontario|québec|quebec|alberta|toronto|vancouver)\b/], ["IN", /\b(india|inde|bharat|mumbai|delhi|bengaluru|bangalore|chennai|kolkata|pune|hyderabad)\b/]];
 
 // The visitor's answer to the question on the page, if their words can be read as one.
@@ -68,7 +73,7 @@ const officeSays = (who, d) => d.status === "error" || /^(The user declined|Skip
 
 function babu(turn, { tr, tool }) {
   const { text, before, earlier, done, last } = turn, t = low(text), moved = last("website_choose_country"), lastCase = done.findLastIndex(d => d.name === "website_get_case");
-  if (!done.length || (moved && done.indexOf(moved) > lastCase)) return call("website_get_case");
+  if (lastCase < 0 || (moved && done.indexOf(moved) > lastCase)) return call("website_get_case");
   const s = lastCase >= 0 ? done[lastCase].result : null, noted = last("website_note_details");
   if (!s || typeof s !== "object" || !s.details_you_can_note) return tell(tr("I could not read the page just now. Please use the questions on the page."));
   const now = noted?.result?.results ? { ...s, ...noted.result } : s, code = Object.keys(PACKS).find(c => PACKS[c].name === s.country) || "IN", facts = PACKS[code].facts;
@@ -120,7 +125,12 @@ function babu(turn, { tr, tool }) {
     return was ? tell(out, officeSays("Khata Kaka", was).lines, question(now.next_question, tr)) : peer("neem_tree_claims_desk", text.replace(/\b(please )?(can you |could you )?(ask|tell) khata kaka( at neem tree( bank)?)?( (about|for|if|to))?/i, "").trim() || "Which papers does the bank need?");
   }
 
-  const list = last("website_show_checklist"); if (list) return tell(out, checklist(list.result, tr), now.next_question && list.args.list !== "first_hour" ? question(now.next_question, tr) : []);
+  const how = last("website_show_guide"); if (how) return how.result.ok ? tell(out, `**${tr(how.result.guide)}**`, how.result.steps.slice(0, 9).map((x, i) => `${i + 1}. ${tr(x.do)}`).join("\n"), how.result.pictures_to_take ? `${tr("Pictures to take:")}\n${how.result.pictures_to_take.map(x => `- ${tr(x.split(": ")[0])}`).join("\n")}` : "", how.result.do_not?.[0] ? tr(how.result.do_not[0]) : "", tr(how.result.say)) : tell(out, tr(how.result.reason));
+  const gone = last("website_find_lost_policy"); if (gone) return tell(out, gone.result.policies?.length || gone.result.schemes?.length ? [tr("These are guesses. Old policies may be missing from the list."), [...(gone.result.schemes || []).map(p => `- **${tr(p.name)}**: ${tr(p.next)}`), ...(gone.result.policies || []).slice(0, 4).map(p => `- ${p.name}, ${p.insurer}`)].join("\n")] : gone.result.companies?.length ? `${tr("Ask this company for every policy in the person's name, with the name, date of birth and PAN.")}\n${gone.result.companies.slice(0, 3).map(c => `- ${c}`).join("\n")}` : tr("Nothing close was found. Try the company's name, or one word of the policy."), tr("Look at the last 12 months. Premiums are often paid once a year, by themselves."), tr("The search is on a card in this chat."));
+  const opened = last("website_open_box"); if (opened) return tell(out, tr(opened.result.ok ? opened.result.say : opened.result.reason));
+  // The model can run out of time after it opened a list. What the person told us is still written down, but not in the first minutes of an emergency.
+  const list = last("website_show_checklist"); if (list && !noted && !started && !ASK.now.test(t)) { const news = tale(); if (news.some(d => ["death", "crash", "hospital"].includes(d.detail))) return call("website_note_details", { details: news }); }
+  if (list && !(noted && list.args.list === "first_hour" && !ASK.now.test(t))) return tell(out, checklist(list.result, tr), now.next_question && list.args.list !== "first_hour" ? question(now.next_question, tr) : []);
   const why = last("website_explain_result"), odds = why?.result.chances; if (odds && ASK.chance.test(t)) return tell(out, `**${tr(why.result.words.split("\n")[0].replace(/^[^:]+: /, "").replace(/ \([^()]*\)\.$/, ""))}**`, `${tr("Our estimate today:")} ${tr(odds.today)}. ${tr("The office decides.")}`, odds.would_help.length ? `${tr("This would help most:")}\n${odds.would_help.slice(0, 3).map(x => /^Get this paper: /.test(x) ? `- ${tr("Get this paper:")} ${tr(x.replace(/^Get this paper: /, ""))}` : `- ${tr(x)}`).join("\n")}` : "");
   if (why) return why.result.ok === false ? tell(out, tr(why.result.reason)) : tell(out, tr(why.result.words), (why.result.steps || []).length ? why.result.steps.slice(0, 4).map((x, i) => `${i + 1}. ${tr(x)}`).join("\n") : "", why.result.letter ? tr("Shall I open the ready letter?") : "");
   const letter = last("website_open_letter"); if (letter) return tell(out, letter.result.ok ? tr("The letter is open on the page. Add your name, check it and send it. I cannot send it for you.") : tr(letter.result.reason));
@@ -143,6 +153,11 @@ function babu(turn, { tr, tool }) {
   const wants = k => ASK[k].test(t), story = tale(), event = story.some(d => ["death", "crash", "hospital", "work_accident", "bank_trouble"].includes(d.detail)), one = about(text, results);
   // "I have a health policy" is an answer. "I have it as a PDF" or "add my policy" asks for the box where a policy is added.
   if (!event && tool("website_add_policy") && /\b(add|upload|save|attach|scan)\b.{0,20}\b(my|our|his|her|a|the|this) .{0,24}\b(policy|insurance)\b|\b(policy|insurance)\b.{0,30}\b(pdf|photo|picture|scan(ned)?|soft copy)\b|\b(pdf|photo|picture|scan(ned)?|soft copy)\b.{0,24}\b(policy|insurance)\b/.test(t) && !/\b(refus\w*|reject\w*|claim|form)\b/.test(t)) return call("website_add_policy", {});
+  // "How do I photograph the car after an accident?" is a question, not news of an accident. News comes first when a day is given.
+  const asks = /^(so |and |ok |please |also )*(how|which|what)\b/.test(t) && !dateIn(text);
+  if ((!event || asks) && tool("website_show_guide") && (HOW.test(t) || STRONG.test(t)) && !(wants("dates") || wants("much") || /\b(paid|refund\w*|money)\b/.test(t))) { const g = STRONG.test(t) ? { title: "Make a policy stronger" } : guideAbout(text, code); if (g && !(one && wants("chance"))) return call("website_show_guide", { about: STRONG.test(t) ? "strengthen" : g.id }); }
+  if (!event && tool("website_find_lost_policy") && LOST.test(t)) return call("website_find_lost_policy", { remembered: text.slice(0, 120) });
+  const box = !event && tool("website_open_box") && BOXES.find(([, re]) => re.test(t))?.[0]; if (box) return call("website_open_box", { box });
   if (event || (story.length && !(wants("much") || wants("dates") || wants("papers") || wants("letter") || wants("form")))) return call("website_note_details", { details: story });
   // A quick offer can end a larger claim. The rule says how, and it gives the free legal aid number.
   const larger = wants("settle") && (results.find(r => r.id === "NO-FAULT") || results.find(r => r.id === "TRIBUNAL")); if (larger) return call("website_explain_result", { result: larger.id });

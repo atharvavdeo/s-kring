@@ -98,6 +98,6 @@ try {
     await shot("voice-chat");
   }
   await go("Emulation.setDeviceMetricsOverride", { width: 390, height: 844, deviceScaleFactor: 2, mobile: true }); await open(false); await shot("phone-home"); await run("$('talk').click()"); await nap(700); await shot("phone-demo");
-  check("no sideways scroll on a phone", await run("return document.documentElement.scrollWidth<=innerWidth"));
+  check("no sideways scroll on a phone", await run("return document.documentElement.scrollWidth<=document.documentElement.clientWidth"));
 } finally { ws.close(); chrome.kill(); await nap(500); rmSync(profile, { recursive: true, force: true, maxRetries: 5 }); }
 console.log(`\n${good} passed, ${bad.length} failed. Pictures in ${dir}`); process.exit(bad.length ? 1 : 0);

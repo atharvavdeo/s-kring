@@ -58,7 +58,7 @@ async function words() {
 async function sizes(langs) {
   const c = await chrome(out); await c.size(1440, 1000); await sample(c); await open(c, "TRIBUNAL"); const wide = [];
   for (const l of langs) { await c.size(1440, 1000); await c.run(`const l=$('#language');l.value='${l}';l.dispatchEvent(new Event('change'))`); await until(c, `document.documentElement.lang==='${l}'`, 20); await nap(700);
-    for (const w of [360, 375, 768, 1440]) { await c.size(w, 800, 1, w < 500); await nap(250); const r = await c.run("const t=$('.top').getBoundingClientRect(),k=[...$('.top').children].filter(e=>e.checkVisibility()).map(e=>e.getBoundingClientRect());return {over:document.documentElement.scrollWidth-innerWidth,out:k.some(b=>b.right>innerWidth+1||b.left<-1),rows:Math.max(...k.map(b=>b.top))-Math.min(...k.map(b=>b.top))}"); if (r.over > 0 || r.out || w < 500 && r.rows > 30) wide.push([l, w, r]); }
+    for (const w of [360, 375, 768, 1440]) { await c.size(w, 800, 1, w < 500); await nap(250); const r = await c.run("const t=$('.top').getBoundingClientRect(),k=[...$('.top').children].filter(e=>e.checkVisibility()).map(e=>e.getBoundingClientRect());return {over:document.documentElement.scrollWidth-document.documentElement.clientWidth,out:k.some(b=>b.right>document.documentElement.clientWidth+1||b.left<-1),rows:Math.max(...k.map(b=>b.top))-Math.min(...k.map(b=>b.top))}"); if (r.over > 0 || r.out || w < 500 && r.rows > 30) wide.push([l, w, r]); }
     if (l === "ur" || l === "ta") { await full(c, `${l}-phone`, 390, 1, true); } }
   check(`nothing is cut off at any width (${langs})`, !wide.length, wide); c.close();
 }

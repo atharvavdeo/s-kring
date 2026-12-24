@@ -9,6 +9,7 @@ const FILES = {
   Malayalam: ["ml", () => new URL("../sites/desk/languages/ml.json", import.meta.url)], Punjabi: ["pa", () => new URL("../sites/desk/languages/pa.json", import.meta.url)],
 };
 const kept = new Map();
+export const wordsIn = code => wordsFor(Object.keys(FILES).find(k => FILES[k][0] === code));
 export function wordsFor(language) {
   const [code, file] = FILES[language] || []; if (!code) return s => s;
   if (!kept.has(code)) { try { kept.set(code, JSON.parse(readFileSync(file(), "utf8"))); } catch { kept.set(code, {}); } }

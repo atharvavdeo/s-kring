@@ -3,6 +3,7 @@
 // as the page: it only presses, in words, what a finger could press. It is code, and says so when asked.
 import { tidy } from "../engine/clean.js";
 import { command, match } from "./voice.js";
+import { guideAbout } from "./guides.js";
 import { numbersIn, pieceFor, plainYesNo, readStory, thingsIn } from "./story.js";
 
 const EVENT = [["crash", "A road crash"], ["hospital", "A hospital stay"], ["death", "A death"], ["bank_trouble", "Money stuck with a bank"]];
@@ -81,6 +82,7 @@ export class Guide {
     if (is("back") && this.last && !no) { this.editing = this.last; return this.#ask(["Let us correct that."]); }
     const edit = p.match(/^(?:change|correct|fix) (?:the |my )?(.+)$/); if (edit) { const told = d.told(), { at } = match(edit[1], told.map(x => this.tr(x.label))); if (at >= 0) { this.editing = told[at].fact; return this.#ask(["Let us correct that."]); } }
     if (is("told")) { const told = d.told().filter(x => !x.unknown && x.say !== "No"); return told.length ? this.#carry(["This is what you have told me."], this.#rows(told)) : this.#carry(["Nothing yet."]); }
+    const how = /\bhow (do|can|should|to)\b|^which (photos?|pictures?)\b|\bstrengthen\b/.test(p) && !is("much") && guideAbout(t, d.country); if (how) return this.#carry([how.title], how.steps.slice(0, 4).map(s => [s.say]));
     if (is("much")) return this.#carry(...this.#money()); if (is("when")) return this.#carry(...this.#dates()); if (is("papers")) return this.#carry(...this.#papers());
     if (is("why") && this.q) return this.#carry([this.q.find || "Each answer opens a claim or rules one out."]);
     if (is("who")) return this.#carry(["I am Säkring Babu, a guide made of plain code. I am not an AI and not a person. The answers come from official rules."]);

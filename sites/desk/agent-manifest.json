@@ -86,6 +86,9 @@
       "show_checklist",
       "open_form",
       "add_policy",
+      "show_guide",
+      "find_lost_policy",
+      "open_box",
       "make_pdf",
       "open_letter"
     ]

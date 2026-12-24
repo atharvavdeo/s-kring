@@ -12,5 +12,11 @@
     "api/model.mjs": {
       "maxDuration": 120
     }
-  }
+  },
+  "crons": [
+    {
+      "path": "/v1/remind/run",
+      "schedule": "30 2 * * *"
+    }
+  ]
 }

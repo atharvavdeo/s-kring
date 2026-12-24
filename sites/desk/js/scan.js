@@ -49,7 +49,8 @@ async function readPicture(source, w, h) {
 
 const NO = reason => ({ ok: false, reason });
 // Gives { ok, scan, pages: [[{ str, x, y, w, h, sure }]] }. y counts down from the top.
-export async function readFile(file, { onPage = () => {} } = {}) {
+// max: how many pages with real words are read. A locked PDF gives { locked: true }, so that the person can type its password.
+export async function readFile(file, { onPage = () => {}, password, max = MAX_PAGES } = {}) {
   if (!file?.size) return NO("This file is empty.");
   if (file.size > 25 * 1024 * 1024) return NO("This file is larger than 25 MB. Please use a smaller one.");
   const bytes = new Uint8Array(await file.arrayBuffer()), pdf = /%PDF-/.test(String.fromCharCode(...bytes.slice(0, 1024)));
@@ -58,8 +59,8 @@ export async function readFile(file, { onPage = () => {} } = {}) {
     onPage(1, 1, true); try { const { words, score } = await readPicture(image, image.width, image.height); return words.length > 5 && score > 30 ? { ok: true, scan: true, score, pages: [words] } : NO("The words in this photo are not clear enough. Lay the paper flat in good light and take it again from above."); } catch { return NO("The photo could not be read on this device. You can type the details instead."); } finally { image.close(); }
   }
   globalThis.pdfjsWorker ||= await import("../pdf/read-work.js"); const { getDocument } = await import("../pdf/read.js"); let doc;
-  try { doc = await getDocument({ data: bytes, isEvalSupported: false, useSystemFonts: true, disableFontFace: true, verbosity: 0, password: undefined }).promise; } catch (e) { return NO(/password/i.test(`${e?.name} ${e?.message}`) ? "This PDF needs a password. Open it, print it to a new PDF, and add that one." : "This PDF could not be read. It may be damaged."); }
-  const pages = [], total = Math.min(doc.numPages, MAX_PAGES); let scans = 0, worst = 100;
+  try { doc = await getDocument({ data: bytes, isEvalSupported: false, useSystemFonts: true, disableFontFace: true, verbosity: 0, password }).promise; } catch (e) { return /password/i.test(`${e?.name} ${e?.message}`) ? { ...NO(password ? "That password did not open it. Try again." : "This PDF needs a password. Open it, print it to a new PDF, and add that one."), locked: true } : NO("This PDF could not be read. It may be damaged."); }
+  const pages = [], total = Math.min(doc.numPages, max); let scans = 0, worst = 100;
   try {
     for (let n = 1; n <= total; n++) {
       const p = await doc.getPage(n), { items } = await p.getTextContent(), high = p.view[3], text = items.filter(i => i.str?.trim());

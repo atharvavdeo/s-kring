@@ -52,7 +52,7 @@ const no = reason => ({ ok: false, reason });
 export class Desk {
   constructor({ today, load, store = null, onChange = () => {} } = {}) {
     this.fixedToday = today; this.load = load; this.store = store; this.onChange = onChange;
-    this.details = {}; this.covers = []; this.files = []; this.box = null; this.keep = false; this.policy = null; this.shown = null; this.seen = [];
+    this.details = {}; this.covers = []; this.people = []; this.about = null; this.shared = new Set(); this.mail = null; this.files = []; this.box = null; this.keep = false; this.policy = null; this.shown = null; this.seen = [];
     this.#fresh("IN");
   }
   #fresh(country, saved) {
@@ -68,7 +68,7 @@ export class Desk {
   get events() { return EVENTS.filter(e => this.facts[e]); }
 
   #changed() { this.version++; if (this.keep) this.store?.save(this.#copy()).catch(() => {}); this.onChange(); }
-  #copy() { return { country: this.country, facts: this.case.facts, filed: this.case.filed, recorder: this.recorder.saved(), skipped: [...this.skipped], off: [...this.off], letters: this.letters, sent: this.sent, replies: this.replies, files: this.files, stocked: this.stocked, ticks: [...this.ticks], nowOpen: this.nowOpen, chasing: [...this.chasing], details: this.details, covers: this.covers, policy: this.policy }; }
+  #copy() { return { country: this.country, facts: this.case.facts, filed: this.case.filed, recorder: this.recorder.saved(), skipped: [...this.skipped], off: [...this.off], letters: this.letters, sent: this.sent, replies: this.replies, files: this.files, stocked: this.stocked, ticks: [...this.ticks], nowOpen: this.nowOpen, chasing: [...this.chasing], details: this.details, covers: this.covers, people: this.people, about: this.about, shared: [...this.shared], mail: this.mail, policy: this.policy }; }
 
   // ------------------------------------------------ keeping the case
   // box holds the pictures and PDFs themselves (files.js). They are kept, and removed, together with the case.
@@ -79,12 +79,12 @@ export class Desk {
     this.#fresh(s.country, s);
     // Only details this version still knows are brought back.
     this.case.facts = Object.fromEntries(Object.entries(s.facts).filter(([id]) => this.facts[id])); this.case.filed = s.filed || [];
-    this.details = s.details || {}; this.covers = s.covers || []; this.files = s.files || []; this.policy = s.policy || null; this.keep = true;
+    this.details = s.details || {}; this.covers = s.covers || []; this.people = s.people || []; this.about = s.about || null; this.shared = new Set(s.shared || []); this.mail = s.mail || null; this.files = s.files || []; this.policy = s.policy || null; this.keep = true;
     await this.case.recalculate(); this.#changed();
     return true;
   }
-  // Clearing the sample case leaves the person's own policies alone.
-  async clear({ leaveCovers = false } = {}) { const kept = leaveCovers && this.covers.length && this.keep; if (kept) await this.box?.hold(); await this.store?.clear(); this.keep = false; this.details = {}; if (!leaveCovers) this.covers = []; this.files = this.files.filter(f => this.covers.some(c => c.id === f.cover)); this.box?.forget(); this.policy = null; this.shown = null; this.seen = []; this.version++; this.#fresh(this.country); if (kept) await this.setKeep(true); else this.onChange(); }
+  // Clearing the sample case leaves the person's own policies, and the family, alone.
+  async clear({ leaveCovers = false } = {}) { const kept = leaveCovers && (this.covers.length || this.people.length) && this.keep; if (kept) await this.box?.hold(); await this.store?.clear(); this.keep = false; this.details = {}; this.about = null; if (!leaveCovers) { this.covers = []; this.people = []; this.shared.clear(); this.mail = null; } this.files = this.files.filter(f => this.covers.some(c => c.id === f.cover) || this.people.some(p => p.id === f.who)); this.box?.forget(); this.policy = null; this.shown = null; this.seen = []; this.version++; this.#fresh(this.country); if (kept) await this.setKeep(true); else this.onChange(); }
 
   // ------------------------------------------------ the person's own policies
   // { id, kind, slug, known, values, extra }. Read from a paper or typed, and always checked by the person first.
@@ -93,17 +93,28 @@ export class Desk {
     await this.#fromCovers(); await this.#policyNow(); this.#changed(); return { ok: true, waiting: this.waiting().some(w => w.by === "document") };
   }
   dropCover(id) { const c = this.covers.find(x => x.id === id); this.covers = this.covers.filter(x => x.id !== id); if (c?.known && this.policy?.uin === c.values.uin) this.policy = null; this.files = this.files.filter(f => f.cover !== id); this.box?.forget(); this.#changed(); }
+  // ------------------------------------------------ the family
+  // { id, name, relation }. A policy or a file with "who" belongs to that person. Without it, it is the user's own.
+  savePerson({ id, name, relation }) {
+    const p = { id: id || `w${Date.now().toString(36)}`, name: String(name || "").replace(/[\u0000-\u001f]+/g, " ").trim().slice(0, 60), relation }, at = this.people.findIndex(x => x.id === p.id);
+    if (at >= 0) this.people[at] = p; else if (this.people.length >= 12) return null; else this.people.push(p); this.#changed(); return p.id;
+  }
+  dropPerson(id) { const gone = new Set(this.covers.filter(c => c.who === id).map(c => c.id)); this.people = this.people.filter(p => p.id !== id); this.covers = this.covers.filter(c => c.who !== id); this.files = this.files.filter(f => f.who !== id && !gone.has(f.cover)); if (this.about === id) this.about = null; this.box?.forget(); this.#changed(); }
+  // Who the case is about. Their policies then answer the questions, and their name goes into the letters.
+  async setAbout(id) { const p = this.people.find(x => x.id === id), old = this.people.find(x => x.id === this.about); if (!this.details.person || this.details.person === old?.name) { if (p) this.details.person = p.name; else delete this.details.person; } this.about = p ? id : null; await this.#fromCovers(); await this.#policyNow(); this.#changed(); }
+  // A life or accident policy pays for one person only, so another person's never fits. Health and car cover can be shared.
+  #theirs(c) { return !this.about || !["life", "accident"].includes(c.kind) || !c.who || c.who === this.about; }
   // The policy that fits an office, or what happened. Two of the same kind: the one that covers the day.
   coverFor(payer = "") {
     const v = this.case.values, p = String(payer), kinds = /other vehicle/i.test(p) ? [] : /car insurer/i.test(p) ? ["motor"] : /health insurer/i.test(p) ? ["health"] : /life insurer/i.test(p) ? ["life"] : p && !/^insur/i.test(p) ? [] : [...(v.crash ? ["motor"] : []), ...(v.hospital ? ["health"] : []), ...(v.death ? ["life", "accident"] : [])];
     const day = v.crash_date || v.death_date || this.today, on = c => !(c.values.start > day || c.values.end < day);
-    for (const k of kinds) { const mine = this.covers.filter(c => c.kind === k); if (mine.length) return mine.find(on) || mine[0]; }
+    for (const k of kinds) { const all = this.covers.filter(c => c.kind === k && this.#theirs(c)), about = all.filter(c => this.about && c.who === this.about), mine = [...about, ...all.filter(c => !about.includes(c))]; if (mine.length) return mine.find(on) || mine[0]; }
     return !this.started && this.covers.length === 1 ? this.covers[0] : null;
   }
   // What a saved policy answers. It waits for the person's yes, like everything that is not typed as an answer.
   async #fromCovers() {
     if (this.country !== "IN" || !this.started || !this.covers.length) return;
-    const v = this.case.values, day = v.crash_date || v.death_date || this.today, on = c => !(c.values.start > day || c.values.end < day), of = k => this.covers.filter(c => c.kind === k), list = [], add = (detail, said) => { if (said !== undefined && this.facts[detail] && !this.case.facts[detail] && !this.case.waiting[detail]) list.push({ detail, said }); };
+    const v = this.case.values, day = v.crash_date || v.death_date || this.today, on = c => !(c.values.start > day || c.values.end < day), of = k => this.covers.filter(c => c.kind === k && this.#theirs(c)), list = [], add = (detail, said) => { if (said !== undefined && this.facts[detail] && !this.case.facts[detail] && !this.case.waiting[detail]) list.push({ detail, said }); };
     if (v.hospital && of("health").some(on)) add("health_policy", "yes");
     if (v.death && of("life").some(on)) add("life_policy", "yes");
     const car = v.crash && this.coverFor("Car insurer"), yes = b => b === true ? "yes" : b === false ? "no" : undefined;
@@ -273,7 +284,7 @@ export class Desk {
   papersFor(rule) {
     const r = this.case.run?.results.find(x => x.rule === rule), list = new Map();
     for (const p of (r?.papers || []).filter(p => !/^None /.test(p))) for (const name of this.#kinds(p)) { const old = list.get(name); list.set(name, { id: `paper:${name}`, name, say: p, optional: optional(p) && (old?.optional ?? true) }); }
-    return [...list.values()].map(p => ({ ...p, have: this.ticks.has(p.id), files: this.files.filter(f => f.paper === p.id) }));
+    return [...list.values()].map(p => ({ ...p, have: this.ticks.has(p.id), files: this.files.filter(f => f.paper === p.id && this.#counts(f)) }));
   }
   chance(rule) {
     const r = this.groups().open.find(x => x.rule === rule); if (!r) return null;
@@ -292,8 +303,10 @@ export class Desk {
   escalate(rule) { const r = this.case.run?.results.find(x => x.rule === rule), id = (ESCALATE[this.country] || []).find(([re]) => re.test(r?.payer || ""))?.[1]; return id && id !== rule && this.case.run.results.some(x => x.rule === id && x.relevant) ? id : null; }
   // What happened, in the page's own short words: [["A road crash", "20 December 2026"], ...]
   story() { const v = this.case.values; return EVENTS.filter(e => v[e]).map(e => [HAPPENED[e][0], v[HAPPENED[e][1]] ? show(v[HAPPENED[e][1]]) : null]); }
-  addFile(f) { this.files.push(f); if (f.paper) this.ticks.add(f.paper); this.#changed(); }
-  moveFile(id, paper) { const f = this.files.find(x => x.id === id); if (!f) return; const old = f.paper; f.paper = paper || null; if (f.paper) this.ticks.add(f.paper); if (old && !this.files.some(x => x.paper === old)) this.ticks.delete(old); this.#changed(); }
+  // Another person's Aadhaar does not tick the paper for this case.
+  #counts(f) { return !f.who || f.who === this.about; }
+  addFile(f) { this.files.push(f); if (f.paper && this.#counts(f)) this.ticks.add(f.paper); this.#changed(); }
+  moveFile(id, paper) { const f = this.files.find(x => x.id === id); if (!f) return; const old = f.paper; f.paper = paper || null; if (f.paper && this.#counts(f)) this.ticks.add(f.paper); if (old && !this.files.some(x => x.paper === old)) this.ticks.delete(old); this.#changed(); }
   dropFile(id) { const f = this.files.find(x => x.id === id); this.files = this.files.filter(x => x.id !== id); if (f?.paper && !this.files.some(x => x.paper === f.paper)) this.ticks.delete(f.paper); this.box?.forget(); this.#changed(); }
 
   // Only sums of money the engine is sure about. The total is a floor, not a promise.
@@ -304,9 +317,16 @@ export class Desk {
     if (this.policy?.tell_by) { const t = this.policy.tell_by; rows.push({ rule: null, title: this.policy.name, payer: "Your insurer", who: "you", say: "Tell your insurer", soft: false, date: t.date, show: t.show, passed: t.passed, days: daysBetween(this.today, t.date) }); }
     return rows.sort((a, b) => a.date < b.date ? -1 : a.date > b.date ? 1 : 0);
   }
+  // The day each saved policy ends, so nobody forgets to renew.
+  renewals() { return this.covers.filter(c => c.values.end && c.values.end >= this.today).map(c => ({ rule: null, cover: c.id, title: c.values.plan || c.values.insurer || "My policy", payer: c.values.insurer || "Your insurer", who: "you", say: "Renew this policy", soft: false, date: c.values.end, show: show(c.values.end), passed: false, days: daysBetween(this.today, c.values.end) })).sort((a, b) => a.date < b.date ? -1 : 1); }
+  // For the reminder emails: a day and a kind of thing to do. No name, no office, no amount.
+  reminders() {
+    const seen = new Set(), rows = [...this.dates().filter(d => !d.passed && d.days <= 400).map(d => ({ date: d.date, kind: !d.rule ? "tell" : d.who === "you" ? "send" : "answer" })), ...this.renewals().filter(d => d.days <= 400).map(d => ({ date: d.date, kind: "renew" }))];
+    return rows.sort((a, b) => a.date < b.date ? -1 : 1).filter(r => { const k = r.date + r.kind; return !seen.has(k) && seen.add(k); }).slice(0, 12);
+  }
   calendar() {
     const esc = s => s.replace(/[\\;,]/g, m => `\\${m}`).replace(/\n/g, "\\n"), flat = d => d.replaceAll("-", ""), stamp = `${flat(this.today)}T000000Z`;
-    const rows = this.dates().filter(d => !d.passed);
+    const rows = [...this.dates(), ...this.renewals()].filter(d => !d.passed);
     return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//säkring//EN", ...rows.flatMap((d, i) => ["BEGIN:VEVENT", `UID:${flat(d.date)}-${i}-${d.rule || "policy"}@sakring`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${flat(d.date)}`, `SUMMARY:${esc(`${d.say}${d.soft ? " (best by)" : ""}`)}`, `DESCRIPTION:${esc(`${d.title}. ${d.payer}.`)}`, "BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${esc(d.say)}`, "TRIGGER:-P3D", "END:VALARM", "END:VEVENT"]), "END:VCALENDAR", ""].join("\r\n");
   }
   why(rule) {
@@ -346,6 +366,7 @@ export class Desk {
   // ------------------------------------------------ the first hour, papers and the printed case
   firstSteps() { return FIRST_STEPS[this.country].map(p => ({ title: p.title, steps: p.steps.map(s => ({ ...s, done: this.ticks.has(`now:${s.id}`) })) })); }
   helper() { return HELPER[this.country] || null; }
+  touch() { this.#changed(); }
   openNow(on = true) { this.nowOpen = on; this.#changed(); }
   tick(id, on) { if (on) this.ticks.add(id); else this.ticks.delete(id); this.#changed(); }
   note_text() { return noteText(this.details, show(this.today)); }
@@ -359,6 +380,12 @@ export class Desk {
     const list = new Map();
     for (const r of this.groups().open) for (const p of (r.papers || []).filter(p => !/^None /.test(p))) for (const name of this.#kinds(p)) { if (!list.has(name)) list.set(name, []); list.get(name).push({ title: r.title, say: p }); }
     return [...list].map(([name, uses]) => ({ id: `paper:${name}`, name, uses, have: this.ticks.has(`paper:${name}`) })).sort((a, b) => b.uses.length - a.uses.length);
+  }
+  // Short words for a family chat: what may be owed, by when, and what is still missing. No answers and no numbers from papers.
+  shareText(rule = null) {
+    const open = this.groups().open.filter(r => !rule || r.rule === rule), when = r => r.clocks.filter(c => c.who === "you" && c.date && !c.passed).sort((a, b) => a.date < b.date ? -1 : 1)[0];
+    const missing = rule ? this.papersFor(rule).filter(p => !p.have && !p.optional).map(p => p.name) : this.papers().filter(p => !p.have).map(p => p.name);
+    return [rule ? open[0]?.title : "What we may be owed", ...(rule ? [open[0]?.payer] : []), "", ...(open.length ? [] : ["- Nothing yet"]), ...open.flatMap(r => [...(rule ? [] : [`- ${r.title} (${r.payer})`]), `${rule ? "" : "  "}Status: ${this.status(r.rule).say}`, ...(when(r) ? [`${rule ? "" : "  "}Last date: ${when(r).show}`] : [])]), ...(missing.length ? ["", "Papers we still need:", ...missing.slice(0, 15).map(m => `- ${m}`)] : []), "", "From official rules, worked out with säkring: https://sakring.vercel.app/app"].join("\n");
   }
   // Everything on one printed page, for family, a lawyer or a help desk.
   caseText() {
@@ -441,7 +468,7 @@ export class Desk {
       details_you_can_note: Object.fromEntries(Object.entries(this.facts).map(([id, d]) => [id, `${d.label} (${d.options ? d.options.map(o => o.id).join("|") : kinds[d.type]})`])) };
   }
   // For the assistant: only names from the regulator's list, sums and dates. No free text from the paper, no names, no numbers.
-  coverBrief(c) { const v = c.values; return { kind: c.kind, ...(c.slug && { insurer: v.insurer }), ...(c.known && { plan: v.plan, product_number: v.uin }), ...(v.sum && { sum_insured: rupees(v.sum) }), ...(v.start && { starts: show(v.start) }), ...(v.end && { ends: show(v.end), ended: v.end < this.today }), ...(v.copay && { co_payment: `${v.copay}%` }) }; }
+  coverBrief(c) { const v = c.values, p = this.people.find(x => x.id === c.who); return { kind: c.kind, ...(p && { belongs_to: `the visitor's ${p.relation}` }), ...(c.slug && { insurer: v.insurer }), ...(c.known && { plan: v.plan, product_number: v.uin }), ...(v.sum && { sum_insured: rupees(v.sum) }), ...(v.start && { starts: show(v.start) }), ...(v.end && { ends: show(v.end), ended: v.end < this.today }), ...(v.copay && { co_payment: `${v.copay}%` }) }; }
   explain(rule) {
     const r = this.case.run?.results.find(x => x.rule === rule && x.relevant); if (!r) return no("That result is not in this case. Use an id from the results.");
     this.shown = rule; this.onChange();

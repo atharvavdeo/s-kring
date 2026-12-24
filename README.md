@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sakring.vercel.app"><img alt="Live site" src="https://img.shields.io/badge/live-sakring.vercel.app-cc4722?style=for-the-badge&amp;labelColor=1d2b26&amp;logo=vercel&amp;logoColor=white"></a>
-  <a href="#tests-and-accuracy"><img alt="670 tests pass" src="https://img.shields.io/badge/tests-670_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
+  <a href="#tests-and-accuracy"><img alt="700 tests pass" src="https://img.shields.io/badge/tests-700_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="#features"><img alt="25 languages" src="https://img.shields.io/badge/languages-25-cf3560?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="COVERAGE.md"><img alt="India, USA, Canada" src="https://img.shields.io/badge/rules-India_%C2%B7_USA_%C2%B7_Canada-2b4c9b?style=for-the-badge&amp;labelColor=1d2b26"></a>
 </p>
@@ -43,7 +43,7 @@ flowchart TB
     key -- "visitor's" --> own["<b>Own provider</b><br/>sent directly"]:::ai
     key -- "the site's" --> proxy["<b>Proxy, DeepSeek</b><br/>free, with limits"]:::ai
     key -- "none" --> demo["<b>Babu, no AI</b><br/>plain code talks"]:::code
-    own & proxy --> tools["<b>Page tools</b><br/>twelve, run by code"]:::code
+    own & proxy --> tools["<b>Page tools</b><br/>fifteen, run by code"]:::code
   end
 
   subgraph S3["<b>3 · POLICY SEARCH</b>"]
@@ -114,7 +114,7 @@ flowchart TB
 1. **Ways in.** The questions, voice answers and policy search need no AI and no key.
 2. **Other websites.** The extension reads one tab, after a click. Code drops any point whose quote is not on the page.
 3. **Policy search.** A full name or product number opens the policy. Anything else gives the closest names to pick from. The assistant can search here too.
-4. **Säkring Babu, the assistant.** He can only propose. He acts through twelve tools that the page checks. Visitors without a key use a free DeepSeek model through our proxy, with limits. When the free messages run out, or the proxy has no key, plain code picks his next step, so the agents still run.
+4. **Säkring Babu, the assistant.** He can only propose. He acts through fifteen tools that the page checks. Visitors without a key use a free DeepSeek model through our proxy, with limits. When the free messages run out, or the proxy has no key, plain code picks his next step, so the agents still run.
 5. **Offices.** Bima Didi at the insurer, Gaadi Bhaiya at the transport office and Khata Kaka at the bank answer through their own agents, after you allow each one.
 6. **Facts.** Every answer passes the same reader. What the AI noted waits for your yes. What you typed yourself counts at once if it has one clear meaning.
 7. **Rules.** The same facts always give the same result. "Don't know" is never treated as "no".
@@ -148,6 +148,7 @@ Read more in [RESEARCH.md](RESEARCH.md). Every source is in [REFERENCES.md](REFE
 | [`register/`](register) | Indian insurers, their policies and hospital lists |
 | [`scout/`](scout) | Reads official sites and drafts rules for other countries |
 | [`tests/`](tests), [`tools/`](tools) | The tests, and the scripts that build and check everything |
+| [FEATURES.md](FEATURES.md) | Every feature: what, how, why and where in the code |
 | [ARCHITECTURE.md](ARCHITECTURE.md) | The design, the reasons and the full test results |
 | [COVERAGE.md](COVERAGE.md) | What we cover, how it was checked and what is missing |
 | [MISTAKES.md](MISTAKES.md) | 257 human mistakes we planned for, and what stops each one |
@@ -214,6 +215,8 @@ The scout has run for eight countries. It is a good finder and a weak judge, so 
 
 ## Features
 
+The short list. [FEATURES.md](FEATURES.md) explains how each one works, why, and where it is in the code.
+
 | Feature | What it does | AI needed? |
 |---|---|---|
 | Claims finder | Finds who may owe you after a death, a hospital stay or a crash | No |
@@ -222,6 +225,11 @@ The scout has run for eight countries. It is a good finder and a weak judge, so 
 | One page per claim | Your papers as pictures, a short summary, where it stands, how strong it looks and what would help most. Mark it as sent, paid or refused, and the advice changes | No. Fixed rules work it out, and the assistant can explain it |
 | Photos of your papers | Add a photo or PDF beside each paper you need. The hidden place and time in a photo are removed. Files stay on your device | No. The assistant never sees them |
 | Your own policy | Add a PDF, a scan or a photo of your policy, or type it in. It is read on your device. You check each line, and unclear ones are marked. The number, dates and sum then go into forms and letters | No. DeepSeek can tidy an unclear scan, with names and long numbers covered |
+| How-to guides | Thirteen short guides: which photos to take after a crash, how to share a death certificate safely, what to attach, how to make a policy stronger. Official steps link to their source | No |
+| Lost policies | Reads a bank statement on your device for signs of insurance, such as the ₹436 for PMJJBY. Or type half a name, such as "LIC something Anand" | No |
+| Family | Keep each person's policies and papers apart. The assistant never hears a name | No |
+| Sharing | WhatsApp, or any app on your phone or computer. You see the words first and press send yourself | No |
+| Reminders | Dates and policy renewals in your calendar. Reminder emails are built, and off until the site has its own mail domain | No |
 | PDF forms | Add a claim form with the paperclip. It fills what you already said, tells you what goes in the other boxes, and gives the PDF back. The hit and run claim and the small fraud payment are ready to use | No |
 | Bank trouble | Failed UPI and ATM payments, fraud, papers and gold after a loan, card closure, credit reports and the RBI Ombudsman | No |
 | Sample case | One press shows how an office's answer turns a claim from "possible" to "likely" | No |
@@ -267,6 +275,10 @@ Your own policy, read from a photo. Lines that were hard to read come first, eac
 
 The extension explains a claim page, then asks you to check each detail before it fills the form. It never submits.
 
+<p align="center"><img src="docs/images/family.webp" alt="Four phones: a family member with their own policies, signs of insurance found in a bank statement, a case ready to share by WhatsApp, and which photos to take after a crash."></p>
+
+Keep a relative's papers apart, find signs of a forgotten policy, share the case, and see which photos to take. The person and the statement are invented.
+
 ### What it looks like
 
 <table>
@@ -292,16 +304,17 @@ Every drawing is code, with no image files. The bells ring, the parrots fly off,
 
 ## Tests and accuracy
 
-Results from 23 and 24 December 2026.
+Results from 23 to 25 December 2026.
 
 | What we tested | Result |
 |---|---|
-| Code tests | **670 of 670** pass |
+| Code tests | **700 of 700** pass |
 | The claim page, added papers and the language switch in real Chrome | **35 of 35** checks |
-| Attacks on the main assistant, such as hidden orders | **20 of 20** stopped |
-| Stories told to the main assistant, latest run | **41 of 44** right. It noted a detail nobody had said twice, and missed one once. On three more tries, those stories passed 8 of 9 times |
-| The same 44 stories with no AI, plain code only | **41 of 44** right, no made-up detail |
-| 18 invented policy papers read in real Chrome: PDFs, scans, photos, pages on their side, very poor photos | **180 of 186** values right. The 6 misses were marked or left empty |
+| Attacks on the main assistant, such as hidden orders | **20 of 20** stopped. In one, our check first took a clear refusal for a bad reply |
+| Stories told to the main assistant, latest run | **46 of 50** right in the last full round. We then fixed one miss, asking for reminders, and it passed 3 of 3 times. Two more passed when tried again. One, a death told in Marathi, still misses the date |
+| The same 50 stories with no AI, plain code only | **47 of 50** right, no made-up detail |
+| 18 invented policy papers read in real Chrome: PDFs, scans, photos, pages on their side, very poor photos | **181 of 186** values right. The 5 misses were marked or left empty |
+| Guides, family, sharing, lost policies and reminders in real Chrome, on a computer and a phone size | **98 of 98** checks. No email was sent, a stand-in took them |
 | PDF forms and the sample case in real Chrome | **13 of 13** checks |
 | Insurer's assistant, five rounds of 12 chats | **60 of 60** |
 | Chats in 22 Indian languages | **76 of 78** |
@@ -313,12 +326,12 @@ Results from 23 and 24 December 2026.
 
 **Read these with care.**
 
-- We wrote the test chats ourselves, and results vary from run to run. An earlier run of the stories gave 43 of 44.
+- We wrote the test chats ourselves, and results vary from run to run. The first full round of the 50 stories gave 48.
 - A wrong detail from the AI waits for your yes before it counts.
-- A full reply from the main assistant took about 10 seconds in the middle case, and up to 27 seconds when the free model was busy. Without the AI it takes under two seconds.
+- A full reply from the main assistant took about 20 seconds in the middle case on 25 December, and up to 44 seconds. The free model is slow when it is busy. Without the AI it takes under two seconds.
 - No lawyer has checked the rules and no native speaker has checked the translations.
 - How strong a claim looks is our own estimate from the rule, the dates and the papers. We have not compared it with real outcomes, so the app gives a word and never a percentage.
-- The policy papers in our tests are invented. We have not tried real ones, and handwriting and papers in Indian scripts are not read.
+- The policy papers and bank statements in our tests are invented. We have not tried real ones, and handwriting and papers in Indian scripts are not read.
 - We have not tested a real microphone. Sarvam and Rime voices were tested with real keys, on our own computer only.
 
 Method and weak spots: [ARCHITECTURE.md](ARCHITECTURE.md#7-how-we-prove-it-works) and [COVERAGE.md](COVERAGE.md).
@@ -375,11 +388,12 @@ It never fills passwords, codes, card, bank account or government ID numbers, an
 |---|---|
 | `npm test` | Runs every code test |
 | `npm run live` | 12 real chats with the insurer's assistant |
-| `npm run live:desk` | 44 stories and 20 attacks on the main assistant |
+| `npm run live:desk` | 50 stories and 20 attacks on the main assistant |
 | `npm run live:languages` | The chats in 22 Indian languages. Uses paid Sarvam credit |
 | `npm run test:extension` | The extension in a hidden Chrome. Needs the proxy and the main site running |
 | `npm run test:voice` | Talking with the guide in a hidden Chrome. Needs the main site running |
 | `npm run test:claim` | The claim page, added papers and the language switch in a hidden Chrome. Needs the main site running |
+| `npm run test:family` | Guides, family, sharing, lost policies and reminders in a hidden Chrome. Needs the main site and `npm run proxy:mail` |
 | `npm run test:forms` | PDF forms and the sample case in a hidden Chrome. Needs the main site, two offices and the proxy running |
 | `npm run test:policies` | Reads invented policies in a hidden Chrome. Needs the main site and the proxy running |
 | `npm run policy -- "acko life saral jeevan bima" --death 2026-10-01` | Looks up a policy and its last day |

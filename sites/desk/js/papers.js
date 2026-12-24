@@ -65,6 +65,8 @@ export class Papers {
   #put(card) { const chat = document.getElementById("ns-msgs"); if (!chat) return; chat.append(card); card.scrollIntoView({ block: "nearest" }); }
   card() { const f = this.form, done = f.boxes.filter(b => b.value).length; this.shown?.remove(); this.shown = make("div", { className: "paper" }, make("i", { "aria-hidden": "true" }), make("p", {}, make("b", { textContent: f.name }), make("span", { textContent: `${f.boxes.length} boxes, ${done} filled` })), button("Check and fill", () => this.open())); this.#put(this.shown); }
   give(f, title) { this.given?.remove(); const status = make("span", { textContent: f.name }); this.given = make("div", { className: "paper" }, make("i", { "aria-hidden": "true" }), make("p", {}, make("b", { textContent: title }), status), make("div", { className: "pair" }, button("Save PDF", () => save(f)), button("Email it", () => this.mail(f, status), "quiet"))); this.#put(this.given); }
+  // A card with one button, for something that opens on the page.
+  offer(title, note, words, on) { this.offered?.remove(); this.offered = make("div", { className: "paper" }, make("i", { "aria-hidden": "true" }), make("p", {}, make("b", { textContent: title }), make("span", { textContent: note })), button(words, on)); this.#put(this.offered); }
   save(f) { save(f); }
   // The paperclip beside the message box. A PDF can also be dropped on the chat.
   clip(icon) {

@@ -1,0 +1,69 @@
+// The how-to guides, family, sharing, lost policies and reminders, in a real Chrome.
+//   node tools/test-family.mjs [address] [folder for pictures]
+// Needs "npm run desk" and the proxy with MAIL_STUB=1, so that no email is sent.
+import { chrome, nap } from "./chrome.mjs";
+const site = process.argv[2] || "http://localhost:8081", out = process.argv[3];
+let good = 0; const bad = [], check = (name, ok, more = "") => { ok ? good++ : bad.push(name); console.log(ok ? "ok  " : "FAIL", name, ok ? "" : JSON.stringify(more)?.slice(0, 600)); };
+const real = c => c.errors.filter(e => !/sessionStorage/.test(e));
+const until = async (c, test, limit = 20) => { for (let i = 0; i < limit * 5; i++) { if (await c.run(`return !!(${test})`) === true) return true; await nap(200); } return false; };
+const press = (words, inside = "dialog[open]") => `const b=$$('${inside} button').find(b=>b.textContent.trim()===${JSON.stringify(words)});b?.click();return !!b`;
+const start = async (w, h, path = "/app") => { const c = await chrome(out), shot = c.shot; c.shot = async n => { await nap(450); await shot(n); }; await c.size(w, h, w < 500 ? 2 : 1, w < 500); await c.visit(`${site}${path}`, 3000); return c; };
+// Links to other apps are caught here, so no app opens.
+const CATCH = "window.opened=[];HTMLAnchorElement.prototype.click=function(){window.opened.push(this.href||this.download)};";
+const wide = c => c.run("return [...document.querySelectorAll('body *')].filter(e=>e.offsetParent&&!e.closest('.sr,.demo,svg')&&e.getBoundingClientRect().left<document.documentElement.clientWidth&&e.getBoundingClientRect().right>document.documentElement.clientWidth+1&&!e.closest('[style*=overflow],.seg')).slice(0,4).map(e=>e.tagName+'.'+e.className+' '+Math.round(e.getBoundingClientRect().right))");
+const fits = async (c, name) => { const w = await wide(c); check(`${name} fits the screen`, Array.isArray(w) && !w.length, w); };
+const statement = async (c, lines) => { const { frameTree: { frame } } = await c.go("Page.getFrameTree"); await c.go("Page.setDocumentContent", { frameId: frame.id, html: `<style>td{padding:3px 14px;font:13px Arial}</style><h3>Sample Bank</h3><p>Account statement</p><table>${lines.map(l => `<tr>${l.map(x => `<td>${x}</td>`).join("")}</tr>`).join("")}</table>` }); await nap(200); return (await c.go("Page.printToPDF", {})).data; };
+const put = (sel, data, name, type) => `const F=new File([Uint8Array.from(atob("${data}"),c=>c.charCodeAt(0))],"${name}",{type:"${type}"}),d=new DataTransfer();d.items.add(F);const i=${sel};i.files=d.files;i.dispatchEvent(new Event('change'))`;
+
+async function family(w, h, tag) {
+  const c = await start(w, h); await c.run("$('#dock-case').click()"); await nap(500);
+  await c.run(press("Add a family member", "#people")); check(`${tag}: the window opens`, await until(c, "$('#person-name')")); await c.shot(`${tag}-person`); await fits(c, `${tag}: the person window`);
+  await c.run(press("Save")); check(`${tag}: a name is needed`, /Write a name/.test(await c.run("return $('#person').innerText")));
+  await c.run("$('#person-name').value='Asha Sample';$('#person-rel').value='mother'"); await c.run(press("Save")); check(`${tag}: the person is there and picked`, await until(c, "$('#people [aria-pressed=true]')?.innerText.includes('Asha')"));
+  await c.run(press("Add a policy", "#people")); check(`${tag}: a policy can be added for them`, await until(c, "$('dialog.own[open]')")); await c.run("$$('dialog.own[open] button').find(b=>/type|by hand/i.test(b.textContent))?.click()"); check(`${tag}: typed by hand`, await until(c, "$('#own-policy_no')"), await c.run("return $('dialog[open]')?.innerText"));
+  await c.run("const s=(q,v)=>{const e=$(q);if(e){e.value=v;e.dispatchEvent(new Event('input'));e.dispatchEvent(new Event('change'))}};s('#own-policy_no','SH/1');s('#own-end','31/3/2027');s('#own-sum','500000')"); await c.shot(`${tag}-policy`); await fits(c, `${tag}: the policy window`); await c.run("$('dialog.own .switch')&&($('dialog.own .switch').checked=true)"); await c.run(press("Save")); await until(c, "!$('dialog[open]')");
+  check(`${tag}: the policy is listed for them`, /2027/.test(await c.run("return $('#mine-list').innerText")), await c.run("return $('#mine-list').innerText")); await c.shot(`${tag}-people`); await fits(c, `${tag}: My case`);
+  await c.run("$('#people [data-who=me]').click()"); check(`${tag}: and not for me`, !/2027/.test(await c.run("return $('#mine-list').innerText"))); await c.run("$('#people [data-who=all]').click()");
+  const state = await c.run("const {desk}=await import('/js/page.js');return JSON.stringify(desk.state())"); check(`${tag}: the assistant does not get the name`, !/Asha|SH\/1/.test(state) && /mother/i.test(state), state);
+  await c.run("$('#mine-list button').click()"); await until(c, "$('dialog.own[open]')"); await nap(300); await c.shot(`${tag}-ready`); check(`${tag}: it says how to make the policy stronger`, /Make it stronger[\s\S]*Add a photo or PDF/.test(await c.run("return $('dialog[open]').innerText")), await c.run("return $('dialog[open]').innerText")); await fits(c, `${tag}: the ready list`); await c.run(press("Close"));
+  await c.visit(`${site}/app#case`, 1500); check(`${tag}: all of it is there after a reload`, await until(c, "/Asha/.test($('#people')?.innerText)&&/2027/.test($('#mine-list')?.innerText)"), await c.run("return $('#people').innerText"));
+  await c.run("window.confirm=()=>true;$$('#people button').find(b=>/Asha/.test(b.textContent)).click()"); await c.run(press("Change", "#people")); await c.run(press("Remove")); check(`${tag}: removing the person removes the policy`, await until(c, "!/Asha/.test($('#people').innerText)&&!/2027/.test($('#mine-list').innerText)"));
+  check(`${tag}: no errors on the page`, !real(c).length, real(c)); c.close();
+}
+
+async function sharing(w, h, tag) {
+  const c = await start(w, h); await c.run(`${CATCH}delete Navigator.prototype.share`); await c.run("const {desk}=await import('/js/page.js');await desk.begin(['crash']);await desk.note([{detail:'crash_date',said:new Date(Date.now()-10*864e5).toISOString().slice(0,10)},{detail:'injury',said:'broken bone'},{detail:'victim_role',said:'two-wheeler'},{detail:'other_vehicle_involved',said:'yes'},{detail:'other_vehicle_known',said:'yes'},{detail:'police_told',said:'yes'}],'x');await desk.confirmWaiting()"); await c.run("$('#dock-case').click()"); await nap(500);
+  await c.run("$('#case-share').click()"); check(`${tag}: the share window opens with words`, await until(c, "$('#share-text')?.value.length>40")); await c.shot(`${tag}-share`); await fits(c, `${tag}: the share window`);
+  await c.run("$('#share-text').value='changed by me'"); await c.run(press("WhatsApp")); const o = await c.run("return window.opened"); check(`${tag}: WhatsApp gets the words the person left`, o?.some(u => /^https:\/\/wa\.me\/\?text=changed%20by%20me/.test(u)), o);
+  check(`${tag}: Email and Telegram are there without a share sheet`, await c.run("const t=$('#share').innerText;return /Email/.test(t)&&/Telegram/.test(t)&&/Copy/.test(t)") === true); await c.run(press("Close"));
+  await c.run("navigator.share=async d=>{window.shared={...d,n:d.files?.length||0}};navigator.canShare=()=>true;$('#case-share').click()"); await until(c, "$('#share')"); await nap(1500); await c.run(press("Other apps")); await nap(400); const s = await c.run("return window.shared&&{n:window.shared.n,t:window.shared.text?.length}"); check(`${tag}: other apps open the phone's own sheet`, !!s, s); await c.run(press("Close"));
+  await c.run("$('#case-remind').click()"); check(`${tag}: the reminder window lists the dates`, await until(c, "$$('.remind-list time').length>0||/nothing to remind/i.test($('#remind')?.innerText)")); check(`${tag}: and asks for an address`, await until(c, "$('#remind-to')"), await c.run("return $('#remind')?.innerText")); await c.shot(`${tag}-remind`); await fits(c, `${tag}: the reminder window`);
+  await c.run(press("Send me a link to confirm")); check(`${tag}: an address is needed`, /full email/.test(await c.run("return $('#remind').innerText")));
+  const who = `${tag}@mail.example`; await c.run(`$('#remind-to').value='${who}'`); await c.run(press("Send me a link to confirm")); check(`${tag}: and a permission`, /permission first/.test(await c.run("return $('#remind').innerText")));
+  await c.run("$('.remind-form .switch').checked=true"); await c.run(press("Send me a link to confirm")); check(`${tag}: then it says to look in the inbox`, await until(c, "/Look in your inbox/.test($('#remind').innerText)"), await c.run("return $('#remind').innerText")); check(`${tag}: no errors on the page`, !real(c).length, real(c));
+  const box = await fetch("http://localhost:8790/mail-stub").then(r => r.json()).catch(() => null), mail = (box?.sent || box || []).findLast?.(m => m.to[0] === who), link = mail?.text.match(/http\S+#confirm=[\w-]+/)?.[0]; check(`${tag}: the email has a link`, !!link, box);
+  if (link) { check(`${tag}: and nothing about the case`, !/\b(crash|police|injured|tribunal)\b/i.test(mail.text), mail.text); await c.visit(link, 1500); await c.shot(`${tag}-confirm`); check(`${tag}: the pass leaves the address bar`, !/confirm/.test(await c.run("return location.href"))); await c.run("$('#go').click()"); check(`${tag}: reminders are on`, await until(c, "/reminders are on/.test($('#title').innerText)"), await c.run("return document.body.innerText")); await fits(c, `${tag}: the confirm page`); }
+  c.close();
+}
+
+async function lost(w, h, tag) {
+  const p = await chrome(), pdf = await statement(p, [["Date", "Particulars", "Debit", "Balance"], ["26/05/2026", "PMJJBY RENEWAL 2026-27", "436.00", "41,200.00"], ["02/06/2026", "ACH D- LIC OF INDIA-0091", "12,450.00", "28,750.00"], ["03/06/2026", "UPI/GROCER/99213", "340.00", "28,410.00"], ["05/07/2026", "ACH D- STAR HEALTH INSUR", "18,200.00", "10,210.00"]]); p.close();
+  const c = await start(w, h); await c.run("$('#find-lost').click()"); check(`${tag}: the front page leads there`, await until(c, "$('#lost-text')?.offsetParent")); await nap(500); await c.shot(`${tag}-lost`); await fits(c, `${tag}: the lost page`);
+  await c.run(put("$('#lost-find input[type=file]')", pdf, "statement.pdf", "application/pdf")); check(`${tag}: the statement gives 3 things`, await until(c, "/3 things to follow up/.test($('#lost-find').innerText)", 40), await c.run("return $('#lost-find [role=status]').innerText")); await nap(300); await c.shot(`${tag}-finds`); check(`${tag}: groceries are left out`, !/GROCER/.test(await c.run("return $('#lost-find').innerText"))); await fits(c, `${tag}: the finds`);
+  await c.run("$('#lost-text').value='LIC something Anand';$('#lost-text').form.requestSubmit()"); check(`${tag}: half a name is enough`, await until(c, "/Jeevan Anand/i.test($('#lost-find').innerText)")); await c.run("$('#lost-text').scrollIntoView()"); await c.shot(`${tag}-name`);
+  const sent = await c.run("return performance.getEntriesByType('resource').filter(r=>/\\/v1\\/(chat|remind)/.test(r.name)).length"); check(`${tag}: nothing was sent to a server`, sent === 0, sent); check(`${tag}: no errors on the page`, !real(c).length, real(c)); c.close();
+}
+
+async function guides(w, h, tag) {
+  const p = await chrome(); await p.size(900, 700); const { frameTree: { frame } } = await p.go("Page.getFrameTree"); await p.go("Page.setDocumentContent", { frameId: frame.id, html: "<body style='margin:0;background:repeating-linear-gradient(45deg,#fff 0 12px,#246 12px 24px)'><h1>MH 01 AB 1234</h1>" }); await nap(200); const pic = (await p.go("Page.captureScreenshot", { format: "jpeg", quality: 80 })).data; p.close();
+  const c = await start(w, h); await c.run("$('#now-photos').click()"); check(`${tag}: the photo guide opens`, await until(c, "$$('#help .shots .slot').length===8"), await c.run("return $('dialog[open]')?.innerText")); await c.shot(`${tag}-photos`); await fits(c, `${tag}: the photo guide`);
+  await c.run("window.picked=0;const o=HTMLInputElement.prototype.click;HTMLInputElement.prototype.click=function(){if(this.type==='file'){window.pick=this}else o.call(this)};$('#help .shots .thumb').click()"); await nap(300);
+  if (await c.run("return !!window.pick") === true) { await c.run(put("window.pick", pic, "front.jpg", "image/jpeg")); check(`${tag}: a picture fills its place`, await until(c, "$('#help .shots .slot.full')"), await c.run("return $('#help [role=status]').innerText")); await c.shot(`${tag}-photo-in`); } else check(`${tag}: the picture picker opens`, false);
+  await c.run(press("Share these steps")); check(`${tag}: the steps can be shared`, await until(c, "$('#share-text')?.value.length>200")); await c.run(press("Close"));
+  await c.run("$('#talk')?.click()"); await until(c, "$('#ns-input')?.offsetParent"); await nap(800); const r = await c.say("How do I share my father's death certificate safely?"); check(`${tag}: the assistant answers from the guide`, /cop(y|ies)|original/i.test(r.text || ""), r); check(`${tag}: and puts it on a card`, await until(c, "/Open the guide/.test($('#ns-msgs').innerText)")); await c.shot(`${tag}-chat`);
+  await c.run(press("Open the guide", "#ns-msgs")); check(`${tag}: the card opens it`, await until(c, "$('#help')")); await c.run(press("Close")); check(`${tag}: no errors on the page`, !real(c).length, real(c)); c.close();
+}
+const size = process.argv[4]; // "desktop" or "phone" runs only that half
+if (size !== "phone") await Promise.all([family(1280, 900, "family"), sharing(1280, 900, "sharing"), lost(1280, 900, "lost"), guides(1280, 900, "guides")]);
+if (size !== "desktop") await Promise.all([family(360, 740, "family-phone"), sharing(360, 740, "sharing-phone"), lost(360, 740, "lost-phone"), guides(375, 740, "guides-phone")]);
+console.log(`\n${good} right, ${bad.length} wrong${bad.length ? `: ${bad.join("; ")}` : ""}`); process.exit(bad.length ? 1 : 0);

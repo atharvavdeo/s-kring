@@ -7,6 +7,10 @@
     {
       "source": "/app",
       "destination": "/app.html"
+    },
+    {
+      "source": "/reminders",
+      "destination": "/reminders.html"
     }
   ],
   "headers": [

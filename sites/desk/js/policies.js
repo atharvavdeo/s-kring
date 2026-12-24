@@ -2,6 +2,8 @@
 // and only then is it saved, with the file beside it, on this device. The AI is asked only when the person presses the button,
 // and then it gets the text with names and long numbers covered.
 import { FIELDS, KINDS, askPolicy, checkPolicy, fieldsFor, hide, join, labelOf, looksLikePolicy, readJson, readPolicy, rowsOf, shown, typed, uinIn } from "./cover.js";
+import { checkup } from "./guides.js";
+import { daysBetween } from "../engine/dates.js";
 
 const make = (tag, props = {}, ...children) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(props)) { if (v === undefined || v === null || v === false) continue; if (k === "on") e.addEventListener("click", v); else if (k in e && k !== "list") e[k] = v; else e.setAttribute(k, v); } e.append(...children.filter(Boolean)); return e; };
 const button = (words, on, className = "") => make("button", { type: "button", className, textContent: words, on });
@@ -26,8 +28,8 @@ export class Policies {
   }
 
   // ---- choosing how to add one
-  start() {
-    const status = make("p", { role: "status" }), pick = make("input", { type: "file", accept: "application/pdf,.pdf,image/*", hidden: true, tabIndex: -1, "aria-label": "Choose a PDF or a photo" });
+  start({ who = null } = {}) {
+    this.adding = who; const status = make("p", { role: "status" }), pick = make("input", { type: "file", accept: "application/pdf,.pdf,image/*", hidden: true, tabIndex: -1, "aria-label": "Choose a PDF or a photo" });
     const got = async f => {
       if (!f) return; choose.disabled = true; status.textContent = "Reading it on this device…";
       try { const r = await this.read(f, n => { status.textContent = `Reading page ${n}…`; }); if (!box.open) return; if (r.ok) { box.close(); return void this.open(r); } status.textContent = r.reason; } catch { status.textContent = "This file could not be read. You can type the details instead."; }
@@ -44,8 +46,10 @@ export class Policies {
 
   // ---- the drawer: what was read, for the person to check
   // r is a fresh reading. saved is a policy already on this device. Neither means an empty drawer.
-  open(r = null, saved = null) {
-    const now = { kind: saved?.kind || r?.found.kind || "health", slug: saved?.slug ?? r?.found.slug ?? null, known: saved?.known ?? r?.found.known ?? false, extra: saved?.extra || r?.found.extra || {}, fields: saved ? Object.fromEntries(Object.entries(saved.values).map(([k, value]) => [k, { value, sure: true }])) : { ...(r?.found.fields || {}) } };
+  // from: what is already known, such as an insurer found in a bank statement.
+  open(r = null, saved = null, from = null) {
+    let who = saved ? saved.who || "" : this.adding || ""; this.adding = null;
+    const now = { kind: saved?.kind || from?.kind || r?.found.kind || "health", slug: saved?.slug ?? r?.found.slug ?? null, known: saved?.known ?? r?.found.known ?? false, extra: saved?.extra || r?.found.extra || {}, fields: saved ? Object.fromEntries(Object.entries(saved.values).map(([k, value]) => [k, { value, sure: true }])) : { ...(r?.found.fields || {}), ...Object.fromEntries(Object.entries(from?.values || {}).map(([k, value]) => [k, { value, sure: true }])) } };
     const mine = new Set(), rows = make("div", { className: "boxes two" }), more = make("div", { className: "boxes two" }), fold = make("details", {}, make("summary", { textContent: "Add more" }), more), status = make("p", { role: "status" }), kind = make("select", { id: "own-kind" }, ...Object.entries(KINDS).map(([id, words]) => make("option", { value: id, textContent: words })));
     const inputs = {}, bad = new Set();
     const draw = () => {
@@ -59,6 +63,7 @@ export class Policies {
       const all = fieldsFor(now.kind), first = all.filter(f => now.fields[f.id] || mine.has(f.id) || MAIN.includes(f.id)); const look = f => now.fields[f.id] && !now.fields[f.id].sure && !mine.has(f.id); first.sort((a, b) => !!look(b) - !!look(a)); rows.replaceChildren(...first.map(line)); const rest = all.filter(f => !first.includes(f)); more.replaceChildren(...rest.map(line)); fold.hidden = !rest.length;
       const n = first.filter(look).length; lead.textContent = !r ? "Copy these from the first page of the policy." : n ? "Check each line against your paper, the marked ones first." : "Check each line against your paper."; return n;
     };
+    const whose = make("select", { id: "own-who", className: "said" }, make("option", { value: "", textContent: "Me" }), ...this.desk.people.map(p => make("option", { value: p.id, textContent: p.name }))); whose.value = who; whose.addEventListener("change", () => { who = whose.value; });
     const lead = make("p", { className: "note" }); kind.addEventListener("change", () => { now.kind = kind.value; draw(); });
     const clean = r && button("Clean up with AI", async () => {
       clean.disabled = true; status.textContent = "The AI is tidying the text…";
@@ -79,11 +84,11 @@ export class Policies {
       if (!bad.size && values.start && values.end && values.end <= values.start) { bad.add("end"); inputs.end.closest(".box").classList.add("bad"); inputs.end.closest(".box").append(make("small", { textContent: "The end must be after the start." })); }
       if (bad.size) { const i = inputs[[...bad][0]]; i.closest("details")?.setAttribute("open", ""); return void i.focus(); }
       if (!Object.keys(values).length) return void (status.textContent = "Fill in at least one line.");
-      go.disabled = true; const cover = await this.settle({ id: saved?.id, kind: now.kind, extra: now.kind === "motor" ? now.extra : {}, values });
+      go.disabled = true; const cover = await this.settle({ id: saved?.id, ...(who && { who }), kind: now.kind, extra: now.kind === "motor" ? now.extra : {}, values });
       try { if (keep.checked !== this.desk.keep) await this.desk.setKeep(keep.checked); } catch { this.desk.keep = false; }
-      cover.id ||= `p${Date.now().toString(36)}`; const done = await this.desk.saveCover(cover); if (r?.file) await this.files?.add(r.file, { cover: cover.id }).catch(() => {}); this.box.close(); this.onSaved(done);
+      cover.id ||= `p${Date.now().toString(36)}`; const done = await this.desk.saveCover(cover); if (r?.file) await this.files?.add(r.file, { cover: cover.id, who: who || null }).catch(() => {}); this.box.close(); this.onSaved(done);
     });
-    this.#dialog(saved ? "My policy" : "Is this your policy?", lead, make("div", { className: "boxes" }, make("div", { className: "box" }, make("label", { htmlFor: "own-kind", textContent: "Kind" }), kind)), rows, fold, ai_row, make("label", { className: "check" }, make("span", { textContent: "Keep my case on this device. Anyone who uses this browser could open it." }), keep), status, make("p", { className: "row" }, go, mine_file && button("See the paper", () => { this.box.close(); this.files.show(mine_file.id); }, "quiet"), saved && button("Remove", () => { this.desk.dropCover(saved.id); this.box.close(); }, "quiet"), button("Close", () => this.box.close(), "quiet")));
+    this.#dialog(saved ? "My policy" : "Is this your policy?", lead, make("div", { className: "boxes" }, make("div", { className: "box" }, make("label", { htmlFor: "own-kind", textContent: "Kind" }), kind), this.desk.people.length ? make("div", { className: "box" }, make("label", { htmlFor: "own-who", textContent: "Whose policy" }), whose) : null), saved ? this.ready(saved) : null, rows, fold, ai_row, make("label", { className: "check" }, make("span", { textContent: "Keep my case on this device. Anyone who uses this browser could open it." }), keep), status, make("p", { className: "row" }, go, mine_file && button("See the paper", () => { this.box.close(); this.files.show(mine_file.id); }, "quiet"), saved && this.share && button("Share", () => { this.box.close(); this.shareOne(saved); }, "quiet"), saved && button("Remove", () => { this.desk.dropCover(saved.id); this.box.close(); }, "quiet"), button("Close", () => this.box.close(), "quiet")));
     if (!r && !saved) this.box.querySelector("h2").textContent = "Type in your policy"; draw();
   }
   // Typed or read, the insurer and the product number are matched with the official lists.
@@ -102,10 +107,23 @@ export class Policies {
     const data = readJson((await r.json())?.choices?.[0]?.message?.content); if (!data) throw say("The AI's answer could not be read. The lines above were read without it, so you can go on."); return data;
   }
 
+  // ---- how ready a saved policy is, and what would make it stronger
+  check(c) { return checkup(c, { today: this.desk.today, paper: this.desk.files.some(f => f.cover === c.id), shared: this.desk.shared.has(c.id), days: daysBetween }); }
+  ready(c) {
+    const k = this.check(c), row = (x, ok) => make("li", { className: ok ? "ok" : "" }, make("span", { textContent: x.say }));
+    return make("details", { className: "ready", open: k.todo.length > 0 }, make("summary", {}, make("i", { className: "dome", "aria-hidden": "true", style: `--v:${k.score}` }), make("span", { textContent: k.todo.length ? "Make it stronger" : "This policy is ready" }), k.todo.length ? make("small", { textContent: k.todo.length === 1 ? "1 thing to do" : `${k.todo.length} things to do` }) : null), make("ul", { className: "ready-list" }, ...k.todo.map(x => row(x)), ...k.done.map(x => row(x, true))), this.howTo && button("How to make a policy stronger", () => { this.box.close(); this.howTo("strengthen"); }, "quiet tiny"));
+  }
+  // One line about a policy, for a family chat.
+  line(c) { const v = c.values; return [KINDS[c.kind], v.insurer, v.plan, v.policy_no && `policy number ${v.policy_no}`, v.sum && `cover ${this.desk.money(v.sum)}`, v.end && `until ${shown("date", v.end)}`, v.helpline && `claims number ${v.helpline}`].filter(Boolean).join(", "); }
+  shareOne(c) {
+    const f = this.desk.files.find(x => x.cover === c.id);
+    this.share.open({ title: "Share this policy", text: `${this.line(c)}\n\nThe paper is with me. Keep this message, in case you ever need to claim.`, file: f ? async () => new File([await this.files.blob(f.id)], `policy.${f.pdf ? "pdf" : "jpg"}`, { type: f.pdf ? "application/pdf" : "image/jpeg" }) : null, onShared: () => { this.desk.shared.add(c.id); this.desk.touch(); } });
+  }
+
   // ---- under My case
   tiles() {
     const ended = c => c.values.end && c.values.end < this.desk.today, small = c => this.desk.files.find(f => f.cover === c.id)?.small;
-    return [...this.desk.covers.map(c => make("li", {}, make("button", { type: "button", className: `tile answer${small(c) ? " pictured" : ""}`, on: () => this.open(null, c) }, small(c) && make("img", { src: small(c), alt: "" }), make("small", { textContent: KINDS[c.kind] }), make("b", { className: "said", textContent: c.values.insurer || c.values.plan || c.values.policy_no || "My policy" }), make("span", {}, c.values.sum && make("span", { textContent: this.desk.money(c.values.sum) }), c.values.sum && c.values.end && ", ", c.values.end && make("span", { textContent: `${ended(c) ? "ended" : "until"} ${shown("date", c.values.end)}` })), make("i", { textContent: "Change" })))),
-      make("li", {}, make("button", { type: "button", className: "tile answer add", on: () => this.start() }, make("b", { textContent: "Add a policy" }), make("small", { textContent: "PDF, photo or typed" })))];
+    return [...this.desk.covers.filter(this.fits || (() => true)).map(c => make("li", {}, make("button", { type: "button", className: `tile answer${small(c) ? " pictured" : ""}`, on: () => this.open(null, c) }, small(c) && make("img", { src: small(c), alt: "" }), make("small", { textContent: KINDS[c.kind] }), make("b", { className: "said", textContent: c.values.insurer || c.values.plan || c.values.policy_no || "My policy" }), make("span", {}, c.values.sum && make("span", { textContent: this.desk.money(c.values.sum) }), c.values.sum && c.values.end && ", ", c.values.end && make("span", { textContent: `${ended(c) ? "ended" : "until"} ${shown("date", c.values.end)}` })), make("i", { textContent: this.check(c).todo.length ? "Make it stronger" : "Ready" })))),
+      make("li", {}, make("button", { type: "button", className: "tile answer add", on: () => this.start(this.addingFor?.() || {}) }, make("b", { textContent: "Add a policy" }), make("small", { textContent: "PDF, photo or typed" })))];
   }
 }

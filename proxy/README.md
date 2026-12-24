@@ -34,5 +34,11 @@ The same happens when there is no key here, when the model fails, and when it ta
 | `TOKENROUTER_API_KEY` | For the free AI | Without it, plain code answers everything |
 | `TOKENROUTER_MODEL`, `TOKENROUTER_BASE_URL` | No | They have defaults |
 | `SARVAM_API_KEY` | No | Better replies in a few Indian languages. The public service runs without it |
+| `RESEND_API_KEY` | For reminder emails | A Resend key with full access. The service sends emails and stores one encrypted note for each person |
+| `REMIND_FROM` | For reminder emails | The sender, on a domain verified in Resend, such as `säkring <reminders@your-domain>` |
+| `REMIND_SECRET` | For reminder emails | At least 32 random characters. It locks the links and the stored notes |
+| `CRON_SECRET` | For reminder emails | At least 16 random characters. Vercel sends it with the daily run |
+
+Reminder emails stay off until all four are set. How they work is in [FEATURES.md](../FEATURES.md#9-reminders). `npm run proxy:mail` tries them without sending any.
 
 `GET /v1/models` tells the page whether the free AI is on, and how many messages the visitor has left.

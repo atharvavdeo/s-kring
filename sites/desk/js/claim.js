@@ -3,7 +3,7 @@
 const LETTER = "Write it down. A letter gives you proof of the day you asked.";
 
 export class Claim {
-  constructor(desk, files, policies, { make, button, list, fold, link, change, openLetter, openView, daysLeft, load }) { Object.assign(this, { desk, files, policies, make, button, list, fold, link, change, openLetter, openView, daysLeft, load }); this.record = {}; this.words = ""; this.rule = null; }
+  constructor(desk, files, policies, { make, button, list, fold, link, change, openLetter, openView, daysLeft, load, howTo, shareClaim, fits = () => true, adding = () => ({}) }) { Object.assign(this, { howTo, shareClaim, fits, adding, desk, files, policies, make, button, list, fold, link, change, openLetter, openView, daysLeft, load }); this.record = {}; this.words = ""; this.rule = null; }
 
   // The umbrella opens further as the claim gets stronger. The word beside it says the same.
   dome(c, className = "") { return this.make("i", { className: `dome ${className}`, "aria-hidden": "true", style: `--v:${c.score / 100}` }); }
@@ -29,13 +29,13 @@ export class Claim {
       first ? make("button", { type: "button", className: "thumb", "data-k": `see-${p.id}`, on: () => files.show(first.id) }, make("img", { src: first.small, alt: "" }), p.files.length > 1 ? make("small", { textContent: `${p.files.length} files` }) : null, make("span", { className: "sr", textContent: "Open" }), " ", make("span", { className: "sr", textContent: p.name }))
         : make("button", { type: "button", className: "thumb empty", "data-k": `add-${p.id}`, on: () => files.pick({ paper: p.id }, tell) }, make("span", { textContent: "Add a photo or PDF" }), make("span", { className: "sr", textContent: p.name })),
       make("label", { className: "check" }, tick, make("span", {}, make("b", { textContent: p.name }), p.optional ? make("small", { textContent: "Only if it applies" }) : null)),
-      first ? this.button("Add another", () => files.pick({ paper: p.id }, tell), "quiet tiny") : null);
+      make("span", { className: "duo" }, first ? this.button("Add another", () => files.pick({ paper: p.id }, tell), "quiet tiny") : null, this.button("How?", () => this.howTo(p.name), "quiet tiny")));
   }
   // Every picture and PDF in the case, for My case.
   gallery() {
     const { make, desk, files } = this, name = f => f.cover ? "My policy" : f.paper?.replace(/^paper:/, "") || null;
-    return [...desk.files.map(f => make("li", { className: "slot full" }, make("button", { type: "button", className: "thumb", "data-k": `see-${f.id}`, on: () => files.show(f.id) }, make("img", { src: f.small, alt: "" }), f.pages > 1 ? make("small", { textContent: `${f.pages} pages` }) : null, make("span", { className: "sr", textContent: "Open" })), make("b", { className: name(f) ? "" : "said", textContent: name(f) || f.name || "Photo" }))),
-      make("li", { className: "slot" }, make("button", { type: "button", className: "thumb empty", "data-k": "add-any", on: () => files.pick({}, t => { document.getElementById("record-status").textContent = t; }) }, make("span", { textContent: "Add a photo or PDF" })))];
+    return [...desk.files.filter(this.fits).map(f => make("li", { className: "slot full" }, make("button", { type: "button", className: "thumb", "data-k": `see-${f.id}`, on: () => files.show(f.id) }, make("img", { src: f.small, alt: "" }), f.pages > 1 ? make("small", { textContent: `${f.pages} pages` }) : null, make("span", { className: "sr", textContent: "Open" })), make("b", { className: name(f) ? "" : "said", textContent: name(f) || f.name || "Photo" }))),
+      make("li", { className: "slot" }, make("button", { type: "button", className: "thumb empty", "data-k": "add-any", on: () => files.pick(this.adding(), t => { document.getElementById("record-status").textContent = t; }) }, make("span", { textContent: "Add a photo or PDF" })))];
   }
   tell(t) { this.words = t; const s = document.getElementById("one-status"); if (s) s.textContent = t; }
 
@@ -78,7 +78,7 @@ export class Claim {
     const move = done ? [s.step === 3 ? button("They said yes", () => desk.replied(rule, "yes")) : null, s.step === 3 ? button("They said no", () => desk.replied(rule, "no"), "quiet") : null, button("Undo", () => s.step === 4 ? desk.replied(rule, null) : desk.applied(rule, false), "quiet tiny")]
       : [desk.canWrite(rule) ? button("Write the letter", () => this.openLetter(rule)) : null, button("I have sent it", () => desk.applied(rule), "quiet")];
     box.replaceChildren(...[
-      make("p", { className: "back" }, make("a", { href: "#results" }, "All claims")),
+      make("p", { className: "back" }, make("a", { href: "#results" }, "All claims"), button("Share", () => this.shareClaim(rule), "quiet tiny")),
       make("h1", { id: "one-heading", tabindex: "-1", textContent: r.title }), make("p", { className: "lead", textContent: r.payer }),
       make("p", { className: "sums" }, ...sum.flatMap(x => [make("span", { textContent: x }), " "])),
       make("div", { className: "vitals" }, ...[

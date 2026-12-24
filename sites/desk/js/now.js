@@ -73,5 +73,5 @@ export const PAPER_KINDS = Object.freeze([
   ["Police report", /police report(?! number)|panchnama/i], ["Hospital and medical papers", /injury report|medical (records|certificate|report|bills|papers)|hospital (records|papers)/i],
   ["Identity and address proof", /aadhaar|\bPAN\b|identity/i], ["Bank details, such as a passbook copy", /passbook copy|bank details|cancelled cheque/i],
   ["Proof of relationship, marriage or birth", /marriage|birth certificate|relationship/i], ["Heir or succession certificate", /\bheir(ship)? certificate|succession certificate/i],
-  ["Disability certificate", /disability certificate/i], ["Proof of income or wages", /salary slip|proof of (wages|income|lost pay)|income proof/i], ["Vehicle registration and licence", /registration certificate|driving licence/i],
+  ["Disability certificate", /disability certificate/i], ["Photos of the damage", /\bphotos\b/i], ["Garage estimate", /garage estimate/i], ["Proof of income or wages", /salary slip|proof of (wages|income|lost pay)|income proof/i], ["Vehicle registration and licence", /registration certificate|driving licence/i],
 ]);

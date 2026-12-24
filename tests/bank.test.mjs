@@ -48,3 +48,9 @@ test("without an AI, the transport office's answer is offered as a detail, and o
   assert.equal(step("yes", did("palash_vehicle_desk", {}, yes)).call.args.details[0].detail, "other_insured");
   assert.equal(step(say, did("palash_vehicle_desk", {}, "I cannot help with that.")).call, undefined);
 });
+test("plain code still writes the story down when the model stops after opening a list", () => {
+  const list = [did("website_show_checklist", { list: "first_hour" }, { ok: true, steps: [{ do: ["Call 112"] }] })], tools2 = [...tools, tools[0] && JSON.parse(JSON.stringify(tools[0]).replace(/website_get_case/g, "website_show_checklist"))];
+  const go = say => nextStep({ tools: tools2, messages: [{ role: "system", content: "rules" }, { role: "user", content: say }, ...did("website_get_case", {}, { ...CASE, confirmed: [], results: [] }), ...list.flat()] });
+  assert.match(JSON.stringify(go("कल एक कार ने मेरी स्कूटी को टक्कर मारी। मेरा हाथ टूट गया।")), /website_note_details/);
+  assert.doesNotMatch(JSON.stringify(go("My friend had an accident just now, what do I do?")), /website_note_details/);
+});

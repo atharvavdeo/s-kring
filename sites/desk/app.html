@@ -84,7 +84,7 @@
       <button type="button" class="event" data-glass="32" data-event="death"><i class="dots breathe"></i><b>A death</b><span>Bank, insurance, pension</span></button>
       <button type="button" class="event wide" data-glass="32" data-event="bank_trouble"><i class="dots breathe"></i><b>Money stuck with a bank</b><span>Failed UPI, fraud, papers after a loan</span></button>
     </div>
-    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell Säkring Babu instead</button> <button type="button" class="quiet" id="add-policy">Add my policy</button> <button type="button" class="quiet" id="try-sample">Try a sample case</button> <button type="button" class="quiet by-voice" data-speak><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span>Answer by voice</span></button></p>
+    <p class="after"><a class="urgent" href="#now">Crash just happened? First steps</a> <button type="button" class="quiet" data-talk>Tell Säkring Babu instead</button> <button type="button" class="quiet" id="add-policy">Add my policy</button> <button type="button" class="quiet" id="find-lost">Find a lost policy</button> <button type="button" class="quiet" id="try-sample">Try a sample case</button> <button type="button" class="quiet by-voice" data-speak><svg class="i" aria-hidden="true"><use href="#i-mic"/></svg><span>Answer by voice</span></button></p>
     <p id="start-status" role="status"></p>
   </section>
 
@@ -99,7 +99,7 @@
       <p id="note-status" role="status"></p>
     </div>
     <p id="now-helper" class="tile" hidden></p>
-    <p class="row"><button type="button" id="now-claims">Next: what may be owed</button></p>
+    <p class="row"><button type="button" id="now-claims">Next: what may be owed</button> <button type="button" class="quiet" id="now-photos">Which photos to take</button></p>
     <div class="folds"><details><summary>Where these steps come from</summary><ul id="now-sources" class="links tile"></ul></details></div>
   </section>
 
@@ -116,7 +116,7 @@
   <section data-view="claim" id="one" class="one" aria-labelledby="one-heading" hidden></section>
 
   <section data-view="dates" id="dates" aria-labelledby="dates-heading" hidden>
-    <div class="head"><h1 id="dates-heading" tabindex="-1">Dates</h1><button type="button" id="calendar">Add to my calendar</button></div>
+    <div class="head"><h1 id="dates-heading" tabindex="-1">Dates</h1><button type="button" id="calendar">Remind me</button></div>
     <div id="dateline"></div>
   </section>
 
@@ -145,9 +145,12 @@
       <p class="note">These are official lists. We do not recommend hospitals.</p>
     </div>
     <div id="lost" hidden>
-      <p class="lead">Free government tools. Never pay anyone to search.</p>
+      <div id="lost-find"></div>
+      <h2>Official searches</h2>
+      <p class="note">Free government tools. Never pay anyone to search.</p>
       <ul id="lost-list" class="links tiles two"></ul>
     </div>
+    <ul id="how" class="tiles two" hidden></ul>
   </section>
 
   <section data-view="case" id="record" aria-labelledby="record-heading" hidden>
@@ -155,6 +158,7 @@
     <p id="told-count" class="lead"></p>
     <h2 id="stand-heading">Where it stands</h2>
     <ul id="stand-list" class="tiles" aria-labelledby="stand-heading"></ul>
+    <div id="people"></div>
     <h2 id="gallery-heading">Papers and photos</h2>
     <ul id="gallery" class="slots tile" aria-labelledby="gallery-heading"></ul>
     <h2 id="mine-heading">My policies</h2>
@@ -162,7 +166,7 @@
     <div class="folds"><details id="told-heading"><summary>My answers</summary><ul id="told-list" class="told tiles two" aria-label="My answers"></ul></details></div>
     <div id="also" class="row"></div>
     <div class="tile saved"><label class="check"><span>Keep my case on this device. Anyone who uses this browser could open it.</span><input type="checkbox" class="switch" id="keep"></label>
-      <p class="row"><button type="button" id="case-pdf">Save as PDF</button> <button type="button" class="quiet" id="case-print">Print my case</button> <button type="button" class="quiet" id="clear">Delete it</button></p>
+      <p class="row"><button type="button" id="case-share">Share</button> <button type="button" class="quiet" id="case-remind">Remind me</button> <button type="button" class="quiet" id="case-pdf">Save as PDF</button> <button type="button" class="quiet" id="case-print">Print my case</button> <button type="button" class="quiet" id="clear">Delete it</button></p>
       <p id="record-status" role="status"></p></div>
     <div class="folds"><details><summary>Who did what</summary><div class="tile">
       <p class="row"><button type="button" class="quiet" id="record-check">Check the record</button> <button type="button" class="quiet" id="record-save">Download it</button></p>

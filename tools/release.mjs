@@ -39,10 +39,10 @@ await cp(join(root, "extension"), join(out, "extension"), { recursive: true }); 
 
 const p = join(out, "proxy"), dev = await readFile(join(root, "proxy/dev.mjs"), "utf8"), ext = dev.match(/chrome-extension:\/\/[a-p]{32}/)[0];
 await mkdir(join(p, "api"), { recursive: true });
-for (const f of ["proxy/handler.mjs", "proxy/translate.mjs", "proxy/language.mjs", "proxy/language-data.mjs"]) await cp(join(root, f), join(p, f));
+for (const f of [...["handler", "translate", "language", "language-data", "script", "words", "remind", "mail-words"].map(n => `proxy/${n}.mjs`), "sites/desk/js/languages.js", "sites/desk/js/story.js", "sites/desk/languages"]) await cp(join(root, f), join(p, f), { recursive: true });
 await cp(join(root, "engine"), join(p, "engine"), { recursive: true });
 await writeFile(join(p, "package.json"), JSON.stringify({ name: "sakring-proxy", private: true, type: "module", engines: { node: ">=20" } }, null, 2));
-await writeFile(join(p, "vercel.json"), JSON.stringify({ rewrites: [{ source: "/v1/(.*)", destination: "/api/model" }], functions: { "api/model.mjs": { maxDuration: 120 } } }, null, 2));
+await writeFile(join(p, "vercel.json"), JSON.stringify({ rewrites: [{ source: "/v1/(.*)", destination: "/api/model" }], functions: { "api/model.mjs": { maxDuration: 120 } }, crons: [{ path: "/v1/remind/run", schedule: "30 2 * * *" }] }, null, 2));
 // The same function as proxy/api/model.mjs, which a host can also run straight from this project.
 const origins = [...SITES.map(s => to[s]), ext];
 await writeFile(join(p, "proxy/origins.json"), `${JSON.stringify({ origins }, null, 2)}\n`);

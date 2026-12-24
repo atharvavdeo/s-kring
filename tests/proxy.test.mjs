@@ -131,3 +131,8 @@ test("a busy translator is asked once more, and Sindhi in the wrong letters is n
   assert.equal(await t("fine", "Gujarati"), "ઠીક"); assert.equal(n, 2);
   assert.equal(await finishReply("I can't.", { script: { script: "Arabic", language: "Sindhi" }, translate: async () => "मां नथो" }), "I can't.");
 });
+test("a request for one whole answer gets more time than a chat", async () => {
+  const fetcher = async (url, { signal }) => new Promise((ok, no) => { signal.addEventListener("abort", () => no(new Error("late"))); setTimeout(() => ok(Response.json({ choices: [{ message: { content: "{\"ok\":1}" } }] })), 80); });
+  const ask = body => setup({ fetcher, firstWords: 50 }).post(body), base = { model: "m", messages: [{ role: "user", content: "Tidy this" }], response_format: { type: "json_object" } };
+  assert.match(await (await ask({ ...base, stream: false })).text(), /ok/); assert.doesNotMatch(await (await ask({ ...base, stream: true })).text(), /"ok/);
+});

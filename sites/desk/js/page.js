@@ -8,6 +8,13 @@ import { Papers } from "./papers.js";
 import { Policies } from "./policies.js";
 import { Files } from "./files.js";
 import { Claim } from "./claim.js";
+import { Share } from "./share.js";
+import { Help } from "./help.js";
+import { Family } from "./family.js";
+import { Finder } from "./find.js";
+import { Reminder } from "./remind.js";
+import { guideForPaper, guideById } from "./guides.js";
+import { hands as handsOf } from "./hands.js";
 import { mount as mountVoice, textLang } from "./voice.js";
 import { PACKS } from "../engine/packs/index.js";
 import { show } from "../engine/dates.js";
@@ -57,11 +64,22 @@ for (const s of tongues) { s.append(make("option", { value: "en", textContent: "
 const device = (navigator.languages || []).map(l => l.slice(0, 2)).find(l => PAGE_LANGUAGES[l]); if (device) { const b = $("language-hint"); b.textContent = PAGE_LANGUAGES[device]; b.lang = device; b.hidden = false; b.addEventListener("click", () => { speak(device); b.hidden = true; }); }
 $("to-english").addEventListener("click", () => speak("en"));
 // PDF forms, letters and the family copy. Each line of the family copy that has a saved translation is shown in the page's language.
-export const papers = new Papers(desk, { inPageLanguage: t => tongue.lang === "en" ? null : t.split("\n").map(l => { const [, mark, rest] = l.match(/^(\s*-?\s*)(.*)$/); return mark + (rest.split(/(?<=[.:]) /).map(x => inWords(x, tongue.words, tongue.lang) || x).join(" ")); }).join("\n") });
+const inTongue = t => tongue.lang === "en" ? null : t.split("\n").map(l => { const [, mark, rest] = l.match(/^(\s*-?\s*)(.*)$/); return mark + (rest.split(/(?<=[.:]) /).map(x => inWords(x, tongue.words, tongue.lang) || x).join(" ")); }).join("\n");
+export const papers = new Papers(desk, { inPageLanguage: inTongue });
 // The person's own policies, from a PDF, a photo or typed.
 export const policies = new Policies(desk, { load, onSaved: r => open_view(r.waiting || !desk.started ? "case" : view) }); papers.policies = policies;
 // Pictures and PDFs of the papers. They stay on this device.
 export const files = new Files(desk, { names: () => desk.papers() }); policies.files = files;
+// Sharing, how-to guides, the family, lost policies and reminders. The assistant can open them too (site-actions.js).
+const share = new Share({ words: t => inTongue(t) || t }); const help = new Help(desk, { files, share }); files.share = policies.share = share; policies.howTo = id => help.open(guideById(id, desk.country));
+const family = new Family(desk, { policies, files, share, onPick: () => draw() }); policies.fits = c => family.fits(c); policies.addingFor = () => family.adding;
+const opens = async uin => { await desk.openPolicy(uin); part = "policy"; open_view("lookup"); };
+const finder = new Finder(desk, { policies, openPolicy: opens, onNoted: () => { scrollTo({ top: 0 }); $("waiting-heading").focus(); } });
+const reminder = new Reminder(desk, { calendar: () => save("sakring-dates.ics", "text/calendar", desk.calendar()), lang: () => tongue.lang, show: d => show(d) });
+const shareCase = (rule = null) => share.open({ title: rule ? "Share this claim" : "Share my case", text: desk.shareText(rule), file: rule ? null : () => papers.summary() });
+const look_up = p => { part = p; open_view("lookup"); };
+export const hands = handsOf({ desk, card: (...a) => papers.offer(...a), showGuide: g => help.open(g), search: t => finder.remember(t), open: { lost: () => { if (matchMedia("(max-width: 900px)").matches) talk(false); look_up("lost"); }, family_member: () => family.form(), share: () => shareCase(), reminders: () => reminder.open() } });
+$("find-lost").addEventListener("click", () => look_up("lost")); $("now-photos").addEventListener("click", () => help.open(guideById("car-photos", desk.country))); $("case-share").addEventListener("click", () => shareCase()); $("case-remind").addEventListener("click", () => reminder.open());
 $("add-policy").addEventListener("click", () => policies.start());
 // ---- one view at a time. The address holds the view, so Back works.
 const VIEWS = { home: "start", now: "now", ask: "ask", results: "money", dates: "dates", papers: "papers", lookup: "lookup", case: "record", claim: "one" };
@@ -139,7 +157,7 @@ const fold = (key, words, ...inside) => { const d = make("details", { open: open
 const daysLeft = d => d.passed ? "date passed" : d.days === 0 ? "today" : d.days === 1 ? "tomorrow" : `${d.days} days left`;
 const short = d => d.passed ? [daysLeft(d)] : [d.show.replace(/ \d{4}$/, ""), ", ", daysLeft(d)];
 // One card per result. A tap opens the claim on its own page.
-const claims = new Claim(desk, files, policies, { make, button, list, fold, link, change, daysLeft, load, openLetter: r => openLetter(r), openView: (v, rule) => { if (rule) one = rule; open_view(v); } });
+const claims = new Claim(desk, files, policies, { make, button, list, fold, link, change, daysLeft, load, openLetter: r => openLetter(r), howTo: p => help.open(guideForPaper(p, desk.country)), shareClaim: r => shareCase(r), fits: f => family.fits(f), adding: () => family.adding, openView: (v, rule) => { if (rule) one = rule; open_view(v); } });
 function claim(r) {
   const clocks = desk.dates().filter(d => d.rule === r.rule), mine = clocks.find(c => c.who === "you" && !c.passed) || clocks.find(c => !c.passed) || clocks.find(c => c.who === "you"), amount = r.amount?.text || "";
   return claims.card(r, { brief: amount.length < 34 ? amount : "", when: mine ? make("small", { className: mine.passed ? "passed" : "" }, ...short(mine)) : null });
@@ -164,7 +182,7 @@ function drawMoney() {
   ].filter(Boolean));
 }
 function drawDates() {
-  const rows = desk.dates(), part = (title, who) => { const mine = rows.filter(d => d.who === who); return mine.length ? [make("h2", { textContent: title }), make("ul", { className: "dateline tiles" }, ...mine.map(d => make("li", { className: `tile ${d.passed ? "passed" : ""}` }, make("time", { datetime: d.date, textContent: d.show }), make("b", { textContent: d.say }), make("small", { className: "days" }, ...(d.soft ? ["Target date", ", "] : []), daysLeft(d)))))] : []; };
+  const rows = [...desk.dates(), ...desk.renewals()].sort((a, b) => a.date < b.date ? -1 : 1), part = (title, who) => { const mine = rows.filter(d => d.who === who); return mine.length ? [make("h2", { textContent: title }), make("ul", { className: "dateline tiles" }, ...mine.map(d => make("li", { className: `tile ${d.passed ? "passed" : ""}` }, make("time", { datetime: d.date, textContent: d.show }), make("b", { textContent: d.say }), d.cover ? make("small", { textContent: d.title }) : null, make("small", { className: "days" }, ...(d.soft ? ["Target date", ", "] : []), daysLeft(d)))))] : []; };
   $("dateline").replaceChildren(...(rows.length ? [...part("You", "you"), ...part("Them", "payer")] : [make("p", { textContent: "No dates yet." })])); $("calendar").hidden = !rows.length;
 }
 function drawWaiting() {
@@ -211,20 +229,21 @@ $("note-fields").addEventListener("change", e => { const n = NOTE.find(x => boxe
 function drawPapers() {
   const all = desk.papers(); if (!all.length) return void $("papers-list").replaceChildren(make("li", { textContent: "No papers needed yet." }));
   const mine = p => desk.files.filter(f => f.paper === p.id);
-  $("papers-list").replaceChildren(...all.map(p => make("li", { className: "tile" }, tickRow(p.id, p.have, make("b", { textContent: p.name })), make("div", { className: "folds" }, ...mine(p).map(f => make("button", { type: "button", className: "mini", "aria-label": `Open ${p.name}`, on: () => files.show(f.id) }, make("img", { src: f.small, alt: "" }))), button("Add a photo", () => files.pick({ paper: p.id }, t => { $("papers-status").textContent = t; }), "quiet tiny"), fold(p.id, p.uses.length > 1 ? `For ${p.uses.length} claims` : "What for", list_of(p.uses))))));
+  $("papers-list").replaceChildren(...all.map(p => make("li", { className: "tile" }, tickRow(p.id, p.have, make("b", { textContent: p.name })), make("div", { className: "folds" }, ...mine(p).map(f => make("button", { type: "button", className: "mini", "aria-label": `Open ${p.name}`, on: () => files.show(f.id) }, make("img", { src: f.small, alt: "" }))), button("Add a photo", () => files.pick({ paper: p.id }, t => { $("papers-status").textContent = t; }), "quiet tiny"), button("How?", () => help.open(guideForPaper(p.name, desk.country)), "quiet tiny"), fold(p.id, p.uses.length > 1 ? `For ${p.uses.length} claims` : "What for", list_of(p.uses))))));
 }
 function drawLookup() {
-  seg($("lookup-parts"), [["policy", "Policies"], ["hospital", "Hospitals"], ["lost", "Forgotten money"]], part, id => { part = id; drawLookup(); });
-  for (const id of ["policy", "hospital", "lost"]) $(id).hidden = id !== part;
+  seg($("lookup-parts"), [["policy", "Policies"], ["hospital", "Hospitals"], ["lost", "Lost policies and money"], ["how", "How to"]], part, id => { part = id; drawLookup(); });
+  for (const id of ["policy", "hospital", "lost", "how"]) $(id).hidden = id !== part;
+  if (part === "lost") finder.draw(); if (part === "how" && !$("how").children.length) $("how").replaceChildren(...help.tiles());
 }
 const list_of = uses => list("ul", uses.map(u => [make("b", { textContent: u.title }), ` ${u.say}`]));
 let jumped = null;
 function draw() {
   document.body.dataset.country = desk.country; if (!desk.started) $("sample-note").hidden = true; $("try-sample").hidden = desk.started;
   country.value = desk.country; const india = desk.country === "IN", on = live(), g = desk.groups();
-  $("danger").querySelector("span").textContent = `Call ${EMERGENCY[desk.country]}`; $("danger").querySelector("b").textContent = EMERGENCY[desk.country]; $("danger").href = `tel:${EMERGENCY[desk.country]}`; $("dock-lookup").hidden = !india; $("rime-form").hidden = india; $("dock-results").hidden = !on; $("dock-case").hidden = (!on && !desk.told().length) && !desk.covers.length; $("add-policy").hidden = $("mine-heading").hidden = $("mine-list").hidden = !india;
+  $("danger").querySelector("span").textContent = `Call ${EMERGENCY[desk.country]}`; $("danger").querySelector("b").textContent = EMERGENCY[desk.country]; $("danger").href = `tel:${EMERGENCY[desk.country]}`; $("dock-lookup").hidden = !india; $("rime-form").hidden = india; $("dock-results").hidden = !on; $("dock-case").hidden = (!on && !desk.told().length) && !desk.covers.length && !desk.people.length; $("add-policy").hidden = $("find-lost").hidden = $("people").hidden = $("mine-heading").hidden = $("mine-list").hidden = !india;
   // When the assistant opens something, show it once.
-  if (desk.shown && desk.shown !== jumped) { const to = { now: "now", papers: "papers", policy: "lookup", hospital: "lookup" }[desk.shown] || "claim"; if (to === "claim") one = desk.shown; if (to === "lookup") part = desk.shown; view = allowed(to); history.replaceState(null, "", address()); }
+  if (desk.shown && desk.shown !== jumped) { const to = { now: "now", papers: "papers", policy: "lookup", hospital: "lookup", lost: "lookup" }[desk.shown] || "claim"; if (to === "claim") one = desk.shown; if (to === "lookup") part = desk.shown; view = allowed(to); history.replaceState(null, "", address()); }
   // Told to the assistant and confirmed from the first page: go on to the results.
   if (desk.started && !begun && view === "home") { view = "results"; history.pushState(null, "", "#results"); scrollTo(0, 0); } begun = desk.started;
   view = allowed(view); if (view === "ask" && !desk.started) view = "home";
@@ -235,10 +254,11 @@ function draw() {
   drawWaiting(); if (view === "ask") drawAsk(); else drawnAsk = "";
   if (view === "results") drawMoney(); if (view === "claim") claims.draw($("one"), one); else $("one").replaceChildren(); if (view === "dates") drawDates(); if (view === "papers") drawPapers(); if (view === "now") drawNow(); if (view === "lookup") { fillLookup(); drawLookup(); drawPolicy(); }
   if (view === "case") {
+    family.draw($("people"));
     const told = desk.told(); $("told-list").hidden = !told.length; const open = desk.groups().open, sent = open.filter(r => desk.sent[r.rule]).length, happened = desk.story();
-    $("told-count").replaceChildren(...(!told.length ? [desk.covers.length || desk.files.length ? "" : "Nothing here yet."] : [...happened.flatMap(([what, when]) => [make("span", { textContent: what }), ...(when ? [", ", make("span", { textContent: when })] : []), ". "]), make("span", { textContent: open.length === 1 ? "1 claim found." : `${open.length} claims found.` }), ...(sent ? [" ", make("span", { textContent: `${sent} sent.` })] : [])]));
+    $("told-count").replaceChildren(...(!told.length ? [desk.covers.length || desk.files.length || desk.people.length ? "" : "Nothing here yet."] : [...happened.flatMap(([what, when]) => [make("span", { textContent: what }), ...(when ? [", ", make("span", { textContent: when })] : []), ". "]), make("span", { textContent: open.length === 1 ? "1 claim found." : `${open.length} claims found.` }), ...(sent ? [" ", make("span", { textContent: `${sent} sent.` })] : [])]));
     $("stand-list").replaceChildren(...open.map(r => claims.row(r))); $("stand-heading").hidden = $("stand-list").hidden = !open.length; $("told-heading").hidden = !told.length;
-    $("gallery").replaceChildren(...claims.gallery()); $("gallery").hidden = $("gallery-heading").hidden = !told.length && !desk.covers.length && !desk.files.length; $("case-print").hidden = $("clear").hidden = !told.length && !desk.covers.length; $("case-pdf").hidden = $("case-print").hidden = !told.length; $("mine-list").replaceChildren(...policies.tiles());
+    $("gallery").replaceChildren(...claims.gallery()); $("gallery").hidden = $("gallery-heading").hidden = !told.length && !desk.covers.length && !desk.files.length && !desk.people.length; $("case-print").hidden = $("clear").hidden = !told.length && !desk.covers.length && !desk.people.length; $("case-share").hidden = !desk.started; $("case-remind").hidden = !desk.started && !desk.covers.length; $("case-pdf").hidden = $("case-print").hidden = !told.length; $("mine-list").replaceChildren(...policies.tiles());
     $("told-list").replaceChildren(...told.map(t => make("li", {}, make("button", { type: "button", className: "tile answer", "aria-label": `Change ${t.label}, now ${t.say}`, on: () => change(t.fact) }, make("small", { textContent: t.label }), make("b", { textContent: t.say }), make("i", { textContent: "Change" })))));
     $("also").replaceChildren(...(desk.started ? [["death", "Someone also died"], ["hospital", "Someone is also in hospital"], ["crash", "There was also a crash"], ["bank_trouble", "A bank also holds my money"]].filter(([e]) => desk.events.includes(e) && desk.case.values[e] !== true).map(([e, words]) => button(words, async () => { await desk.also(e); open_view("ask"); }, "quiet")) : []));
     drawRecord();
@@ -248,7 +268,7 @@ function draw() {
 }
 $("waiting-yes").addEventListener("click", async () => { await desk.confirmWaiting(); open_view("results"); });
 const save = (name, type, text) => { const url = URL.createObjectURL(new Blob([text], { type })), a = make("a", { href: url, download: name }); a.click(); setTimeout(() => URL.revokeObjectURL(url), 5000); };
-$("calendar").addEventListener("click", () => save("sakring-dates.ics", "text/calendar", desk.calendar()));
+$("calendar").addEventListener("click", () => reminder.open());
 
 $("now-claims").addEventListener("click", async () => { if (!desk.started) await desk.begin(["crash"]); open_view("ask"); });
 const paper = text => { $("print").textContent = text; window.print(); };

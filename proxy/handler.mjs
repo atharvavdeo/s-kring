@@ -47,7 +47,7 @@ async function startOf(reply, wait) {
 
 // perVisitor: messages in ten minutes. perVisitorDay and perDay: messages in a day. A message is what a person sends, not each call it needs.
 // The counts live in memory. A host may run several copies, so set the host's own rate limit as well (see proxy/README.md).
-export function createHandler({ baseUrl, apiKey, model, publicModel, origins, perVisitor = 12, perVisitorDay = 40, perDay = 1500, extra = {}, translate = null, speak = null, fetcher = fetch, now = Date.now, firstWords = FIRST_WORDS, pauses = [900, 2200] }) {
+export function createHandler({ baseUrl, apiKey, model, publicModel, origins, perVisitor = 12, perVisitorDay = 40, perDay = 1500, extra = {}, translate = null, speak = null, remind = null, fetcher = fetch, now = Date.now, firstWords = FIRST_WORDS, pauses = [900, 2200] }) {
   const visits = new Map();
   let day = "", used = 0;
   const seen = visitor => {
@@ -69,15 +69,21 @@ export function createHandler({ baseUrl, apiKey, model, publicModel, origins, pe
     const allowed = origins.includes(origin);
     const headers = { "Vary": "Origin", "Cache-Control": "no-store", ...(allowed ? { "Access-Control-Allow-Origin": origin } : {}) };
     const fail = (status, message) => new Response(JSON.stringify({ error: { message } }), { status, headers: { ...headers, "Content-Type": "application/json" } });
-    const path = new URL(request.url).pathname;
+    const url = new URL(request.url), path = url.pathname;
 
     if (request.method === "OPTIONS") return new Response(null, { status: allowed ? 204 : 403, headers: { ...headers, "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Access-Control-Max-Age": "600" } });
+    // Two doors for callers that are not a page: a mail program that unsubscribes, and the host's daily clock. Each needs its own secret.
+    const say = ({ status, ...rest }) => new Response(JSON.stringify(rest), { status, headers: { ...headers, "Content-Type": "application/json" } });
+    if (remind && request.method === "POST" && path.endsWith("/remind/stop") && url.searchParams.has("t")) return say(await remind.stop(url.searchParams.get("t")));
+    if (remind && request.method === "GET" && path.endsWith("/remind/run")) return say(await remind.run(request.headers.get("authorization")));
     if (!allowed) return fail(403, "This service only answers its own site.");
-    if (request.method === "GET" && path.endsWith("/models")) return new Response(JSON.stringify({ object: "list", ready: !!apiKey, voice: !!speak, free: { left: apiKey ? left(seen(visitor)) : 0, day: perVisitorDay }, data: [{ id: publicModel, object: "model" }] }), { headers: { ...headers, "Content-Type": "application/json" } });
+    if (request.method === "GET" && path.endsWith("/models")) return new Response(JSON.stringify({ object: "list", ready: !!apiKey, voice: !!speak, mail: !!remind, free: { left: apiKey ? left(seen(visitor)) : 0, day: perVisitorDay }, data: [{ id: publicModel, object: "model" }] }), { headers: { ...headers, "Content-Type": "application/json" } });
     if (speak && request.method === "POST" && path.endsWith("/speak")) {
       const asked = await request.text(); let sound = null; try { sound = asked.length < 8000 ? await speak(JSON.parse(asked)) : null; } catch { /* not valid JSON */ }
       return sound ? new Response(sound, { headers: { ...headers, "Content-Type": "audio/mpeg" } }) : fail(503, "This text cannot be read aloud here.");
     }
+    const door = remind && request.method === "POST" && path.match(/\/remind\/(ask|confirm|stop)$/)?.[1];
+    if (door) { const asked = await request.text(); let b = null; try { b = asked.length < 8000 ? JSON.parse(asked) : null; } catch { /* not valid JSON */ } if (!b) return fail(400, "The request was not valid."); return say(await (door === "stop" ? remind.stop(b.pass) : remind[door](b, visitor))); }
     if (request.method !== "POST" || !path.endsWith("/chat/completions")) return fail(404, "Not found.");
     // A visitor's key must go straight to their provider. Refuse it so a mistake is noticed.
     if (request.headers.get("authorization")) return fail(400, "Do not send a key here. Add it in AI model settings so it goes to your own provider.");
@@ -100,11 +106,12 @@ export function createHandler({ baseUrl, apiKey, model, publicModel, origins, pe
     Object.assign(send, extra);
     let reply, start;
     try {
-      const late = new AbortController(), timer = setTimeout(() => late.abort(), firstWords);
+      // A reply that is not streamed has no first words: it arrives whole. Only requests that code cannot answer ask for that.
+      const patience = body.stream === true || body.tools?.length ? firstWords : firstWords * 3, late = new AbortController(), timer = setTimeout(() => late.abort(), patience);
       // A free model is sometimes busy for a moment, so it is asked again before code takes over.
       try { for (let i = 0; ; i++) { reply = await fetcher(`${baseUrl}/chat/completions`, { method: "POST", headers: { "Content-Type": "application/json", "Authorization": `Bearer ${apiKey}` }, body: JSON.stringify(send), signal: AbortSignal.any([request.signal, late.signal, AbortSignal.timeout(80_000)]) }); if (reply.status !== 429 || i >= pauses.length || late.signal.aborted) break; await reply.body?.cancel(); await new Promise(ok => setTimeout(ok, pauses[i])); } } finally { clearTimeout(timer); }
       if (!reply.ok) { await reply.body?.cancel(); return standIn(); }
-      start = await startOf(reply, firstWords);
+      start = await startOf(reply, patience);
     } catch { return standIn(); }
     const type = reply.headers.get("content-type") || "application/json", answer = b => new Response(b, { status: 200, headers: { ...headers, "Content-Type": type } });
     if (!script.script || !translate) return answer(start);

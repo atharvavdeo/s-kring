@@ -46,3 +46,8 @@ for (const country of ["IN", "US", "CA"]) for (const event of ["one", "two", "th
   let n = 0; for (; n < 140 && !g.finished; n++) { const q = g.q; await say(g.checking ? "yes" : q?.kind === "things" ? "all of them" : g.yesno ? "yes" : g.menu.length ? "one" : says[q?.type] || "skip"); }
   assert.ok(g.finished || d.case.run.clashes.length, `stuck at ${JSON.stringify(g.q)} after ${n}`); assert.ok(d.told().length > 4);
 });
+
+test("to share a paper is not to own shares", () => {
+  const get = t => readStory(t, { has: () => true, known: {} }).filter(d => /^shares/.test(d.detail)).map(d => d.detail);
+  assert.deepEqual(get("How do I share my father's death certificate?"), []); assert.deepEqual(get("He shares it with my mother."), []); assert.ok(get("My father died and had shares in demat.").includes("shares"));
+});
