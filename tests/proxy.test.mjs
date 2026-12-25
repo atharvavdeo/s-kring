@@ -136,3 +136,11 @@ test("a request for one whole answer gets more time than a chat", async () => {
   const ask = body => setup({ fetcher, firstWords: 50 }).post(body), base = { model: "m", messages: [{ role: "user", content: "Tidy this" }], response_format: { type: "json_object" } };
   assert.match(await (await ask({ ...base, stream: false })).text(), /ok/); assert.doesNotMatch(await (await ask({ ...base, stream: true })).text(), /"ok/);
 });
+test("a slow model and a used-up allowance are told apart", async () => {
+  const messages = [{ role: "user", content: "thank you" }, { role: "assistant", tool_calls: [{ id: "1", type: "function", function: { name: "website_get_case", arguments: "{}" } }] }, { role: "tool", tool_call_id: "1", content: "{}" }];
+  const body = { model: "m", stream: true, messages, tools: [{ type: "function", function: { name: "website_get_case", parameters: { type: "object", properties: {} } } }] };
+  const ask = async options => (await setup(options).post(body)).text();
+  const slow = await ask({ firstWords: 30, fetcher: async () => new Response("", { status: 500 }) }), none = await ask({ apiKey: "" });
+  assert.match(slow, /too slow this time/); assert.doesNotMatch(slow, /resting/);
+  assert.match(none, /resting/); assert.doesNotMatch(none, /too slow/);
+});

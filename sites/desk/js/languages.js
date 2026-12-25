@@ -22,7 +22,7 @@ export function say(text, words, lang) {
 }
 
 export class PageLanguage {
-  constructor({ root, skip, load, onChange = () => {} }) { Object.assign(this, { root, skip, load, onChange, lang: "en", words: null, was: new WeakMap(), missing: new Set() }); }
+  constructor({ root, skip, ours = "[data-ours]", load, onChange = () => {} }) { Object.assign(this, { root, skip, ours, load, onChange, lang: "en", words: null, was: new WeakMap(), missing: new Set() }); }
   async set(lang) {
     if (lang !== "en" && !PAGE_LANGUAGES[lang]) return false;
     const words = lang === "en" ? null : await this.load(lang);
@@ -32,9 +32,12 @@ export class PageLanguage {
     if (words) { this.#each(n => this.#swap(n)); this.#watch(true); }
     this.onChange(lang); return true;
   }
+  // The chat is left alone, apart from the words in it that are the page's own.
+  #out(n) { return !!n?.closest(this.skip) && !n.closest(this.ours); }
   #each(fn, from = this.root) {
     if (from.nodeType === 3) return void fn(from);
-    if (from.nodeType !== 1 || from.matches(this.skip) || from.closest(this.skip)) return;
+    if (from.nodeType !== 1) return;
+    if (this.#out(from)) return from.querySelectorAll(this.ours).forEach(x => this.#each(fn, x));
     if (from.matches("input, textarea")) return void fn(from);
     for (const c of [...from.childNodes]) this.#each(fn, c);
   }
@@ -50,7 +53,7 @@ export class PageLanguage {
   #back(n) { const w = this.was.get(n); if (!w) return; if (n.nodeType === 1) { if (n.placeholder === w.now) n.placeholder = w.en; } else if (n.data === w.now) n.data = w.en; this.was.delete(n); }
   #watch(on) {
     this.eye?.disconnect(); this.eye = null; if (!on) return;
-    this.eye = new MutationObserver(list => { for (const m of list) { if (m.type === "characterData") { if (!m.target.parentElement?.closest(this.skip)) this.#swap(m.target); } else for (const n of m.addedNodes) if (!(n.nodeType === 3 && n.parentElement?.closest(this.skip))) this.#each(x => this.#swap(x), n); } });
+    this.eye = new MutationObserver(list => { for (const m of list) { if (m.type === "characterData") { if (!this.#out(m.target.parentElement)) this.#swap(m.target); } else for (const n of m.addedNodes) if (!(n.nodeType === 3 && this.#out(n.parentElement))) this.#each(x => this.#swap(x), n); } });
     this.eye.observe(this.root, { childList: true, subtree: true, characterData: true });
   }
 }

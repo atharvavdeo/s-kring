@@ -174,19 +174,21 @@ export class AssistantMount {
     status && document.querySelector(".assistant-set")?.append(status);
     const starters = document.createElement("div");
     starters.className = "starters";
+    starters.dataset.ours = "";
     for (const words of AssistantMount.STARTERS) {
       const button = document.createElement("button");
       button.type = "button";
       button.textContent = words;
       button.addEventListener("click", () => {
         const input = document.querySelector("#ns-input");
-        input.value = `${words}. `;
+        input.value = `${button.textContent}. `;
         input.focus();
       });
       starters.append(button);
     }
     document.querySelector("#agent-app .ns-inputbar")?.before(starters);
     document.querySelector("#ns-input")?.setAttribute("placeholder", "Say what happened");
+    document.querySelector("#ns-input")?.setAttribute("data-ours", "");
     const clip = document.createElementNS("http://www.w3.org/2000/svg", "svg");
     clip.setAttribute("viewBox", "0 0 24 24");
     clip.setAttribute("aria-hidden", "true");
@@ -215,6 +217,7 @@ export class AssistantMount {
     const first = document.querySelector("#ns-msgs .ns-msg.bot");
     if (first) {
       first.textContent = AssistantMount.GREETING;
+      first.dataset.ours = "";
     }
   }
 

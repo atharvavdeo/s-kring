@@ -12,7 +12,7 @@ export const CAR_RULES = [
     needs: [{ if: { fact: "injury", in: ["simple", "grievous", "death"] }, no: "Nobody was hurt." }, { if: { fact: "crash_date", onOrAfter: "2025-05-05" }, no: "The scheme had not started." }, { if: { not: { passed: { from: "crash_date", days: 7, end: "hurt_treated_date" } } }, no: "It covers only the first 7 days after the crash." }],
     stops: [], doubts: [{ if: no("police_told"), say: "The police must confirm the crash for treatment to continue. Dial 112 now." }],
     amount: { kind: "upto", value: 150000 },
-    clocks: [{ who: "payer", say: "Treatment cover ends", from: "crash_date", days: 7 }],
+    clocks: [{ who: "you", ends: true, say: "Treatment cover ends", from: "crash_date", days: 7 }], // ends: a right that runs out, not a day to send something
     papers: ["None before stabilising treatment. The hospital and police confirm the crash."],
     steps: ["Dial 112 and ask for the nearest designated hospital.", "Make sure the police confirm the crash: within 24 hours, or 48 hours if life is at risk."],
     tip: "It covers any road and any victim, insured or not.",

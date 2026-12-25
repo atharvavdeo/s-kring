@@ -98,7 +98,7 @@ export function createHandler({ baseUrl, apiKey, model, publicModel, origins, pe
     const script = scriptOf(body.messages);
     // No key, no allowance left, or no answer from the model: code picks the next step, so the agents still run.
     // A request with no tools, such as the extension asking what a page says, needs a real AI. It gets an honest "no".
-    const standIn = () => !body.tools?.length && body.response_format ? fail(503, "The free AI is resting. Please try again later.") : sse(asReply(nextStep(body, { translate: wordsFor(script.language) }), { model: publicModel, stream: body.stream === true }));
+    const standIn = slow => !body.tools?.length && body.response_format ? fail(503, "The free AI is resting. Please try again later.") : sse(asReply(nextStep(body, { translate: wordsFor(script.language), slow }), { model: publicModel, stream: body.stream === true }));
     if (!apiKey || !allow(visitor, body.messages.at(-1)?.role !== "tool")) return standIn();
 
     const send = { model, messages: withNote(body.messages, scriptNote(script, !!translate)), stream: body.stream === true, max_tokens: Math.min(Number(body.max_tokens) || MAX_TOKENS, MAX_TOKENS) };
@@ -110,14 +110,14 @@ export function createHandler({ baseUrl, apiKey, model, publicModel, origins, pe
       const patience = body.stream === true || body.tools?.length ? firstWords : firstWords * 3, late = new AbortController(), timer = setTimeout(() => late.abort(), patience);
       // A free model is sometimes busy for a moment, so it is asked again before code takes over.
       try { for (let i = 0; ; i++) { reply = await fetcher(`${baseUrl}/chat/completions`, { method: "POST", headers: { "Content-Type": "application/json", "Authorization": `Bearer ${apiKey}` }, body: JSON.stringify(send), signal: AbortSignal.any([request.signal, late.signal, AbortSignal.timeout(80_000)]) }); if (reply.status !== 429 || i >= pauses.length || late.signal.aborted) break; await reply.body?.cancel(); await new Promise(ok => setTimeout(ok, pauses[i])); } } finally { clearTimeout(timer); }
-      if (!reply.ok) { await reply.body?.cancel(); return standIn(); }
+      if (!reply.ok) { await reply.body?.cancel(); return standIn(true); }
       start = await startOf(reply, patience);
-    } catch { return standIn(); }
+    } catch { return standIn(true); }
     const type = reply.headers.get("content-type") || "application/json", answer = b => new Response(b, { status: 200, headers: { ...headers, "Content-Type": type } });
     if (!script.script || !translate) return answer(start);
     // Only replies to Indian scripts wait here until they are complete.
     let raw;
-    try { raw = await new Response(start).text(); } catch { return standIn(); }
+    try { raw = await new Response(start).text(); } catch { return standIn(true); }
     const streamed = type.includes("event-stream"), content = raw.length > MAX_REPLY ? null : readReply(raw, streamed);
     if (content === null) return answer(raw);
     const finished = await finishReply(content, { script, translate });

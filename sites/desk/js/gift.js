@@ -21,13 +21,13 @@ export class Gift {
     const today = wish(todayInIndia()), close = button("", () => this.close(), "gift-x"); close.setAttribute("aria-label", "Close");
     const bow = make("i", "gift-box"); bow.setAttribute("aria-hidden", "true"); bow.append(make("i"), make("i"));
     this.card = make("aside", "gift", bow, make("p", "", make("b", "", "The AI is free here, on us."), make("span", "", ...(today ? [make("span", "", `${today}.`), " "] : []), make("span", "", `You have ${free.left} messages.`))), close);
-    this.card.setAttribute("role", "status"); document.querySelector("#agent-app .ns-chat")?.prepend(this.card);
+    this.card.setAttribute("role", "status"); this.card.dataset.ours = ""; document.querySelector("#agent-app .ns-chat")?.prepend(this.card);
   }
   close() { this.card?.classList.add("gone"); setTimeout(() => this.card?.remove(), 260); try { sessionStorage.setItem("gift", "seen"); } catch { /* It then shows again next time. */ } }
   // After each reply. Silent until only a few are left.
   async refresh() { const free = await freeLeft(this.engine); this.line?.remove(); if (free && free.left <= 3) this.low(free); }
   low(free) {
     this.line?.remove(); this.line = make("p", "gift-line", free.left ? `${free.left} free messages left for now.` : "Your free messages are used up for now. Plain code answers until more are free.", " ", button("Use my own AI key", openKeySettings));
-    this.bar?.before(this.line);
+    this.line.dataset.ours = ""; this.bar?.before(this.line);
   }
 }

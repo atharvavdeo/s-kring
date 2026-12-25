@@ -13,7 +13,7 @@ function walk(v, out, k = "") {
   else if (v && typeof v === "object" && !(v instanceof RegExp)) for (const [n, x] of Object.entries(v)) if (!SKIP.has(n)) walk(x, out, n);
 }
 // Names of events, files, addresses and page parts. Nobody reads them.
-const CODE = /^(AbortError|className|htmlFor|form own|0Last date: .*|0Status: .*)$|^\S*[/[\]]\S*$|^\S+\.(json|ics|pdf|js|chunk|completion)$|^\w+:\S*$|^paper:|^X-Unsent|^policy\.0$|^\(max-|assistant-review|SameSite/;
+const CODE = /^(AbortError|viewBox|className|htmlFor|form own|0Last date: .*|0Status: .*)$|^\S*[/[\]]\S*$|^\S+\.(json|ics|pdf|js|chunk|completion)$|^\w+:\S*$|^paper:|^X-Unsent|^policy\.0$|^\(max-|assistant-review|SameSite/;
 const isText = s => !CODE.test(s) && /[a-z]{2}/.test(s) && !/^[a-z0-9_-]+$/.test(s) && !/^https?:|^application\/|^[#.][a-z]|=>|[{}<>]|^\W*$|^\.\.\/|^, |^MIME-|^Content-T|^PRODID|^UID:|pointer:|tabindex/.test(s);
 export async function pageStrings({ only } = {}) {
   const raw = new Set(), panel = only === "extension";
@@ -26,7 +26,7 @@ export async function pageStrings({ only } = {}) {
   }
   // Quoted words in the scripts. Pieces of a template are taken one by one, as the page shows them.
   for (const t of (await readFile(new URL("extension/panel.html", root), "utf8")).replace(/<head[\s\S]*?<\/head>/, "").split(/<[^>]+>/)) raw.add(t);
-  for (const f of ["extension/panel.js", "extension/lib/details.js", ...(panel ? [] : ["sites/desk/js/page.js", "sites/desk/js/voice.js", "sites/desk/js/demo.js", "sites/desk/js/gift.js", "sites/desk/js/forms.js", "sites/desk/js/papers.js", "sites/desk/js/cover.js", "sites/desk/js/scan.js", "sites/desk/js/policies.js", "sites/desk/js/files.js", "sites/desk/js/claim.js", "sites/desk/js/guides.js", "sites/desk/js/help.js", "sites/desk/js/share.js", "sites/desk/js/family.js", "sites/desk/js/lost.js", "sites/desk/js/find.js", "sites/desk/js/remind.js", "sites/desk/js/hands.js", "sites/desk/js/reminders.js", "proxy/mail-words.mjs", "engine/chance.js", "sites/desk/js/guide.js", "proxy/script.mjs", "sites/desk/js/desk.js", "engine/amounts.js", "engine/engine.js", "engine/parse.js", "engine/dates.js"])]) {
+  for (const f of ["extension/panel.js", "extension/lib/details.js", ...(panel ? [] : ["sites/desk/js/page.js", "sites/desk/site.js", "sites/desk/js/voice.js", "sites/desk/js/demo.js", "sites/desk/js/gift.js", "sites/desk/js/forms.js", "sites/desk/js/papers.js", "sites/desk/js/cover.js", "sites/desk/js/scan.js", "sites/desk/js/policies.js", "sites/desk/js/files.js", "sites/desk/js/claim.js", "sites/desk/js/guides.js", "sites/desk/js/help.js", "sites/desk/js/share.js", "sites/desk/js/family.js", "sites/desk/js/lost.js", "sites/desk/js/find.js", "sites/desk/js/remind.js", "sites/desk/js/hands.js", "sites/desk/js/reminders.js", "proxy/mail-words.mjs", "engine/chance.js", "sites/desk/js/guide.js", "proxy/script.mjs", "sites/desk/js/desk.js", "engine/amounts.js", "engine/engine.js", "engine/parse.js", "engine/dates.js"])]) {
     const code = (await readFile(new URL(f, root), "utf8")).replace(/^\s*(\/\/|import ).*$/gm, "").replace(/\b(className|rel|accept|autocomplete|htmlFor): (\w+ \? )?("[^"]*"( : )?|`[^`]*`)+/g, "");
     for (const m of code.matchAll(/"((?:[^"\\\n]|\\.)*)"/g)) raw.add(m[1].replace(/\\"/g, '"'));
     for (const m of code.matchAll(/`((?:[^`\\]|\\.)*)`/g)) if (!m[1].includes("\\n")) raw.add(m[1].replace(/\$\{(?:[^{}]|\{[^{}]*\})*\}/g, "7"));

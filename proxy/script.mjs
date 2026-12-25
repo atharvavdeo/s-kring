@@ -136,7 +136,7 @@ function babu(turn, { tr, tool }) {
   const letter = last("website_open_letter"); if (letter) return tell(out, letter.result.ok ? tr("The letter is open on the page. Add your name, check it and send it. I cannot send it for you.") : tr(letter.result.reason));
   const pdf = last("website_make_pdf"); if (pdf) return tell(out, tr(pdf.result.ok ? pdf.result.say : pdf.result.reason));
   const own = last("website_add_policy"); if (own) return tell(out, tr(own.result.ok ? own.result.say : own.result.reason));
-  const form = last("website_open_form"); if (form) return tell(out, form.result.ok ? [tr(form.result.say), ...(form.result.fill?.length ? [form.result.fill.slice(0, 6).map(f => `- **${tr(f.box)}**${f.how ? `: ${tr(f.how)}` : ""}`).join("\n")] : [])] : tr(form.result.reason));
+  const form = last("website_open_form"); if (form) return tell(out, form.result.ok ? [form.result.careful ? tr(form.result.careful) : "", tr(form.result.say), ...(form.result.fill?.length ? [form.result.fill.slice(0, 6).map(f => `- **${tr(f.box)}**${f.how ? `: ${tr(f.how)}` : ""}`).join("\n")] : [])] : tr(form.result.reason));
   const policy = last("website_open_policy"); if (policy) return policy.result.ok === false ? tell(out, tr(policy.result.reason)) : tell(out, `**${policy.result.policy}** (${policy.result.insurer})`, policy.result.points.slice(0, 5).map(p => `- **${p.about}**: ${sentence(p.say)}${p.clause ? ` (${p.clause})` : ""}`).join("\n"), tr("An AI read the policy paper. The policy's own words are on the page."));
   const picks = last("website_find_policy"); if (picks?.result.ok && picks.result.options.length === 1 && tool("website_open_policy")) return call("website_open_policy", { uin: picks.result.options[0].uin });
   if (picks) return picks.result.ok ? tell(out, tr("Which one is it? Say its number."), picks.result.options.map((o, i) => `${i + 1}. ${o.name}, ${o.insurer} (${o.uin})`).join("\n")) : tell(out, tr(picks.result.reason));
@@ -214,18 +214,19 @@ function bankOffice({ text, last }) {
 const ENGLISH_ONLY = [[/\b(je|nous|vous|ma|mon|une|est|était|décédée?|mère|père|voiture)\b/g, "L'IA gratuite se repose. Un programme simple vous répond, en anglais seulement."], [/\b(mi|una|el|murió|esposo|esposa|padre|madre|vivo|qué|tenía|coche)\b/g, "La IA gratuita está descansando. Un programa sencillo responde a su mensaje, solo en inglés."]];
 const inOwnWords = text => ENGLISH_ONLY.find(([re]) => new Set(low(text).match(re) || []).size >= 3)?.[1];
 export const RESTING = "The free AI is resting, so plain code wrote this. To use an AI, add your own key in AI model settings.";
+export const SLOW = "The free AI was too slow this time, so plain code wrote this.";
 /**
  * The next step for one request in the chat-completions format.
  * translate: turns an English page sentence into the visitor's language, or returns it unchanged.
  */
-export function nextStep({ messages, tools = [] }, { translate = s => s, resting = true } = {}) {
+export function nextStep({ messages, tools = [] }, { translate = s => s, resting = true, slow = false } = {}) {
   const turn = readTurn(messages), offered = Object.fromEntries((tools || []).map(x => [x.function?.name, Object.keys(x.function?.parameters?.properties || {})[0] || "request"]));
   const ctx = { tr: s => s ? translate(String(s)) : "", tool: name => offered[name] };
   let step = offered.website_get_case ? babu(turn, ctx) : offered.website_check_vehicle ? vehicleOffice(turn, ctx) : offered.website_check_cover ? insurerOffice(turn, ctx) : offered.website_claim_papers ? bankOffice(turn, ctx) : tell("Plain code is answering here, and it cannot help with that. Please use the page.");
   // Never the same call twice in one turn, and never a tool that was not offered.
   if (step.call && (!offered[step.call.name] || turn.done.length > 7 || turn.done.some(d => d.name === step.call.name && JSON.stringify(d.args) === JSON.stringify(step.call.args) && d.name !== "website_get_case"))) step = tell(ctx.tr("I could not finish that. Please use the page."));
   if (step.call) return step;
-  const says = ctx.tr(RESTING), told = turn.told.some(m => m.includes(says) || m.includes(RESTING));
+  const says = ctx.tr(slow ? SLOW : RESTING), told = turn.told.some(m => [SLOW, RESTING].some(x => m.includes(x) || m.includes(ctx.tr(x))));
   const own = offered.website_get_case && resting && !told ? inOwnWords(turn.text) : null;
   return { text: [...(own ? [own] : []), ...step.lines, ...(resting && offered.website_get_case && !told ? [says] : [])].join("\n\n") };
 }

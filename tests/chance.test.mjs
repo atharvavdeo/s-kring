@@ -55,3 +55,12 @@ test("every rule in every country can be drawn: a word, a status and advice", as
     for (const [f, v] of Object.entries(r.example)) await d.answer(f, String(v)); const open = d.groups().open.find(x => x.rule === r.id); if (!open) continue; const c = d.chance(r.id); assert.ok(c.score > 0 && c.score <= 100 && c.label, r.id); assert.equal(new Set(d.papersFor(r.id).map(p => p.id)).size, d.papersFor(r.id).length, r.id); assert.ok(d.status(r.id).say, r.id); }
 });
 test("a gap in our own reading lowers the claim, but is not given as advice", async () => { const d = await desk(["crash"], CRASH), c = d.chance("TRIBUNAL"); assert.ok(!c.next.some(p => /official text/.test(p.say))); assert.ok(d.groups().open.find(r => r.rule === "TRIBUNAL").unsure.some(u => u.note)); });
+test("the day free treatment ends is the family's own next date, and does not weaken a claim once it has passed", async () => {
+  const d = new Desk({ today: "2026-12-25" });
+  await d.begin(["crash"]);
+  for (const [f, v] of [["crash_date", "20 December 2026"], ["injury", "grievous"], ["police_told", "yes"]]) await d.answer(f, v);
+  const next = d.dates().find(x => x.who === "you" && !x.passed);
+  assert.equal(next.rule, "RAHAT"); assert.equal(next.date, "2026-12-27");
+  const score = passed => chance({ ...sure, clocks: [{ who: "you", ends: true, date: "2026-12-27", passed }] }).score;
+  assert.equal(score(true), score(false));
+});

@@ -14,7 +14,7 @@ export function chance(r, { papers = [], policy = null, days = () => 99 } = {}) 
   if (sure) add(true, "Your answers fit the official rule.");
   else { for (const d of open) { const u = r.unsure?.find(u => u.say === d); if (!u?.note) add(false, d, { gain: (RULE - base) / open.length, fact: u?.fact }); } top = open.length > 2 ? 59 : 79; }
 
-  const mine = (r.clocks || []).filter(c => c.who === "you" && c.date), late = mine.filter(c => c.passed), hard = late.find(c => !c.soft);
+  const mine = (r.clocks || []).filter(c => c.who === "you" && c.date && !c.ends), late = mine.filter(c => c.passed), hard = late.find(c => !c.soft);
   if (mine.length) {
     all += TIME; const next = mine.filter(c => !c.passed).sort((a, b) => a.date < b.date ? -1 : 1)[0];
     if (hard) { add(false, "The last date has passed. Send it today, and say why it is late. Some offices accept a good reason.", { late: true, first: true }); top = Math.min(top, 55); }

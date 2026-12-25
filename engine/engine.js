@@ -78,7 +78,7 @@ function runRule(rule, v, unknowns, clashing, today, FACTS) {
 
 function clock(c, v, today, FACTS) {
   const from = v[c.from], time = allowance(c, v);
-  const base = { who: c.who, say: c.say, soft: !!c.soft, disputed: !!c.disputed };
+  const base = { who: c.who, say: c.say, soft: !!c.soft, disputed: !!c.disputed, ...(c.ends && { ends: true }) };
   if (!from || !time) return { ...base, date: null, starts: FACTS[from ? c.days.by : c.from].label };
   const date = dueDate(from, time);
   return { ...base, date, show: show(date), passed: today > date };
