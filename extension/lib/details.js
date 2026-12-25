@@ -16,10 +16,10 @@ export const DETAILS = Object.freeze([
   d("other_vehicle", "Other vehicle's number", /\b(other|third party|opposite|offending)\b.*\bvehicle\b/i),
   d("police", "Police station and report number", /\b(fir|police)\b/i),
   d("place", "Where it happened", /\b(place|location|spot|where)\b.*\b(accident|crash|incident|loss|occurr|happen)|\b(accident|crash|incident|loss)\b.*\b(place|location|spot)\b/i),
-  d("crash_date", "Date of the crash", /\bdate\b.*\b(accident|crash|incident|loss|occurr)|\b(accident|crash|incident|loss)\b.*\bdate\b/i, { type: "date" }),
+  d("crash_date", "Date of the crash", /\bdate\b.*\b(accident|crash|incident|loss|occurr|happen)|\b(accident|crash|incident|loss)\b.*\bdate\b/i, { type: "date" }),
   d("death_date", "Date of death", /\bdate\b.*\bdeath\b|\bdeath\b.*\bdate\b/i, { type: "date" }),
   d("repair_cost", "Repair cost", /\b(estimate|repair)\w*\b.*\b(cost|amount|rs|inr|₹)|\bestimated (loss|cost)\b/i, { type: "money" }),
-  d("story", "What happened", /\b(describe|description|details|how did|narrat\w*|circumstances?|what happened|brief)\b(?!.*\b(bank|contact|policy|vehicle|nominee)\b)/i, { long: true }),
+  d("story", "What happened", /\b(describe|description|details|how did|how (?:it|this|the (?:accident|crash|incident|loss)) (?:happened|occurred)|narrat\w*|circumstances?|what happened|brief)\b(?!.*\b(bank|contact|policy|vehicle|nominee)\b)/i, { long: true }),
 ]);
 export const DETAIL = Object.fromEntries(DETAILS.map(x => [x.id, x]));
 // Never filled, whatever the page or the model says.
@@ -49,7 +49,7 @@ export function plan(fields, mine, guesses = {}) {
   for (const f of fields) {
     if (blocked(f)) { if (f.label && f.type !== "hidden") yours.push(f.label); continue; }
     const sure = place(f), id = sure || (DETAIL[guesses[f.at]] ? guesses[f.at] : null), value = id ? shape(id, mine[id], f) : "";
-    if (value && !f.value) { rows.push({ at: f.at, label: f.label || DETAIL[id].label, detail: id, value, sure: !!sure && (!used.has(id) || DETAIL[id].type === "date") }); used.add(id); }
+    if (value && !f.value) { rows.push({ at: f.at, label: f.label || DETAIL[id].label, detail: id, value, sure: !!sure && (!used.has(id) || DETAIL[id].type === "date" || /^your\b/i.test(f.label)) }); used.add(id); }
     else if (f.label && !f.value) yours.push(f.label);
   }
   return { rows, yours: [...new Set(yours)] };

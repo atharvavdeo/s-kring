@@ -23,6 +23,11 @@ test("a guess is not ticked, a filled box is left alone, and one detail is ticke
   const p = plan([box("Station informed", { at: 0 }), box("Full name", { at: 1, value: "filled" }), box("Mobile", { at: 2 }), box("Alternate mobile", { at: 3 })], { police: "Hadapsar", name: "A", phone: "1" }, { 0: "police" });
   assert.deepEqual(p.rows.map(r => [r.at, r.sure]), [[0, false], [2, true], [3, false]]);
 });
+test("a claim form's plain words are understood, and a second box that says your is ticked too", () => {
+  for (const [label, id] of [["Date it happened Needed", "crash_date"], ["How it happened Needed", "story"], ["Where it happened Needed", "place"], ["How the accident occurred", "story"]]) assert.equal(place(box(label)), id, label);
+  const p = plan([box("Mobile number", { at: 0 }), box("Your mobile number Needed", { at: 1 }), box("Another mobile", { at: 2 })], { phone: "1" });
+  assert.deepEqual(p.rows.map(r => r.sure), [true, true, false]);
+});
 test("numbers that identify a person are covered", () => {
   const t = cover("Call 98765 43210 or +91 9876543210, a.b@c.in, PAN ABCDE1234F, Aadhaar 1234 5678 9012, a/c 123456789012, MH 12 AB 4821. Limit ₹7,50,000 within 48 hours.");
   assert.doesNotMatch(t, /98765|a\.b@|ABCDE1234F|5678|4821/); assert.match(t, /₹7,50,000 within 48 hours/);
