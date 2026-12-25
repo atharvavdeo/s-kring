@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
-import { Desk, THINGS, AFTER_CLAIM } from "../js/desk.js";
+import { Desk, THINGS, AFTER_CLAIM, inMyWords } from "../js/desk.js";
 import { insuredIn } from "../js/story.js";
 import { PACKS } from "../engine/packs/index.js";
 
@@ -214,4 +214,9 @@ test("an office's answer about insurance is read with care", () => {
   for (const t of ["PX 01 AB 4821 (Car). Insured by Kestrel Motor that day.", "Kestrel Motor insured PX 01 AB 4821 on 20 December 2026.", "Policy ran 1 April 2026 to 31 March 2027, so it was active that day.", "The policy had not expired. It was insured by Kestrel Motor."]) assert.equal(insuredIn(t), "yes", t);
   for (const t of ["Kestrel Motor insured it, but not on that day.", "No insurance is on record.", "It wasn't insured on that day.", "The policy had expired.", "There was no active policy."]) assert.equal(insuredIn(t), "no", t);
   for (const t of ["", undefined, "That number is not in this sample register.", "Was it insured on that day?", "If it was insured that day, give the insurer's name to the police."]) assert.equal(insuredIn(t), null, String(t));
+});
+test("a letter speaks as the person who sends it", async () => {
+  const { text } = (await crash()).letter("CRASH-PAPERS");
+  assert.match(text, /Subject: Copies of my accident papers/); assert.match(text, /- My identity card/); assert.match(text, /give me a copy/); assert.doesNotMatch(text, /\byou\b|\byour accident|\bYour\b/);
+  for (const [a, b] of [["You are paying for the funeral", "I am paying for the funeral"], ["Date you told the bank", "Date I told the bank"], ["The police must give you the sheet of your rights", "The police must give me the sheet of my rights"], ["Who you are to them", "Who I am to them"]]) assert.equal(inMyWords(a), b);
 });

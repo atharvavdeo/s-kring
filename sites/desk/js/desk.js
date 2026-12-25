@@ -22,6 +22,9 @@ const CRASH_ONLY = ["injury", "other_insured", "victim_role", "other_vehicle_kno
 const HOSPITAL_SIGNS = ["work_accident", "off_work", "cashless_wait", "discharge_wait", "insurer_refused", "pmjay_ok"];
 export const EMERGENCY = { IN: "112", US: "911", CA: "911" };
 
+// The page says "your" to the person. In a letter the person is the writer, so it becomes "my".
+export const inMyWords = s => String(s).replace(/^Another vehicle hit you$/, "Another vehicle was involved").replace(/\bYour\b/g, "My").replace(/\byour\b/g, "my").replace(/\b(You|you) are\b/g, "I am").replace(/\b[Yy]ou were\b/g, "I was").replace(/\b(give|tell|pay|send|ask|to|for) you\b/g, "$1 me").replace(/\b[Yy]ou\b/g, "I");
+
 // One screen of "which of these did they have?", so that a long list of questions becomes one.
 export const THINGS = {
   IN: {
@@ -341,11 +344,11 @@ export class Desk {
     if (!this.canWrite(rule)) return no("There is no letter for this one. Follow the steps on its card.");
     const r = this.case.run.results.find(x => x.rule === rule), why = this.why(rule), d = this.details, they = r.clocks.filter(c => c.who === "payer"), low = s => /^[A-Z][a-z]/.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s, listed = new Set(why.facts.map(f => f.fact)), always = ["death_date", "crash_date", "work_accident_date"].filter(f => this.case.values[f] && !listed.has(f)).map(f => ({ fact: f, label: this.facts[f].label, say: this.say(f, this.case.values[f]) }));
     const own = this.country === "IN" ? this.coverFor(r.payer) : null, mine = own?.values || {}, seen = r.event === "crash" && r.payer === "Car insurer" ? d : {};
-    const lines = [`To: ${mine.insurer ? `${mine.insurer} (${low(r.payer)})` : r.payer}`, `Date: ${show(this.today)}`, `Subject: ${r.title}${d.person ? ` (${d.person})` : ""}`, "", "Dear Sir or Madam,", "",
-      `I am writing about this: ${low(r.title)}. Please deal with it under the rules named below, and tell me your decision in writing.`, "",
-      "The details:", ...(d.person ? [`- Name: ${d.person}`] : []), ...[...always, ...why.facts].filter(f => !EVENTS.includes(f.fact) && this.case.values[f.fact] !== false).map(f => `- ${f.label}: ${f.say}`), ...(r.event === "crash" ? ["place", "my_vehicle", ...(r.payer === "Car insurer" ? ["my_policy"] : []), "other_vehicle", "police"].filter(id => d[id]).map(id => `- ${NOTE.find(n => n.id === id).label}: ${d[id]}`) : []), ...(mine.policy_no && !seen.my_policy ? [`- Policy number: ${mine.policy_no}`] : []), ...(mine.member_no ? [`- Member number: ${mine.member_no}`] : []), "",
-      ...(r.papers?.length ? ["I am sending copies of:", ...r.papers.filter(p => !/, if /.test(p)).map(p => `- ${p}`), ""] : []),
-      ...(they.length ? [`Time limit: ${they.map(c => `${low(c.say)}${c.date ? ` by ${c.show}` : ""}`).join("; ")}.`, ""] : []),
+    const lines = [`To: ${mine.insurer ? `${mine.insurer} (${low(r.payer)})` : r.payer}`, `Date: ${show(this.today)}`, `Subject: ${inMyWords(r.title)}${d.person ? ` (${d.person})` : ""}`, "", "Dear Sir or Madam,", "",
+      `I am writing about this: ${low(inMyWords(r.title))}. Please deal with it under the rules named below, and tell me your decision in writing.`, "",
+      "The details:", ...(d.person ? [`- Name: ${d.person}`] : []), ...[...always, ...why.facts].filter(f => !EVENTS.includes(f.fact) && this.case.values[f.fact] !== false).map(f => `- ${inMyWords(f.label)}: ${f.say}`), ...(r.event === "crash" ? ["place", "my_vehicle", ...(r.payer === "Car insurer" ? ["my_policy"] : []), "other_vehicle", "police"].filter(id => d[id]).map(id => `- ${NOTE.find(n => n.id === id).label}: ${d[id]}`) : []), ...(mine.policy_no && !seen.my_policy ? [`- Policy number: ${mine.policy_no}`] : []), ...(mine.member_no ? [`- Member number: ${mine.member_no}`] : []), "",
+      ...(r.papers?.length ? ["I am sending copies of:", ...r.papers.filter(p => !/, if /.test(p)).map(p => `- ${inMyWords(p)}`), ""] : []),
+      ...(they.length ? [`Time limit: ${they.map(c => `${low(inMyWords(c.say))}${c.date ? ` by ${c.show}` : ""}`).join("; ")}.`, ""] : []),
       `The rule: ${why.source.name}${why.source.para ? `, ${why.source.para}` : ""}.`, "",
       "If anything is missing, please list it in writing in one go.", "", "Yours faithfully,", d.name || "[your name]", ...(d.phone ? [d.phone] : []), ...(d.address ? [d.address] : [])];
     return { ok: true, rule, title: r.title, payer: r.payer, text: lines.join("\n") };
