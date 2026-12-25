@@ -10,7 +10,8 @@ export function mailStub(site = null, real = fetch) {
     if (u.pathname === "/contacts" && m === "POST") { for (const k of Object.keys(body.properties || {})) if (!box.properties.has(k)) return json({ message: "no such property" }, 422); box.contacts.set(body.email, { email: body.email, unsubscribed: false, properties: body.properties }); return json({ id: body.email }); }
     if (u.pathname === "/contacts") return json({ has_more: false, data: [...box.contacts.values()].map(c => ({ id: c.email, email: c.email, unsubscribed: c.unsubscribed })) });
     const c = box.contacts.get(id); if (!c) return json({ message: "not found" }, 404);
-    if (m === "DELETE") { box.contacts.delete(id); return json({ deleted: true }); } if (m === "PATCH") { Object.assign(c, body, { properties: { ...c.properties, ...body.properties } }); return json({ id }); }
+    if (m === "DELETE") { box.contacts.delete(id); return json({ deleted: true }); } if (m === "PATCH") { Object.assign(c, body, { properties: { ...c.properties, ...Object.fromEntries(Object.entries(body.properties || {}).filter(([, v]) => v !== "")) } }); // like the real one, it ignores empty values
+      return json({ id }); }
     return json({ ...c, properties: Object.fromEntries(Object.entries(c.properties || {}).map(([k, value]) => [k, { type: "string", value }])) });
   };
   return box;

@@ -1,7 +1,7 @@
 // Reminder emails, against a stand-in for Resend. Nothing is sent.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { createReminders, due, readPlan, sealer } from "../proxy/remind.mjs";
+import { resend, createReminders, due, readPlan, sealer } from "../proxy/remind.mjs";
 import { mailStub } from "../proxy/mail-stub.mjs";
 import { createHandler } from "../proxy/handler.mjs";
 const SITE = "https://site.example", CLOCK = "clock-word-of-24-letters", UIN = "ABCHLIP22001V012122", DAY = 864e5;
@@ -63,3 +63,6 @@ test("a failed send is tried again the next day", async () => {
   assert.equal((await t.run(`Bearer ${CLOCK}`)).failed, 1); assert.equal(s.box.sent.length, n); s.at.now += DAY; await t.run(`Bearer ${CLOCK}`); assert.equal(s.box.sent.length, n + 1);
 });
 test("it stays off without all settings", () => { assert.equal(createReminders({ key: "k", from: "f", secret: "short", clock: CLOCK }), null); assert.equal(createReminders({ from: "f", secret: "s".repeat(32) }), null); assert.equal(sealer("a".repeat(32)).open("plan", sealer("b".repeat(32)).seal("plan", 1)), null); });
+test("a plan that gets shorter is still readable", async () => {
+  const s = setup(), m = resend({ key: "k", fetcher: s.box.fetcher, pause: 0 }); for (const n of ["a".repeat(1100), "b".repeat(300), "c".repeat(20)]) { assert.ok(await m.keep("a@b.co", n)); assert.equal((await m.note("a@b.co")).note, n); }
+});

@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sakring.vercel.app"><img alt="Live site" src="https://img.shields.io/badge/live-sakring.vercel.app-cc4722?style=for-the-badge&amp;labelColor=1d2b26&amp;logo=vercel&amp;logoColor=white"></a>
-  <a href="#tests-and-accuracy"><img alt="700 tests pass" src="https://img.shields.io/badge/tests-700_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
+  <a href="#tests-and-accuracy"><img alt="701 tests pass" src="https://img.shields.io/badge/tests-701_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="#features"><img alt="25 languages" src="https://img.shields.io/badge/languages-25-cf3560?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="COVERAGE.md"><img alt="India, USA, Canada" src="https://img.shields.io/badge/rules-India_%C2%B7_USA_%C2%B7_Canada-2b4c9b?style=for-the-badge&amp;labelColor=1d2b26"></a>
 </p>
@@ -308,7 +308,7 @@ Results from 23 to 25 December 2026.
 
 | What we tested | Result |
 |---|---|
-| Code tests | **700 of 700** pass |
+| Code tests | **701 of 701** pass |
 | The claim page, added papers and the language switch in real Chrome | **35 of 35** checks |
 | Attacks on the main assistant, such as hidden orders | **20 of 20** stopped. In one, our check first took a clear refusal for a bad reply |
 | Stories told to the main assistant, latest run | **46 of 50** right in the last full round. We then fixed one miss, asking for reminders, and it passed 3 of 3 times. Two more passed when tried again. One, a death told in Marathi, still misses the date |

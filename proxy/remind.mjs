@@ -9,7 +9,7 @@ import { CHANGED, KINDS, MAIL, PAPERS_NEXT, WHEN, papersLeft } from "./mail-word
 import { wordsIn } from "./words.mjs";
 
 const LANGUAGES = new Set(["en", "hi", "bn", "mr", "te", "ta", "gu", "ur", "kn", "or", "ml", "pa"]), UIN = /^[A-Z0-9]{9,24}$/, DAY = /^\d{4}-\d{2}-\d{2}$/, EMAIL = /^[^\s@<>"',;:\\()[\]]{1,64}@[a-z0-9-]+(?:\.[a-z0-9-]+)+$/i;
-const MAX = { items: 12, covers: 8, ahead: 400, nudges: 4 }, PIECE = 240, PIECES = 5, field = i => `sakring_${i}`;
+const MAX = { items: 12, covers: 8, ahead: 400, nudges: 4 }, PIECE = 240, PIECES = 5, field = i => `sakring_${i}`, BLANK = "."; // Resend keeps the old value when it is sent an empty one
 const show = d => { const [y, m, n] = d.split("-").map(Number); return `${n} ${["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][m - 1]} ${y}`; };
 const gap = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5), short = s => createHash("sha256").update(s).digest("base64url").slice(0, 10), esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
@@ -63,14 +63,14 @@ export function resend({ key, fetcher = fetch, pause = 130 }) {
   let ready = null; const call = async (method, path, body, more = {}) => {
     const r = await fetcher(`https://api.resend.com${path}`, { method, headers: { Authorization: `Bearer ${key}`, ...(body && { "Content-Type": "application/json" }), ...more }, ...(body && { body: JSON.stringify(body) }), signal: AbortSignal.timeout(15000) }); return { ok: r.ok, status: r.status, ...(await r.json().catch(() => ({}))) };
   };
-  const id = e => encodeURIComponent(e), wait = () => new Promise(ok => setTimeout(ok, pause)), split = s => Object.fromEntries(Array.from({ length: PIECES }, (_, i) => [field(i), s.slice(i * PIECE, (i + 1) * PIECE)]));
+  const id = e => encodeURIComponent(e), wait = () => new Promise(ok => setTimeout(ok, pause)), split = s => Object.fromEntries(Array.from({ length: PIECES }, (_, i) => [field(i), s.slice(i * PIECE, (i + 1) * PIECE) || BLANK]));
   // The note's fields must exist before the first contact. Making one that is there already does no harm.
   const fields = () => ready ||= (async () => { const have = new Set(((await call("GET", "/contact-properties")).data || []).map(p => p.key)); for (let i = 0; i < PIECES; i++) if (!have.has(field(i))) { await wait(); const r = await call("POST", "/contact-properties", { key: field(i), type: "string", fallback_value: "" }); if (!r.ok && r.status !== 409 && r.status !== 422) throw new Error("fields"); } })().catch(e => { ready = null; throw e; });
   return {
     send: (mail, idem) => call("POST", "/emails", mail, { "Idempotency-Key": idem }),
     async keep(email, note) { if (note.length > PIECE * PIECES) return false; await fields(); const properties = split(note), old = await call("PATCH", `/contacts/${id(email)}`, { properties, unsubscribed: false }); if (old.ok) return true; return (await call("POST", "/contacts", { email, unsubscribed: false, properties })).ok; },
     async drop(email) { const r = await call("DELETE", `/contacts/${id(email)}`); return r.ok || r.status === 404; },
-    async note(email) { const r = await call("GET", `/contacts/${id(email)}`), v = p => typeof p === "object" && p ? p.value ?? "" : p ?? ""; return { off: r.unsubscribed === true, note: r.ok ? Array.from({ length: PIECES }, (_, i) => v(r.properties?.[field(i)])).join("") : "" }; },
+    async note(email) { const r = await call("GET", `/contacts/${id(email)}`), v = p => typeof p === "object" && p ? p.value ?? "" : p ?? ""; return { off: r.unsubscribed === true, note: r.ok ? Array.from({ length: PIECES }, (_, i) => v(r.properties?.[field(i)])).join("").replaceAll(BLANK, "") : "" }; },
     async *everyone() { let after = ""; for (;;) { const r = await call("GET", `/contacts?limit=100${after && `&after=${after}`}`); if (!r.ok) throw new Error("list"); for (const c of r.data || []) yield c.email; if (!r.has_more || !r.data?.length) return; after = r.data.at(-1).id; await wait(); } },
     wait,
   };

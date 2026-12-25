@@ -216,7 +216,7 @@ Open **Find lost policies** on the front page, or **Look up**, then **Lost polic
 - **What leaves your device:** the address, the days, the kind of each reminder, public product numbers, how many papers are missing, and the language. Never a name, an office, an amount or what happened. The emails say this too: "The app does not know your case."
 - **Why no database:** The plan is encrypted and kept as a note on the Resend contact. Only our server can read it. One service holds the address, and there is nothing else to leak.
 - **Against abuse:** two confirmation emails a day for one address, five for one visitor, 50 in all. The daily run needs a secret word.
-- **Status:** Built and tested against a stand-in for Resend. It is off until the settings in [part 17](#17-what-needs-a-setting-or-is-still-open) are there. Until then the page offers the calendar.
+- **Status:** Built, and tested against a stand-in and Resend's own test address. It is off until the settings in [part 17](#17-what-needs-a-setting-or-is-still-open) are there. Until then the page offers the calendar.
 - **Where:** in the page [`remind.js`](sites/desk/js/remind.js) (class `Reminder`), [`reminders.html`](sites/desk/reminders.html) and [`reminders.js`](sites/desk/js/reminders.js). On the server [`remind.mjs`](proxy/remind.mjs) (`createReminders`, `readPlan`, `due`, `sealer`), [`mail-words.mjs`](proxy/mail-words.mjs) and [`mail-stub.mjs`](proxy/mail-stub.mjs). The daily clock is set in [`make-hosting.mjs`](tools/make-hosting.mjs)
 
 ## 10. The assistant
@@ -344,7 +344,7 @@ To try the emails on your own computer without sending any, run `npm run proxy:m
 
 **Not proven yet:**
 
-- Reminder emails with the real Resend service
+- Reminder emails to a real inbox, and the daily run on Vercel. Storing, listing, deleting and sending were tried on the real Resend on 25 December 2026, with its test address
 - Real bank statements and real policy papers. Ours are invented
 - Handwriting, and papers in Indian scripts
 - A real microphone
