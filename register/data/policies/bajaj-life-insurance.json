@@ -116,7 +116,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-01",
    "summary": "This is an additional rider attached to a base policy with accidental death benefit and accidental total permanent disability benefit variants. The ROP variants provide a maturity benefit equal to the Total Rider Premiums paid if the rider is in force till maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116A059V01",
@@ -274,7 +274,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-05-15",
    "summary": "This is a linked, non-participating individual critical illness benefit rider with Critical, Enhanced and Comprehensive options covering 10, 25 or 60 listed illnesses. It pays 100% of the Rider Sum Assured on first diagnosis subject to a 90 day waiting period and 14 day survival period, and no death or maturity benefit is available for the rider.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B005V06",
@@ -387,7 +387,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-24",
    "summary": "This is a group-life accidental death benefit rider attached to a base policy, paying the Rider Sum Assured on accidental death during the rider coverage term and within 180 days of the accident. The Rider Sum Assured can be up to 100% of the Base Sum Assured, with no rider maturity benefit, no rider surrender benefit and automatic termination on the policy anniversary at which the member attains age 65 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B010V04",
@@ -506,7 +506,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-11-01",
    "summary": "This is a group accidental permanent total or partial disability benefit rider attached to a base group policy. It pays up to 50% of Rider Sum Assured capped at Rs. 5,000,000 for permanent partial disability and up to Rider Sum Assured capped at Rs. 10,000,000 for permanent total disability.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B026V05",
@@ -603,7 +603,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-11-01",
    "summary": "Bajaj Allianz Life Group Accelerated Critical Illness Rider is a non-participating, non-linked group health rider attached to a Base Policy on a one-year platform. It pays the Rider Sum Assured on first diagnosis of any of the 11 listed critical illnesses, with a 90-day waiting period and a 30-day survival period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B026V06",
@@ -709,7 +709,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Group Accelerated Critical Illness Rider is a non-participating, non-linked group health rider that pays the Rider Sum Assured on first diagnosis of any of 11 specified critical illnesses. The rider has a 90-day waiting period, a 30-day survival period, and no rider maturity or surrender benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B034V02",
@@ -802,7 +802,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-03",
    "summary": "Bajaj Accidental Death Benefit Rider is a non-linked, life, pure risk premium, regular/limited premium payment accidental death benefit rider. It pays the Rider Sum Assured on accidental death before the rider maturity date, and no maturity benefit is payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B036V02",
@@ -882,7 +882,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-03",
    "summary": "Bajaj Accidental Permanent Total/Partial Disability Benefit Rider is a non-linked, life, pure risk premium, regular/limited premium payment accidental disability benefit rider. Claims for accident-caused total or partial disability must be intimated in writing within 60 days, and no rider death or maturity benefit is payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B053V02",
@@ -995,7 +995,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-11-01",
    "summary": "Bajaj Life Group New Terminal Illness Rider is a non-linked, non-participating group health rider attached to a base policy. It pays the chosen Terminal Illness Sum Assured, up to 100% of the Base Sum Assured, on terminal illness and has no rider maturity or surrender benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B054V02",
@@ -1099,7 +1099,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-11-01",
    "summary": "This is a non-participating, non-linked group critical illness rider attached to a base policy, with four rider plan options covering 17 or 32 critical illnesses on an additional or accelerated basis. It pays the Additional or Accelerated Critical Illness Sum Assured on first diagnosis during the rider coverage term, subject to a 90-day waiting period and 30-day survival period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B054V03",
@@ -1212,7 +1212,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-12-23",
    "summary": "Bajaj Life Group Critical Illness Rider is a non-participating, non-linked, group health rider attached to a base policy and offers Additional or Accelerated Critical Illness plans covering 17 or 32 critical illnesses. It pays the selected Critical Illness Sum Assured on first diagnosis subject to the policy conditions, and has no rider maturity or surrender benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B056V01",
@@ -1369,7 +1369,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-09",
    "summary": "Bajaj Life Family Protect Rider is a non-linked, non-participating individual pure risk health rider providing Death and Accidental Total Permanent Disability cover through Spouse Care, Parental Care, Child Care and Fam Care options. The rider has no maturity benefit, and the sales leaflet states a 30-day free-look period and no loan facility.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B058V01",
@@ -1517,7 +1517,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-16",
    "summary": "This is a non-linked, non-participating individual health pure risk Critical Illness rider with Critical, Enhanced and Comprehensive options. It pays 100% of Rider Sum Assured on first diagnosis of a covered critical illness, subject to a 90-day waiting period and a 14-day survival period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B061V01",
@@ -1668,7 +1668,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-25",
    "summary": "A waiver of premium rider that waives all future Base Policy Premiums on ATPD or CI (Option 1), Death or ATPD (Option 2) or Death, ATPD or CI (Option 3), taken on the life of the policyholder of a Bajaj Life base policy. It has no maturity benefit and no surrender value, covers 25 critical illnesses with a 90-day waiting period, and the brochure gives entry ages 18 to 65 and a maximum age at rider maturity of 80.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B062V01",
@@ -1742,7 +1742,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Superwoman Term comprises Bajaj Life eTouch II Life Shield variant with a mandatory Bajaj Life New Critical Illness Benefit Rider and optional Care Plus and Family Protect riders. The one pager states a lump-sum death benefit and a terminal illness benefit up to ₹2 Crores.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B063V01",
@@ -1874,7 +1874,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-02-18",
    "summary": "Bajaj Life Accidental Death Benefit Rider II is a non-linked individual pure risk rider that pays, on accidental death, the higher of the Rider Sum Assured as per schedule or 105% of total premium paid in addition to the base policy death benefit. The sales brochure states entry ages 18 to 65 years, maximum maturity age 85 years, and rider term and premium payment term as per the base policy subject to 1 to 67 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116B064V01",
@@ -2006,7 +2006,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-02-18",
    "summary": "This is a non-linked, individual, health, single or regular/limited premium, pure risk premium paying rider for accidental permanent total/partial disability. It has no maturity benefit, no death benefit under the rider, and a 30-day free look period except for riders with tenure of less than a year.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116G133V01",
@@ -2180,7 +2180,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-05-29",
    "summary": "Bajaj Life Pradhan Mantri Jeevan Jyoti Bima Yojana is a one year renewable group term assurance plan for savings bank account holders aged 18 to 50. It provides Rs. 2,00,000 death cover per member, has a 30 day grace period and no maturity or surrender benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L114V01",
@@ -2343,7 +2343,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-29",
    "summary": "Bajaj Allianz Retire Rich is a non-participating individual Single or Regular Premium Unit-Linked deferred pension plan. It has one Pension Builder Fund with medium risk, a five policy year lock-in, and no loans or additional riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L137V02",
@@ -2475,7 +2475,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-28",
    "summary": "Bajaj Allianz Life Principal Gain is a non-participating individual regular premium unit-linked endowment insurance plan. It has a five year lock-in, guaranteed death benefit of 105% of premiums paid and guaranteed maturity benefit of 101% of premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L161V04",
@@ -2637,7 +2637,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-25",
    "summary": "Bajaj Allianz Life Magnum Fortune Plus II is a non-participating individual unit-linked regular premium life savings plan. It has a five-year lock-in period, death benefit linked to sum assured and fund value, and eighteen fund options under the investor selectable portfolio strategy.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L192V01",
@@ -2771,7 +2771,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-21",
    "summary": "This is a non-participating, life, individual, Regular Premium Unit-Linked savings plan. It provides death benefit, maturity benefit equal to fund value, a 5 year lock-in period, and seventeen fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L193V01",
@@ -2912,7 +2912,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-01",
    "summary": "Bajaj Allianz Life Goal Assure III is a non-participating individual regular premium unit-linked savings plan with death, maturity and surrender benefits. It has a 5-year lock-in, a 30-day free-look period, and 18 fund options under the investor selectable portfolio strategy.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L194V01",
@@ -3067,7 +3067,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-01",
    "summary": "Bajaj Allianz Life Smart Wealth Goal IV is a non-participating individual unit-linked savings life insurance plan with Wealth, Child Wealth and Joint Life Wealth variants. It has a five-year lock-in, a 30-day free-look period and 17 fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L195V01",
@@ -3209,7 +3209,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-01",
    "summary": "This is a non-participating individual unit-linked savings plan with death benefit, maturity benefit, surrender value, loyalty additions and fund boosters. It has a 5 year lock-in period, a 30 day free-look period, and fund choices under Investor Selectable Portfolio Strategy or Wheel of Life Portfolio Strategy.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L196V02",
@@ -3345,7 +3345,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-10",
    "summary": "Bajaj Life Fortune Gain II is a non-participating, life, individual, unit-linked single-premium savings insurance plan. It has a five-year lock-in, offers investor selectable funds, pays fund value at maturity, and has a death benefit minimum of 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L196V06",
@@ -3531,7 +3531,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-17",
    "summary": "Bajaj Life Fortune Gain II is a non-participating, individual, unit-linked single premium savings insurance plan with a five-year lock-in and a choice of funds under the Investor Selectable Portfolio Strategy. On death it pays the higher of the prevailing Sum Assured or the Single Premium Fund Value (plus top-up cover), never less than 105% of total premiums paid, and at maturity it pays the Fund Value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L197V01",
@@ -3680,7 +3680,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Bajaj Allianz Life LongLife Goal II is a non-participating individual unit-linked regular premium whole of life savings plan with two variants, with and without waiver of premium. It has a five-year lock-in, a 30-day free look period, and an in-force death benefit based on the higher of prevailing sum assured, regular premium fund value and guaranteed death benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L201V04",
@@ -3845,7 +3845,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-06",
    "summary": "Bajaj Life Smart Wealth Goal V is a non-participating individual unit-linked savings insurance plan with Wealth, Child Wealth and Joint Life Wealth variants. It has a five-year lock-in period, fund-based maturity benefit, and variant-specific death or ATPD benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L202V01",
@@ -4039,7 +4039,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-05",
    "summary": "Bajaj Life Future Wealth Gain IV is a non-participating individual unit-linked life savings plan with death benefit, maturity benefit and surrender value. It has Investor Selectable Portfolio Strategy and Wheel of Life Portfolio Strategy, a five-year lock-in period, a 30-day free-look period and grace periods of 15 days for monthly mode and 30 days for other modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L203V01",
@@ -4233,7 +4233,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-05",
    "summary": "Bajaj Life LongLife Goal III is a non-participating, individual unit-linked whole of life savings plan with two variants, with and without waiver of premium. It has a five-year lock-in, a 30-day free-look period, and a death benefit based on the higher of life cover, fund value and guaranteed death benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L204V01",
@@ -4411,7 +4411,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-01",
    "summary": "Bajaj Life Goal Assure IV is a non-participating individual regular premium unit-linked life savings plan. It has a five year lock-in period, fund value as maturity benefit, and death benefit linked to the higher of sum assured or fund value subject to a guaranteed death benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L205V01",
@@ -4597,7 +4597,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-01",
    "summary": "Bajaj Life Invest Protect Goal III is a non-participating individual regular premium unit-linked savings life plan with death benefit, maturity benefit and surrender value. It has a five year lock-in period, 30 day free-look period, and death benefit is the higher of the applicable sum assured or fund value with a 105% of premiums minimum.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L206V01",
@@ -4750,7 +4750,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-05",
    "summary": "Bajaj Life Goal Suraksha is a non-linked, non-participating, individual, limited premium savings assurance product. It has a 90-day waiting period for non-accidental death, a 30-day free-look period, and surrender is available after completion of the first Policy Year if at least one full year premium has been paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L207V02",
@@ -4939,7 +4939,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-10",
    "summary": "Bajaj Life Magnum Fortune Plus III is a non-participating individual unit-linked regular premium savings life plan. It has a 5 year lock-in, a 30 day free-look period, and death cover with maturity benefit equal to Fund Value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L209V03",
@@ -5086,7 +5086,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-01",
    "summary": "Bajaj Life Smart Pension is a non-participating, individual, unit linked, regular or single premium pension plan with Classic and Assure variants. It has a 30-day free-look period, a five-year lock-in period, and death and vesting benefits based on premiums paid or Fund Value as stated for each variant.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L209V09",
@@ -5284,7 +5284,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-05-15",
    "summary": "Bajaj Life Smart Pension is a non-participating, individual, unit-linked pension plan with two variants, Classic and Assure, where Assure adds a waiver of premium component. The Fund Value is paid on the Date of Vesting and must be used to buy an annuity, with up to 60% taken as a lump sum, and on death Classic pays the higher of 105% of premiums paid or the Fund Value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L210V02",
@@ -5475,7 +5475,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-01",
    "summary": "Bajaj Life Group Investment Plan is a unit-linked, non-participating group savings plan for employer-employee groups, run as a Pooled Unit Fund or as Individual Unit Funds, with benefits paid as per the employer's Scheme Rules. It has no premium allocation or policy administration charge, a mortality charge of Rs. 1 per 1000 Sum Assured, unlimited free switches and a surrender charge of 0.05% of the Fund Value only within the third renewal.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L211V01",
@@ -5609,7 +5609,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-08",
    "summary": "Bajaj Life Supreme is a unit linked, non-participating, individual life savings insurance plan with nine variants. The death benefit is the higher of Fund Value, 105% of all premiums paid or Sum Assured, and the maturity benefit is Fund Value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L211V02",
@@ -5794,7 +5794,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Supreme Gold is a unit linked non-participating individual life savings insurance plan with a 5 year lock-in and a 30 day free-look period. Death benefit is the higher of Fund Value, 105% of premiums paid or Sum Assured, and maturity benefit is Fund Value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L213V02",
@@ -5972,7 +5972,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life GAIN is a unit linked, non-participating, individual life savings insurance plan with Growth and Secure variants. It has a five-year lock-in, maturity pays fund value, and death benefit is calculated differently for the two variants.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L215V01",
@@ -6152,7 +6152,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Invest Protect Goal Plus is a unit linked, non-participating, individual life savings insurance plan with Classic and Elite variants. It has a five-year lock-in, a 30-day free-look period, and a death benefit based on the higher of fund value, 105% of premiums paid or sum assured.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L218V01",
@@ -6292,7 +6292,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Smart Wealth Goal VII is a unit linked, non-participating, individual life, savings Insurance plan with Wealth, Child Wealth and Joint Life Wealth variants. It has a 30-day free-look period, a first five (5) Policy Years lock-in period and nil premium allocation charges.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116L220V01",
@@ -6503,7 +6503,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Smart Wealth Goal VIII is a unit-linked, non-participating individual life savings plan sold in three variants: Wealth, Child Wealth and Joint Life Wealth. It has a five-year lock-in, a nil premium allocation charge, a death benefit of at least 105% of the total premiums paid, and adds back the mortality charges at maturity when the policy term is more than 15 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N021V08",
@@ -6671,7 +6671,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-05",
    "summary": "Bajaj Life Group Term Life is a non-linked, non-participating, one-year renewable group pure risk life insurance plan. It pays the Sum Assured on death as a lump sum or partly as a lump sum with instalments, and no maturity or surrender benefit is payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N094V08",
@@ -6822,7 +6822,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-25",
    "summary": "Bajaj Allianz Life Group Credit Protection Plus is a non-linked, non-participating group life pure risk insurance plan with single or regular premium options. It pays the sum assured on death, has optional accelerated accidental permanent total disability and critical illness benefits, and has no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N106V03",
@@ -6955,7 +6955,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-04",
    "summary": "Bajaj Allianz iSecure Loan is a non-linked, non-participating individual life mortgage cover with limited premium payment and reducing pure risk cover for single or joint lives. It has no maturity or surrender benefit, the death benefit follows the loan schedule, and the free-look period is 15 days or 30 days for electronic or distance policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N108V03",
@@ -7083,7 +7083,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-04",
    "summary": "Bajaj Allianz iSecure More is a non-linked, non-participating, individual, regular premium increasing cover pure risk plan for single or joint lives. It has no maturity, survival or surrender benefit, and the free-look period is 15 days or 30 days for electronic or distance-mode policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N109V05",
@@ -7220,7 +7220,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-03-15",
    "summary": "Bajaj Allianz Life iSecure is a non-linked, non-participating, individual regular-premium pure risk plan for single or joint lives. It pays the Sum Assured on death if due premiums are paid, has no survival or maturity benefit, and provides a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N115V05",
@@ -7357,7 +7357,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-27",
    "summary": "Bajaj Allianz Life Group Superannuation Secure is a pension, non-linked, non-participating group savings product covering group superannuation schemes with pooled or individual policy account options. The policy is yearly renewable, has a 30-day free-look period and pays death benefits based on the account option plus Sum Assured, if any.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N118V02",
@@ -7489,7 +7489,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-28",
    "summary": "Bajaj Allianz Save Assure is a non-linked, non-participating individual life savings limited premium paying plan with death, maturity and surrender benefits. It pays 115% of Sum Assured at maturity when in force, and the free-look period is 15 days or 30 days for electronic or distance policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N121V02",
@@ -7615,7 +7615,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-03",
    "summary": "Bajaj Allianz Invest Assure is a non-linked, participating, individual limited premium payment savings life plan with Silver and Gold variants. The Silver and Gold variants provide Sum Assured on Death of 1.25 times and 2 times of the Sum Assured respectively, and free look is 15 days or 30 days for electronic and distance mode policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N127V04",
@@ -7748,7 +7748,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-20",
    "summary": "Bajaj Life Elite Assure is a non-linked participating individual life savings plan with regular or limited premium payment. It pays death and maturity benefits using the sum assured or guaranteed maturity benefit plus guaranteed loyalty additions and bonuses, and policy loans are available up to 90% of the surrender benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N128V02",
@@ -7875,7 +7875,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-04",
    "summary": "Bajaj Allianz Young Assure is a non-linked participating individual savings life plan with regular or limited premium payment. It offers death benefit, maturity benefit with guaranteed additions and bonuses, accidental permanent total disability premium waiver, surrender value, policy loans and optional riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N129V02",
@@ -7995,7 +7995,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-28",
    "summary": "Bajaj Allianz LifeStyle Secure is a non-linked, non-participating individual life regular-premium level cover pure risk premium plan with inbuilt accelerated terminal illness benefit. It pays the death or terminal illness benefit in settlement instalments, has no maturity or surrender benefit, and has a 15-day free-look period with 30 days for electronic or distance-mode policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N130V02",
@@ -8139,7 +8139,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-04",
    "summary": "Bajaj Allianz Life Secure is a non-linked, non-participating, individual, limited premium paying whole life savings plan with three coverage options. The policy runs to age 100, has a 15 day free-look period with 30 days for electronic or distance policies, and policy loan is not available.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N131V02",
@@ -8280,7 +8280,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-04",
    "summary": "Bajaj Allianz Cash Assure is a non-linked, individual participating limited premium money-back life savings plan with policy terms of 16, 20, 24 or 28 years. It pays scheduled survival benefits, 60% of sum assured at maturity plus bonuses if any, and death benefit based on sum assured on death plus bonuses if any.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N134V03",
@@ -8410,7 +8410,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-04",
    "summary": "Bajaj Allianz Life Super Life Assure is a non-linked, individual, participating, regular premium savings plan with Life and Super variants. It pays death and maturity benefits with bonuses, and the Super variant adds an Income Benefit over 10 years on death.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N143V03",
@@ -8552,7 +8552,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-27",
    "summary": "Bajaj Allianz Life Group Sampoorna Suraksha Kavach is a non-linked, non-participating life group micro pure risk premium insurance plan with single or regular premium options. It has four variants and pays the Sum Assured on death, or on APTD or critical illness where that variant is chosen; no maturity benefit is payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N144V02",
@@ -8670,7 +8670,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-04",
    "summary": "Bajaj Allianz Life Health Care Goal is a non-participating individual life Regular Premium health cover plan with four variants covering Critical Illness, death benefit and waiver of premium. The Plus variants can return premiums at maturity and may acquire surrender and paid-up benefits after at least two full years of premiums.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N155V11",
@@ -8798,7 +8798,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-04-16",
    "summary": "Bajaj Allianz Life POS Goal Suraksha is a non-linked, non-participating, individual, limited premium POS savings assurance product. It provides death benefit, maturity benefit, surrender value and guaranteed addition at the end of the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N155V16",
@@ -8915,7 +8915,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-10",
    "summary": "Bajaj Life Goal Suraksha is a non-linked, non-participating individual limited premium savings life assurance product. It provides death benefit, maturity benefit with guaranteed addition, surrender value, and policy loans after surrender value is acquired.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N155V19",
@@ -9036,7 +9036,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Goal Suraksha is a non-linked, non-participating, individual, limited premium life savings assurance product. It provides death benefit, maturity benefit, surrender value, a 30-day free-look period and policy loans after surrender value is acquired.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N158V04",
@@ -9164,7 +9164,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "Bajaj Life Guaranteed Savings Goal is a non-linked, non-participating, individual, single premium life savings product. It pays Sum Assured on Death on death while in force and a Guaranteed Maturity Benefit of Total Premiums enhanced by the Guaranteed Enhancer on survival to maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N160V02",
@@ -9289,7 +9289,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-27",
    "summary": "Bajaj Allianz Life Group Employee Care is a traditional, non-linked, non-participating one-year renewable group savings insurance policy with pooled or individual policy accounts. The death benefit includes the Sum Assured plus the applicable pooled scheme amount or individual policy account value when life cover is in force, and the document states no exclusions.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N165V01",
@@ -9463,7 +9463,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-02-01",
    "summary": "Bajaj Life Saral Jeevan Bima is a non-linked, non-participating individual pure risk premium life insurance plan with the Life Cover variant. It pays death benefit as a lump sum, has a 45-day waiting period for non-accidental death, no maturity benefit and no riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N166V02",
@@ -9610,7 +9610,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-25",
    "summary": "This is a non-linked, non-participating group micro pure risk life insurance plan with Single Premium or Regular Premium and level or reducing cover. It offers Single Life or Joint Life cover, with optional inbuilt ADB, AATPD and ACI benefits chosen at commencement.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N169V17",
@@ -9749,7 +9749,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-05-04",
    "summary": "Bajaj Life Saral Pension is a single premium, non-linked, non-participating individual immediate annuity plan. It offers Option A life annuity with return of 100% of purchase price and Option B joint life last survivor annuity with return of 100% of purchase price.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N169V19",
@@ -9922,7 +9922,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-11",
    "summary": "Bajaj Life Saral Pension is a single premium, non-linked, non-participating immediate annuity plan with two options: a life annuity or a joint life last survivor annuity, each returning 100% of the Purchase Price on the last death. The policy can be surrendered after six months for 95% of the Purchase Price only if the annuitant, spouse or a child is diagnosed with a listed critical illness, and a loan is available after six months.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N170V14",
@@ -10061,7 +10061,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-01",
    "summary": "Bajaj Life Assured Wealth Goal is a non-linked, non-participating individual life savings plan with Single, Limited or Regular Premium payment and six variants. It provides death benefits, variant-based survival, maturity or return of premium benefits, surrender value and policy loan up to 50% of surrender value, with no exclusions apart from suicide.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N174V05",
@@ -10241,7 +10241,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Bajaj Life Smart Protection Goal is a non-linked, non-participating individual life term plan with regular or limited premium payment, with optional return of premium and critical illness benefit. Life cover starts at 50 Lacs with no stated maximum as per underwriting guidelines, and cover can run to age 85 or to age 99 under Whole Life.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N175V02",
@@ -10380,7 +10380,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-27",
    "summary": "Bajaj Life Group Superannuation Secure Plus is a yearly renewable non-linked non-participating group superannuation savings product. Death and vesting benefits are decided by the Policyholder under the Scheme Rules, with a minimum benefit of 101% of the Member’s Contribution.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N183V01",
@@ -10547,7 +10547,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-12-05",
    "summary": "Bajaj Life Diabetic Term Plan II Sub 8 HbA1c is a non-linked, non-participating individual pure risk term plan for life assureds who are diabetic at the Policy Commencement Date. It provides only death benefit, has no maturity or surrender value, and the brochure states entry age 30 to 60 years and policy term 5 to 25 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N184V02",
@@ -10683,7 +10683,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-27",
    "summary": "Bajaj Allianz Life Group Secure Return is a non-linked, non-participating group life savings product maintained at pooled level. Death benefit is a policyholder-decided lump sum from the Policy Account plus any Sum Assured, with no exclusions stated and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N186V03",
@@ -10818,7 +10818,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-20",
    "summary": "Bajaj Life ACE is a non-linked participating individual regular premium savings life plan with four product options: Deferred Income, Early Income, Increasing Income and Wealth. Sum Assured is 11 times the Annualised Premium, the free-look period is 30 days, and the only exclusion stated is suicide within 12 months.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N186V04",
@@ -10986,7 +10986,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-06-21",
    "summary": "Bajaj Life ACE is a non-linked participating individual life savings plan with Deferred Income, Early Income, Increasing Income and Wealth product options. Sum Assured is 11 times the Annualised Premium, and the sales brochure states limited policy terms of 10 to 45 years or whole-life cover up to age 85 or 100.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N187V07",
@@ -11114,7 +11114,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-26",
    "summary": "Bajaj Life Guaranteed Pension Goal II is a non-linked, non-participating individual general annuity plan with immediate and deferred annuity variants. It offers Annuity Options A to I, a 30-day free-look period, and policy loans up to 80% of surrender value for Return of Purchase Price options B, F, G or H.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N187V11",
@@ -11297,7 +11297,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-12-15",
    "summary": "Bajaj Life Guaranteed Pension Goal II is a non-linked, non-participating general annuity plan, bought as an immediate annuity or as a deferred annuity with a single or regular premium, with nine annuity options from life annuity to joint life, return of purchase price and an NPS family pension. During a deferment period the death benefit is at least 105% of total premiums paid, and suicide within 12 months during deferment is the only exclusion.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N188V07",
@@ -11417,7 +11417,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-08",
    "summary": "Bajaj Life Assured Wealth Goal Platinum is a non-linked, non-participating regular premium individual life insurance savings plan with Smart Income and Regular Income options. It pays a death benefit during the policy term and maturity payouts during the income period, with a 30-day free-look period and a grace period of 15 days for monthly premiums or 30 days for other frequencies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N188V09",
@@ -11581,7 +11581,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-12-21",
    "summary": "Bajaj Life Assured Wealth Goal Platinum is a non-linked, non-participating individual life insurance savings plan with Smart Income and Regular Income options. It provides death benefit during the policy term and maturity payouts during the income period, with no risk cover during the income period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N188V10",
@@ -11773,7 +11773,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-03-01",
    "summary": "Bajaj Life Assured Wealth Goal Platinum is a non-linked, non-participating individual savings plan with two options: Smart Income, which pays Early Guaranteed Payouts during the policy term, and Regular Income, which starts after a deferment period; both pay Regular Guaranteed Payouts over an income period after the policy term and, where applicable, an Enhanced Return of Premium at its end. The death benefit during the policy term is the Sum Assured on Death (plus accumulated payouts under Smart Income), never less than 105% of total premiums paid or the surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N189V02",
@@ -11913,7 +11913,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-20",
    "summary": "Bajaj Life ACE Advantage is a non-linked, participating, individual life savings plan with limited or regular premium payment, guaranteed payouts and a lump-sum maturity benefit. The death benefit is Sum Assured on Death plus attached Simple Reversionary Bonus and Terminal Bonus, with a 30-day free-look period and a 15/30-day grace period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N198V05",
@@ -12036,7 +12036,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-14",
    "summary": "Bajaj Life eTouch II is a non-linked, non-participating individual term plan with Life Shield, Life Shield Plus and Life Shield with Return of Premium variants. It pays death benefit as sum assured less any terminal illness sum assured already paid, and the return-of-premium maturity benefit and loans are available only under the Life Shield with Return of Premium variant.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N198V11",
@@ -12248,7 +12248,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Bajaj Life eTouch II is a non-linked, non-participating term plan with three variants: Life Shield, Life Shield Plus (adds an Accidental Death Benefit) and Life Shield with Return of Premium (returns total premiums paid at maturity). All variants pay the Sum Assured on death or early on terminal illness (capped at Rs 2 crore), waive future premiums on terminal illness or accidental total permanent disability, and let the death benefit be paid as a lump sum or monthly instalments over 5 to 40 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N199V01",
@@ -12424,7 +12424,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-24",
    "summary": "Bajaj Life Group Secure Shield is a non-linked, non-participating group pure risk life insurance plan with single premium or regular premium options. It pays the Sum Assured on Death or Remaining Sum Assured on Death during the Coverage Term, has no maturity benefit, and offers optional in-built covers for critical illness, terminal illness, accidental permanent total disability and accidental death.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N200V06",
@@ -12549,7 +12549,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-04",
    "summary": "Bajaj Life Guaranteed Wealth Goal is a non-linked, non-participating, regular premium individual life insurance savings plan with Wealth Creation, Assured Income and Second Income variants. It provides death, maturity or survival benefits as applicable, with surrender after completion of the first policy year if at least one full policy year's premium has been paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N200V11",
@@ -12741,7 +12741,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-27",
    "summary": "Bajaj Life Guaranteed Wealth Goal is a non-linked, non-participating regular premium savings plan with three variants: Wealth Creation (a guaranteed lump sum at maturity), Assured Income (income instalments after the policy term plus a return of premiums) and Second Income (income instalments during the term, with or without a return of premiums). The death benefit is never less than 105% of total premiums paid, and suicide within 12 months is the only exclusion.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N208V04",
@@ -12911,7 +12911,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-31",
    "summary": "Bajaj Life iSecure II is a non-linked, non-participating term plan with three variants: Life, Return of Premium (total premiums paid back at maturity) and Easy (lower sum assured range, terms up to 30 years). The Sum Assured is paid on death, the only exclusion is suicide within 12 months, and under the Life and Return of Premium variants the death benefit can be paid as a lump sum or monthly instalments over 5 to 40 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N212V01",
@@ -12964,7 +12964,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-24",
    "summary": "Bajaj Allianz Life Group Secure Shield Plus is presented in the brochure as the life part of Flexi Secure Shield, a combi product with separate general and life insurance risks. The life benefits described include Sum Assured on Death and optional covers such as Accidental Death Benefit (ADB), Accelerated Critical Illness (ACI), Joint Life Cover and Level and Reducing Cover.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N216V01",
@@ -13137,7 +13137,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Secure Plus is a non-linked, non-participating pure risk and return of premium individual plan with Shield and Shield with Return of Premium variants. It can cover terminal illness or death, accidental death, accidental total permanent disability and critical illness, with lump sum or instalment payout options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N217V01",
@@ -13308,7 +13308,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Group Sampoorna Raksha Kavach is a non-linked, non-participating group micro life insurance plan with a single premium and OYRT, level or reducing cover. It has no maturity benefit and offers in-built optional ADB, AATPD, ACI and OPD benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N241V01",
@@ -13433,7 +13433,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-05",
    "summary": "Bajaj Life Flexi Guarantee is a non-linked, non-participating individual life insurance savings plan with Income Variant and Wealth Variant. It has a 30-day free-look period, a grace period of 30 days except 15 days for monthly premium frequency, and no bonuses payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N242V02",
@@ -13610,7 +13610,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Flexi Income Goal Plus is a non-linked participating individual life insurance savings plan with limited premium payment. The Enhanced Benefit Variant provides Guaranteed Monthly Income, a Guaranteed Lump Sum, death benefit and maturity benefit, with a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N243V01",
@@ -13774,7 +13774,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Realising Dreams Plus is a non-linked, non-participating individual life savings plan with a Lumpsum Variant (Early Income each year of the premium term and a Guaranteed Maturity Benefit) and an Income Variant (Early Income, Regular Income for a chosen period and return of premiums at maturity). The death benefit is the Sum Assured, not less than 105% of total premiums or the surrender value, and the optional Goal Protection Benefit waives future premiums on death while the plan benefits continue.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   },
   {
    "uin": "116N244V02",
@@ -13970,7 +13970,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Bajaj Life Super Pension is a non-participating immediate or deferred annuity plan on a single or joint life, with six annuity options: guaranteed life or joint life annuities with or without return of purchase price on death, and two variable annuity options where 10% to 40% of the annuity moves with the Nifty Next 50 Total Return Index above a guaranteed floor. Under the return of purchase price options 100% of total premiums paid goes to the nominee on death, and suicide within 12 months is the only exclusion.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-25"
   }
  ]
 }
