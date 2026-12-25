@@ -4,7 +4,7 @@
 import { PACKS } from "../engine/packs/index.js";
 import { read } from "../engine/parse.js";
 import { todayInIndia } from "../engine/dates.js";
-import { dateIn, numbersIn, pieceFor, plainYesNo, readStory, thingsIn } from "../sites/desk/js/story.js";
+import { dateIn, insuredIn, numbersIn, pieceFor, plainYesNo, readStory, thingsIn } from "../sites/desk/js/story.js";
 import { guideAbout } from "../sites/desk/js/guides.js";
 
 const textOf = c => typeof c === "string" ? c : Array.isArray(c) ? c.map(x => x?.text || "").join(" ") : "";
@@ -107,7 +107,7 @@ function babu(turn, { tr, tool }) {
     if (!was) return peer("palash_vehicle_desk", `Who insured ${number} on ${day}?`);
     const said = officeSays("Gaadi Bhaiya", was), about = said.lines.join(" "); out.push(...said.lines);
     // The office's answer is one of the details the rules use. It counts only once the person says yes.
-    const insured = /not on that day|no insurance is on record/i.test(about) ? "no" : /insured by .{2,40} that day/i.test(about) ? "yes" : null;
+    const insured = insuredIn(about);
     if (insured && yes("crash") && facts.other_insured && s.confirmed.some(c => c.detail === "other_vehicle_known" && c.value === "Yes") && !s.confirmed.some(c => c.detail === "other_insured" && /^(Yes|No)$/.test(c.value)) && !noted) return call("website_note_details", { details: [{ detail: "other_insured", said: insured }] });
     if (noted?.args?.details?.[0]?.detail === "other_insured" && noted.status === "succeeded") { const r = results.find(r => r.id === "NO-FAULT"); if (r) out.push(tr(insured === "yes" ? "That settles who pays, so this is now likely owed:" : "So its owner has to pay. This stays possible:"), `- **${tr(r.title)}**${r.amount ? `: ${tr(r.amount)}` : ""}`); }
     if (/kestrel/i.test(said.lines[1] || "") && !/not on that day/i.test(said.lines[1])) return tell(out, tr("Shall I ask Bima Didi at Kestrel Motor what that policy pays for?"));

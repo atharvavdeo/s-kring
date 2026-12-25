@@ -3,6 +3,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { Desk, THINGS, AFTER_CLAIM } from "../js/desk.js";
+import { insuredIn } from "../js/story.js";
 import { PACKS } from "../engine/packs/index.js";
 
 const load = async f => JSON.parse(await readFile(new URL(`../data/${f}`, import.meta.url), "utf8"));
@@ -198,4 +199,19 @@ test("what the assistant left out of a message is added by code, and still waits
   await d.confirmWaiting(); assert.ok(open(d).includes("HITRUN-DEATH"), open(d).join());
   const q = make(); q.lastWords = () => "yes"; await q.noteTold([{ detail: "crash", said: "yes" }]); assert.equal(q.waiting().length, 1);
   const b = make(); b.lastWords = () => "My mother died on 1 November 2026. I gave the bank all the papers and it has not paid me."; await b.noteTold([{ detail: "death", said: "yes" }, { detail: "bank_trouble", said: "yes" }]); assert.ok(!b.waiting().some(x => x.fact === "bank_trouble"));
+});
+test("the transport office's answer waits for a yes, however the office words it", async () => {
+  const crash = async known => { const d = make({ today: "2026-12-25" }); await d.begin(["crash"]); for (const [f, v] of [["crash_date", "20 December 2026"], ["injury", "Serious injury, such as a broken bone"], ["other_vehicle_involved", "yes"], ["other_vehicle_known", known], ["police_told", "yes"]]) await d.answer(f, v); return d; };
+  const d = await crash("yes"), state = () => d.groups().open.find(r => r.rule === "NO-FAULT").state;
+  await d.officeSaid("Shall I check whether it was insured on that day?"); assert.equal(d.waiting().length, 0);
+  await d.officeSaid("Kestrel Motor insured PX 01 AB 4821 on 20 December 2026.");
+  assert.deepEqual(d.waiting().map(w => [w.fact, w.say]), [["other_insured", "Yes"]]); assert.equal(d.case.values.other_insured, undefined); assert.equal(state(), "possible");
+  await d.confirmWaiting(); assert.equal(d.case.values.other_insured, true); assert.equal(state(), "likely");
+  await d.officeSaid("No insurance is on record."); assert.equal(d.waiting().length, 0, "the person's own answer stays");
+  const u = await crash("no"); await u.officeSaid("Insured by Kestrel Motor that day."); assert.equal(u.waiting().length, 0);
+});
+test("an office's answer about insurance is read with care", () => {
+  for (const t of ["PX 01 AB 4821 (Car). Insured by Kestrel Motor that day.", "Kestrel Motor insured PX 01 AB 4821 on 20 December 2026.", "Policy ran 1 April 2026 to 31 March 2027, so it was active that day.", "The policy had not expired. It was insured by Kestrel Motor."]) assert.equal(insuredIn(t), "yes", t);
+  for (const t of ["Kestrel Motor insured it, but not on that day.", "No insurance is on record.", "It wasn't insured on that day.", "The policy had expired.", "There was no active policy."]) assert.equal(insuredIn(t), "no", t);
+  for (const t of ["", undefined, "That number is not in this sample register.", "Was it insured on that day?", "If it was insured that day, give the insurer's name to the police."]) assert.equal(insuredIn(t), null, String(t));
 });

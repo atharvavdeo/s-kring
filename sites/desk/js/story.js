@@ -96,6 +96,15 @@ export function statements(text) {
   return String(text ?? "").split(/(?<=[.!?।۔\n])\s+/).map(s => /[?؟]\s*$/.test(s) ? s.replace(/(?:^|[,;]|\band\b|\bso\b|\bbut\b)?\s*\b(?:what|how|where|which|who|when|why|can|could|should|will|do|does|did|is|are|am|kya|kaise|kaun)\b[^,;]*[?؟]\s*$/i, "") : s).map(s => s.trim()).filter(Boolean).join(" ");
 }
 
+// What a vehicle office's answer says about insurance on the day: "yes", "no" or null when it is not clear.
+// The office may word it freely, so a "no" is looked for first, and questions and conditions are left out.
+const NOT_INSURED = /\buninsured\b|(?:\b(?:not|never)|n't) (?:\w+ )?(?:insured|covered|active|valid|in force)\b|\bno (?:\w+ )?(?:insurance|insurer|policy|cover)\b|\bnot on (?:that|the) (?:day|date)\b|\b(?:expired|lapsed)\b/;
+const INSURED = /\binsured by\b|\binsured (?:it|this|that|the|[a-z]{2} ?\d{1,2})\b|\b(?:insured|covered|active|valid|in force) (?:on|that)\b/;
+export function insuredIn(text) {
+  const told = String(text ?? "").toLowerCase().replace(/’/g, "'").split(/(?<=[.!?])\s+|\n+/).filter(s => !/\?\s*$|\b(?:if|whether)\b/.test(s)).join("\n").replace(/(?:\bnot|n't) (?:expired|lapsed)\b/g, "");
+  return NOT_INSURED.test(told) ? "no" : INSURED.test(told) ? "yes" : null;
+}
+
 // known: what the case has already, so that "it was on 20 December" is put with the right event.
 export function readStory(text, { has = () => true, known = {} } = {}) {
   const t = low(text), out = new Map(), put = (detail, value) => { if (value && has(detail) && !out.has(detail)) out.set(detail, value); }, is = re => said(t, re) === true;

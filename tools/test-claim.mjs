@@ -65,5 +65,16 @@ async function sizes(langs) {
 }
 async function looks() { if (!out) return; const c = await chrome(out); await c.size(1440, 1000); await sample(c); await open(c, "TRIBUNAL"); await c.run("$('#theme').click()"); await nap(1200); await full(c, "dark", 1440); await c.run("document.documentElement.dataset.look='glass'"); await nap(600); await full(c, "glass-dark", 1440); await c.run("document.documentElement.dataset.theme='light'"); await full(c, "glass-light", 1440); c.close(); }
 
-await Promise.all([papers(), asking(), words(), looks(), sizes(["en", "hi", "bn", "mr"]), sizes(["te", "ta", "gu", "ur"]), sizes(["kn", "or", "ml", "pa"])]);
+// The transport office's answer reaches the case by code, and counts only after a yes.
+async function office() {
+  const c = await chrome(out); await c.size(1440, 1000); await sample(c); await c.run("$('#talk')?.getAttribute('aria-expanded')!=='true'&&$('#talk').click()");
+  const D = "(await import('/js/page.js')).desk", state = () => c.run(`return ${D}.groups().open.find(r=>r.rule==='NO-FAULT').state`), was = await state();
+  await c.run("const i=$('#ns-input');i.value='Ask Gaadi Bhaiya who insured PX 01 AB 4821 on 20 December 2026';i.dispatchEvent(new Event('input',{bubbles:true}));$('#ns-send').click()");
+  check("the office is asked only after a yes", await until(c, "$$('.ns-consent-actions button').some(b=>/^Allow/.test(b.textContent.trim()))", 40)); await c.run("$$('.ns-consent-actions button').find(b=>/^Allow/.test(b.textContent.trim())).click()");
+  check("the office's answer is put on the page by code", await until(c, `${D}.recorder.events.some(e=>e.action==='fact_proposed'&&e.owner==='guide'&&e.detail.fact==='other_insured')&&!$('#waiting').hidden&&/insured that day/.test($('#waiting').innerText)`, 40), await c.run("return $('#waiting').innerText"));
+  check("it changes nothing before a yes", was === "possible" && await state() === "possible"); if (out) await c.shot("office");
+  await c.run("$('#waiting-yes').click()"); check("after a yes the payment is likely owed", await until(c, `${D}.groups().open.find(r=>r.rule==='NO-FAULT').state==='likely'`)); check("no errors on the page (office)", !calm(c).length, calm(c)); c.close();
+}
+
+await Promise.all([papers(), asking(), office(), words(), looks(), sizes(["en", "hi", "bn", "mr"]), sizes(["te", "ta", "gu", "ur"]), sizes(["kn", "or", "ml", "pa"])]);
 console.log(`${good} good, ${bad.length} bad${bad.length ? `: ${bad.join("; ")}` : ""}`); process.exit(bad.length ? 1 : 0);

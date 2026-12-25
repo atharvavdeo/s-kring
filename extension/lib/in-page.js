@@ -7,7 +7,7 @@ export function readPage() {
 export function readFields() {
   const say = e => (e?.innerText || e?.textContent || "").replace(/\s+/g, " ").trim(), roots = [document];
   for (let i = 0; i < roots.length; i++) for (const e of roots[i].querySelectorAll("*")) if (e.shadowRoot) roots.push(e.shadowRoot);
-  const boxes = roots.flatMap(r => [...r.querySelectorAll("input, select, textarea")]).filter(e => !e.disabled && !e.readOnly && e.type !== "hidden" && e.getClientRects().length && getComputedStyle(e).visibility !== "hidden");
+  const boxes = roots.flatMap(r => [...r.querySelectorAll("input, select, textarea")]).filter(e => e.id !== "ns-input" && !e.disabled && !e.readOnly && e.type !== "hidden" && e.getClientRects().length && getComputedStyle(e).visibility !== "hidden");
   globalThis.sakringBoxes = boxes;
   return boxes.map((e, at) => {
     const by = (e.getAttribute("aria-labelledby") || "").split(/\s+/).map(id => say(e.getRootNode().getElementById?.(id))).join(" ").trim();

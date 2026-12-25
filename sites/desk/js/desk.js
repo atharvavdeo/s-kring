@@ -10,7 +10,7 @@ import { chance, optional } from "../engine/chance.js";
 import { read, rupees } from "../engine/parse.js";
 import { show, todayInIndia, daysBetween } from "../engine/dates.js";
 import { FIRST_STEPS, HELPER, NOTE, PAPER_KINDS, noteText } from "./now.js";
-import { readStory } from "./story.js";
+import { insuredIn, readStory } from "./story.js";
 import { find, policyCard, insurerRecord } from "../register/lookup.mjs";
 
 const localToday = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
@@ -424,6 +424,12 @@ export class Desk {
   }
   // The person's latest message. The page fills this in.
   lastWords = () => "";
+  // A vehicle office's answer settles who pays. Code reads it, and it waits for the person's yes.
+  async officeSaid(text) {
+    const v = this.case.values, said = insuredIn(text), now = this.case.waiting.other_insured;
+    if (!said || !this.facts.other_insured || v.crash !== true || v.other_vehicle_known !== true || v.other_insured !== undefined || (now && now.by !== "guide")) return;
+    await this.note([{ detail: "other_insured", said }], "guide");
+  }
   heard(text) { this.seen.push(String(text).slice(0, 20000)); if (this.seen.length > 30) this.seen.shift(); }
 
   // ------------------------------------------------ policies and hospitals (India)

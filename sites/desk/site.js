@@ -52,6 +52,9 @@ export class AssistantMount {
       booted.engine.trace.addEventListener("event", ({ detail: e }) => {
         if (e.kind === "agent_result" && e.origin && e.origin !== location.host) {
           desk.heard(e.text);
+          if (e.network === "palash_vehicle_desk") {
+            desk.officeSaid(e.text);
+          }
         }
       });
       AssistantMount.defaultReview = booted.engine.onActionConfirm;
