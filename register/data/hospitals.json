@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "insurers": {
   "acko-general-insurance": {
    "name": "Acko General Insurance",
@@ -155,22 +155,21 @@
    "full": "The New India Assurance Company Limited",
    "website": "https://www.newindia.co.in/",
    "list": "https://www.newindia.co.in/hospitals-list",
-   "words": "",
-   "why": "the site was too slow"
+   "words": ""
   },
   "niva-bupa-health-insurance": {
    "name": "Niva Bupa Health Insurance",
    "full": "Niva Bupa Health Insurance Co Ltd.",
    "website": "https://www.nivabupa.com/",
    "list": null,
-   "why": "the site did not answer"
+   "why": "no hospital list linked from the home page"
   },
   "oriental-insurance": {
    "name": "Oriental Insurance",
    "full": "The Oriental Insurance Company Limited",
    "website": "https://www.orientalinsurance.org.in/",
    "list": null,
-   "why": "the site did not answer"
+   "why": "no hospital list linked from the home page"
   },
   "prudential-hcl-health-insurance": {
    "name": "Prudential HCL Health Insurance",
@@ -239,8 +238,8 @@
    "name": "Zuno General Insurance",
    "full": "Zuno General Insurance Ltd",
    "website": "https://www.hizuno.com/",
-   "list": null,
-   "why": "the site asks programs not to read it"
+   "list": "https://www.hizuno.com/cashless-hospital-network",
+   "words": "Hospital network"
   },
   "zurich-kotak-general-insurance": {
    "name": "Zurich Kotak General Insurance",

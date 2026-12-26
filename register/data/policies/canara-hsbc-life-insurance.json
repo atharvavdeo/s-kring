@@ -142,7 +142,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-09",
    "summary": "This is an accidental benefit rider attached to a base life policy, with Accidental Death Benefit and Accidental Total & Permanent Disability options. It pays 100% of the chosen rider sum assured for covered accidental death or ATPD while in force, and the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136A018V01",
@@ -269,7 +269,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-10",
    "summary": "This is a critical illness benefit rider that pays 100% of CI Sum Assured on first diagnosis of a covered critical illness after the survival period. It has a 90 day waiting period, a 30 day survival period and no survival or maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136B017V01",
@@ -394,7 +394,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Canara HSBC Life Insurance Group Critical Illness Rider is a non-linked non-participating group health rider that pays 100% of CI Sum Assured on first diagnosis of a covered critical illness after the waiting period and survival period. The sales brochure lists Classic, Advantage and Advanced options covering 10, 20 and 40 critical illnesses, with entry age 18 years to 69 years and maximum maturity age 70 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136G033V01",
@@ -568,7 +568,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-05-04",
    "summary": "The policy provides one year life insurance cover to insured members, renewable year to year. It pays a fixed death benefit of INR 2,00,000 and has no survival or maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136L085V04",
@@ -772,7 +772,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-11-10",
    "summary": "Canara HSBC Life Insurance Wealth Edge is a unit-linked individual savings life insurance plan with Invest Plus, Premium Plus and Life Plus options. It has a 5-year lock-in period, 30-day free-look period, and 11 selectable unit-linked fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136L088V02",
@@ -956,7 +956,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-10",
    "summary": "Canara HSBC Life Insurance Alpha Wealth is a unit linked individual savings life insurance plan with Alpha Invest Plus, Alpha Premium Plus and Alpha Life Plus variants. It has a 5-year lock-in period, a 30-day free-look period and life cover with investment fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136L089V02",
@@ -1127,7 +1127,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-22",
    "summary": "Canara HSBC Life Insurance Promise4Growth is a unit linked individual savings life insurance plan with Promise4Wealth, Promise4Care and Promise4Life plan options. It has a 5 year lock-in period, nil premium allocation and policy administration charges, and fund switches are free of charge.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136L092V02",
@@ -1327,7 +1327,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-11-10",
    "summary": "Canara HSBC Life Insurance SecureInvest is a non-participating unit linked individual life insurance savings plan with SecureInvest Choice and SecureInvest Forever options. It has a 5 year lock-in, a 30 day free-look period, death benefit based on the higher of specified amounts, and maturity benefit as fund value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136L093V01",
@@ -1483,7 +1483,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-04-04",
    "summary": "Canara HSBC Life Insurance Promise4Growth Plus is a unit linked individual savings life insurance plan with Promise4Wealth Plus, Promise4Care Plus and Promise4Life Plus options. It has a 5-year lock-in, nil premium allocation and policy administration charges, and death benefits that vary by plan option.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136L094V01",
@@ -1671,7 +1671,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-08",
    "summary": "Canara HSBC Life Insurance EZ Pension is a non-participating unit linked individual pension plan with a 5-year lock-in period and fund options including Pension Debt Fund and Pension Nifty Alpha 50 Index Fund. The in-force death benefit is the higher of fund value or 105% of premiums paid, the vesting benefit is fund value, and the premium allocation charge is nil.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136L095V01",
@@ -1850,7 +1850,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Canara HSBC Life Insurance Legacy Builder is a Unit Linked Individual Pension Plan with a 5-year lock-in and no policy loans. On death while the policy is in force it pays the higher of fund value including top-up fund value and 105% of premiums paid, and on vesting it pays fund value including top-up fund value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136L096V01",
@@ -2009,7 +2009,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Canara HSBC Life Insurance Promise4Wealth is a unit linked individual savings life insurance plan with Maximiser, Shield and LongLife options. It has a 5 year lock-in period, no premium allocation charge, and death benefits that differ by plan option.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N006V02",
@@ -2194,7 +2194,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "This is a Non-Linked, Non-Par, Life/Pension Group Savings Insurance Plan with DB Scheme or DC Scheme. The policy has no defined policy term, no exclusions, no loan, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N022V03",
@@ -2367,7 +2367,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Canara HSBC Life Insurance Sampoorna Kavach Plan is a group non-linked non-participating micro insurance term plan with a one-year renewable term. It pays the Sum Assured on death during in-force cover and has no maturity, surrender, paid-up, policy loan or rider cover stated as applicable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N024V07",
@@ -2546,7 +2546,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-09",
    "summary": "Canara HSBC Life Insurance Group Secure is a group non-linked non-participating pure risk premium credit life insurance plan for borrowers. It pays the Sum Assured on death or, if opted, TPD, with level or reducing cover and no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N070V02",
@@ -2735,7 +2735,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-09",
    "summary": "Canara HSBC Life Insurance Group Term Edge Plan is a one-year renewable group term pure risk life insurance plan for Employer-Employee groups. The Master Policyholder can choose death only, death with terminal illness, or death with terminal illness and critical illness cover.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N071V11",
@@ -2927,7 +2927,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-13",
    "summary": "Canara HSBC Life Insurance Pension4life Plan is an individual non-linked non-par general annuity plan requiring a single payment. It offers seven annuity options including immediate, joint life, return of purchase price and deferred annuity, with no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N075V02",
@@ -3112,7 +3112,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-12",
    "summary": "Canara HSBC Life Insurance Saral Jeevan Bima is a non-linked non-participating individual pure risk premium life insurance plan with a lump sum death benefit. It has a 45-day waiting period, no maturity benefit, no riders, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N076V03",
@@ -3278,7 +3278,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-12",
    "summary": "Canara HSBC Life Insurance Saral Pension is a non-linked, non-participating single premium individual immediate annuity plan with whole life annuity payments. It offers single life and joint life annuity options with return of 100% of purchase price on death and no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N077V02",
@@ -3470,7 +3470,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-09",
    "summary": "Canara HSBC Life Insurance Group Advantage Term Plus is a non-linked non-participating renewable group term life insurance plan. It pays the Base Death Sum Assured on death during the member coverage term and offers optional in-built covers for terminal illness, critical illness, accidental death and accidental total and permanent disability.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N078V04",
@@ -3619,7 +3619,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a non-linked non-participating individual life insurance savings cum protection plan with Future Suraksha and Income Suraksha plan options. The free-look period is 30 days and the grace period is 30 days for yearly, half-yearly and quarterly modes and 15 days for monthly mode.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N080V02",
@@ -3831,7 +3831,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Canara HSBC Life Insurance iSelect Smart360 Term Plan is a non-linked non-participating individual pure risk premium life insurance plan with Life Secure, Life Secure with Income and Life Secure with Return of Premium plan options. It offers death benefit payout as lump sum or monthly instalments over 60 months, with optional in-built covers including accidental death, accidental total and permanent disability, terminal illness, child care benefit and block your premium.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N081V08",
@@ -4015,7 +4015,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Canara HSBC Life iSelect Guaranteed Future is a non-linked non-participating individual savings life insurance plan with plan options iAchieve, Flexi iAchieve, iAssure, Flexi iAssure and Easy iAchieve. It provides life cover with guaranteed maturity benefits or guaranteed income depending on the option, and Payor Premium Protection Cover is available under iAchieve and iAssure.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N082V02",
@@ -4200,7 +4200,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-09",
    "summary": "Canara HSBC Life Insurance Group Asset Secure is a non-linked non-participating group pure risk premium credit life insurance plan for borrowers. It offers level or reducing loan-linked cover, 12 coverage options, no maturity benefit, and a 30 days free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N084V05",
@@ -4348,7 +4348,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Guaranteed Fortune Plan is a non-linked, non-participating individual life insurance savings plan with Guaranteed Savings and Guaranteed Cash Back options. Death claims are promised within 15 days from intimation, or 45 days if investigation is required.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N086V03",
@@ -4544,7 +4544,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-06",
    "summary": "Canara HSBC Life Insurance Smart Guaranteed Pension is a non-linked non-par individual deferred annuity plan with single-life and joint-life annuity options. It has no maturity benefit, a 30-day free-look period, and annuity payouts after a deferment period chosen as PPT, PPT+3 or PPT+5 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N087V03",
@@ -4747,7 +4747,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Canara HSBC Life Insurance Young Term Plan is a non-linked, non-participating individual pure risk life insurance plan with Life Secure and Life Secure with Return of Premium plan options. It offers level or increasing cover, death payout as lump sum or monthly income options, and optional in-built covers including accidental death, accidental total and permanent disability, terminal illness, child care and Block Your Premium.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N090V01",
@@ -4930,7 +4930,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-13",
    "summary": "Canara HSBC Life Insurance Group Secure Plus is a group, non-linked, non-participating pure risk premium credit life plan for borrowers, with level or reducing cover linked to the loan and an Initial Sum Assured capped at 120% of the initial or outstanding loan amount. It has no maturity benefit, allows single or limited premium payment, and provides a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N091V01",
@@ -5118,7 +5118,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-17",
    "summary": "Canara HSBC Life Insurance Promise2Protect is a non-linked, non-participating, individual pure risk premium life insurance plan with Life Secure and Life Secure with Return of Premium options. It offers death benefit payout as lump sum or instalments, a 30-day free-look period, and a 30-day grace period, reduced to 15 days for monthly premium mode.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N097V04",
@@ -5296,7 +5296,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-07",
    "summary": "Canara HSBC Life Insurance Guaranteed Assured INcome is a non-linked non-participating individual life insurance savings cum protection plan with Short Term Income, Long Term Income and Early Income plan options. It pays Sum Assured on Death during the policy term, survival income as per the chosen plan option, and a Final Benefit equal to 100% of Total Premiums Payable at maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N098V03",
@@ -5472,7 +5472,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-20",
    "summary": "Canara HSBC Life Insurance iSelect Guaranteed Future Plus is a non-linked, non-participating individual savings life insurance plan with four plan options: Endowment, Regular Income, Early Income, and Long Term Income with Return of Premium. It offers guaranteed additions or guaranteed income depending on the option, a 30-day free-look period, and optional Payor Premium Protection Cover or Accidental Death Benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N098V06",
@@ -5659,7 +5659,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "iSelect Guaranteed Future Plus is a non-linked non-participating individual savings life insurance plan with Endowment, Regular Income, Early Income and Long Term Income with Return of Premium options. It provides death cover based on Sum Assured on Death, guaranteed maturity or income benefits by option, and optional Payor Premium Protection Cover or Accidental Death Benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N099V01",
@@ -5824,7 +5824,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Canara HSBC Life Insurance Promise2Secure is a non-linked, non-participating individual pure risk premium life insurance plan with Life Secure and Life Secure with Return of Premium options. The base minimum sum assured is ₹ 25 Lakhs under Life Secure and ₹ 15 Lakhs under Life Secure with Return of Premium, and the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N119V01",
@@ -5996,7 +5996,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-14",
    "summary": "Canara HSBC Life Insurance Promise4Future is a non-linked participating individual savings life insurance plan with Savings4Future and Income4Future options. It has limited premium payment terms of 7, 10 or 12 years, a 30-day free-look period and grace periods of 15 days for monthly mode and 30 days for other modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N120V01",
@@ -6163,7 +6163,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Canara HSBC Life Insurance Promise4Life is a non-linked participating individual life insurance savings plan with Forever Income, Century Milestone and Assured Term Income options. Sum Assured is 11 times the Annualized Premium, with a 30-day free-look period and grace periods of 15 days for monthly mode and 30 days for other premium modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "136N121V01",
@@ -6335,7 +6335,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Canara HSBC Life Insurance IncomeNow is a non-linked, non-participating individual life insurance savings cum protection plan with Early Income and Step-up Income plan options. It pays guaranteed income from the first policy year and a lump sum maturity benefit, with death benefit as the higher of Sum Assured on Death or prevailing surrender value plus Savings Wallet balance if any.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "2026L002V01",
@@ -6406,7 +6406,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Canara HSBC Life Insurance Global Wealth Plan is an individual unit-linked life insurance cum savings plan with Wealth, Wealth Plus and Wealth Forever options. It covers death and maturity benefits, with surrender payable as Fund Value less applicable Discontinuance Charges and suicide within twelve (12) months as the stated exclusion.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   }
  ]
 }

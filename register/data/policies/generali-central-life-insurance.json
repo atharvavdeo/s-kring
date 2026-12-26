@@ -144,7 +144,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-20",
    "summary": "This is a life insurance accidental death benefit rider attached to a base policy and pays the Rider Sum Assured for accidental death during the rider term, including death within 180 days of the accident. It has ROP and without ROP options, with return of total premiums paid at maturity under ROP if no rider claim was made and no maturity benefit without ROP.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133A055V01",
@@ -272,7 +272,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-20",
    "summary": "This is a linked life insurance rider with ROP option and without ROP option variants. The rider has a 15-day grace period for monthly premiums and 30 days in all other cases.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133A057V01",
@@ -407,7 +407,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a linked critical illness rider with 10 CI, 30 CI and 60 CI options that pays the Rider Sum Assured on diagnosis of a covered critical illness after 30 days survival. It has a 90-day waiting period, no maturity benefit and a grace period of 15 days for monthly premium payments and 30 days in other cases.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133A059V01",
@@ -555,7 +555,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-09",
    "summary": "Generali Central Linked Term Rider is a linked life term rider attached to a base policy that pays the Rider Sum Assured on death during the rider term if due premiums are paid. It offers lump sum, income or combination payout options and an optional ROP option that returns total premiums paid at maturity if no rider claim is made.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133B008V03",
@@ -817,7 +817,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-20",
    "summary": "This is a non-linked accidental death benefit rider that pays the Rider Sum Assured for accidental death within 180 days, with payout as lump sum, income or both. It has ROP and without ROP options, a 30-day grace period except 15 days for monthly premium, and no maturity benefit without ROP.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133B056V01",
@@ -942,7 +942,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-20",
    "summary": "This is a non-linked accidental total and permanent disability rider that pays the Rider Sum Assured if qualifying disability persists for at least 180 days. It is available with ROP or without ROP; the without ROP option has no maturity benefit, while ROP returns Total Premiums Paid on maturity if no rider claim was made.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133B058V01",
@@ -1432,7 +1432,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "Generali Central Bima Advantage Plus is an individual, unit-linked, non-participating life insurance plan with death benefit equal to the higher of sum assured less deductible partial withdrawals, fund value, or 105% of total premiums paid less deductible partial withdrawals. It has a 5-year lock-in period, 9 investment funds, and policy loans are not allowed.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133L050V04",
@@ -1624,7 +1624,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-21",
    "summary": "Generali Central Dhan Vridhi is an individual, unit-linked, non-participating life insurance plan with limited premium payment. It pays the fund value at maturity and, on death, the higher of sum assured less deductible partial withdrawals, fund value, or 105% of premiums paid less deductible partial withdrawals.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133L081V03",
@@ -1828,7 +1828,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-21",
    "summary": "Generali Central Big Dreams Plan is an individual non-participating unit linked life insurance plan with Option 1 Wealth Creation, Option 2 Retire Smart and Option 3 Dream Protect. It has a 5-year lock-in, no premium allocation charge, no policy administration charge, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133L102V01",
@@ -2186,7 +2186,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-29",
    "summary": "This is a group, non-linked, non-participating yearly renewable term insurance plan with a death benefit determined according to the Policy Schedule. It has no maturity benefit, surrender value, paid-up value or policy loan, and optional riders include accident, disability, critical illness and terminal illness riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N030V06",
@@ -2361,7 +2361,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-05",
    "summary": "Generali Central Care Plus is an individual, non-linked, non-participating pure risk premium life insurance plan with two options: Life Cover and Extra Life Cover. It has no maturity benefit, offers a 30-day free-look period, and the death benefit is the highest of 10 times annualized premium, 105% of premiums paid, or the sum assured.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N043V04",
@@ -2465,7 +2465,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-16",
    "summary": "Future Generali Group Superannuation Plan is a group, non-linked, participating savings pension insurance plan that is yearly renewable. It has no risk cover, benefits are paid as per the scheme rules, and the Master Policyholder has a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N044V04",
@@ -2603,7 +2603,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-16",
    "summary": "This is a yearly renewable group, non-linked, non-participating savings life plan for leave encashment with a flat Rs. 10,000 life cover per member. The master policyholder can return the policy within 30 days, surrender anytime with a 0.05% charge within the third annual renewal term, and the policy says no exclusion is applicable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N045V04",
@@ -2727,7 +2727,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-16",
    "summary": "Generali Central Group Gratuity Plan is a group, non-linked, non-participating savings life insurance plan with a yearly renewable term. It provides Rs. 10,000 life cover per member and no exclusions are applicable, with benefits paid as per scheme rules.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N054V05",
@@ -2892,7 +2892,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "Generali Central Assured Income Plan is an individual, non-linked, non-participating savings life insurance plan with policy and premium payment terms of 8 to 15 years. It pays death benefit as the highest of stated formulas and maturity either as instalments over a payout period equal to the policy term or as a lump sum.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N057V03",
@@ -3070,7 +3070,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "Generali Central Assured Education Plan is an individual, non-linked, non-participating savings life insurance plan with policy term 7 to 21 years and premium payment term same as policy term. On death during the policy term, it pays the Death Sum Assured, stops future premiums, pays an additional 5% of Sum Assured on death and each death anniversary during the policy term, and pays maturity benefits as per Option A, Option B or Option C.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N065V03",
@@ -3241,7 +3241,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-12",
    "summary": "Generali Central New Assure Plus is an individual non-linked participating savings life insurance plan with two death benefit payout options. It has policy terms from 10 to 30 years, entry age 3 years to 55 years, and a minimum sum assured of Rs. 1,00,000 with no stated maximum.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N066V03",
@@ -3417,7 +3417,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-10",
    "summary": "Generali Central Sampoorn Loan Suraksha is a group, non-linked, non-participating, pure risk premium credit life insurance plan. It is single-premium loan-linked cover with Option 1 death cover, Option 2 death or 6 critical illnesses, and Option 3 death or 19 critical illnesses.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N084V01",
@@ -3801,7 +3801,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Generali Central Lifetime Partner Plan is an individual non-linked participating savings life insurance plan with death, survival and maturity benefits. It offers Immediate Income and Deferred Income options, limited premium payment, guaranteed income during specified years and maturity at 2 times the Sum Assured plus Terminal Bonus if declared.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N088V05",
@@ -3992,7 +3992,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Generali Central Money Back Super Plan is an individual non-linked non-participating savings life insurance plan with death, survival and maturity benefits. It has Option 1 and Option 2 with Platinum, Gold and Silver categories, regular premiums, guaranteed additions from the end of the 8th policy year, and survival benefits from the 6th, 8th or 10th policy year by category.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N090V07",
@@ -4346,7 +4346,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "Generali Central Single Premium Anchor Plan is an individual, non-linked, non-participating savings life insurance plan with Wealth and Income options. It is a single premium policy with death benefit equal to the higher of 1.25 times the single premium and surrender value, and the Income option can pay survival benefits during the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N103V01",
@@ -4516,7 +4516,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a group, non-linked, non-participating single premium or one-year renewable term micro insurance plan with Level Cover and Reducing Cover options. It has no maturity benefit, no paid-up value, no policy loans and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N104V01",
@@ -4664,7 +4664,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Generali Central Group Traditional Guarantee Plan is a single premium, non-linked, non-participating group and yearly renewable traditional life insurance plan for superannuation and non-superannuation employee benefit schemes. Non-superannuation schemes have a Rs. 10,000 death benefit per eligible member, while superannuation tranches have an assured benefit of 1% p.a. on the policy account value at the start of the policy year.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-26"
   },
   {
    "uin": "133N105V01",
