@@ -6,6 +6,10 @@ Ready to paste, once you have checked it. Only `YOUTUBE` is still to fill in. Th
 
 **Tagline:** Tell it once what happened. See who may owe you, what to file and by when.
 
+## About the project
+
+The story for the form's large text box is in [docs/devpost-story.md](docs/devpost-story.md). Paste all of it. The points below are for any shorter box.
+
 ## Description
 
 After a death, a hospital stay or a road crash, families miss money because it sits with many institutions, each with its own form and last date. säkring lets you tell the story once, in your own language. It shows what you may be owed, the dates, the papers to gather, and letters ready to send. It covers India in depth, and parts of the USA and Canada.
@@ -42,6 +46,7 @@ After a death, a hospital stay or a road crash, families miss money because it s
 - Ten rules cover money stuck with a bank: failed UPI payments, fraud, property papers and gold after a loan, and wrong credit reports.
 - A finder for lost policies looks for insurance payments in a bank statement, on the device, and shows the free official searches.
 - You can search 4,327 Indian policies from 64 insurers, with the policy's own words and the last day to tell the insurer.
+- Compare 1,107 policies that are on sale in India by kind, budget, age and insurer. For cars it shows 23 insurers side by side, with the third-party price that the government sets.
 - A scout drafts rules for other countries from official sites. A person must approve each one.
 
 ### Quality of the idea
@@ -49,6 +54,10 @@ After a death, a hospital stay or a road crash, families miss money because it s
 Each institution's agent answers for itself, and one agent works for the family. That is what an open agentic web is for: the family no longer has to know whom to ask.
 
 **Limits:** general information, not legal advice. No lawyer has checked the rules. The insurer, bank and transport office are samples with invented records. Translations are by machine.
+
+## Built with (25 tags)
+
+javascript, html5, css3, node.js, python, agentic-web, neuro-san, hocon, deepseek, tokenrouter, indexeddb, web-crypto, web-speech-api, webgl, chrome-extension, tesseract.js, pdf.js, pdf-lib, scrapy, trafilatura, sqlite, sarvam-ai, sentry, vercel, claude-code
 
 ## Community tools used
 
@@ -90,18 +99,7 @@ Do not play music you do not own. Add English captions for any other language.
 
 ## Pictures to upload, in this order
 
-All are 2880 × 1920 or 3000 × 2000, taken from the live site. The people, cars and offices in them are invented.
-
-| File | Caption |
-|---|---|
-| [1-home.png](docs/images/entry/1-home.png) | Tell it once what happened. See who may owe you. |
-| [4-results.png](docs/images/entry/4-results.png) | What may be owed, the next date and how strong each claim looks |
-| [2-you-confirm.png](docs/images/entry/2-you-confirm.png) | The AI proposes facts. The person confirms them. |
-| [3-office-answers.png](docs/images/entry/3-office-answers.png) | The transport office's agent answers, and the page asks before it counts |
-| [5-one-claim.png](docs/images/entry/5-one-claim.png) | One claim: estimate, status, papers and what would help |
-| [6-letter.png](docs/images/entry/6-letter.png) | A letter ready to check and send |
-| [7-extension.png](docs/images/entry/7-extension.png) | The extension explains an insurer's page and fills its form. It never submits. The page and the panel are two captures placed side by side. |
-| [8-hindi.png](docs/images/entry/8-hindi.png) | The same case in Hindi, one of 11 Indian languages |
+Fifteen pictures of 3000 × 2000 (3:2), each under 2 MB, with the caption inside the picture. They are in [docs/images/devpost](docs/images/devpost), numbered in order. The people, cars, policies and offices in them are invented.
 
 ## Links
 
@@ -109,4 +107,5 @@ All are 2880 × 1920 or 3000 × 2000, taken from the live site. The people, cars
 - Landing page: https://sakring.vercel.app
 - Video: YOUTUBE
 - Code: https://github.com/atharvavdeo/s-kring
+- Sample insurer with its own agent: https://sakring-insurer.vercel.app
 - Cover picture: [devpost-thumbnail.png](docs/images/devpost-thumbnail.png)
