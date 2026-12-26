@@ -11,7 +11,7 @@ import { read, rupees } from "../engine/parse.js";
 import { show, todayInIndia, daysBetween } from "../engine/dates.js";
 import { FIRST_STEPS, HELPER, NOTE, PAPER_KINDS, noteText } from "./now.js";
 import { insuredIn, readStory } from "./story.js";
-import { KINDS, readShop, shop } from "./shop.js";
+import { KINDS, readShop, shop, SET_PRICE, EXTRAS } from "./shop.js";
 import { find, policyCard, insurerRecord } from "../register/lookup.mjs";
 
 const localToday = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
@@ -462,6 +462,7 @@ export class Desk {
     if (same) { for (const k of ["kind", "budget", "cover"]) ask[k] ??= was[k]; ask.special ||= was.special; if (!ask.ages.length) ask.ages = was.ages; if (!ask.insurers.length && !/\b(?:any|all|every|other) (?:insurers?|compan\w+)\b/i.test(text)) ask.insurers = was.insurers; }
     // "Tata" means one company for health and another for life, so the names are read again with the kind that is known.
     if (!said.kind && ask.kind && said.insurers.length) ask.insurers = readShop(`${text} ${KINDS[ask.kind].label}`, { insurers }).insurers;
+    if (ask.kind === "car" || ask.kind === "bike") { const now = said.kind === ask.kind ? said.vehicle : readShop(`${text} ${KINDS[ask.kind].label}`, { insurers }).vehicle, old = same ? was.vehicle || {} : {}; ask.vehicle = { size: now.size || old.size || null, part: now.part || old.part || null, extras: now.extras.length ? [...new Set([...(old.extras || []), ...now.extras])] : old.extras || [], brand_new: now.brand_new || !!old.brand_new }; }
     ask.kind ??= "health"; const plain = text.trim(); if (same && !ask.ages.length && /^\d{1,2}(?:\s*(?:,|and|&)\s*\d{1,2})*$/.test(plain)) ask.ages = plain.match(/\d+/g).map(Number);
     const found = shop(ask, { rows: data.policies, insurers });
     this.shopping = { ask, ...found, list: found.list.map(p => ({ ...p, company: insurers[p.insurer]?.short || p.insurer, website: insurers[p.insurer]?.website || null, record: insurerRecord(insurers, p.insurer)?.settled || null })), credit: data.credit };
@@ -469,11 +470,17 @@ export class Desk {
     return this.shopBrief();
   }
   shopBrief() {
-    const s = this.shopping; if (!s) return no("Nothing was compared yet."); const { ask } = s;
+    const s = this.shopping; if (!s) return no("Nothing was compared yet."); const { ask } = s; if (s.motor) return this.motorBrief(s);
     const need = !ask.ages.length && ["health", "topup", "term", "critical"].includes(s.kind) ? "How old is each person who should be covered?" : !ask.cover && ["health", "topup", "term"].includes(s.kind) ? "How much cover do you want, such as 5 lakh or 10 lakh?" : null;
     return { ok: s.total > 0, ...(!s.total && { reason: "No policy on the regulator's list fits that. Try another insurer or kind." }), looked_for: { kind: s.label, ...(ask.ages.length && { ages: ask.ages }), ...(ask.budget && { budget_a_year: rupees(ask.budget) }), ...(ask.cover && { cover: rupees(ask.cover) }) }, how_many: s.total, with_a_known_price: s.priced,
-      policies: s.list.slice(0, 6).map(p => ({ name: p.name, insurer: p.company, product_number: p.uin, price: priceWords(p.price) || (p.charts && !s.ask.ages.length ? "The insurer publishes prices by age. Give the ages to see it." : "Not published in the papers we hold. Get a quote from the insurer."), ...(p.budget && { budget: { within: "Fits the budget", some: "Fits the budget in some cities only", over: "Over the budget" }[p.budget] }), ...(p.ped && { wait_for_an_illness_you_have_now: p.ped.say }), ...(p.copay && { your_share_of_bills: p.copay.say }), ...(p.room && { room: p.room.say }), ...(p.record && { insurer_settled_claims: `${p.record.value}% in ${p.record.year}` }) })),
+      policies: s.list.slice(0, 6).map(p => ({ name: p.name, insurer: p.company, product_number: p.uin, price: priceWords(p.price) || (p.charts && !s.ask.ages.length ? "The insurer publishes prices by age. Give the ages to see it." : p.table ? `The insurer publishes a price table, page ${p.table.page} of its paper. It is linked on the page.` : "Not published in the papers we hold. Get a quote from the insurer."), ...(p.budget && { budget: { within: "Fits the budget", some: "Fits the budget in some cities only", over: "Over the budget" }[p.budget] }), ...(p.ped && { wait_for_an_illness_you_have_now: p.ped.say }), ...(p.copay && { your_share_of_bills: p.copay.say }), ...(p.room && { room: p.room.say }), ...(p.record && { insurer_settled_claims: `${p.record.value}% in ${p.record.year}` }) })),
       ...(s.none.length && { nothing_found_from: s.none }), ...(need && { ask_next: need }), about_prices: "Prices come from the insurer's own chart and can have changed. The insurer's quote decides." };
+  }
+  motorBrief(s) {
+    const { ask, motor: m } = s, thing = s.kind === "car" ? "car" : "two-wheeler";
+    return { ok: s.total > 0, ...(!s.total && { reason: "No policy on the regulator's list fits that. Try another insurer." }), looked_for: { kind: s.label, cover: PARTS[m.part], ...(m.extras.length && { extras: m.extras }), ...(ask.budget && { budget_a_year: rupees(ask.budget) }) }, third_party_price: setWords(s.kind, m.set), how_many: m.policies, from_insurers: m.companies, with_a_known_price: 0,
+      policies: s.list.slice(0, ask.insurers.length ? 6 : 25).map(p => ask.insurers.length ? { name: p.name, insurer: p.company, product_number: p.uin, covers: PARTS[p.part], ...(p.addons && { extras_named: p.addons.say }), ...(p.cashless && { cashless_repair: p.cashless.say }), ...(p.excess && { you_pay_first: p.excess.say }), ...(p.record && { insurer_settled_claims_of_all_kinds: `${p.record.value}% in ${p.record.year}` }) } : { insurer: p.company, name: p.name, ...(m.extras.length && { has_extras: p.has.map(k => EXTRAS[k][0]) }), ...(p.record && { insurer_settled_claims_of_all_kinds: `${p.record.value}% in ${p.record.year}` }) }),
+      ...(s.none.length && { nothing_found_from: s.none }), ...(m.absent.length && { not_in_our_list: m.absent.map(a => a.name) }), ...(!m.set && { ask_next: `What size is the engine, such as 1197 cc? For an electric ${thing}, the motor's kW.` }), about_prices: `The government sets the third-party price, before tax. The price for damage to your own ${thing} depends on its model, age and city, so only the insurer's quote gives it.` };
   }
   policyBrief() {
     const p = this.policy; if (!p) return { policy: null };
@@ -512,6 +519,10 @@ export class Desk {
 }
 // Each piece is a line of its own, so that the page can translate it.
 export const pricePieces = p => [p.from === p.to ? `${rupees(p.from)} a year` : `${rupees(p.from)} to ${rupees(p.to)} a year, by city`, p.people > 1 ? `for ${rupees(p.cover)} of cover each` : `for ${rupees(p.cover)} of cover`, p.plan ? `${p.plan} version` : null, p.where ? `${p.where} only` : null].filter(Boolean);
+export const PARTS = Object.freeze({ full: "Third-party and own damage", third: "Third-party only", own: "Own damage only" });
+const sizes = (r, i, unit, all) => i === 0 ? `up to ${r[0]} ${unit}` : r[0] === Infinity ? `above ${all[i - 1][0]} ${unit}` : `${all[i - 1][0]} to ${r[0]} ${unit}`;
+export const setRows = kind => { const t = SET_PRICE[kind], rows = unit => t[unit === "kW" ? "kw" : "cc"].map((r, i, all) => ({ size: sizes(r, i, unit, all), year: rupees(r[1]), whole: rupees(r[2]) })); return { petrol: rows("cc"), electric: rows("kW"), years: t.years }; };
+export const setWords = (kind, set) => set ? `${rupees(set.year)} a year at every insurer, or ${rupees(set.whole)} for ${set.years} years on a new one` : `${setRows(kind).petrol.map(r => `${r.size}: ${r.year} a year`).join("; ")}. The same at every insurer`;
 export const priceWords = p => p ? pricePieces(p).join(", ") : null;
 export const GOVERNMENT_LISTS = Object.freeze([
   { name: "Ayushman Bharat (PM-JAY) hospital finder", url: "https://hospitals.pmjay.gov.in/", who: "For anyone with an Ayushman card, and everyone aged 70 or older. Helpline 14555." },

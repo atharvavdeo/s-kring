@@ -1,5 +1,6 @@
 // Draws the page from the desk, and passes what the person does back to it.
-import { Desk, EMERGENCY, GOVERNMENT_LISTS, ASK_HOSPITAL, PRIVATE, pricePieces } from "./desk.js";
+import { Desk, EMERGENCY, GOVERNMENT_LISTS, ASK_HOSPITAL, PRIVATE, pricePieces, PARTS, setRows } from "./desk.js";
+import { SET_PRICE, EXTRAS } from "./shop.js";
 import { NOTE } from "./now.js";
 import { PAGE_LANGUAGES, PageLanguage, say as inWords } from "./languages.js";
 import { Guide } from "./guide.js";
@@ -211,15 +212,29 @@ function drawPolicy() {
 // Pieces of one line, each in its own element, so that each is translated.
 const apart = pieces => pieces.flatMap((t, i) => [i ? ", " : "", make("span", { textContent: t })]).filter(Boolean);
 // New policies side by side. The order and every figure come from js/shop.js.
+function drawMotor(s) {
+  const { ask, motor: m } = s, t = setRows(s.kind), rate = r => make("li", {}, make("b", { textContent: `${r.year} a year` }), make("span", { textContent: r.size }), make("small", {}, `${r.whole} `, make("span", { textContent: t.years === 3 ? "for 3 years, if new" : "for 5 years, if new" })));
+  $("shop-status").replaceChildren(...apart([s.label, PARTS[m.part], ...m.extras, ask.budget ? `up to ${desk.money(ask.budget)} a year` : ""].filter(Boolean)), ". ", make("span", { textContent: s.total ? `${m.policies} policies from ${m.companies} insurers.` : "Nothing on the regulator's list fits that." }));
+  const only = m.set ? [...t.petrol, ...t.electric].filter(r => r.year === desk.money(m.set.year)) : t.petrol;
+  $("shop-rates").hidden = false; $("shop-rates").replaceChildren(make("h3", { textContent: "The third-party part costs the same everywhere" }), make("p", { textContent: "The law makes you buy it, and the government sets its price. These are before tax." }), make("ul", {}, ...only.map(rate)),
+    ...(m.set ? [] : [make("details", {}, make("summary", { textContent: "Electric" }), make("ul", {}, ...t.electric.map(rate)))]), make("p", { className: "note" }, "In force since 1 June 2022. Checked on 26 December 2026. ", link(SET_PRICE.url, "Read the rule"), ". ", make("span", { textContent: "Cover for damage to your own vehicle depends on its model, age and city. Only a quote gives that price." })));
+  const fact = (name, f) => f ? make("div", {}, make("dt", { textContent: name }), make("dd", {}, f.say, f.clause ? make("small", { textContent: `Clause ${f.clause}.` }) : null)) : null;
+  $("shop-list").replaceChildren(...s.list.map(p => make("li", { className: "tile" },
+    make("div", { className: "plan" }, make("b", { textContent: m.one_each ? p.company : p.name }), make("small", { textContent: m.one_each ? p.name : p.company }), ...p.has.map(k => make("span", { className: "fit", textContent: EXTRAS[k][0] }))),
+    make("p", { className: "price" }, make("b", { textContent: PARTS[p.part] }), m.one_each && p.count > 1 ? make("small", {}, button(`See all ${p.count} from this insurer`, () => { $("shop-text").value = `${s.label}, ${p.company}`; $("shop-form").requestSubmit(); }, "quiet")) : null),
+    make("dl", { className: "facts" }, ...[fact("Extras you can add", p.addons), fact("Repair without paying first", p.cashless), fact("You pay first on each claim", p.excess), fact("Cut for old parts", p.wear), fact("When they pay", p.pays), p.record ? fact("Claims of all kinds the insurer settled", { say: `${p.record.value}% in ${p.record.year}` }) : null].filter(Boolean)),
+    make("p", { className: "acts" }, button("See its terms", () => opens(p.uin), "quiet"), p.website ? link(p.website, "Insurer's site") : null))));
+  $("shop-note").replaceChildren(...(s.none.length ? [`Nothing of this kind from: ${s.none.join(", ")}. `] : []), ...(m.absent.length ? ["Not in the list we read, so ask them: ", ...m.absent.flatMap((a, i) => [i ? ", " : "", a.website ? link(a.website, a.name) : a.name]), ". "] : []), m.extras.length ? "Order: names the extras you asked for, then by name. " : "Order: by name. ", "It is not a recommendation. An AI read the policy papers, and a missing line means that we did not find it. Data: ", link(s.credit.url, s.credit.name), ".");
+}
 function drawShop() {
-  const s = desk.shopping; $("shop-list").replaceChildren(); $("shop-note").textContent = ""; if (!s) return void ($("shop-status").textContent = "");
+  const s = desk.shopping; $("shop-list").replaceChildren(); $("shop-rates").hidden = true; $("shop-note").textContent = ""; if (!s) return void ($("shop-status").textContent = ""); if (s.motor) return drawMotor(s);
   const { ask } = s, asked = [s.label, ask.ages.length > 1 ? `ages ${ask.ages.join(", ")}` : ask.ages.length ? `age ${ask.ages[0]}` : "", ask.budget ? `up to ${desk.money(ask.budget)} a year` : "", ask.cover ? `${desk.money(ask.cover)} of cover` : ""].filter(Boolean);
   $("shop-status").replaceChildren(...apart(asked), ". ", make("span", { textContent: s.total ? `${s.total} found, ${s.priced} with a published price.` : "Nothing on the regulator's list fits that." }));
   const fact = (name, f) => f ? make("div", {}, make("dt", { textContent: name }), make("dd", {}, f.say, f.clause ? make("small", { textContent: `Clause ${f.clause}.` }) : null)) : null;
   $("shop-list").replaceChildren(...s.list.map(p => make("li", { className: `tile ${p.budget || ""}` },
     make("div", { className: "plan" }, make("b", { textContent: p.name }), make("small", { textContent: p.company }), p.budget ? make("span", { className: "fit", textContent: { within: "Fits your budget", some: "Fits in some cities", over: "Over your budget" }[p.budget] }) : null),
-    make("p", { className: "price" }, make("b", {}, ...(p.price ? apart(pricePieces(p.price)) : [ask.ages.length || !p.charts ? "Price not published" : "Price by age"])), make("small", {}, p.price ? link(p.price.source, `Insurer's chart, page ${p.price.page}`) : ask.ages.length || !p.charts ? "Ask the insurer for a quote." : "Give the ages to see the price.")),
-    make("dl", { className: "facts" }, ...[fact("Waiting period for an illness you already have", p.ped), fact("Part of each bill that you pay", p.copay), fact("Room", p.room), fact("Waiting period at the start", p.initial), p.record ? fact("Claims the insurer settled", { say: `${p.record.value}% in ${p.record.year}` }) : null].filter(Boolean)),
+    make("p", { className: "price" }, make("b", {}, ...(p.price ? apart(pricePieces(p.price)) : [p.table ? "Price table published" : ask.ages.length || !p.charts ? "Price not published" : "Price by age"])), make("small", {}, p.price ? link(p.price.source, `Insurer's chart, page ${p.price.page}`) : p.table ? link(p.table.source, `Insurer's table, page ${p.table.page}`) : ask.ages.length || !p.charts ? "Ask the insurer for a quote." : "Give the ages to see the price.")),
+    make("dl", { className: "facts" }, ...[fact("Waiting period for an illness you already have", p.ped), fact("Part of each bill that you pay", p.copay), fact("Room", p.room), fact("Waiting period at the start", p.initial), fact("What it covers", p.covers), fact("Longest trip", p.trip), fact("Jobs", p.jobs), fact("How long it runs", p.years), fact("Money back at the end", p.returns), p.record ? fact("Claims the insurer settled", { say: `${p.record.value}% in ${p.record.year}` }) : null].filter(Boolean)),
     make("p", { className: "acts" }, button("See its terms", () => opens(p.uin), "quiet"), p.website ? link(p.website, "Insurer's site") : null))));
   $("shop-note").replaceChildren(...(s.none.length ? [`Nothing of this kind from: ${s.none.join(", ")}. `] : []), ask.cheapest ? "Order: lowest price first, then no price. " : "Order: fits the budget, has a price, shorter wait, then name. ", "It is not a recommendation. Prices are before discounts and extras, and can have changed: the insurer's quote decides. An AI read the policy papers. Data: ", link(s.credit.url, s.credit.name), ".");
 }
@@ -322,6 +337,7 @@ $("letter-sent").addEventListener("click", async () => { const r = await desk.ma
 $("letter-close").addEventListener("click", () => $("letter").close());
 
 // ---- policies, hospitals, lost money, record
+$("shop-kinds").replaceChildren(...["Health", "Car", "Two-wheeler", "Term life", "Personal accident", "Travel", "Critical illness", "Health top-up", "Daily hospital cash", "Home"].map(k => button(k, () => { $("shop-text").value = /cash$/.test(k) ? k : `${k} insurance`; $("shop-form").requestSubmit(); }, "quiet")));
 $("shop-form").addEventListener("submit", async event => {
   event.preventDefault(); const text = $("shop-text").value.trim(); if (!text) return void $("shop-text").focus(); $("shop-status").textContent = "Looking…";
   try { desk.shopping = null; await desk.shopFor(text); drawShop(); } catch { $("shop-status").textContent = "The list could not be loaded. Please try again."; }

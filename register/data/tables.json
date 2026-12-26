@@ -1,0 +1,34 @@
+{
+ "about": "Price tables of accident and hospital cash policies. Their shapes differ, so the page links to them and does not read a price from them.",
+ "seen": "2026-12-26",
+ "tables": {
+  "NICPAIP23177V012223": {
+   "source": "https://nationalinsurance.nic.co.in/sites/default/files/2026-04/Individual%20NWSP_Prospectus.pdf",
+   "page": 6
+  },
+  "NICPAIP23074V032223": {
+   "source": "https://nationalinsurance.nic.co.in/sites/default/files/2026-05/JPA_Prospectus%20%28Updated%29.pdf",
+   "page": 6
+  },
+  "NICPAIP23175V012223": {
+   "source": "https://nationalinsurance.nic.co.in/sites/default/files/2026-04/Individual%20NYWAP_Prospectus.pdf",
+   "page": 10
+  },
+  "NICPAIP24160V032324": {
+   "source": "https://nationalinsurance.nic.co.in/sites/default/files/2026-04/PA_Prospectus_Revised.pdf",
+   "page": 10
+  },
+  "SHAHLIP23079V062223": {
+   "source": "https://d28c6jni2fmamz.cloudfront.net/medi_classic_accident_insurance_prospectus_e33ca9cfd2.pdf",
+   "page": 8
+  },
+  "BAJHLIP23078V032223": {
+   "source": "https://www.bajajgeneralinsurance.com/download-documents/health-insurance/hospital-cash-daily-allowance/Hospitalcash_brochure.pdf",
+   "page": 6
+  },
+  "RSAHLIP08006V030708": {
+   "source": "https://www.royalsundaram.in/assets/forms-central/brochures/Smart_Cash_Plan_Brochure.pdf",
+   "page": 5
+  }
+ }
+}

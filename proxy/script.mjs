@@ -211,7 +211,9 @@ function babu(turn, { tr, tool }) {
   return tell(tr("I did not catch that."), question(s.next_question, tr).length ? question(s.next_question, tr) : found(s, tr));
 }
 // New policies side by side. It says what differs, and it does not choose.
-const compared = (r, tr) => r.ok === false ? [tr(r.reason)] : [tr("These are facts side by side, not advice. The full table is open on the page."),
+const compared = (r, tr) => r.ok === false ? [tr(r.reason)] : r.third_party_price ? [tr("These are facts side by side, not advice. The full table is open on the page."), `**${tr("Third-party part, price set by the government")}**: ${r.third_party_price}.`,
+  r.policies.some(p => p.product_number) ? r.policies.slice(0, 5).map((p, i) => `${i + 1}. **${p.name}**, ${p.insurer}\n   - ${tr(p.covers)}.${p.extras_named ? `\n   - ${tr("Extras you can add")}: ${p.extras_named}` : ""}`).join("\n") : `${tr("Insurers on the list:")} ${r.policies.map(p => p.insurer.replace(/ General Insurance$| Insurance$/, "")).join(", ")}.`,
+  r.not_in_our_list ? `${tr("Not in the list we read, so ask them:")} ${r.not_in_our_list.join(", ")}.` : "", tr(r.about_prices), r.ask_next ? tr(r.ask_next) : ""] : [tr("These are facts side by side, not advice. The full table is open on the page."),
   r.policies.slice(0, 4).map((p, i) => `${i + 1}. **${p.name}**, ${p.insurer}\n${[p.price, p.budget && `${tr(p.budget)}.`, p.wait_for_an_illness_you_have_now && `${tr("Waiting period for an illness you already have")}: ${p.wait_for_an_illness_you_have_now}`].filter(Boolean).map(x => `   - ${tr(sentence(x))}`).join("\n")}`).join("\n"),
   r.nothing_found_from ? `${tr("Nothing of this kind from:")} ${r.nothing_found_from.join(", ")}.` : "", r.with_a_known_price ? tr("Prices come from the insurer's own chart and can have changed. The insurer's quote decides.") : "", r.ask_next ? tr(r.ask_next) : ""];
 const start = tr => [tr("Tell me what happened in one or two sentences. For example: my father died in a road crash yesterday.")];

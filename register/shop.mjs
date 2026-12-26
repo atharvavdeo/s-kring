@@ -7,7 +7,8 @@ import { load } from "./update.mjs";
 import { createSource, CREDIT } from "./source.mjs";
 import { backed } from "./trust.mjs";
 
-const SOLD = ["health", "health-indemnity", "health-senior", "health-topup", "critical-illness", "disease-specific", "personal-accident", "term-life", "motor-car", "motor-two-wheeler", "travel"];
+const SOLD = ["health", "health-indemnity", "health-senior", "health-topup", "critical-illness", "disease-specific", "personal-accident", "term-life", "motor-car", "motor-two-wheeler", "travel", "home", "hospital-cash"];
+const TABLES = JSON.parse(readFileSync(new URL("./data/tables.json", import.meta.url))).tables;
 const PRICED = ["health", "health-indemnity", "health-senior"];
 // Not something one person can buy alone.
 const NOT_ALONE = /\b(?:group|riders?|add[- ]?ons?|waiver|booster|surroga\w*|oocyte|endorsement|micro|optional cover|opd care|employer|gramin)\b/i;
@@ -124,10 +125,13 @@ export function entryAge(say) {
   const small = /\b\d{1,3}\s*(?:days?|months?)/.test(t), up = [...t.matchAll(/(\d{1,3})\s*(?:years?|yrs?)/g)].map(m => +m[1]).filter(n => n <= 100); if (!none && !up.length) return null;
   const from = small ? 0 : Math.min(...years, ...up), to = none ? 120 : Math.max(...up); return Number.isFinite(from) && to >= 18 && from < to ? { from, to } : null;
 }
-const short = f => f && backed(f) && f.say.length <= 170 ? { say: f.say, ...(f.clause && { clause: f.clause }) } : null;
+const short = (f, most = 170) => f && backed(f) && f.say.length <= most && !/^(?:not applicable|na\b|n\/a|none)\W*$/i.test(f.say) ? { say: f.say, ...(f.clause && { clause: f.clause }) } : null;
+// What matters differs by kind: for a car it is the extras and the repair, for a trip it is the cover abroad.
+const TERMS = { motor: f => ({ covers: short(f.cover_types), addons: short(f.addons, 420), cashless: short(f.cashless_garages), excess: short(f.compulsory_deductible) || short(f.deductible), wear: short(f.depreciation), pays: short(f.claim_settlement_time) }), travel: f => ({ covers: short(f.medical_cover), trip: short(f.max_trip_days), ped: short(f.ped_cover), pays: short(f.claim_settlement_time) }), accident: f => ({ covers: short(f.accidental_death), jobs: short(f.occupation_classes), pays: short(f.claim_settlement_time) }), life: f => ({ covers: short(f.sum_assured), years: short(f.policy_term), returns: short(f.maturity_benefit) }) };
+const termsOf = p => (TERMS[/^motor/.test(p.category) ? "motor" : { travel: "travel", "personal-accident": "accident", "term-life": "life" }[p.category]] || (() => ({})))(p.facts || {});
 export function row(p, charts) {
-  const f = p.facts || {}, entry = f.eligibility_entry_age && backed(f.eligibility_entry_age) ? entryAge(f.eligibility_entry_age.say) : null, facts = { ped: short(f.ped_waiting), initial: short(f.initial_waiting), copay: short(f.copay), room: short(f.room_rent) };
-  return { uin: p.uin, name: p.name, insurer: p.insurer, category: p.category, read: p.read, ...(entry && { entry }), ...Object.fromEntries(Object.entries(facts).filter(([, v]) => v)), ...(charts?.length && { charts }) };
+  const f = p.facts || {}, entry = f.eligibility_entry_age && backed(f.eligibility_entry_age) ? entryAge(f.eligibility_entry_age.say) : null, facts = { ped: short(f.ped_waiting), initial: short(f.initial_waiting), copay: short(f.copay), room: short(f.room_rent), ...termsOf(p) };
+  return { uin: p.uin, name: p.name, insurer: p.insurer, category: p.category, read: p.read, ...(entry && { entry }), ...Object.fromEntries(Object.entries(facts).filter(([, v]) => v)), ...(charts?.length ? { charts } : TABLES[p.uin] && { table: TABLES[p.uin] }) };
 }
 // Some insurers print a policy's price list in the brochure of its rider. The table's own title then says which policy it is.
 const flat = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -135,7 +139,8 @@ export function owner(chart, printedIn, policies) {
   if (!NOT_ALONE.test(printedIn.name)) return printedIn.uin;
   const said = ` ${flat(chart.title)} `, hits = policies.filter(p => p.insurer === printedIn.insurer && flat(p.name).length > 9 && said.includes(` ${flat(p.name)} `)).sort((a, b) => b.name.length - a.name.length); return hits[0]?.uin || null;
 }
-export const forSale = policies => Object.values(policies).filter(p => !p.gone && SOLD.includes(p.category) && !NOT_ALONE.test(p.name));
+// "Package Policy with Add-ons" is a whole policy. "Package Policy Addon" is only the extras.
+export const forSale = policies => Object.values(policies).filter(p => !p.gone && SOLD.includes(p.category) && !NOT_ALONE.test(/^motor/.test(p.category) ? p.name.replace(/\bwith add[- ]?ons?\b/i, "") : p.name));
 
 // ---- asking for the charts
 const LOOKS = c => c?.text && (c.text.match(/^\s*(?:[^|\n]{0,24}\|\s*)?[^|\n]{0,18}\d[^|\n]{0,14}\|(?:\s*[\d,]{4,}\s*\|?){2,}\s*$/gm) || []).length >= 3;

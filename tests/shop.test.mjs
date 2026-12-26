@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
 import { ageOf, chartsOf, collect, entryAge, owner, readCharts, settle, shelf, sumOf } from "../register/shop.mjs";
-import { priceFor, readShop, shop } from "../sites/desk/js/shop.js";
+import { priceFor, readShop, shop, setPrice, partOf } from "../sites/desk/js/shop.js";
 import { Desk } from "../sites/desk/js/desk.js";
 import { wantsNew } from "../sites/desk/js/story.js";
 import { nextStep } from "../proxy/script.mjs";
@@ -103,4 +103,25 @@ test("the stand-in for the model compares too, and never picks", () => {
   const last = nextStep({ messages: [...ask, ...done("website_get_case", state, "a"), ...done("website_compare_new_policies", { ok: true, policies: [{ name: "Plan A", insurer: "Acko", price: "₹5,000 a year for ₹5,00,000 of cover", budget: "Fits the budget" }], with_a_known_price: 1, ask_next: "How old is each person who should be covered?" }, "b")], tools });
   assert.match(last.text, /Plan A[\s\S]*₹5,000[\s\S]*Fits the budget/); assert.match(last.text, /not advice/); assert.ok(!/\bbest\b/i.test(last.text));
   const more = nextStep({ messages: [{ role: "user", content: "34" }, ...done("website_get_case", { ...state, comparing_new_policies: true }, "a")], tools }); assert.equal(more.call.name, "website_compare_new_policies");
+});
+test("cars and two-wheelers: every insurer once, and the price that the government sets", async () => {
+  const load = async f => JSON.parse(readFileSync(new URL(`../sites/desk/data/${f}`, import.meta.url))), desk = new Desk({ today: "2026-12-26", load });
+  await desk.shopFor("car insurance"); const s = desk.shopping, names = s.list.map(p => p.insurer); assert.equal(new Set(names).size, names.length); assert.ok(names.length >= 23, `${names.length} insurers`);
+  for (const slug of ["zuno-general-insurance", "liberty-general-insurance", "generali-central-insurance", "new-india-assurance"]) assert.ok(names.includes(slug), slug);
+  assert.deepEqual(desk.shopBrief().not_in_our_list, ["Kshema General Insurance", "Shriram General Insurance"]); assert.ok(!s.list.some(p => /trade|warranty|^emergency/i.test(p.name)));
+  await desk.shopFor("1197 cc, with zero dep"); assert.equal(desk.shopping.kind, "car"); assert.match(desk.shopBrief().third_party_price, /₹3,416 a year/); assert.ok(desk.shopping.list[0].has.includes("wear")); assert.equal(desk.shopping.ask.budget, null);
+  await desk.shopFor("only acko"); assert.ok(desk.shopping.list.every(p => p.insurer === "acko-general-insurance")); assert.deepEqual(desk.shopping.ask.vehicle.size, { cc: 1197 });
+  assert.ok(!/\b(best|recommend|you should buy)\b/i.test(JSON.stringify(desk.shopBrief())));
+});
+test("the size of an engine is not a budget, and it tells a car from a bike", () => {
+  const f = read("my creta 1497cc, 12k a year"); assert.deepEqual([f.kind, f.vehicle.size, f.budget], ["car", { cc: 1497 }, 12000]); assert.equal(read("150 cc, third party only").kind, "bike"); assert.equal(read("मेरी कार का बीमा 1197 cc").kind, "car"); assert.equal(read("scooter 125cc insurance third party").vehicle.part, "third");
+});
+test("the set prices are the ones in the rules, at the edges too", () => {
+  for (const [kind, size, year, whole] of [["car", { cc: 1000 }, 2094, 6521], ["car", { cc: 1001 }, 3416, 10640], ["car", { cc: 1501 }, 7897, 24596], ["car", { kw: 30 }, 1780, 5543], ["car", { kw: 66 }, 6712, 20907], ["bike", { cc: 75 }, 538, 2901], ["bike", { cc: 350 }, 1366, 7365], ["bike", { cc: 351 }, 2804, 15117], ["bike", { kw: 7 }, 607, 3273]]) { const p = setPrice(kind, size); assert.deepEqual([p.year, p.whole], [year, whole]); }
+  assert.equal(partOf("Private Car Package Policy with Addons"), "full"); assert.equal(partOf("Stand-Alone Own Damage Private Car Policy"), "own"); assert.equal(partOf("Private Car Liability Only"), "third"); assert.equal(partOf("Bundled Auto Secure (1 Year term for Own Damage & 3 Years for Third Party)"), "full");
+});
+test("a published table that is not read is linked, never turned into a price", async () => {
+  const desk = new Desk({ today: "2026-12-26", load: async f => JSON.parse(readFileSync(new URL(`../sites/desk/data/${f}`, import.meta.url))) }); await desk.shopFor("accident cover");
+  const p = desk.shopping.list[0]; assert.match(p.table.source, /^https:/); assert.ok(p.table.page > 0); assert.equal(p.price, null); assert.match(desk.shopBrief().policies[0].price, /publishes a price table/);
+  assert.equal(read("home insurance").kind, "home"); assert.equal(read("daily hospital cash").kind, "cash"); assert.equal(read("stuck in hospital, health insurance").kind, "health");
 });

@@ -293,8 +293,10 @@ Open **Find lost policies** on the front page, or **Look up**, then **Lost polic
 - **What:** Say what you want in one line, such as "my budget is 12k, I am 34, only Tata AIG and Acko". You get the policies that fit, with waiting periods, your share of a bill and the price if the insurer publishes one. India only.
 - **How:** Plain code reads the ages, budget, cover and insurers from your words. Prices are read from the premium charts in insurers' own papers, and each links to its page. A chart that is damaged, or that is for a family, a top-up or two years, is left out. A daily job reads the charts again, a part at a time.
 - **Why:** Lists that rank policies are often paid for. This one shows its order and never says which to buy.
-- **Limits:** Few insurers publish a chart, so most policies say "Price not published". Acko publishes none that we found. Prices are before discounts and extras, and the insurer's quote decides.
-- **Where:** [`shop.js`](sites/desk/js/shop.js) (`readShop`, `priceFor`, `shop`), [`register/shop.mjs`](register/shop.mjs)
+- **Cars and two-wheelers:** One line for each insurer, 23 for cars and 22 for two-wheelers, with its extras, cashless repair, what you pay first and when it pays. Say the engine size to see the third-party price, which the government sets and which is the same everywhere. Say an extra, such as zero depreciation, and insurers whose papers name it come first.
+- **Other kinds:** Term life, accident, critical illness, travel, home, top-up and daily hospital cash. Seven accident and hospital cash policies publish a price table that we link to and do not read, because each has its own shape.
+- **Limits:** No insurer in our source publishes a price for damage to your own car: it depends on the model, age and city. Shriram and Kshema have no private car policy in that source, so the page says to ask them. For health, few insurers publish a chart, so most policies say "Price not published". Acko publishes none that we found. Prices are before discounts and extras, and the insurer's quote decides.
+- **Where:** [`shop.js`](sites/desk/js/shop.js) (`readShop`, `priceFor`, `setPrice`, `shop`), [`register/shop.mjs`](register/shop.mjs)
 
 ### Hospitals
 

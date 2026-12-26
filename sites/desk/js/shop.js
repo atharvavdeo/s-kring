@@ -12,9 +12,12 @@ export const KINDS = Object.freeze({
   term: { label: "Term life insurance", in: ["term-life"], by: ["life"] },
   car: { label: "Car insurance", in: ["motor-car"], by: ["general"] },
   bike: { label: "Two-wheeler insurance", in: ["motor-two-wheeler"], by: ["general"] },
+  home: { label: "Home insurance", in: ["home"], by: ["general"] },
+  cash: { label: "Daily hospital cash", in: ["hospital-cash"], by: ["general", "health"] },
   travel: { label: "Travel insurance", in: ["travel"], by: ["general", "health"] },
 });
 const KIND_WORDS = [
+  ["cash", /\b(?:daily (?:hospital )?cash|hospital (?:daily )?cash)\b/], ["home", /\b(?:home|house|householders?) (?:insurance|cover|policy|policies)\b/],
   ["topup", /\b(?:super )?top[- ]?ups?\b/], ["critical", /\b(?:critical illness|cancer (?:cover|insurance|policy|plan)|heart (?:cover|insurance|policy|plan))\b/], ["accident", /\b(?:personal )?accident(?:al)? (?:cover|insurance|policy|plan)s?\b/],
   ["term", /\bterm (?:life|plans?|insurance|cover|policy)\b|\b(?:life (?:insurance|cover|policy|plans?))\b|जीवन बीमा|टर्म/], ["bike", /\b(?:bikes?|two[- ]?wheelers?|scooters?|scooty|motorcycles?)\b|बाइक|स्कूटर/], ["car", /\b(?:cars?|motor|four[- ]?wheelers?)\b|कार\b|गाड़ी/], ["travel", /\btravel\b|यात्रा बीमा/], ["health", /\b(?:health|medical|mediclaim|hospital)\b|हेल्थ|स्वास्थ्य|मेडिकल/]];
 
@@ -38,13 +41,40 @@ const SPECIAL = /\b(?:specially[- ]abled|disab\w*|divyang\w*|swavlamban|hiv|aids
 // "Age 34" and "father 62 and mother 58" in Indian scripts, where a word boundary cannot be tested.
 const NATIVE_AGE = /(?:उम्र|उमर|आयु|वय|पिता|माता|माँ|मां|पत्नी|पति|बेटा|बेटी|বয়স|வயது|వయసు|వయస్సు|ઉંમર|ವಯಸ್ಸು|പ്രായം|ਉਮਰ|عمر|ବୟସ)[^\d,.]{0,10}?(\d{1,2})(?!\d|\s*(?:लाख|करोड़|हज़ार|हजार|महीन|दिन))((?:\s*(?:,|और|व|and)\s*\d{1,2}(?!\d|\s*(?:लाख|करोड़|हज़ार|हजार|महीन|दिन)))*)/g;
 // What was asked for, read from free words. Nothing is guessed: what was not said stays empty.
+// ---- cars and two-wheelers
+// The government sets the price of the third-party part, so it is the same at every insurer. Rules: G.S.R. 394(E) of 25 May 2022, Tables I, IV, V and VI.
+export const SET_PRICE = Object.freeze({
+  checked: "2026-12-26", since: "2022-06-01", name: "Motor Vehicles (Third Party Insurance Base Premium and Liability) Rules, 2022", url: "https://www.thc.nic.in/Central%20Governmental%20Rules/Motor%20Vehicles%20(Third%20Party%20Insurance%20Base%20Premium%20and%20Liablity)%20Rules,%202022.pdf",
+  car: { years: 3, cc: [[1000, 2094, 6521], [1500, 3416, 10640], [Infinity, 7897, 24596]], kw: [[30, 1780, 5543], [65, 2904, 9044], [Infinity, 6712, 20907]] },
+  bike: { years: 5, cc: [[75, 538, 2901], [150, 714, 3851], [350, 1366, 7365], [Infinity, 2804, 15117]], kw: [[3, 457, 2466], [7, 607, 3273], [16, 1161, 6260], [Infinity, 2383, 12849]] },
+});
+export function setPrice(kind, { cc, kw } = {}) { const t = SET_PRICE[kind], unit = kw ? "kw" : "cc", n = kw || cc; if (!t || !n) return null; const at = t[unit].findIndex(([top]) => n <= top), [top, year, whole] = t[unit][at]; return { year, whole, years: t.years, unit: unit === "kw" ? "kW" : "cc", from: at ? t[unit][at - 1][0] : 0, to: top }; }
+export const EXTRAS = Object.freeze({
+  wear: ["No cut for old parts (zero depreciation)", /\b(?:zero|nil|no|0) ?-?dep\w*|bumper to bumper|depreciation (?:cover|waiver|reimburse\w*|shield|protect\w*)|जीरो डेप/i], engine: ["Engine damage", /\bengine\b(?! ?(?:cc|capacity|size|of|is))/i], invoice: ["Full invoice price if the vehicle is lost", /\binvoice\b|\brti\b/i], road: ["Help on the road", /road ?-?side|\brsa\b|breakdown|spot assistance|emergency assistance/i],
+  bonus: ["Keep the no-claim bonus", /\bncb\b|no[- ]claim bonus/i], small: ["Oil, nuts and other consumables", /consumable/i], tyre: ["Tyres", /\bty(?:re|er)s?\b|\btires?\b/i], keys: ["Lost keys", /\bkeys?\b/i],
+});
+const MODELS = { car: /\b(?:creta|swift|baleno|nexon|alto|wagon ?r|brezza|dzire|ertiga|i10|i20|innova|fortuner|scorpio|thar|xuv\w*|seltos|sonet|tiago|kwid|verna)\b|कार|गाड़ी|গাড়ি|கார்|కారు|કાર|ಕಾರ|കാർ|ਕਾਰ/, bike: /\b(?:activa|splendor|pulsar|jupiter|access 125|apache|bullet|classic 350|shine|unicorn|ntorq|ather|chetak)\b/ };
+const NEW_CAR = /\b(?:brand[- ]new|just bought|buying a (?:new )?(?:car|bike|scooter)|new (?:car|bike|scooter) (?:i|we) )/;
+function readVehicle(t) {
+  const cc = t.match(/(?<![\d.,])(\d{2,4}|\d,\d{3})\s*-?(?:cc|c\.c\.|cubic)(?![a-z])/), l = t.match(/(?<![\d.,])([0-6]\.\d)\s*-?(?:litres?|liters?|ltr|l)(?![a-z])/), kw = t.match(/(?<![\d.,])(\d{1,3}(?:\.\d+)?)\s*-?kw(?!h)/);
+  const own = /\b(?:own|self) damage\b|\bsaod\b/.test(t), third = /\b(?:third|3rd)[- ]?party\b|\b(?:liability|act|tp) only\b/.test(t) && !/\b(?:and|plus|with) (?:own|full)\b/.test(t), full = /\b(?:comprehensive|full (?:cover|insurance|policy)|first party|package policy|bumper to bumper)\b/.test(t);
+  return { size: kw ? { kw: +kw[1] } : cc ? { cc: +cc[1].replace(",", "") } : l ? { cc: Math.round(l[1] * 1000) - 1 } : null, said: [cc, l, kw].filter(Boolean).map(m => m[0]), part: full ? "full" : own ? "own" : third ? "third" : null, extras: Object.keys(EXTRAS).filter(k => EXTRAS[k][1].test(t)), brand_new: NEW_CAR.test(t) };
+}
+// What a policy's name says that it covers.
+const NOT_FOR_OWNERS = /\b(?:motor )?trade\b|road (?:risk|transit)|extended warranty|^emergency medical/i;
+export const partOf = name => /third[- ]party/i.test(name) && /own damage/i.test(name) || /bundled/i.test(name) ? "full" : /\bown[- ]damage\b|\bsaod\b|\bstand[- ]?alone (?:motor )?od\b|\bod\b/i.test(name) ? "own" : /liability|third[- ]party|\bact\b(?! & compre)|motor cycle \/ scooter b\b/i.test(name) && !/bundled|package|compre|years? own damage/i.test(name) ? "third" : "full";
+export const isLong = name => /bundled|long[- ]?term|\blt\b|multi[- ]?year|\b[2-5][- ]?years?\b/i.test(name);
+
 export function readShop(text, { insurers } = {}) {
   const t = low(text), out = { insurers: [], kind: null, ages: [], budget: null, cover: null, cheapest: /\b(?:cheap(?:er|est)?|lowest|least expensive|sasta|sabse sasta)\b|सस्त/.test(t), special: SPECIAL.test(t) };
-  out.kind = KIND_WORDS.find(([, re]) => re.test(t))?.[0] || null;
-  let rest = t;
-  for (const m of t.matchAll(MONEY)) {
+  out.kind = KIND_WORDS.find(([, re]) => re.test(t))?.[0] || null; const seen = readVehicle(t);
+  // "My Creta, 1497 cc" is a car, though the word car is never said.
+  if (!out.kind) out.kind = MODELS.bike.test(t) || seen.size?.cc <= 350 || seen.size?.kw <= 11 ? "bike" : MODELS.car.test(t) || seen.size || seen.part === "own" || seen.extras.includes("wear") ? "car" : null;
+  const vehicle = seen; if (out.kind === "car" || out.kind === "bike") out.vehicle = vehicle;
+  let rest = t; for (const s of vehicle.said) rest = rest.replace(s, " # ");
+  const paid = rest; for (const m of paid.matchAll(MONEY)) {
     const unit = (m[3] || "").toLowerCase(), n = Math.round(Number(m[2].replace(/,/g, "")) * (UNIT[unit] || 1)); if (!m[1] && !unit && n < 1000) continue;
-    const before = t.slice(Math.max(0, m.index - 28), m.index), after = t.slice(m.index + m[0].length, m.index + m[0].length + 22), near = `${before} ${after}`;
+    const before = paid.slice(Math.max(0, m.index - 28), m.index), after = paid.slice(m.index + m[0].length, m.index + m[0].length + 22), near = `${before} ${after}`;
     if (!m[1] && !unit && /^(?:19|20)\d\d$/.test(m[2]) && !SPEND.test(near)) continue;
     const spend = SPEND.test(before) || /^\s*(?:rupees |rs |₹|रुपये |rupaye )?(?:is my |budge|a year|per year|yearly|annual|a month|per month|monthly|p\.?a|का बजट|सालाना)/.test(after), cover = COVER.test(after) || /\b(?:cover(?:age)?|sum insured|sum assured)(?: of| is| for)? $/.test(before);
     if (n >= 1e5 && (cover || !spend) && !/\bbudge[td]\b[^,.]*$/.test(before)) out.cover ??= n;
@@ -93,7 +123,20 @@ function newest(rows) {
   const by = new Map(); for (const r of rows) { const k = `${r.insurer}|${low(r.name)}`, was = by.get(k), [y, v] = filed(r.uin), [wy, wv] = was ? filed(was.uin) : [-1, -1]; if (!was || y > wy || (y === wy && v > wv)) by.set(k, r); }
   return [...by.values()];
 }
+// Cars and two-wheelers: one line for each insurer, so that all of them can be seen. With one or two insurers named, all of their policies.
+function shopMotor(kind, ask, { rows, insurers }) {
+  const v = ask.vehicle || {}, set = setPrice(kind, v.size || {}), want = v.extras || [], part = v.part || "full", few = ask.insurers.length > 0 && ask.insurers.length < 3;
+  const all = newest(rows).filter(r => KINDS[kind].in.includes(r.category) && !NOT_FOR_OWNERS.test(r.name)).map(r => ({ ...r, part: partOf(r.name), long: isLong(r.name) }));
+  const sold = [...new Set(all.map(r => r.insurer))], from = all.filter(r => !ask.insurers.length || ask.insurers.includes(r.insurer)), only = from.filter(r => r.part === part), mine = v.part && only.length ? only : from, fits = mine.filter(r => r.part === part && (part !== "third" || r.long === !!v.brand_new));
+  const has = r => want.filter(k => EXTRAS[k][1].test(r.addons?.say || "")), told = r => ["covers", "addons", "cashless", "excess", "wear", "pays"].filter(k => r[k]).length;
+  const better = (a, b) => (a.part === part ? 0 : 1) - (b.part === part ? 0 : 1) || has(b).length - has(a).length || (a.long === !!v.brand_new ? 0 : 1) - (b.long === !!v.brand_new ? 0 : 1) || told(b) - told(a) || a.name.length - b.name.length;
+  const show = r => ({ ...r, has: has(r), count: mine.filter(x => x.insurer === r.insurer).length, price: null, budget: set && ask.budget && set.year > ask.budget ? "over" : null, wait: null }), name = r => insurers[r.insurer]?.short || r.insurer;
+  const list = (few ? (v.part ? fits.length ? fits : mine : mine).sort(better) : [...new Set(mine.map(r => r.insurer))].map(s => mine.filter(r => r.insurer === s).sort(better)[0])).map(show).sort((a, b) => b.has.length - a.has.length || (few ? better(a, b) : 0) || name(a).localeCompare(name(b)));
+  const absent = Object.values(insurers).filter(i => ["shriram-general-insurance", "kshema-general-insurance"].includes(i.slug) && !sold.includes(i.slug) && (!ask.insurers.length || ask.insurers.includes(i.slug)));
+  return { kind, label: KINDS[kind].label, motor: { set, part, extras: want.map(k => EXTRAS[k][0]), one_each: !few, policies: mine.length, companies: new Set(mine.map(r => r.insurer)).size, absent: absent.map(i => ({ name: i.short, website: i.website })) }, total: list.length, too_old: 0, list: list.slice(0, 30), none: ask.insurers.filter(s => !sold.includes(s)).map(s => insurers[s]?.short || s), priced: 0 };
+}
 export function shop(ask, { rows, insurers, limit = 12 }) {
+  if (ask.kind === "car" || ask.kind === "bike") return shopMotor(ask.kind, ask, { rows, insurers });
   const kind = ask.kind || "health", types = KINDS[kind].in, adults = ask.ages.filter(a => a >= 18);
   const all = newest(rows).filter(r => types.includes(r.category) && (ask.special || !SPECIAL.test(r.name)) && (!ask.insurers.length || ask.insurers.includes(r.insurer)));
   const fits = r => { const e = r.entry; if (!ask.ages.length) return true; if (r.category === "health-senior" && !adults.some(a => a >= 50)) return false; return !e || ask.ages.every(a => a <= e.to) && (adults.length ? adults.every(a => a >= e.from) : true); };
@@ -105,7 +148,7 @@ export function shop(ask, { rows, insurers, limit = 12 }) {
   // Without ages there is no price yet, only a chart to read it from.
   const shown = p => ask.ages.length ? p.price : p.charts;
   const rank = p => ask.cheapest ? p.price ? 0 : 1 : p.budget === "within" ? 0 : p.budget === "some" ? 1 : p.budget === "over" ? 3 : 2;
-  list.sort((a, b) => rank(a) - rank(b) || (ask.cheapest && a.price && b.price ? a.price.from - b.price.from : 0) || (shown(a) ? 0 : 1) - (shown(b) ? 0 : 1) || (a.wait ?? 999) - (b.wait ?? 999) || a.name.localeCompare(b.name));
+  list.sort((a, b) => rank(a) - rank(b) || (ask.cheapest && a.price && b.price ? a.price.from - b.price.from : 0) || (shown(a) ? 0 : 1) - (shown(b) ? 0 : 1) || (a.table ? 0 : 1) - (b.table ? 0 : 1) || (a.wait ?? 999) - (b.wait ?? 999) || a.name.localeCompare(b.name));
   const found = [...new Set(all.map(r => r.insurer))], none = ask.insurers.filter(s => !found.includes(s));
   return { kind, label: KINDS[kind].label, total: list.length, too_old: all.length - list.length, list: list.slice(0, limit), none: none.map(s => insurers[s]?.short || s), priced: list.filter(shown).length };
 }

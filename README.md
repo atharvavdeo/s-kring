@@ -235,7 +235,7 @@ The short list. [FEATURES.md](FEATURES.md) explains how each one works, why, and
 | Sample case | One press shows how an office's answer turns a claim from "possible" to "likely" | No |
 | First steps after a crash | What to do now, an emergency call button and a private note of what happened | No |
 | Policy search | 4,327 Indian policies from 64 insurers, in the policy's own words | No |
-| Compare new policies | Say a budget, ages and insurers in one line. Shows the policies that fit, with prices from insurers' own published charts where there is one. It never says which to buy | No |
+| Compare new policies | Say a budget, ages and insurers in one line. Shows the policies that fit, with prices from insurers' own published charts where there is one. For cars and two-wheelers it lists every insurer in our source, the extras each names, and the third-party price that the government sets. It never says which to buy | No |
 | Hospital lists | Links to insurers' official lists and government finders. It never ranks hospitals | No |
 | Talk it through | Say or type what happened. A guide reads it back, asks one thing at a time and remembers your answers | No |
 | 12 page languages | English and 11 Indian languages, translated by machine and marked so | No |
