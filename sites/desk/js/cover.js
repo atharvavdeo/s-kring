@@ -6,17 +6,17 @@
 const LINE = "(?:\\s*[:\\-–.])*\\s*";
 export const KINDS = { health: "Health", motor: "Car or two-wheeler", life: "Life", accident: "Accident", other: "Other" };
 export const FIELDS = Object.freeze([
-  { id: "policy_no", type: "number", label: "Policy number", re: /(?:policy|certificate|cover ?note)(?:\s*\/\s*certificate)?\s*(?:schedule\s*)?(?:no|n0|number|num)\b\.?/i, ask: "the policy or certificate number" },
+  { id: "policy_no", type: "number", label: "Policy number", re: /(?:policy|certificate|cover ?note)(?:\s*\/\s*certificate)?\s*(?:schedule\s*)?(?:no|n0|number|num)\b\.?|पॉलिसी (?:संख्या|नंबर|क्रमांक)/i, ask: "the policy or certificate number" },
   { id: "insurer", type: "text", label: "Insurance company", ask: "the insurance company's name" },
   { id: "plan", type: "text", label: "Plan", re: /(?:product|plan|policy)\s*(?:name|type)\b|name of (?:the )?(?:product|plan)|^plan\b/i, ask: "the name of the product or plan" },
   { id: "uin", type: "uin", label: "Product number (UIN)", ask: "the product number, called UIN" },
-  { id: "holder", type: "name", label: "Policy holder", re: /(?:name of (?:the )?)?(?:policy\s*holder|proposer|(?:the )?insured(?! person| declared|'s declared)|owner)(?:'s)?(?:\s*name)?/i, ask: "the policy holder or proposer" },
-  { id: "insured", type: "name", label: "Person covered", re: /(?:name of (?:the )?)?(?:insured person|life (?:assured|insured)|member)(?:'s)?(?:\s*name)?/i, only: ["health", "life", "accident"], ask: "the person covered, if it is not the policy holder" },
-  { id: "sum", type: "money", label: "Sum insured", re: /(?:base |basic |total |annual )?sum\s*(?:insured|assured)|insured'?s? declared value|\bidv\b|death benefit|cover(?:age)? amount/i, ask: "the main sum insured or sum assured, not a bonus or a sub-limit. For a vehicle, the insured declared value (IDV)" },
+  { id: "holder", type: "name", label: "Policy holder", re: /(?:name of (?:the )?)?(?:policy\s*holder|पॉलिसीधारक|प्रस्तावक|proposer|(?:the )?(?<!sum )insured(?! person| declared|'s declared)|owner)(?:'s)?(?:\s*name)?/i, ask: "the policy holder or proposer" },
+  { id: "insured", type: "name", label: "Person covered", re: /(?:name of (?:the )?)?(?:insured persons?|life (?:assured|insured)|members?(?: covered| insured)?)(?:'s)?(?:\s*name)?/i, only: ["health", "life", "accident"], ask: "the person covered, if it is not the policy holder" },
+  { id: "sum", type: "money", label: "Sum insured", re: /(?:base |basic |total |annual )?sum\s*(?:insured|assured)|insured'?s? declared value|\bidv\b|death benefit|cover(?:age)? amount|बीमा राशि|बीमित राशि/i, ask: "the main sum insured or sum assured, not a bonus or a sub-limit. For a vehicle, the insured declared value (IDV)" },
   { id: "start", type: "date", label: "Starts", re: /(?:policy |risk |cover )?(?:start|commencement|inception)(?:\s*date)?|date of commencement|valid from|\bfrom\b/i, ask: "the first day of cover" },
   { id: "end", type: "date", label: "Ends", re: /(?:policy )?(?:expiry|expiration|end|maturity)(?:\s*date)?|valid (?:till|until|upto|up to|to)|date of (?:expiry|maturity)|\bto\b/i, ask: "the last day of cover" },
-  { id: "premium", type: "money", label: "Premium", re: /(?:total|gross|final|net|instal?ment)?\s*premium(?:\s*(?:paid|payable|amount|\(.{1,24}\)))*/i, ask: "the total premium with tax" },
-  { id: "nominee", type: "name", label: "Nominee", re: /(?:name of (?:the )?)?nominee(?:'s)?(?:\s*name)?/i, ask: "the nominee" },
+  { id: "premium", type: "money", label: "Premium", re: /(?:total|gross|final|net|instal?ment)?\s*premium(?:\s*(?:paid|payable|amount|\(.{1,24}\)))*|\byou(?:'ve| have)? paid\b|प्रीमियम/i, ask: "the total premium with tax" },
+  { id: "nominee", type: "name", label: "Nominee", re: /(?:name of (?:the )?)?nominee(?:'s)?(?:\s*name)?(?:\s*under section \d+\w*)?|नॉमिनी|नामिनी|नामांकित व्यक्ति/i, ask: "the nominee" },
   { id: "member_no", type: "number", label: "Member or card number", re: /(?:member|customer|client|health card|card|uhid)\s*(?:id|no|number)\b\.?/i, only: ["health"], ask: "the member ID or health card number" },
   { id: "vehicle", type: "vehicle", label: "Number plate", only: ["motor"], ask: "the vehicle registration number" },
   { id: "copay", type: "percent", label: "Your share of each bill (co-payment)", re: /co-?\s?pay(?:ment)?/i, only: ["health"], ask: "the co-payment percentage, if any" },
@@ -75,7 +75,7 @@ function numberIn(text) {
     const value = s.split(/([/\-. ])/).map(p => digitsIn(p) >= 2 ? mend(p) : p).join(""); if (digitsIn(value) >= 5 && !isDate(value) && !UIN.test(value)) return { value, doubt: value !== s };
   } return null;
 }
-const NOT_NAME = /^(?:name|age|date|dob|gender|sex|relation(?:ship)?|address|details?|policy|premium|amount|occupation|share|percentage|male|female|yes|no|na|nil|not applicable|email|mobile|phone|number|id|code|type|plan|spouse|self|son|daughter|father|mother|wife|husband|insured|nominee|appointee|schedule|period|signature|declared|value|person|persons|and|of|the|or)$/i;
+const NOT_NAME = /^(?:name|age|date|dob|gender|sex|relation(?:ship)?|address|details?|policy|premium|amount|occupation|share|percentage|male|female|yes|no|na|nil|not applicable|email|mobile|phone|number|id|code|type|plan|spouse|self|son|daughter|father|mother|wife|husband|insured|nominee|appointee|schedule|period|signature|members?|covers?|covered|under|section|declared|value|person|persons|and|of|the|or)$/i;
 function nameIn(text) {
   const t = String(text).replace(/^(?:mr|mrs|ms|miss|shri|smt|sri|dr|kum)\b\.?\s*/i, "").match(/^[\p{L}\p{M}][\p{L}\p{M}.' ]{2,60}/u)?.[0]?.trim(); if (!t) return null;
   const words = t.split(/\s+/), stop = words.findIndex(w => NOT_NAME.test(w.replace(/[.:]/g, ""))), keep = (stop < 0 ? words : words.slice(0, stop)).slice(0, 6).join(" "); return keep.replace(/[. ]/g, "").length >= 3 ? { value: keep } : null;
@@ -117,7 +117,7 @@ function search(rows, f, country, accept = () => true) {
 
 // ---- which insurer, checked against the regulator's list. Old names lead to the new company.
 const flat = s => String(s).normalize("NFKC").toLowerCase().replace(/&/g, " and ").replace(/[^\p{L}\p{N}\p{M}[\]%₹$]+/gu, " ").replace(/\s+/g, " ").trim();
-const OLD = { "reliance general": "indusind-general-insurance", "bajaj allianz general": "bajaj-general-insurance", "bajaj allianz life": "bajaj-life-insurance", "future generali india insurance": "generali-central-insurance", "future generali india life": "generali-central-life-insurance", "max life": "axis-max-life-insurance", "max bupa": "niva-bupa-health-insurance", "religare health": "care-health-insurance", "kotak mahindra general": "zurich-kotak-general-insurance", "icici prudential life": "icici-life-insurance", "edelweiss tokio life": "edelweiss-life-insurance", "edelweiss general": "zuno-general-insurance", "bharti axa life": "bharti-life-insurance", "reliance nippon life": "indusind-nippon-life-insurance", "star health": "star-health-and-allied-insurance", "life insurance corporation": "lic", "new india assurance": "new-india-assurance", "manipalcigna": "manipal-cigna-health-insurance", "tata aig": "tata-aig-general-insurance", "tata aia": "tata-aia-life-insurance", "sbi general": "sbi-general-insurance", "sbi life": "sbi-life-insurance", "hdfc ergo": "hdfc-ergo-general-insurance", "hdfc life": "hdfc-life-insurance", "iffco tokio": "iffco-tokio-general-insurance", "royal sundaram": "royal-sundaram-general-insurance", "go digit general": "go-digit-general-insurance", "go digit life": "go-digit-life-insurance", "icici lombard": "icici-lombard-general-insurance" };
+const OLD = { "reliance general": "indusind-general-insurance", "bajaj allianz general": "bajaj-general-insurance", "bajaj allianz life": "bajaj-life-insurance", "future generali india insurance": "generali-central-insurance", "future generali india life": "generali-central-life-insurance", "max life": "axis-max-life-insurance", "max bupa": "niva-bupa-health-insurance", "religare health": "care-health-insurance", "kotak mahindra general": "zurich-kotak-general-insurance", "icici prudential life": "icici-life-insurance", "edelweiss tokio life": "edelweiss-life-insurance", "edelweiss general": "zuno-general-insurance", "bharti axa life": "bharti-life-insurance", "reliance nippon life": "indusind-nippon-life-insurance", "star health": "star-health-and-allied-insurance", "life insurance corporation": "lic", "new india assurance": "new-india-assurance", "manipalcigna": "manipal-cigna-health-insurance", "acko": "acko-general-insurance", "acko life": "acko-life-insurance", "स्टार हेल्थ": "star-health-and-allied-insurance", "भारतीय जीवन बीमा निगम": "lic", "एलआईसी": "lic", "न्यू इंडिया": "new-india-assurance", "नेशनल इंश्योरेंस": "national-insurance", "ओरिएंटल इंश्योरेंस": "oriental-insurance", "यूनाइटेड इंडिया": "united-india-insurance", "एसबीआई लाइफ": "sbi-life-insurance", "एसबीआई जनरल": "sbi-general-insurance", "टाटा एआईजी": "tata-aig-general-insurance", "एचडीएफसी एर्गो": "hdfc-ergo-general-insurance", "एचडीएफसी लाइफ": "hdfc-life-insurance", "आईसीआईसीआई लोम्बार्ड": "icici-lombard-general-insurance", "tata aig": "tata-aig-general-insurance", "tata aia": "tata-aia-life-insurance", "sbi general": "sbi-general-insurance", "sbi life": "sbi-life-insurance", "hdfc ergo": "hdfc-ergo-general-insurance", "hdfc life": "hdfc-life-insurance", "iffco tokio": "iffco-tokio-general-insurance", "royal sundaram": "royal-sundaram-general-insurance", "go digit general": "go-digit-general-insurance", "go digit life": "go-digit-life-insurance", "icici lombard": "icici-lombard-general-insurance" };
 export function insurerIn(text, insurers = {}) {
   const t = ` ${flat(text)} `, seen = []; const put = (slug, name) => { const at = t.indexOf(` ${name} `); if (at >= 0 && insurers[slug]) seen.push({ slug, at, n: name.length }); };
   for (const [slug, i] of Object.entries(insurers)) for (const n of [i.name, i.short]) { const name = flat(n || "").replace(/\b(?:the|company|co|limited|ltd|india)\b/g, " ").replace(/\s+/g, " ").trim(); if (name.length > 5) put(slug, name); }
@@ -132,7 +132,7 @@ export function uinIn(text, policies = []) {
   for (const w of words) { const p = byShape.get(shape(w)); if (p) return { value: p.uin, policy: p, doubt: false }; }
   const m = String(text).match(UIN); return m ? { value: m[0], policy: null, doubt: false } : null;
 }
-const COUNT = { health: /hospitali[sz]ation|mediclaim|health|in-?patient|cashless|pre-?existing/gi, motor: /\bidv\b|own damage|chassis|engine no|registration (?:no|mark|number)|third party|motor|two[- ]wheeler/gi, life: /sum assured|life assured|maturity|death benefit|paid[- ]up|surrender|life insurance/gi, accident: /personal accident|accidental death|permanent (?:total|partial) disab/gi };
+const COUNT = { health: /hospitali[sz]ation|mediclaim|medi ?care|medi ?prime|arogya|health|हेल्थ|स्वास्थ्य|in-?patient|cashless|pre-?existing/gi, motor: /\bidv\b|own damage|chassis|engine no|registration (?:no|mark|number)|third party|motor|two[- ]wheeler/gi, life: /sum assured|life assured|maturity|death benefit|paid[- ]up|surrender|life insurance|जीवन बीमा/gi, accident: /personal accident|accidental death|permanent (?:total|partial) disab/gi };
 export function kindOf(text, insurer) {
   const n = Object.entries(COUNT).map(([k, re]) => [k, (text.match(re) || []).length + (insurer?.slug && k === "life" && /(?:^lic$|life)/.test(insurer.slug) ? 4 : 0) + (insurer?.slug && k === "health" && /health/.test(insurer.slug) ? 2 : 0)]).sort((a, b) => b[1] - a[1])[0]; return n[1] ? n[0] : "other";
 }
@@ -150,12 +150,20 @@ export function readPolicy(rows, { insurers = {}, policies = [], country = "IN",
     const got = search(rows, f, country, (v, row) => !(f.id === "member_no" && v === out.policy_no?.value) && !(f.id === "sum" && /bonus|sub-?limit|deductible|room/i.test(row.text)) && !(f.id === "helpline" && country === "IN" && !/^1[89]00|^0|^\+91|^\d{10}/.test(v)) && !(f.type === "name" && own.has(`${f.id}:${v}`)));
     if (f.id === "insured" && got && got.value === out.holder?.value) continue; put(f.id, got);
   }
+  // With no product number, the plan's printed name can still be on the regulator's list. It is marked, so the person looks.
+  if (!uin?.policy && !out.plan && insurer) {
+    const at = rows.map(r => ({ r, t: ` ${flat(r.text)} ` })), named = policies.filter(p => p.insurer === insurer.slug && !p.gone).map(p => ({ p, key: flat(p.name) })).filter(x => x.key.split(" ").length > 1 && x.key !== flat(insurer.name)).sort((a, b) => b.key.length - a.key.length);
+    for (const { p, key } of named) { const hit = at.find(x => x.t.includes(` ${key} `)); if (hit) { out.plan = { value: p.name, quote: hit.r.text.slice(0, 200), page: hit.r.page, sure: false }; break; } }
+  }
   if (uin?.policy) out.plan = { value: uin.policy.name, quote: out.plan?.quote || out.uin.quote, page: out.uin.page, sure: true };
   if (kind === "motor") { const r = rows.find(r => PLATE.test(r.text) && /regist|vehicle|plate/i.test(r.text)) || rows.find(r => PLATE.test(r.text)), m = r?.text.match(PLATE); if (m) out.vehicle = { value: m.slice(1).join(" ").toUpperCase(), quote: r.text.slice(0, 200), page: r.page, sure: !scan || Math.min(...r.cells.map(c => c.sure)) >= 70 }; }
   // Dates: a line that names the period has both. Otherwise each has its own label.
-  for (const [n, r] of rows.entries()) {
-    if (!/period|valid|insurance from|\bfrom\b|commenc|start|risk/i.test(r.text)) continue;
-    const near = [r, rows[n + 1]].filter(x => x && x.page === r.page), d = near.flatMap(x => datesIn(x.text, country)); if (d.length < 2 || /birth|dob/i.test(near.map(x => x.text).join())) continue;
+  // A car paper can have two periods. The one for the car's own damage is the one that is renewed each year.
+  const ofPeriod = r => /period|valid|insurance from|\bfrom\b|commenc|start|risk|अवधि/i.test(r.text) || (/\bcover(?:age)?\b/i.test(r.text) && datesIn(r.text, country).length === 2), own_first = kind === "motor" ? r => /own damage|\bod\b/i.test(r.text) && datesIn(r.text, country).length > 1 ? 0 : 1 : () => 0;
+  for (const [n, r] of [...rows.entries()].sort((a, b) => own_first(a[1]) - own_first(b[1]) || a[0] - b[0])) {
+    if (!ofPeriod(r)) continue;
+    // The next row is read too only when this one does not hold both dates. It is often a table with dates of birth.
+    const near = (datesIn(r.text, country).length > 1 ? [r] : [r, rows[n + 1]]).filter(x => x && x.page === r.page), d = near.flatMap(x => datesIn(x.text, country)); if (d.length < 2 || /birth|dob/i.test(near.map(x => x.text).join())) continue;
     const [a, b] = d, days = (Date.parse(b.value) - Date.parse(a.value)) / 864e5; if (days < 28) continue;
     // Exactly a year, or years, apart: then the day and the month were read the right way round.
     const whole = Math.abs(days / 365.25 - Math.round(days / 365.25)) < .012, clear = !scan || Math.min(...near.flatMap(x => x.cells.map(c => c.sure))) >= 60, quote = near.map(x => x.text).join("   ").slice(0, 200);
@@ -169,11 +177,11 @@ export function readPolicy(rows, { insurers = {}, policies = [], country = "IN",
 // Is this paper a policy, or a form to fill?
 export function looksLikePolicy(rows) {
   const text = rows.map(r => r.text).join("\n"), top = rows.slice(0, 14).map(r => r.text).join("\n"); if (/claim form|application (?:form|for)|proposal form|form of application|to be filled/i.test(top)) return false;
-  return [/policy\s*(?:schedule|certificate|no|number)|certificate of insurance/i, /sum\s*(?:insured|assured)|\bidv\b|declared value/i, /period of (?:insurance|cover)|policy (?:period|term)|commencement|valid (?:from|till|upto)|expiry/i, /premium/i, /\bUIN\b|IRDAI?/i, /nominee|insured person|proposer|policy ?holder/i].filter(re => re.test(text)).length >= 3;
+  return [/policy\s*(?:schedule|certificate|no|number)|certificate of insurance|पॉलिसी (?:संख्या|नंबर|क्रमांक)/i, /sum\s*(?:insured|assured)|\bidv\b|declared value|बीमा राशि|बीमित राशि/i, /period of (?:insurance|cover)|policy (?:period|term)|commencement|valid (?:from|till|upto)|expiry|अवधि/i, /premium|you paid|प्रीमियम/i, /\bUIN\b|IRDAI?/i, /nominee|insured person|proposer|policy ?holder|नॉमिनी|पॉलिसीधारक|प्रस्तावक/i].filter(re => re.test(text)).length >= 3;
 }
 
 // ---- for the AI: names and long numbers become tokens such as [A1]. The real ones stay here.
-const PERSON = /\bname\b|nominee|proposer|insured person|policy ?holder|life assured|address|agent|intermediary|broker|appointee|father|husband|spouse|contact|landmark|^insured\b/i, THING = /insurer|company|product|plan\b|bank|branch|hospital|policy name|office|sum|declared|value/i;
+const PERSON = /\bname\b|members?(?: covered)?|नॉमिनी|पॉलिसीधारक|प्रस्तावक|नाम|nominee|proposer|insured person|policy ?holder|life assured|address|agent|intermediary|broker|appointee|father|husband|spouse|contact|landmark|^insured\b/i, THING = /insurer|company|product|plan\b|bank|branch|hospital|policy name|office|sum|declared|value/i;
 export function hide(rows, known = []) {
   const back = new Map(), seen = new Map(), token = v => { if (!seen.has(v)) { const t = `[A${seen.size + 1}]`; seen.set(v, t); back.set(t, v); } return seen.get(v); };
   const under = [], alpha = s => /\p{L}{3}/u.test(s) && !LABELLED.test(s) && !NOT_NAME.test(s.trim()); let address = 0;

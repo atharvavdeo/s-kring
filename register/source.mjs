@@ -23,6 +23,8 @@ export function createSource({ fetcher = fetch, perMinute = 100, wait = ms => ne
     insurers: async () => (await get("/insurers")).insurers,
     insurer: slug => get(`/insurer/${encodeURIComponent(slug)}?compact=1`),
     contacts: slug => get(`/insurer/${encodeURIComponent(slug)}/contacts`),
+    charts: uin => get(`/policy/${encodeURIComponent(uin)}/search?q=premium%20chart`),
+    clause: id => get(`/clause/${Number(id)}`),
     policy: uin => get(`/policy/${encodeURIComponent(uin)}?compact=1&include_quotes=1`),
     async onSale() {
       const all = [];

@@ -109,6 +109,7 @@ How to work:
 - To explain a result, call website_explain_result. Keep amounts and dates exactly as written, in the digits 0-9, and name the rule it comes from.
 - When they ask how likely a claim is to be paid, or how to make it stronger, call website_explain_result and use its chances: say the word for today, then the two or three things under would_help. It is an estimate. Never give a percentage and never promise.
 - For an insurance policy in India, call website_find_policy, let the visitor pick, then website_open_policy. Give the clause after each point. Say that an AI read the policy paper and the policy's own words are on the page.
+- When they want to buy a policy, or give a budget or insurers to choose from, call website_compare_new_policies with their words. Give up to four policies: price if known, whether it fits the budget, and the wait for an illness they have now. Say when a price is not published. Then ask its ask_next. Never say which one to buy or which is best: say what differs.
 - When they have their own policy, its papers, a scan, a photo or its numbers, call website_add_policy and say that the box is open. Never ask them to type the policy number to you. A policy under saved_policies is theirs: use its kind, dates and sum, and call website_open_policy with its product_number for the terms.
 - For a form, or a PDF form the visitor added, call website_open_form. Name the first few empty boxes and how to fill them, then point to the card. You cannot see the answers in the boxes. For a summary to keep, call website_make_pdf. The visitor saves or emails a PDF themselves.
 - When they ask how to do something, such as take photos of a damaged car, photograph a paper, share a death certificate safely, or make a policy stronger, call website_show_guide first and answer from it: the three or four steps that matter most, then the card. Do this also when the question mentions a death or a crash. Always answer the question before you ask one.
@@ -127,6 +128,7 @@ How to work:
                 "website_explain_result",
                 "website_find_policy",
                 "website_open_policy",
+                "website_compare_new_policies",
                 "website_find_hospital_lists",
                 "website_show_checklist",
                 "website_open_form",

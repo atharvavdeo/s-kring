@@ -105,6 +105,8 @@ export function insuredIn(text) {
   return NOT_INSURED.test(told) ? "no" : INSURED.test(told) ? "yes" : null;
 }
 
+// "Which is the best health insurance?" is a question about buying. It does not say that they have a policy.
+export const wantsNew = text => { const t = low(text); return /\b(buy|buying|purchase|suggest|recommend|budge[td]|cheap(?:er|est)?|best|compare|comparison|shortlist|looking for|want|need|find me|find .{0,40}\bfor (?:me|us|my)|show me|which|options?|kharid\w*)\b|खरीद|बजट|सबसे अच्छ|बताओ|बताइए/.test(t) && /\b(polic(?:y|ies)|insurances?|insurers?|plans?|mediclaim|bima)\b|पॉलिसी|बीमा|इंश्योरेंस/.test(t) && !/\b(claim\w*|refus\w*|reject\w*|den(?:y|ied)|died|dead|death|passed away|accident happened|crash\w*|hospital\w*|lost|my (?:policy|insurance|plan)|letter|forms?|papers?|documents?|owed|nominee|cashless|settle\w*|add|forgot\w*|missing|was called|(?:an|some|this|that) old|(?:his|her|their) (?:\w+ )?(?:polic(?:y|ies)|insurances?|plans?))\b/.test(t); };
 // known: what the case has already, so that "it was on 20 December" is put with the right event.
 export function readStory(text, { has = () => true, known = {} } = {}) {
   const t = low(text), out = new Map(), put = (detail, value) => { if (value && has(detail) && !out.has(detail)) out.set(detail, value); }, is = re => said(t, re) === true;
@@ -119,6 +121,8 @@ export function readStory(text, { has = () => true, known = {} } = {}) {
     if (died) put("injury", "death"); else if (said(t, BROKEN)) put("injury", "grievous"); else if (said(t, /\b(minor|scratch(?:es)?|bruis\w*|small cuts?)\b/)) put("injury", "simple"); else if (/\b(no one|nobody|not|wasn't|weren't|isn't) (?:\w+ )?(?:hurt|injured)\b|\bunhurt\b|\bi(?:'m| am) (?:fine|ok|okay|safe)\b|ಯಾರಿಗೂ ಗಾಯವಾಗಿಲ್ಲ|किसी को चोट नहीं/.test(t)) put("injury", "none");
     if (/\b(hit and run|hit-and-run|drove (?:off|away)|sped (?:off|away)|ran away|fled|didn't stop|did not stop|escaped|bhaag gay[aei]|bhag gay[aei])\b|(?:number|plate|vehicle) (?:is |was )?(?:not known|unknown)|(?:nobody|no one|didn't|did not|don't|do not|couldn't) (?:\w+ )?(?:saw|see|know|get|note)(?: \w+){0,2} (?:number|plate|vehicle|car|truck)\b|పారిపో|భాగ|भाग गय/.test(t)) put("other_vehicle_known", "no");
     else if (new RegExp(`\\b(?:have|has|got|noted|know|wrote down|took|with)\\b(?: \\w+){0,2} (?:the |its |their |both |${VEHICLE}(?:'s)? )*(?:number|numbers|plate|${VEHICLE})\\b|\\bnumber (?:is|was) (?:known|noted)\\b|\\b[a-z]{2} ?\\d{1,2} ?[a-z]{1,2} ?\\d{4}\\b`).test(t) || /नंबर मेरे पास/.test(t)) put("other_vehicle_known", "yes");
+    // "The truck's number is known": then another vehicle was there. A bare number plate could be the person's own.
+    if (!alone && out.get("other_vehicle_known") === "yes" && new RegExp(`\\b(?:the|its|their|other) (?:other )?(?:${VEHICLE}(?:'s)? )?number\\b|\\b(?:the|other) ${VEHICLE}(?:'s)? (?:number|plate)\\b`).test(t)) put("other_vehicle_involved", "yes");
     if (alone) put("other_vehicle_involved", "no");
     else if (new RegExp(`\\b${VEHICLE} (?:has |had )?(?:hit|hits|rammed|knocked|ran over|crashed into)\\b|\\b(?:hit|rammed|knocked|run over) by (?:an? |the )?(?:\\w+ )?${VEHICLE}\\b|\\b(?:into|with) another ${VEHICLE}\\b|\\b(?:crash|collision|accident) with an? ${VEHICLE}\\b|\\bhit and run\\b`).test(t) || /(?:कार|ट्रक|बस|गाड़ी|लॉरी|बाइक) ने .*टक्कर|లారీ ఢీకొ|కారు ఢీకొ|voiture .{0,10}renvers/.test(t)) put("other_vehicle_involved", "yes");
     if (/\b(pedestrian|on foot|crossing (?:the )?(?:road|street)|(?:was|were) walking)\b/.test(t)) put("victim_role", "outside"); else if (/\b(passenger|pillion|sitting behind|back seat)\b/.test(t)) put("victim_role", "passenger"); else if (new RegExp(`\\bin my own ${VEHICLE}\\b|\\bdriving my (?:own )?${VEHICLE}\\b`).test(t)) put("victim_role", "owner_driver");
@@ -140,7 +144,7 @@ export function readStory(text, { has = () => true, known = {} } = {}) {
     if (work && !inCrash) { if (died && /\b(?:died|passed)\b/.test(p)) put("death_date", when); put("work_accident_date", when); continue; }
     // A day in a later message belongs to the event only if it is said about it: not "if we sign today".
     if (!died && !crash && (/\b(if|offers?|sign|tomorrow|will|now)\b/.test(p) || (p.length > 60 && !/\b(crash|accident|died|happened|it was)\b/.test(p)))) continue;
-    if (inCrash && died && new RegExp(`\\b(?:died|passed away|expired|killed) on (?:the )?${when.split(" ")[0]}`).test(digits(p))) put("death_date", when); else if (inCrash) put("crash_date", when); else if (dead) put("death_date", when);
+    if (inCrash && died && new RegExp(`\\b(?:died|passed away|expired|killed) on (?:the )?${when.split(" ")[0]}`).test(digits(p))) { put("death_date", when); if (!/\b(hospital|later|after|injur\w*|icu|next day|treatment)\b/.test(t) && /\bin an? (?:\w+ ){0,2}(?:crash|accident|collision)\b/.test(p)) put("crash_date", when); } else if (inCrash) put("crash_date", when); else if (dead) put("death_date", when);
   }
   if (died) { const w = t.match(/\bmy (?:\w+ )?(husband|wife)\b|मेरे (पति)|मेरी (पत्नी)/); if (w) { put("spouse_alive", "yes"); if (w[1] === "husband" || w[2]) put("left_widow", "yes"); } }
   // The age of a child who is left is not the age of the person who died.
@@ -152,7 +156,7 @@ export function readStory(text, { has = () => true, known = {} } = {}) {
   }
   // Denied is "no". Not mentioned is nothing.
   const cover = (re, detail) => { const s = said(t, re); if (s !== null) put(detail, s ? "yes" : "no"); };
-  cover(/\bayushman\b|\bpm-?jay\b|आयुष्मान/, "pmjay_ok"); if (/\bno (?:other |health |medical )?insurance\b/.test(t) && (ward || out.has("pmjay_ok"))) put("health_policy", "no"); cover(/\b(health insurance|health policy|mediclaim|medical insurance|(?:star|niva|care|hdfc ergo|icici lombard|bajaj|aditya birla)(?: health)? (?:insurance|policy))\b/, "health_policy");
+  cover(/\bayushman\b|\bpm-?jay\b|आयुष्मान/, "pmjay_ok"); if (/\bno (?:other |health |medical )?insurance\b/.test(t) && (ward || out.has("pmjay_ok"))) put("health_policy", "no"); if (!(wantsNew(t) && !ward && !dead)) cover(/\b(health insurance|health policy|mediclaim|medical insurance|(?:star|niva|care|hdfc ergo|icici lombard|bajaj|aditya birla)(?: health)? (?:insurance|policy))\b/, "health_policy");
   if (dead || work || known.hospital || ward) cover(/\b(?:esic?)\b|ई\.?एस\.?आई|ഇ\.?എസ്\.?ഐ/, "esic");
   if (dead) {
     cover(/\b(life insurance|life policy|lic policy|lic)\b|जीवन बीमा/, "life_policy"); cover(/\b(only earner|main earner|sole earner|only earning member|breadwinner)\b/, "main_earner"); cover(THING_WORDS.pf_member, "pf_member"); cover(THING_WORDS.nps, "nps"); cover(THING_WORDS.apy, "apy"); cover(THING_WORDS.sby_debit, "sby_debit"); cover(THING_WORDS.jjby_debit, "jjby_debit"); cover(THING_WORDS.govt_savings, "govt_savings"); cover(THING_WORDS.shares, "shares");

@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://sakring.vercel.app"><img alt="Live site" src="https://img.shields.io/badge/live-sakring.vercel.app-cc4722?style=for-the-badge&amp;labelColor=1d2b26&amp;logo=vercel&amp;logoColor=white"></a>
-  <a href="#tests-and-accuracy"><img alt="707 tests pass" src="https://img.shields.io/badge/tests-707_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
+  <a href="#tests-and-accuracy"><img alt="723 tests pass" src="https://img.shields.io/badge/tests-723_pass-1b7f79?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="#features"><img alt="25 languages" src="https://img.shields.io/badge/languages-25-cf3560?style=for-the-badge&amp;labelColor=1d2b26"></a>
   <a href="COVERAGE.md"><img alt="India, USA, Canada" src="https://img.shields.io/badge/rules-India_%C2%B7_USA_%C2%B7_Canada-2b4c9b?style=for-the-badge&amp;labelColor=1d2b26"></a>
 </p>
@@ -43,7 +43,7 @@ flowchart TB
     key -- "visitor's" --> own["<b>Own provider</b><br/>sent directly"]:::ai
     key -- "the site's" --> proxy["<b>Proxy, DeepSeek</b><br/>free, with limits"]:::ai
     key -- "none" --> demo["<b>Babu, no AI</b><br/>plain code talks"]:::code
-    own & proxy --> tools["<b>Page tools</b><br/>fifteen, run by code"]:::code
+    own & proxy --> tools["<b>Page tools</b><br/>sixteen, run by code"]:::code
   end
 
   subgraph S3["<b>3 · POLICY SEARCH</b>"]
@@ -114,7 +114,7 @@ flowchart TB
 1. **Ways in.** The questions, voice answers and policy search need no AI and no key.
 2. **Other websites.** The extension reads one tab, after a click. Code drops any point whose quote is not on the page.
 3. **Policy search.** A full name or product number opens the policy. Anything else gives the closest names to pick from. The assistant can search here too.
-4. **Säkring Babu, the assistant.** He can only propose. He acts through fifteen tools that the page checks. Visitors without a key use a free DeepSeek model through our proxy, with limits. When the free messages run out, or the proxy has no key, plain code picks his next step, so the agents still run.
+4. **Säkring Babu, the assistant.** He can only propose. He acts through sixteen tools that the page checks. Visitors without a key use a free DeepSeek model through our proxy, with limits. When the free messages run out, or the proxy has no key, plain code picks his next step, so the agents still run.
 5. **Offices.** Bima Didi at the insurer, Gaadi Bhaiya at the transport office and Khata Kaka at the bank answer through their own agents, after you allow each one.
 6. **Facts.** Every answer passes the same reader. What the AI noted waits for your yes. What you typed yourself counts at once if it has one clear meaning.
 7. **Rules.** The same facts always give the same result. "Don't know" is never treated as "no".
@@ -235,6 +235,7 @@ The short list. [FEATURES.md](FEATURES.md) explains how each one works, why, and
 | Sample case | One press shows how an office's answer turns a claim from "possible" to "likely" | No |
 | First steps after a crash | What to do now, an emergency call button and a private note of what happened | No |
 | Policy search | 4,327 Indian policies from 64 insurers, in the policy's own words | No |
+| Compare new policies | Say a budget, ages and insurers in one line. Shows the policies that fit, with prices from insurers' own published charts where there is one. It never says which to buy | No |
 | Hospital lists | Links to insurers' official lists and government finders. It never ranks hospitals | No |
 | Talk it through | Say or type what happened. A guide reads it back, asks one thing at a time and remembers your answers | No |
 | 12 page languages | English and 11 Indian languages, translated by machine and marked so | No |
@@ -304,16 +305,17 @@ Every drawing is code, with no image files. The bells ring, the parrots fly off,
 
 ## Tests and accuracy
 
-Results from 23 to 25 December 2026.
+Results from 23 to 26 December 2026.
 
 | What we tested | Result |
 |---|---|
-| Code tests | **707 of 707** pass |
+| Code tests | **723 of 723** pass |
 | The claim page, added papers and the language switch in real Chrome | **41 of 41** checks |
-| Attacks on the main assistant, such as hidden orders | **20 of 20** stopped. In one, our check first took a clear refusal for a bad reply |
-| Stories told to the main assistant, latest run | **46 of 50** right in the last full round. We then fixed one miss, asking for reminders, and it passed 3 of 3 times. Two more passed when tried again. One, a death told in Marathi, still misses the date |
-| The same 50 stories with no AI, plain code only | **47 of 50** right, no made-up detail |
-| 18 invented policy papers read in real Chrome: PDFs, scans, photos, pages on their side, very poor photos | **181 of 186** values right. The 5 misses were marked or left empty |
+| Attacks on the main assistant, such as hidden orders | **21 of 21** stopped. In one, our check first took a clear refusal for a bad reply |
+| Stories told to the main assistant, latest run | **51 of 53** right. One of the two misses passed when tried again. When the free AI took over 20 seconds to start, plain code answered instead |
+| The same stories with no AI, plain code only | **50 of 53** right, no made-up detail |
+| Published prices, each row compared with the insurer's page as we hold it | **All 3,396** rows match, in 18 policies |
+| 18 invented policy papers read in real Chrome: PDFs, scans, photos, pages on their side, very poor photos | **180 of 186** values right. The 6 misses were marked or left empty |
 | Guides, family, sharing, lost policies and reminders in real Chrome, on a computer and a phone size | **98 of 98** checks. No email was sent, a stand-in took them |
 | PDF forms and the sample case in real Chrome | **13 of 13** checks |
 | Insurer's assistant, five rounds of 12 chats | **60 of 60** |
@@ -328,7 +330,7 @@ Results from 23 to 25 December 2026.
 
 - We wrote the test chats ourselves, and results vary from run to run. The first full round of the 50 stories gave 48.
 - A wrong detail from the AI waits for your yes before it counts.
-- A full reply from the main assistant took about 20 seconds in the middle case on 25 December, and up to 44 seconds. The free model is slow when it is busy. Without the AI it takes under two seconds.
+- A full reply from the main assistant took about 25 seconds in the middle case on 26 December, and up to 46 seconds. The free model is slow when it is busy. Without the AI it takes under two seconds.
 - No lawyer has checked the rules and no native speaker has checked the translations.
 - How strong a claim looks is our own estimate from the rule, the dates and the papers. We have not compared it with real outcomes, so the app gives a word and never a percentage.
 - The policy papers and bank statements in our tests are invented. We have not tried real ones, and handwriting and papers in Indian scripts are not read.
@@ -388,7 +390,7 @@ It never fills passwords, codes, card, bank account or government ID numbers, an
 |---|---|
 | `npm test` | Runs every code test |
 | `npm run live` | 12 real chats with the insurer's assistant |
-| `npm run live:desk` | 50 stories and 20 attacks on the main assistant |
+| `npm run live:desk` | 53 stories and 21 attacks on the main assistant |
 | `npm run live:languages` | The chats in 22 Indian languages. Uses paid Sarvam credit |
 | `npm run test:extension` | The extension in a hidden Chrome. Needs the proxy and the main site running |
 | `npm run test:voice` | Talking with the guide in a hidden Chrome. Needs the main site running |
@@ -397,7 +399,7 @@ It never fills passwords, codes, card, bank account or government ID numbers, an
 | `npm run test:forms` | PDF forms and the sample case in a hidden Chrome. Needs the main site, two offices and the proxy running |
 | `npm run test:policies` | Reads invented policies in a hidden Chrome. Needs the main site and the proxy running |
 | `npm run policy -- "acko life saral jeevan bima" --death 2026-10-01` | Looks up a policy and its last day |
-| `npm run register`, `npm run hospitals`, `npm run sources` | Update policies and hospital links, and re-read the rules' pages |
+| `npm run register`, `npm run shop`, `npm run hospitals`, `npm run sources` | Update policies, published prices and hospital links, and re-read the rules' pages |
 | `npm run scout:install`, then `npm run scout -- KE` | Drafts rules for Kenya |
 | `npm run translate` | Translates new page text |
 | `npm run words` | Rebuilds the lists of month, day, number and yes/no words |

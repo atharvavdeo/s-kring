@@ -139,7 +139,7 @@ The page and the assistant call the same functions in [`desk.js`](sites/desk/js/
 
 - **What:** Add a PDF, a scan or a photo, or type it in. The number, dates, sum and nominee then go into forms and letters.
 - **How:** It is read on your device. You check every line, and unclear ones come first, beside the paper's own words. DeepSeek can tidy a poor scan if you ask. Names and long numbers are covered before anything is sent.
-- **Why:** A wrong digit in a policy number stops a claim. In our tests, 181 of 186 values were read right, and none of the 5 misses was shown as certain.
+- **Why:** A wrong digit in a policy number stops a claim. In our tests, 180 of 186 values were read right, and none of the 6 misses was shown as certain.
 - **Where:** [`scan.js`](sites/desk/js/scan.js) (`readFile`), [`cover.js`](sites/desk/js/cover.js) (`readPolicy`, `hide`, `checkPolicy`), [`policies.js`](sites/desk/js/policies.js) (class `Policies`)
 
 ### Make it stronger
@@ -224,13 +224,14 @@ Open **Find lost policies** on the front page, or **Look up**, then **Lost polic
 ### Säkring Babu
 
 - **What:** Tell him a long story at once, ask what a result means, or ask him to open something.
-- **How:** He acts only through fifteen page tools. Each one is code that checks its input:
+- **How:** He acts only through sixteen page tools. Each one is code that checks its input:
 
   | He can | Tool |
   |---|---|
   | Read the case, note details, change country | `get_case`, `note_details`, `choose_country` |
   | Explain a result, show a checklist | `explain_result`, `show_checklist` |
   | Look up a policy or hospital list | `find_policy`, `open_policy`, `find_hospital_lists` |
+  | Compare new policies | `compare_new_policies` |
   | Open a form, a letter or a PDF | `open_form`, `open_letter`, `make_pdf` |
   | Open the box for your own policy | `add_policy` |
   | Show a how-to guide | `show_guide` |
@@ -286,6 +287,14 @@ Open **Find lost policies** on the front page, or **Look up**, then **Lost polic
 - **What:** 4,327 Indian policies from 64 insurers, with waiting periods, limits and the last day to tell the insurer, in the policy's own words.
 - **How:** The facts were read from policy papers by an AI at the source, IndiaInsurances. A fact without support in the text is marked or hidden. A daily job looks for changes.
 - **Where:** [`lookup.mjs`](register/lookup.mjs), [`trust.mjs`](register/trust.mjs), [`update.mjs`](register/update.mjs)
+
+### Compare new policies
+
+- **What:** Say what you want in one line, such as "my budget is 12k, I am 34, only Tata AIG and Acko". You get the policies that fit, with waiting periods, your share of a bill and the price if the insurer publishes one. India only.
+- **How:** Plain code reads the ages, budget, cover and insurers from your words. Prices are read from the premium charts in insurers' own papers, and each links to its page. A chart that is damaged, or that is for a family, a top-up or two years, is left out. A daily job reads the charts again, a part at a time.
+- **Why:** Lists that rank policies are often paid for. This one shows its order and never says which to buy.
+- **Limits:** Few insurers publish a chart, so most policies say "Price not published". Acko publishes none that we found. Prices are before discounts and extras, and the insurer's quote decides.
+- **Where:** [`shop.js`](sites/desk/js/shop.js) (`readShop`, `priceFor`, `shop`), [`register/shop.mjs`](register/shop.mjs)
 
 ### Hospitals
 

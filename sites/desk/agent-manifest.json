@@ -81,6 +81,7 @@
       "note_details",
       "explain_result",
       "find_policy",
+      "compare_new_policies",
       "open_policy",
       "find_hospital_lists",
       "show_checklist",

@@ -4,12 +4,12 @@
 import { dayWordIn } from "../engine/parse.js";
 import { detect } from "./language.mjs";
 import { WEAK, finishReply, readReply } from "./translate.mjs";
-import { asReply, nextStep } from "./script.mjs";
+import { CODE_CALL, asReply, nextStep } from "./script.mjs";
 import { wordsFor } from "./words.mjs";
 export const DEEPSEEK_EXTRA = Object.freeze({ thinking: { type: "disabled" } });
 const MAX_REPLY = 400_000, MAX_BODY = 200_000, MAX_TOKENS = 2000;
 // One message can need several calls: read the case, note the details, then answer. This is the most it may use.
-const CALLS_EACH = 10, SHORT = 600_000, FIRST_WORDS = 12_000;
+const CALLS_EACH = 10, SHORT = 600_000, FIRST_WORDS = 20_000;
 
 const SCRIPTS = { Tamil: "Tamil", Telugu: "Telugu", Kannada: "Kannada", Malayalam: "Malayalam", Gujarati: "Gujarati", Gurmukhi: "Punjabi", Oriya: "Odia", Ol_Chiki: "Santali", Devanagari: "", Bengali: "", Arabic: "", Meetei_Mayek: "Manipuri" };
 const wordsOf = content => typeof content === "string" ? content : Array.isArray(content) ? content.map(c => c?.text || "").join(" ") : "";
@@ -98,8 +98,14 @@ export function createHandler({ baseUrl, apiKey, model, publicModel, origins, pe
     const script = scriptOf(body.messages);
     // No key, no allowance left, or no answer from the model: code picks the next step, so the agents still run.
     // A request with no tools, such as the extension asking what a page says, needs a real AI. It gets an honest "no".
-    const standIn = slow => !body.tools?.length && body.response_format ? fail(503, "The free AI is resting. Please try again later.") : sse(asReply(nextStep(body, { translate: wordsFor(script.language), slow }), { model: publicModel, stream: body.stream === true }));
+    const standIn = slow => !body.tools?.length && body.response_format ? fail(503, "The free AI is resting. Please try again later.") : sse(asReply(nextStep(body, { translate: wordsFor(script.language), slow }), { model: publicModel, stream: body.stream === true, slow }));
     if (!apiKey || !allow(visitor, body.messages.at(-1)?.role !== "tool")) return standIn();
+    // Every message starts with reading the case, so code asks for that without waiting for the AI. It also means that
+    // a person who says they want to die gets a helpline in a moment, with a number that was checked.
+    const turn = body.messages.slice(body.messages.findLastIndex(m => m?.role === "user")), ownSite = body.tools?.some(t => t?.function?.name === "website_get_case");
+    if (ownSite) { const step = nextStep(body, { translate: wordsFor(script.language), resting: false }); if (turn.length === 1 && step.call?.name === "website_get_case" || step.text && step.plain) return sse(asReply(step, { model: publicModel, stream: body.stream === true })); }
+    // The AI was too slow once in this message. Waiting for it again would keep the person waiting twice.
+    if (turn.some(m => m.tool_calls?.some(c => c.id?.startsWith(CODE_CALL)))) return standIn(true);
 
     const send = { model, messages: withNote(body.messages, scriptNote(script, !!translate)), stream: body.stream === true, max_tokens: Math.min(Number(body.max_tokens) || MAX_TOKENS, MAX_TOKENS) };
     for (const key of ["tools", "tool_choice", "temperature", "stream_options", "response_format", "parallel_tool_calls"]) if (body[key] !== undefined) send[key] = body[key];

@@ -1,5 +1,5 @@
 // Draws the page from the desk, and passes what the person does back to it.
-import { Desk, EMERGENCY, GOVERNMENT_LISTS, ASK_HOSPITAL, PRIVATE } from "./desk.js";
+import { Desk, EMERGENCY, GOVERNMENT_LISTS, ASK_HOSPITAL, PRIVATE, pricePieces } from "./desk.js";
 import { NOTE } from "./now.js";
 import { PAGE_LANGUAGES, PageLanguage, say as inWords } from "./languages.js";
 import { Guide } from "./guide.js";
@@ -208,6 +208,21 @@ function drawPolicy() {
     s ? make("p", { textContent: `Claims settled in ${s.year}: ${s.value}${s.unit === "percent" || s.unit === "%" ? "%" : ""}${s.middle !== null && s.middle !== undefined ? `. Middle of ${s.compared_with} similar insurers: ${Math.round(s.middle * 100) / 100}%` : ""}. ${p.insurer.note}` }) : "",
     make("p", { className: "note" }, `${p.reading} `, p.hospitals ? link(p.hospitals, "Official hospital list") : "", p.hospitals ? ". " : "", "Data: ", link(p.credit.url, p.credit.name), "."));
 }
+// Pieces of one line, each in its own element, so that each is translated.
+const apart = pieces => pieces.flatMap((t, i) => [i ? ", " : "", make("span", { textContent: t })]).filter(Boolean);
+// New policies side by side. The order and every figure come from js/shop.js.
+function drawShop() {
+  const s = desk.shopping; $("shop-list").replaceChildren(); $("shop-note").textContent = ""; if (!s) return void ($("shop-status").textContent = "");
+  const { ask } = s, asked = [s.label, ask.ages.length > 1 ? `ages ${ask.ages.join(", ")}` : ask.ages.length ? `age ${ask.ages[0]}` : "", ask.budget ? `up to ${desk.money(ask.budget)} a year` : "", ask.cover ? `${desk.money(ask.cover)} of cover` : ""].filter(Boolean);
+  $("shop-status").replaceChildren(...apart(asked), ". ", make("span", { textContent: s.total ? `${s.total} found, ${s.priced} with a published price.` : "Nothing on the regulator's list fits that." }));
+  const fact = (name, f) => f ? make("div", {}, make("dt", { textContent: name }), make("dd", {}, f.say, f.clause ? make("small", { textContent: `Clause ${f.clause}.` }) : null)) : null;
+  $("shop-list").replaceChildren(...s.list.map(p => make("li", { className: `tile ${p.budget || ""}` },
+    make("div", { className: "plan" }, make("b", { textContent: p.name }), make("small", { textContent: p.company }), p.budget ? make("span", { className: "fit", textContent: { within: "Fits your budget", some: "Fits in some cities", over: "Over your budget" }[p.budget] }) : null),
+    make("p", { className: "price" }, make("b", {}, ...(p.price ? apart(pricePieces(p.price)) : [ask.ages.length || !p.charts ? "Price not published" : "Price by age"])), make("small", {}, p.price ? link(p.price.source, `Insurer's chart, page ${p.price.page}`) : ask.ages.length || !p.charts ? "Ask the insurer for a quote." : "Give the ages to see the price.")),
+    make("dl", { className: "facts" }, ...[fact("Waiting period for an illness you already have", p.ped), fact("Part of each bill that you pay", p.copay), fact("Room", p.room), fact("Waiting period at the start", p.initial), p.record ? fact("Claims the insurer settled", { say: `${p.record.value}% in ${p.record.year}` }) : null].filter(Boolean)),
+    make("p", { className: "acts" }, button("See its terms", () => opens(p.uin), "quiet"), p.website ? link(p.website, "Insurer's site") : null))));
+  $("shop-note").replaceChildren(...(s.none.length ? [`Nothing of this kind from: ${s.none.join(", ")}. `] : []), ask.cheapest ? "Order: lowest price first, then no price. " : "Order: fits the budget, has a price, shorter wait, then name. ", "It is not a recommendation. Prices are before discounts and extras, and can have changed: the insurer's quote decides. An AI read the policy papers. Data: ", link(s.credit.url, s.credit.name), ".");
+}
 // ---- right after a crash, and the papers
 let stage = "0", part = "policy";
 const tickRow = (id, on, ...words) => { const box = make("input", { type: "checkbox" }); box.checked = on; box.addEventListener("change", () => desk.tick(id, box.checked)); return make("label", { className: "check" }, box, make("span", {}, ...words)); };
@@ -232,9 +247,9 @@ function drawPapers() {
   $("papers-list").replaceChildren(...all.map(p => make("li", { className: "tile" }, tickRow(p.id, p.have, make("b", { textContent: p.name })), make("div", { className: "folds" }, ...mine(p).map(f => make("button", { type: "button", className: "mini", "aria-label": `Open ${p.name}`, on: () => files.show(f.id) }, make("img", { src: f.small, alt: "" }))), button("Add a photo", () => files.pick({ paper: p.id }, t => { $("papers-status").textContent = t; }), "quiet tiny"), button("How?", () => help.open(guideForPaper(p.name, desk.country)), "quiet tiny"), fold(p.id, p.uses.length > 1 ? `For ${p.uses.length} claims` : "What for", list_of(p.uses))))));
 }
 function drawLookup() {
-  seg($("lookup-parts"), [["policy", "Policies"], ["hospital", "Hospitals"], ["lost", "Lost policies and money"], ["how", "How to"]], part, id => { part = id; drawLookup(); });
-  for (const id of ["policy", "hospital", "lost", "how"]) $(id).hidden = id !== part;
-  if (part === "lost") finder.draw(); if (part === "how" && !$("how").children.length) $("how").replaceChildren(...help.tiles());
+  seg($("lookup-parts"), [["policy", "Policies"], ...(desk.country === "IN" ? [["shop", "Compare new policies"]] : []), ["hospital", "Hospitals"], ["lost", "Lost policies and money"], ["how", "How to"]], part, id => { part = id; drawLookup(); });
+  for (const id of ["policy", "shop", "hospital", "lost", "how"]) $(id).hidden = id !== part;
+  if (part === "shop") drawShop(); if (part === "lost") finder.draw(); if (part === "how" && !$("how").children.length) $("how").replaceChildren(...help.tiles());
 }
 const list_of = uses => list("ul", uses.map(u => [make("b", { textContent: u.title }), ` ${u.say}`]));
 let jumped = null;
@@ -243,7 +258,7 @@ function draw() {
   country.value = desk.country; const india = desk.country === "IN", on = live(), g = desk.groups();
   $("danger").querySelector("span").textContent = `Call ${EMERGENCY[desk.country]}`; $("danger").querySelector("b").textContent = EMERGENCY[desk.country]; $("danger").href = `tel:${EMERGENCY[desk.country]}`; $("dock-lookup").hidden = !india; $("rime-form").hidden = india; $("dock-results").hidden = !on; $("dock-case").hidden = (!on && !desk.told().length) && !desk.covers.length && !desk.people.length; $("add-policy").hidden = $("find-lost").hidden = $("people").hidden = $("mine-heading").hidden = $("mine-list").hidden = !india;
   // When the assistant opens something, show it once.
-  if (desk.shown && desk.shown !== jumped) { const to = { now: "now", papers: "papers", policy: "lookup", hospital: "lookup", lost: "lookup" }[desk.shown] || "claim"; if (to === "claim") one = desk.shown; if (to === "lookup") part = desk.shown; view = allowed(to); history.replaceState(null, "", address()); }
+  if (desk.shown && desk.shown !== jumped) { const to = { now: "now", papers: "papers", policy: "lookup", shop: "lookup", hospital: "lookup", lost: "lookup" }[desk.shown] || "claim"; if (to === "claim") one = desk.shown; if (to === "lookup") part = desk.shown; view = allowed(to); history.replaceState(null, "", address()); }
   // Told to the assistant and confirmed from the first page: go on to the results.
   if (desk.started && !begun && view === "home") { view = "results"; history.pushState(null, "", "#results"); scrollTo(0, 0); } begun = desk.started;
   view = allowed(view); if (view === "ask" && !desk.started) view = "home";
@@ -307,6 +322,10 @@ $("letter-sent").addEventListener("click", async () => { const r = await desk.ma
 $("letter-close").addEventListener("click", () => $("letter").close());
 
 // ---- policies, hospitals, lost money, record
+$("shop-form").addEventListener("submit", async event => {
+  event.preventDefault(); const text = $("shop-text").value.trim(); if (!text) return void $("shop-text").focus(); $("shop-status").textContent = "Looking…";
+  try { desk.shopping = null; await desk.shopFor(text); drawShop(); } catch { $("shop-status").textContent = "The list could not be loaded. Please try again."; }
+});
 $("policy-form").addEventListener("submit", async event => {
   event.preventDefault(); $("policy-status").textContent = "Looking…"; $("policy-options").replaceChildren();
   try {

@@ -24,6 +24,10 @@ jobs:
         id: register
         continue-on-error: true
         run: npm run register
+      - name: Read insurers' published price charts
+        id: shop
+        continue-on-error: true
+        run: npm run shop
       - name: Check the insurers' hospital lists
         id: hospitals
         continue-on-error: true
@@ -49,5 +53,5 @@ jobs:
           if [ -n "$open" ]; then gh issue edit "$open" --body-file register/data/to-check.md
           else gh issue create --title "Rule pages to read again" --body-file register/data/to-check.md; fi
       - name: Fail loudly if a step did not work
-        if: steps.register.outcome == 'failure' || steps.hospitals.outcome == 'failure' || steps.sources.outcome == 'failure'
+        if: steps.register.outcome == 'failure' || steps.shop.outcome == 'failure' || steps.hospitals.outcome == 'failure' || steps.sources.outcome == 'failure'
         run: exit 1

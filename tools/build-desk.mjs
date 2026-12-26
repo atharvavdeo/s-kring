@@ -7,7 +7,7 @@ for (const d of ["engine", "data", "register"]) rmSync(at(`sites/desk/${d}`), { 
 for (const d of ["data/policies", "register"]) mkdirSync(at(`sites/desk/${d}`), { recursive: true });
 cpSync(at("engine"), at("sites/desk/engine"), { recursive: true });
 for (const f of ["lookup.mjs", "trust.mjs"]) cpSync(at(`register/${f}`), at(`sites/desk/register/${f}`));
-for (const f of ["index.json", "insurers.json"]) out(f, json(`register/data/${f}`));
+for (const f of ["index.json", "insurers.json", "shop.json"]) out(f, json(`register/data/${f}`));
 // An insurer with no list and no website gives a person nowhere to go, so it is left out.
 const hospitals = json("register/data/hospitals.json");
 out("hospitals.json", { ...hospitals, insurers: Object.fromEntries(Object.entries(hospitals.insurers).filter(([, x]) => x.list || x.website)) });

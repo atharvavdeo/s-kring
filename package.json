@@ -21,6 +21,7 @@
     "scout:install": "uv venv -q scout/.venv && uv pip install -q --python scout/.venv/bin/python -r scout/requirements.txt",
     "scout": "node --env-file=.env scout/cli.mjs",
     "register": "node register/update.mjs",
+    "shop": "node register/shop.mjs",
     "sources": "node register/sources.mjs",
     "policy": "node register/ask.mjs",
     "live:desk": "node --env-file=.env tools/live-desk.mjs",

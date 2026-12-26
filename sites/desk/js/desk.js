@@ -11,6 +11,7 @@ import { read, rupees } from "../engine/parse.js";
 import { show, todayInIndia, daysBetween } from "../engine/dates.js";
 import { FIRST_STEPS, HELPER, NOTE, PAPER_KINDS, noteText } from "./now.js";
 import { insuredIn, readStory } from "./story.js";
+import { KINDS, readShop, shop } from "./shop.js";
 import { find, policyCard, insurerRecord } from "../register/lookup.mjs";
 
 const localToday = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
@@ -55,7 +56,7 @@ const no = reason => ({ ok: false, reason });
 export class Desk {
   constructor({ today, load, store = null, onChange = () => {} } = {}) {
     this.fixedToday = today; this.load = load; this.store = store; this.onChange = onChange;
-    this.details = {}; this.covers = []; this.people = []; this.about = null; this.shared = new Set(); this.mail = null; this.files = []; this.box = null; this.keep = false; this.policy = null; this.shown = null; this.seen = [];
+    this.details = {}; this.covers = []; this.people = []; this.about = null; this.shared = new Set(); this.mail = null; this.files = []; this.box = null; this.keep = false; this.policy = null; this.shopping = null; this.shown = null; this.seen = [];
     this.#fresh("IN");
   }
   #fresh(country, saved) {
@@ -87,7 +88,7 @@ export class Desk {
     return true;
   }
   // Clearing the sample case leaves the person's own policies, and the family, alone.
-  async clear({ leaveCovers = false } = {}) { const kept = leaveCovers && (this.covers.length || this.people.length) && this.keep; if (kept) await this.box?.hold(); await this.store?.clear(); this.keep = false; this.details = {}; this.about = null; if (!leaveCovers) { this.covers = []; this.people = []; this.shared.clear(); this.mail = null; } this.files = this.files.filter(f => this.covers.some(c => c.id === f.cover) || this.people.some(p => p.id === f.who)); this.box?.forget(); this.policy = null; this.shown = null; this.seen = []; this.version++; this.#fresh(this.country); if (kept) await this.setKeep(true); else this.onChange(); }
+  async clear({ leaveCovers = false } = {}) { const kept = leaveCovers && (this.covers.length || this.people.length) && this.keep; if (kept) await this.box?.hold(); await this.store?.clear(); this.keep = false; this.shopping = null; this.details = {}; this.about = null; if (!leaveCovers) { this.covers = []; this.people = []; this.shared.clear(); this.mail = null; } this.files = this.files.filter(f => this.covers.some(c => c.id === f.cover) || this.people.some(p => p.id === f.who)); this.box?.forget(); this.policy = null; this.shown = null; this.seen = []; this.version++; this.#fresh(this.country); if (kept) await this.setKeep(true); else this.onChange(); }
 
   // ------------------------------------------------ the person's own policies
   // { id, kind, slug, known, values, extra }. Read from a paper or typed, and always checked by the person first.
@@ -133,7 +134,7 @@ export class Desk {
   // ------------------------------------------------ facts
   setCountry(country) {
     if (!PACKS[country]) return no("There are checked rules for India, the United States and Canada only.");
-    if (country !== this.country) { this.#fresh(country); this.policy = null; this.onChange(); }
+    if (country !== this.country) { this.#fresh(country); this.policy = null; this.shopping = null; this.onChange(); }
     return { ok: true, country: this.pack.name };
   }
   // What happened, from the boxes on the page. A box left empty is a "no".
@@ -188,7 +189,10 @@ export class Desk {
     // After a death, a slow bank belongs to the death. It is bank trouble only if the person's words say so.
     if (is("death") && !read({ death: true }).some(d => d.detail === "bank_trouble")) list = (list || []).filter(d => !["bank_trouble", "bank_problem"].includes(d.detail));
     const more = given.size && words.length < 1200 ? read({ crash: is("crash"), death: is("death"), bank: is("bank_trouble") }).filter(d => !given.has(d.detail) && !this.case.facts[d.detail] && !this.events.includes(d.detail)) : [];
-    return this.note([...(list || []), ...more]);
+    // The question is "Is the vehicle that caused the crash known?" So a yes also says that there was one.
+    const all = [...(list || []), ...more], has = f => all.some(d => d.detail === f) || this.case.facts[f];
+    if (this.facts.other_vehicle_involved && all.some(d => d.detail === "other_vehicle_known" && /^yes$/i.test(String(d.said).trim())) && !has("other_vehicle_involved")) all.push({ detail: "other_vehicle_involved", said: "yes" });
+    return this.note(all);
   }
   async note(list, by = "model") {
     const noted = [], problems = [];
@@ -443,12 +447,33 @@ export class Desk {
     return { ok: r.options.length > 0, reason: r.options.length ? undefined : "No policy with that name. Try the insurer's name and a word from the policy, or the product number (UIN) on its first page.", exact: !!r.exact, options: r.options.map(p => ({ uin: p.uin, name: p.name, insurer: insurers[p.insurer]?.name || p.insurer })) };
   }
   async openPolicy(uin) {
-    const { policies } = await this.load("index.json"), row = policies.find(p => p.uin === uin); if (!row) return no("That product number is not in the list.");
+    const { policies } = await this.load("index.json"), row = policies.find(p => p.uin === uin); if (!row) return no("That product number is not in the list. Search for the policy by its name first.");
     const [file, { insurers }, lists] = await Promise.all([this.load(`policies/${row.insurer}.json`), this.load("insurers.json"), this.load("hospitals.json")]), p = file.policies.find(x => x.uin === uin), v = this.case.values;
     const card = policyCard(p, { today: this.today, dates: { death: v.death_date, event: v.crash_date || v.work_accident_date || v.death_date } });
     this.policy = { ...card, day: v.crash_date || v.work_accident_date || v.death_date || null, insurer: insurerRecord(insurers, row.insurer), hospitals: lists.insurers[row.insurer]?.list || null, kind: insurers[row.insurer]?.kind };
     this.shown = "policy"; this.#changed();
     return { ok: true, ...this.policyBrief() };
+  }
+  // A new policy to buy: filters and sorts by facts. It never picks one. What was said before is kept, so "only Acko" narrows the last list.
+  async shopFor(text) {
+    if (this.country !== "IN") return no("New policies can be compared for India only.");
+    const [{ insurers }, data] = await Promise.all([this.load("insurers.json"), this.load("shop.json")]), said = readShop(text, { insurers }), was = this.shopping?.ask;
+    const same = was && !(said.kind && (said.kind !== was.kind || said.ages.length || said.budget)), ask = { ...said };
+    if (same) { for (const k of ["kind", "budget", "cover"]) ask[k] ??= was[k]; ask.special ||= was.special; if (!ask.ages.length) ask.ages = was.ages; if (!ask.insurers.length && !/\b(?:any|all|every|other) (?:insurers?|compan\w+)\b/i.test(text)) ask.insurers = was.insurers; }
+    // "Tata" means one company for health and another for life, so the names are read again with the kind that is known.
+    if (!said.kind && ask.kind && said.insurers.length) ask.insurers = readShop(`${text} ${KINDS[ask.kind].label}`, { insurers }).insurers;
+    ask.kind ??= "health"; const plain = text.trim(); if (same && !ask.ages.length && /^\d{1,2}(?:\s*(?:,|and|&)\s*\d{1,2})*$/.test(plain)) ask.ages = plain.match(/\d+/g).map(Number);
+    const found = shop(ask, { rows: data.policies, insurers });
+    this.shopping = { ask, ...found, list: found.list.map(p => ({ ...p, company: insurers[p.insurer]?.short || p.insurer, website: insurers[p.insurer]?.website || null, record: insurerRecord(insurers, p.insurer)?.settled || null })), credit: data.credit };
+    this.shown = "shop"; this.onChange();
+    return this.shopBrief();
+  }
+  shopBrief() {
+    const s = this.shopping; if (!s) return no("Nothing was compared yet."); const { ask } = s;
+    const need = !ask.ages.length && ["health", "topup", "term", "critical"].includes(s.kind) ? "How old is each person who should be covered?" : !ask.cover && ["health", "topup", "term"].includes(s.kind) ? "How much cover do you want, such as 5 lakh or 10 lakh?" : null;
+    return { ok: s.total > 0, ...(!s.total && { reason: "No policy on the regulator's list fits that. Try another insurer or kind." }), looked_for: { kind: s.label, ...(ask.ages.length && { ages: ask.ages }), ...(ask.budget && { budget_a_year: rupees(ask.budget) }), ...(ask.cover && { cover: rupees(ask.cover) }) }, how_many: s.total, with_a_known_price: s.priced,
+      policies: s.list.slice(0, 6).map(p => ({ name: p.name, insurer: p.company, product_number: p.uin, price: priceWords(p.price) || (p.charts && !s.ask.ages.length ? "The insurer publishes prices by age. Give the ages to see it." : "Not published in the papers we hold. Get a quote from the insurer."), ...(p.budget && { budget: { within: "Fits the budget", some: "Fits the budget in some cities only", over: "Over the budget" }[p.budget] }), ...(p.ped && { wait_for_an_illness_you_have_now: p.ped.say }), ...(p.copay && { your_share_of_bills: p.copay.say }), ...(p.room && { room: p.room.say }), ...(p.record && { insurer_settled_claims: `${p.record.value}% in ${p.record.year}` }) })),
+      ...(s.none.length && { nothing_found_from: s.none }), ...(need && { ask_next: need }), about_prices: "Prices come from the insurer's own chart and can have changed. The insurer's quote decides." };
   }
   policyBrief() {
     const p = this.policy; if (!p) return { policy: null };
@@ -473,7 +498,7 @@ export class Desk {
     const kinds = { yesno: "yes/no", int: "number", months: "length of time", hours: "hours", money: "amount", date: "date" };
     return { today: show(this.today), country: this.pack.name, version: this.version, emergency_number: EMERGENCY[this.country],
       confirmed: this.told().map(t => ({ detail: t.fact, about: t.label, value: t.say })), waiting_for_visitor: this.waiting().map(w => ({ detail: w.fact, about: w.label, value: w.say, choose: w.options?.map(o => o.label) })),
-      ...this.brief(), ...(this.policy ? { opened_policy: this.policy.name } : {}), ...(this.covers.length ? { saved_policies: this.covers.map(c => this.coverBrief(c)), about_saved_policies: "The visitor added these. Names and policy numbers are kept from you. Use open_policy with the product number for the terms." } : {}),
+      ...this.brief(), ...(this.policy ? { opened_policy: this.policy.name, opened_policy_number: this.policy.uin } : {}), ...(this.shopping ? { comparing_new_policies: true } : {}), ...(this.covers.length ? { saved_policies: this.covers.map(c => this.coverBrief(c)), about_saved_policies: "The visitor added these. Names and policy numbers are kept from you. Use open_policy with the product number for the terms." } : {}),
       details_you_can_note: Object.fromEntries(Object.entries(this.facts).map(([id, d]) => [id, `${d.label} (${d.options ? d.options.map(o => o.id).join("|") : kinds[d.type]})`])) };
   }
   // For the assistant: only names from the regulator's list, sums and dates. No free text from the paper, no names, no numbers.
@@ -485,6 +510,9 @@ export class Desk {
     return { ok: true, words: inWords(r, this.facts), papers: r.papers || [], steps: r.steps || [], tip: r.tip || null, letter: this.canWrite(rule), ...(c && { status: this.status(rule).say, chances: { today: c.label, note: "An estimate from the rule, the dates and the papers. Not a promise and not a percentage.", would_help: c.next.slice(0, 5).map(p => p.paper ? `Get this paper: ${p.say}` : p.say) } }) };
   }
 }
+// Each piece is a line of its own, so that the page can translate it.
+export const pricePieces = p => [p.from === p.to ? `${rupees(p.from)} a year` : `${rupees(p.from)} to ${rupees(p.to)} a year, by city`, p.people > 1 ? `for ${rupees(p.cover)} of cover each` : `for ${rupees(p.cover)} of cover`, p.plan ? `${p.plan} version` : null, p.where ? `${p.where} only` : null].filter(Boolean);
+export const priceWords = p => p ? pricePieces(p).join(", ") : null;
 export const GOVERNMENT_LISTS = Object.freeze([
   { name: "Ayushman Bharat (PM-JAY) hospital finder", url: "https://hospitals.pmjay.gov.in/", who: "For anyone with an Ayushman card, and everyone aged 70 or older. Helpline 14555." },
   { name: "ESIC hospital and clinic directory", url: "https://esic.gov.in/directory", who: "For workers who have ESI cut from their pay, and their families." },

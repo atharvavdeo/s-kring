@@ -15,5 +15,5 @@ test("every file in FEATURES.md exists and holds the functions named beside it",
 test("its links to its own parts work", () => { const heads = new Set([...doc.matchAll(/^#+ (.+)$/gm)].map(m => m[1].toLowerCase().replace(/[^\p{L}\p{N} -]/gu, "").replace(/ /g, "-"))); for (const [, a] of doc.matchAll(/\]\(#([^)]+)\)/g)) assert.ok(heads.has(a), a); });
 test("it lists every tool of the assistant, and counts the guides right", async () => {
   const m = JSON.parse(await readFile(new URL("sites/desk/agent-manifest.json", root), "utf8")), tools = Object.values(m).flatMap(function walk(v) { return Array.isArray(v) ? v.every(x => /^[a-z_]+$/.test(x)) && v.includes("get_case") ? v : v.flatMap(walk) : v && typeof v === "object" ? Object.values(v).flatMap(walk) : []; });
-  assert.equal(new Set(tools).size, 15); for (const t of tools) assert.ok(doc.includes(`\`${t}\``), t); assert.equal(GUIDES.length, 13); assert.equal(LOOK.length, 10);
+  assert.equal(new Set(tools).size, 16); for (const t of tools) assert.ok(doc.includes(`\`${t}\``), t); assert.equal(GUIDES.length, 13); assert.equal(LOOK.length, 10);
 });

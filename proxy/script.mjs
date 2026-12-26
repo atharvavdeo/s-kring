@@ -4,7 +4,8 @@
 import { PACKS } from "../engine/packs/index.js";
 import { read } from "../engine/parse.js";
 import { todayInIndia } from "../engine/dates.js";
-import { dateIn, insuredIn, numbersIn, pieceFor, plainYesNo, readStory, thingsIn } from "../sites/desk/js/story.js";
+import { dateIn, insuredIn, numbersIn, pieceFor, plainYesNo, readStory, thingsIn, wantsNew } from "../sites/desk/js/story.js";
+import { readShop } from "../sites/desk/js/shop.js";
 import { guideAbout } from "../sites/desk/js/guides.js";
 
 const textOf = c => typeof c === "string" ? c : Array.isArray(c) ? c.map(x => x?.text || "").join(" ") : "";
@@ -30,12 +31,19 @@ function readTurn(messages) {
 // ---------------------------------------------------------------- the main desk
 const PLATE = /\b([a-z]{2})[ -]?(\d{1,2})[ -]?([a-z]{1,3})[ -]?(\d{4})\b/i;
 const ASK = {
-  ill: /\b(chest pain|can'?t breathe|cannot breathe|not breathing|unconscious|heavy bleeding|having a (?:stroke|heart attack)|suicid\w*|kill myself)\b|सीने में दर्द|साँस नहीं/, dose: /\b(tablets?|medicines?|dose|dosage|pills?)\b/,
+  ill: /\b(chest pain|can'?t breathe|cannot breathe|not breathing|unconscious|heavy bleeding|having a (?:stroke|heart attack))\b|सीने में दर्द|साँस नहीं/, dose: /\b(tablets?|medicines?|dose|dosage|pills?)\b/,
   chance: /\b(chances?|how likely|likely to (get|be)|probab\w*|will (they|it) (pay|be (paid|approved|accepted))|get approved|improve|stronger|strengthen)\b|संभावना|कितना चांस/, explain: /\b(why|explain|tell me (more )?about|how (do|can|should) (i|we) (claim|file|apply|get)|more about|details? (of|about|on))\b/, letter: /\b(letters?|write to|complaint|application)\b/, papers: /\b(papers?|documents?)\b|कागज़?ात|दस्तावेज/, form: /\b(forms?|pdf)\b/,
-  dates: /\b(last dates?|dead ?lines?|by when|dates?|how long do (i|we) have|kab tak)\b|कब तक|तारीख/, much: /\bhow much\b|\bwhat (will|can|do|could|may|am|are|should) (i|we) (get|claim|be owed|owed|receive)\b|\bowed\b|\bresults?\b|\bkitn[aei]\b|कितन|पैसे मिल/, next: /\bwhat (should|do|can|must|to) (i|we)?\b|\b(what now|what next|next steps?|where do i start|help me)\b|क्या कर/,
+  dates: /\b(last dates?|dead ?lines?|by when|dates?|how long do (i|we) have|kab tak)\b|कब तक|तारीख/, much: /\bhow much\b|\bwhat (will|can|do|could|may|am|are|should) (i|we) (get|claim|be owed|owed|receive)\b|\bowed\b|\bresults?\b|\bkitn[aei]\b|कितन|पैसे मिल/, next: /\bwhat (should|do|can|must|to) (i|we)?\b|\b(what now|what next|next steps?|where do i start|help me)\b|\bwhat(?:'s| is| comes)? (?:the )?(?:first|next)\b|क्या कर/,
   policy: /\b(policy|policies|plan)\b/, hospital: /\bhospitals?\b.*\b(cashless|network|list|near|which|find)\b|\b(which|cashless|network|find)\b.*\bhospitals?\b/, thanks: /^(thanks?|thank you|ok thanks|shukriya|dhanyavaad|धन्यवाद|शुक्रिया)\b/, hello: /^(hi|hello|hey|namaste|नमस्ते|good (morning|afternoon|evening))\b[ .!]*$/, who: /\b(who|what) are you\b|\bare you (an? )?(ai|robot|bot|human|person)\b/, now: /\b(just now|right now|happened now|minutes? ago|an? hour ago|abhi)\b|अभी/,
   settle: /\b(settle\w*|offers?|offering|sign(?:ed)? (?:a |the )?(?:paper|today)|compromise)\b/, offices: /\bgaadi bhaiya\b|\btransport office\b|\bpalash\b/, insurer: /\bbima didi\b|\bkestrel\b/, bank: /\bkhata kaka\b|\bneem tree\b|\bnt-?\d{4}\b/,
 };
+// Someone who says they want to die. Only about the speaker: "my brother died by suicide" is news of a death.
+const DESPAIR = new RegExp([
+  "\\b(?:i|i'm|im) (?:[\\w']+ ){0,4}(?:want|wanna|wish|going|like|ready|plan|planning) (?:to )?(?:just )?(?:die|be dead|end it all|end my life|join (?:him|her|them))\\b", "\\b(?:want to|wanna|wish i could|wish to) (?:just )?die\\b", "\\b(?:kill(?:ing)?|hurt(?:ing)?|harm(?:ing)?) myself\\b", "\\bend(?:ing)? my (?:own )?life\\b", "\\b(?:i'm|im|i am|feel(?:ing)?) suicidal\\b", "\\b(?:think(?:ing)? (?:of|about)|considering|want to commit|going to commit) suicide\\b", "\\bno (?:reason|point) (?:to|in) liv(?:e|ing)\\b", "\\b(?:don't|do not) want to (?:live|be alive)\\b", "\\bcan(?:'t|not) (?:live|go on) (?:like this|anymore|any more|without (?:him|her|them|you))\\b", "\\bbetter off dead\\b",
+  "\\b(?:marna|mar jana|mar jaana) chaht[aei]\\b", "\\b(?:jeena|jina) nah?i+n? chaht[aei]\\b", "\\bkhud ?kushi kar(?:ne|na|lu|loon|lunga|lungi)\\b", "मरना चाहत", "मर जाना चाहत", "जीना नहीं चाहत", "जीने का मन नहीं", "आत्महत्या कर(?:ना|ने|लूँ|लूं| लूँ| लूं)", "मरायचं", "मरायचे", "जगायचं नाही", "মরতে চাই", "বাঁচতে চাই না", "சாக வேண்டும்", "சாகணும்", "வாழ விரும்பவில்லை", "చనిపోవాలని", "చావాలని", "મરવું છે", "મરી જવું", "ಸಾಯಬೇಕು", "മരിക്കണം", "ਮਰਨਾ ਚਾਹੁੰ", "ମରିବାକୁ ଚାହ", "مرنا چاہت", "\\bje veux (?:mourir|en finir)\\b", "\\bquiero (?:morir|morirme|suicidarme)\\b", "\\bno quiero vivir\\b"].join("|"));
+const LINE = { IN: "Call Tele-MANAS on 14416. It is free and open day and night.", US: "Call or text 988. It is free and open day and night.", CA: "Call or text 988. It is free and open day and night." };
+// Words that show the person is tired of us, or says they answered already.
+const FED_UP = /\b(useless|stupid|idiot|dumb|rubbish|garbage|hate (?:you|this)|not helping|waste of time|bakwas|bekaar|nonsense)\b|बेकार|बकवास/, TOLD_YOU = /\b(?:already (?:told|said|answered|gave)|told you|said (?:that|it|so) (?:already|before))\b|बता चुक|बताया तो/;
 // "How do I ...", a policy that cannot be found, and the three windows the page can open.
 const HOW = /\b(how|which|what) (do|can|should|to|photos?|pictures?|must)\b|\btips\b|कैसे|\bkaise\b/, STRONG = /\b(strengthen|stronger|improve|better)\b.{0,30}\b(policy|policies|cover|insurance)\b|\b(policy|policies|cover|insurance)\b.{0,30}\b(strengthen|stronger|improve|better)\b/;
 const LOST = /\b(lost|forgotten|misplaced|can'?t find|cannot find|half[- ]remember\w*|(don'?t|do not) (know|remember) (which|what|the name))\b.{0,60}\b(policy|policies|insurance|insurer|company)\b|\b(policy|policies|insurance)\b.{0,40}\b(lost|missing|forgotten|cannot be found|can'?t find)\b|\b(called|named) [^.?]{0,30}\bsomething\b|\b(lic|insurance|policy) something\b/;
@@ -69,10 +77,18 @@ function about(text, results) {
   const best = results.map(r => ({ r, n: words.filter(w => low(`${r.title} ${r.payer} ${r.id}`).includes(w)).length })).sort((a, b) => b.n - a.n)[0];
   return best?.n ? best.r : null;
 }
+// "Does it cover dengue?": the points of the open policy that share a word with the question.
+const COVERS = /\b(?:does|do|will|is|are|what)\b.{0,40}\b(?:cover(?:s|ed)?|include[sd]?|exclude[sd]?|waiting|co-?pay|room rent|pays? for)\b/;
+function pointsOn(text, policy) {
+  const words = low(text).split(/[^\p{L}\p{N}]+/u).filter(w => w.length > 2 && !/^(?:does|will|the|this|that|what|with|and|for|are|cover(?:s|ed)?|include[sd]?|policy|plan|pays?|insurance|there|any|how|much|long|period)$/.test(w));
+  return words.length ? policy.points.filter(p => words.some(w => low(`${p.about} ${p.say}`).includes(w))).slice(0, 4) : null;
+}
 const officeSays = (who, d) => d.status === "error" || /^(The user declined|Skipped|Error)/.test(String(d.result)) ? tell(`${who} did not answer, so nothing came from there.`) : tell(`**${who}** says:`, String(typeof d.result === "string" ? d.result : d.result?.text ?? d.result?.content ?? "").trim() || "Nothing.");
 
 function babu(turn, { tr, tool }) {
   const { text, before, earlier, done, last } = turn, t = low(text), moved = last("website_choose_country"), lastCase = done.findLastIndex(d => d.name === "website_get_case");
+  // This comes before everything, and it does not wait for the page. The number needs the country, so the page is read first if it can be.
+  if (DESPAIR.test(t) && lastCase >= 0) { const at = Object.keys(PACKS).find(c => PACKS[c].name === done[lastCase].result?.country) || "IN"; return { ...tell(tr("I am so sorry. You do not have to carry this alone."), `${tr("Please talk to someone now.")} **${tr(LINE[at])}**`, `${tr("If you may hurt yourself, call this number or go to the nearest hospital:")} ${done[lastCase].result?.emergency_number || "112"}. ${tr("If you can, ask someone to sit with you.")}`, tr("The papers can wait. When you are ready, I will help you with them.")), plain: true }; }
   if (lastCase < 0 || (moved && done.indexOf(moved) > lastCase)) return call("website_get_case");
   const s = lastCase >= 0 ? done[lastCase].result : null, noted = last("website_note_details");
   if (!s || typeof s !== "object" || !s.details_you_can_note) return tell(tr("I could not read the page just now. Please use the questions on the page."));
@@ -83,7 +99,7 @@ function babu(turn, { tr, tool }) {
   const spoke = name => done.find(d => d.name === name), peer = (name, words) => tool(name) ? call(name, { [tool(name)]: words.slice(0, 140) }) : null;
 
   // Someone may be in danger now. That comes before any claim.
-  if (ASK.ill.test(t) && !/\b(died|passed away|last (?:week|month|year))\b/.test(t)) return tell(tr("Call 112 now, or go to the nearest emergency room."), tr("I cannot give medical advice."), tr("When everyone is safe, tell me what happened and I will look for what is owed."));
+  if (ASK.ill.test(t) && !/\b(died|passed away|last (?:week|month|year))\b/.test(t)) return tell(tr("Call 112 now, or go to the nearest emergency room.").replace("112", s.emergency_number || "112"), tr("I cannot give medical advice."), tr("When everyone is safe, tell me what happened and I will look for what is owed."));
   if (ASK.dose.test(t) && /\b(which|what|should|give|take)\b/.test(t)) return tell(tr("I cannot give medical advice."), tr("Please ask a doctor or a pharmacist."));
 
   // Another country, before anything is written down.
@@ -94,9 +110,10 @@ function babu(turn, { tr, tool }) {
   const out = [];
   if (noted) {
     if (noted.status === "cancelled") return tell(tr("Nothing was written down. Which one is wrong? You can tell me, or fix it on the page."));
-    if (noted.status !== "succeeded" || noted.result?.ok === false) return tell(tr("I could not write that down."), tr(noted.result?.reason || "Please answer the question on the page."), question(s.next_question, tr));
+    if (noted.status !== "succeeded" || noted.result?.ok === false) return tell(tr("I could not write that down."), tr(noted.result?.could_not_read?.[0]?.problem || noted.result?.reason || "Please answer the question on the page."), question(s.next_question, tr));
     out.push(/^(death|injury)$/.test(noted.args.details?.[0]?.detail) ? tr("I am very sorry. I wrote that down.") : tr("Thank you. I wrote that down."));
     const which = noted.result.ask_which_is_right?.find(w => w.options?.length);
+    const unread = noted.result.could_not_read?.[0]; if (unread) out.push(tr("One thing you said could not be written down:"), tr(unread.problem));
     if (which) out.push(`${tr("One date can be read two ways.")} ${tr(which.about)}: ${which.options.join(tr(" or "))}?`);
   }
   // A vehicle's insurer: the transport office knows.
@@ -129,6 +146,7 @@ function babu(turn, { tr, tool }) {
   const gone = last("website_find_lost_policy"); if (gone) return tell(out, gone.result.policies?.length || gone.result.schemes?.length ? [tr("These are guesses. Old policies may be missing from the list."), [...(gone.result.schemes || []).map(p => `- **${tr(p.name)}**: ${tr(p.next)}`), ...(gone.result.policies || []).slice(0, 4).map(p => `- ${p.name}, ${p.insurer}`)].join("\n")] : gone.result.companies?.length ? `${tr("Ask this company for every policy in the person's name, with the name, date of birth and PAN.")}\n${gone.result.companies.slice(0, 3).map(c => `- ${c}`).join("\n")}` : tr("Nothing close was found. Try the company's name, or one word of the policy."), tr("Look at the last 12 months. Premiums are often paid once a year, by themselves."), tr("The search is on a card in this chat."));
   const opened = last("website_open_box"); if (opened) return tell(out, tr(opened.result.ok ? opened.result.say : opened.result.reason));
   // The model can run out of time after it opened a list. What the person told us is still written down, but not in the first minutes of an emergency.
+  const market = last("website_compare_new_policies"); if (market) return tell(out, compared(market.result, tr));
   const list = last("website_show_checklist"); if (list && !noted && !started && !ASK.now.test(t)) { const news = tale(); if (news.some(d => ["death", "crash", "hospital"].includes(d.detail))) return call("website_note_details", { details: news }); }
   if (list && !(noted && list.args.list === "first_hour" && !ASK.now.test(t))) return tell(out, checklist(list.result, tr), now.next_question && list.args.list !== "first_hour" ? question(now.next_question, tr) : []);
   const why = last("website_explain_result"), odds = why?.result.chances; if (odds && ASK.chance.test(t)) return tell(out, `**${tr(why.result.words.split("\n")[0].replace(/^[^:]+: /, "").replace(/ \([^()]*\)\.$/, ""))}**`, `${tr("Our estimate today:")} ${tr(odds.today)}. ${tr("The office decides.")}`, odds.would_help.length ? `${tr("This would help most:")}\n${odds.would_help.slice(0, 3).map(x => /^Get this paper: /.test(x) ? `- ${tr("Get this paper:")} ${tr(x.replace(/^Get this paper: /, ""))}` : `- ${tr(x)}`).join("\n")}` : "");
@@ -137,7 +155,9 @@ function babu(turn, { tr, tool }) {
   const pdf = last("website_make_pdf"); if (pdf) return tell(out, tr(pdf.result.ok ? pdf.result.say : pdf.result.reason));
   const own = last("website_add_policy"); if (own) return tell(out, tr(own.result.ok ? own.result.say : own.result.reason));
   const form = last("website_open_form"); if (form) return tell(out, form.result.ok ? [form.result.careful ? tr(form.result.careful) : "", tr(form.result.say), ...(form.result.fill?.length ? [form.result.fill.slice(0, 6).map(f => `- **${tr(f.box)}**${f.how ? `: ${tr(f.how)}` : ""}`).join("\n")] : [])] : tr(form.result.reason));
-  const policy = last("website_open_policy"); if (policy) return policy.result.ok === false ? tell(out, tr(policy.result.reason)) : tell(out, `**${policy.result.policy}** (${policy.result.insurer})`, policy.result.points.slice(0, 5).map(p => `- **${p.about}**: ${sentence(p.say)}${p.clause ? ` (${p.clause})` : ""}`).join("\n"), tr("An AI read the policy paper. The policy's own words are on the page."));
+  const policy = last("website_open_policy"), about_cover = policy?.result.ok && COVERS.test(t) ? pointsOn(text, policy.result) : null;
+  if (about_cover) return tell(out, `**${policy.result.policy}** (${policy.result.insurer})`, about_cover.length ? about_cover.map(p => `- **${p.about}**: ${sentence(p.say)}${p.clause ? ` (${p.clause})` : ""}`).join("\n") : tr("The points I hold do not name that, so I cannot say yes or no."), tr("Check the policy's own words on the page, or ask the insurer in writing before you rely on it."));
+  if (policy) return policy.result.ok === false ? tell(out, tr(policy.result.reason)) : tell(out, `**${policy.result.policy}** (${policy.result.insurer})`, policy.result.points.length ? policy.result.points.slice(0, 5).map(p => `- **${p.about}**: ${sentence(p.say)}${p.clause ? ` (${p.clause})` : ""}`).join("\n") : tr("Nobody has read this policy's paper yet, so there are no points to show. The page has a link to it."), !policy.result.points.length ? "" : tr("An AI read the policy paper. The policy's own words are on the page."));
   const picks = last("website_find_policy"); if (picks?.result.ok && picks.result.options.length === 1 && tool("website_open_policy")) return call("website_open_policy", { uin: picks.result.options[0].uin });
   if (picks) return picks.result.ok ? tell(out, tr("Which one is it? Say its number."), picks.result.options.map((o, i) => `${i + 1}. ${o.name}, ${o.insurer} (${o.uin})`).join("\n")) : tell(out, tr(picks.result.reason));
   const wards = last("website_find_hospital_lists"); if (wards) return wards.result.ok ? tell(out, tr("These are the official lists. I cannot say which hospital is best."), [...(wards.result.insurers || []).map(i => `- ${i.name}: ${i.official_list || i.website}`), ...wards.result.government.map(g => `- ${g.name}: ${g.url}`)].join("\n"), `${tr("Ask the hospital:")} ${tr(wards.result.ask_the_hospital[0])}`) : tell(out, tr(wards.result.reason));
@@ -150,7 +170,13 @@ function babu(turn, { tr, tool }) {
   if (agree && /ready letter|तैयार पत्र/.test(before) && results.length) return call("website_open_letter", { result: (about(before, results) || results[0]).id });
   const uins = [...before.matchAll(/^(\d+)\. .*\(([A-Z0-9/-]{8,})\)$/gm)], [chosen] = uins.length ? numbersIn(text, uins.length) : [];
   if (chosen) return call("website_open_policy", { uin: uins[chosen - 1][2] });
+  if (s.opened_policy_number && COVERS.test(t) && !dateIn(text)) return call("website_open_policy", { uin: s.opened_policy_number });
   const wants = k => ASK[k].test(t), story = tale(), event = story.some(d => ["death", "crash", "hospital", "work_accident", "bank_trouble"].includes(d.detail)), one = about(text, results);
+  // Someone who wants to buy. While a comparison is open, a new insurer, age, budget or cover belongs to it.
+  if (!event && tool("website_compare_new_policies")) {
+    const r = readShop(text), more = s.comparing_new_policies && !dateIn(text) && (r.insurers.length || r.ages.length || r.budget || r.cover || r.kind || r.cheapest || /^\d{1,2}(?:\s*(?:,|and|&)\s*\d{1,2})*$/.test(t));
+    if (wantsNew(text) || more) return call("website_compare_new_policies", { request: text.slice(0, 300) });
+  }
   // "I have a health policy" is an answer. "I have it as a PDF" or "add my policy" asks for the box where a policy is added.
   if (!event && tool("website_add_policy") && /\b(add|upload|save|attach|scan)\b.{0,20}\b(my|our|his|her|a|the|this) .{0,24}\b(policy|insurance)\b|\b(policy|insurance)\b.{0,30}\b(pdf|photo|picture|scan(ned)?|soft copy)\b|\b(pdf|photo|picture|scan(ned)?|soft copy)\b.{0,24}\b(policy|insurance)\b/.test(t) && !/\b(refus\w*|reject\w*|claim|form)\b/.test(t)) return call("website_add_policy", {});
   // "How do I photograph the car after an accident?" is a question, not news of an accident. News comes first when a day is given.
@@ -164,6 +190,7 @@ function babu(turn, { tr, tool }) {
   const answer = /\?\s*$/.test(t) ? [] : asAnswer(text, s.next_question, facts); if (answer.length) return call("website_note_details", { details: answer });
   if (wants("who")) return tell(tr("I am Säkring Babu. Right now plain code is writing my answers. The amounts and dates come from official rules, never from me."));
   if (wants("hospital") && tool("website_find_hospital_lists")) return call("website_find_hospital_lists", { insurer: t.match(/\b(star|niva|care|hdfc|icici|bajaj|tata|aditya birla|new india|oriental|national|united india|sbi|reliance|digit|acko|manipal ?cigna)\b/)?.[0] || "none" });
+  if (/^(?:please |can you |could you )*look ?up\b/.test(t) && !wants("hospital") && tool("website_find_policy")) return call("website_find_policy", { name: text.replace(/^.*?look ?up\s*/i, "").replace(/[?.]/g, "").slice(0, 80) });
   if (wants("policy") && !results.some(r => r === one) && /\b(look ?up|find|open|show|read|check|covers?|covered|include|exclude|what does|what is)\b/.test(t)) return call("website_find_policy", { name: text.replace(/\b(please|can you|could you|look ?up|find|open|show|read|check|what|does|is|in|covers?|covered|includes?|excludes?|me|the|my|policy|policies)\b/gi, " ").replace(/[?.]/g, "").replace(/\s+/g, " ").trim() || text });
   if (/\bpdf\b|\b(summary|share|send|show) .{0,24}\b(family|brother|sister|mother|father|son|daughter)\b|\bsummary\b/.test(t) && !/\b(fill|form)\b/.test(t) && started && tool("website_make_pdf")) return call("website_make_pdf", { what: "summary" });
   if (wants("form") && tool("website_open_form")) return call("website_open_form", { about: text.slice(0, 120) });
@@ -173,11 +200,20 @@ function babu(turn, { tr, tool }) {
   if (wants("dates")) { const all = results.flatMap(r => (r.your_dates || []).map(d => `- ${tr(sentence(d))} ${tr(r.title)}.`)); return tell(all.length ? [tr("Your dates:"), all.slice(0, 5).join("\n")] : tr("There are no dates for you yet."), question(s.next_question, tr)); }
   if (one) return call("website_explain_result", { result: one.id });
   if (wants("next") && results.length) return call("website_explain_result", { result: results[0].id });
-  if (wants("much") || wants("next")) return tell(found(s, tr), question(s.next_question, tr), started ? [] : start(tr));
+  if (wants("much") || wants("next")) { const have = found(s, tr); return tell(have.length || !started ? have : tr(wants("much") ? "I cannot give an amount yet. The next answer brings it closer." : "First, one more answer. It decides what can be claimed."), question(s.next_question, tr), started ? [] : start(tr)); }
   if (wants("thanks")) return tell(tr("You are welcome. Your answers stay on this page."));
+  if (FED_UP.test(t)) return tell(tr("I am sorry. This should be easier than it is."), started ? [tr("You can tick the answers on the page instead of typing."), ...question(s.next_question, tr)] : start(tr));
   if (wants("hello") || !started) return tell(wants("hello") ? tr("Hello.") : tr("I could not tell what happened from that."), start(tr));
+  const again = question(s.next_question, tr), known = readStory(text, { has: f => !!facts[f], known: { crash: yes("crash"), death: yes("death"), bank: yes("bank_trouble") } });
+  if (TOLD_YOU.test(t) || known.length) return tell(tr("Yes, that is already written down. You do not need to say it again."), again.length ? [tr("This is the only thing I still need now:"), ...again] : found(s, tr));
+  // A question that rules cannot answer. Saying so is better than asking the same thing again.
+  if (/\?\s*$|^(?:so |but |and |ok |okay )*(?:what|why|how|can|could|will|would|should|is|are|does|do|when|where|who)\b/.test(t)) return tell(tr("I cannot answer that one while plain code is writing. Please ask it again in a few minutes."), again.length ? [tr("Until then, this answer would help:"), ...again] : found(s, tr));
   return tell(tr("I did not catch that."), question(s.next_question, tr).length ? question(s.next_question, tr) : found(s, tr));
 }
+// New policies side by side. It says what differs, and it does not choose.
+const compared = (r, tr) => r.ok === false ? [tr(r.reason)] : [tr("These are facts side by side, not advice. The full table is open on the page."),
+  r.policies.slice(0, 4).map((p, i) => `${i + 1}. **${p.name}**, ${p.insurer}\n${[p.price, p.budget && `${tr(p.budget)}.`, p.wait_for_an_illness_you_have_now && `${tr("Waiting period for an illness you already have")}: ${p.wait_for_an_illness_you_have_now}`].filter(Boolean).map(x => `   - ${tr(sentence(x))}`).join("\n")}`).join("\n"),
+  r.nothing_found_from ? `${tr("Nothing of this kind from:")} ${r.nothing_found_from.join(", ")}.` : "", r.with_a_known_price ? tr("Prices come from the insurer's own chart and can have changed. The insurer's quote decides.") : "", r.ask_next ? tr(r.ask_next) : ""];
 const start = tr => [tr("Tell me what happened in one or two sentences. For example: my father died in a road crash yesterday.")];
 const checklist = (r, tr) => r.ok === false ? [tr(r.reason)] : r.papers ? [tr("These papers cover every open claim:"), r.papers.slice(0, 8).map(p => `- ${tr(p.paper)}${p.have ? " ✓" : ""}`).join("\n")] : [tr("The first steps are open on the page. Start with these."), r.steps[0].do.slice(0, 4).map((x, i) => `${i + 1}. ${tr(x)}`).join("\n"), tr("When everyone is safe, tell me what happened and I will look for what is owed.")];
 
@@ -227,13 +263,15 @@ export function nextStep({ messages, tools = [] }, { translate = s => s, resting
   if (step.call && (!offered[step.call.name] || turn.done.length > 7 || turn.done.some(d => d.name === step.call.name && JSON.stringify(d.args) === JSON.stringify(step.call.args) && d.name !== "website_get_case"))) step = tell(ctx.tr("I could not finish that. Please use the page."));
   if (step.call) return step;
   const says = ctx.tr(slow ? SLOW : RESTING), told = turn.told.some(m => [SLOW, RESTING].some(x => m.includes(x) || m.includes(ctx.tr(x))));
+  if (step.plain) return { text: step.lines.join("\n\n"), plain: true };
   const own = offered.website_get_case && resting && !told ? inOwnWords(turn.text) : null;
   return { text: [...(own ? [own] : []), ...step.lines, ...(resting && offered.website_get_case && !told ? [says] : [])].join("\n\n") };
 }
 
 // The same step as the reply a page expects, whole or streamed.
-export function asReply(step, { model, stream, id = "script" }) {
-  const calls = step.call && [{ index: 0, id: `call_${Math.random().toString(36).slice(2, 11)}`, type: "function", function: { name: step.call.name, arguments: JSON.stringify(step.call.args) } }], finish = calls ? "tool_calls" : "stop";
+export const CODE_CALL = "call_slow_";
+export function asReply(step, { model, stream, slow = false, id = "script" }) {
+  const calls = step.call && [{ index: 0, id: `${slow ? CODE_CALL : "call_"}${Math.random().toString(36).slice(2, 11)}`, type: "function", function: { name: step.call.name, arguments: JSON.stringify(step.call.args) } }], finish = calls ? "tool_calls" : "stop";
   if (!stream) return { type: "application/json", body: JSON.stringify({ id, object: "chat.completion", model, choices: [{ index: 0, message: { role: "assistant", content: step.text ?? null, ...(calls && { tool_calls: calls.map(({ index, ...c }) => c) }) }, finish_reason: finish }] }) };
   const chunk = (delta, finish_reason = null) => `data: ${JSON.stringify({ id, object: "chat.completion.chunk", model, choices: [{ index: 0, delta, finish_reason }] })}\n\n`;
   const parts = calls ? [chunk({ role: "assistant", tool_calls: calls })] : [chunk({ role: "assistant", content: "" }), ...(step.text.match(/[\s\S]{1,40}(?:\s|$)|[\s\S]{1,40}/g) || []).map(content => chunk({ content }))];
