@@ -108,4 +108,5 @@ Fifteen pictures of 3000 × 2000 (3:2), each under 2 MB, with the caption inside
 - Video: YOUTUBE
 - Code: https://github.com/atharvavdeo/s-kring
 - Sample insurer with its own agent: https://sakring-insurer.vercel.app
+- Explainer, 12 pages, for the file upload box: [sakring-explainer.pdf](docs/sakring-explainer.pdf)
 - Cover picture: [devpost-thumbnail.png](docs/images/devpost-thumbnail.png)
