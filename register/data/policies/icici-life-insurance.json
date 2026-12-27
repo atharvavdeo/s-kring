@@ -308,7 +308,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Linked Accidental Death and Disability Rider is a pure risk rider attached to an applicable base policy, with three benefit options: Accidental Death Benefit, Accidental Total and Permanent Disability Benefit, and a Term Booster that pays on death or terminal illness. Accidental death or disability must occur within 180 days of the accident, and the Accidental Death Benefit sum assured can be up to three times the base policy's Sum Assured on Death.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105A045V02",
@@ -999,7 +999,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Non-Linked Waiver of Premium Rider is a life insurance rider that waives future premiums of the base policy or subsisting riders after the selected contingent event. It has six benefit options and a 30-day free-look period, with a grace period of 15 days for monthly mode and 30 days for other frequencies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105B046V02",
@@ -1150,7 +1150,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "This is a group non-linked accidental death and disability rider with Accidental Death Benefit and Accidental Total and Permanent Disability Benefit options. It has a 30-day free-look period, grace periods of 15 days for monthly mode and 30 days for quarterly and half-yearly modes, and the benefits are linked to accidental death or disability occurring within 180 days of the accident.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105B047V02",
@@ -1297,7 +1297,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-08",
    "summary": "ICICI Pru Group Non-Linked Critical Illness Rider is a group critical illness rider with Accelerated or Additional Critical Illness benefit options and Basic, Essential, Classic and Comprehensive packages. The rider has no death or maturity benefit, a 90-day waiting period, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105B048V01",
@@ -1786,7 +1786,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-20",
    "summary": "This is a non-participating, non-linked life group renewable pure risk product with one-year renewable cover under PMJJBY. It pays the sum assured on death during the coverage term, has no maturity benefit or surrender, and has a 30-day lien for non-accidental death for new or rejoining members.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L112V06",
@@ -1912,7 +1912,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Pru LifeTime Premier is a unit linked life policy in which the investment risk in the investment portfolio is borne by the policyholder. It pays Sum Assured plus Fund Value on death and Fund Value on maturity, and surrender and partial withdrawal are allowed only after completion of five policy years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L121V08",
@@ -2081,7 +2081,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "A unit linked life insurance plan with two premium options, One Pay (a single premium) and Five Pay (premiums for five policy years), where the investment risk is borne by the policyholder. It has a five-year lock-in, a loyalty addition of 2% of the Fund Value at maturity, and guaranteed-NAV funds (Highest NAV Funds and Return Guarantee Fund) alongside open funds.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L126V08",
@@ -2224,7 +2224,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Pru Elite Wealth is a unit linked life insurance policy with One Pay and Five Pay premium options. The death benefit is the higher of Sum Assured reduced by applicable partial withdrawals and Fund Value including Top up Fund Value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L136V03",
@@ -2378,7 +2378,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-05",
    "summary": "ICICI Pru Group Unit Linked Superannuation is a non-participating linked pension savings group annually renewable product for superannuation schemes. It has a one-year renewable term, a 30-day free look period, no loans or riders, and fund management charges of 1.30% p.a.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L137V04",
@@ -2536,7 +2536,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "ICICI Pru Group Unit Linked Employee Benefit Plan is a non-participating linked life saving group renewable product for employer employee benefit schemes. It is a one-year renewable policy with Rs. 10,000 life cover per member, Options A to H, no riders and no loans.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L155V10",
@@ -2807,7 +2807,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-27",
    "summary": "ICICI Pru1 Wealth is a non-participating linked individual savings life insurance plan with single premium payment. It has a five-year lock-in period, no premium allocation charge, no policy administration charge, and no policy loans.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L175V09",
@@ -2927,7 +2927,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Pru1 Wealth is a non-participating linked individual savings life insurance plan with single premium payment and a five-year lock-in period. Death benefit is the highest of sum assured, fund value, or 105% of total premiums paid, and maturity pays fund value including wealth booster and top-up fund value if any.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L175V10",
@@ -3077,7 +3077,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life 1Wealth is a non-participating linked individual savings life insurance plan with single premium and a five year lock-in period. The death benefit is the highest of sum assured, fund value and minimum death benefit, and the maturity benefit is fund value including Wealth Booster and top-up fund value if any.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L177V11",
@@ -3410,7 +3410,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life EzyGrow is a non-participating linked individual savings life insurance plan with Wealth and Assure plan variants. It has a five-year lock-in period, no premium allocation charge, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L191V05",
@@ -3740,7 +3740,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Protect N Gain is a non-participating linked individual savings life insurance plan with Life and Growth plan options. Death benefit is the highest of Sum Assured, Fund Value and Minimum Death Benefit, and maturity benefit is the Fund Value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L192V04",
@@ -4218,7 +4218,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Pru Signature Pension is a non-participating linked pension individual savings plan where the investment risk is borne by the policyholder. It has a 5 year lock-in, death benefit of higher of fund value or 105% of total premiums paid while in force, and vesting benefit as fund value with pension booster.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L196V01",
@@ -4573,7 +4573,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Signature Assure is a non-participating unit linked individual savings life insurance plan with a policy term of 15 to 25 years and no premium allocation charge. On death during the premium payment term the plan pays the higher of the sum assured and 105% of premiums paid, waives future premiums and funds 1, 2 or 3 times each instalment premium into the policy, which continues to maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L199V01",
@@ -5006,7 +5006,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Pru Group Unit Linked Superannuation Plus is a non-participating linked pension savings group annually renewable product. The policy is one-year renewable, allows surrender at any time with one months’ notice, and has no loans or riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L204V02",
@@ -5321,7 +5321,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Smart Insurance Plan Plus is a non-participating linked individual savings life insurance plan with Wealth and Assure variants. It has a 5-year lock-in, a 30-day free-look period, and zero premium allocation and policy administration charges.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L207V01",
@@ -5485,7 +5485,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Wealth Elite Pro is a non-participating linked individual savings life insurance plan with life cover and market-linked funds. It has a 5 year lock-in, a 30 day free-look period, and Wealth Boosters at the end of the 15th policy year if the policy is in force and due premiums are paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L208V01",
@@ -5643,7 +5643,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Protect N Gain Whole Life is a non-participating linked individual savings life insurance plan with a five-year lock-in. It offers limited pay, policy term to age 99, fund switches under Fixed Portfolio Strategy and partial withdrawals after the lock-in period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105L210V01",
@@ -5804,7 +5804,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Signature Secure is a single pay linked life savings insurance plan with a 5 year policy term and a 5 year lock-in. It pays the higher of fund value and guaranteed maturity benefit on maturity, and policy monies are invested only in the Secure Income Fund.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N001V10",
@@ -5945,7 +5945,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Pru ForeverLife (RP) is a pension-annuity product where policy proceeds at vesting can be partly taken in lumpsum and the balance used to purchase annuity, or fully used to purchase annuity. The wording states grace periods of 30 days for non-monthly premium modes and 15 days for monthly mode, surrender value after at least three consecutive years' premiums, and refund of premiums after expenses for suicide within one year.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N009V22",
@@ -6169,7 +6169,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Pru Immediate Annuity is a non-participating non-linked group savings annuity plan with single premium and single-life or joint-life annuity options. The policy offers annuity for life, monthly, quarterly, half-yearly or annual payouts, a 30-day free-look period and no loans.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N009V27",
@@ -6271,7 +6271,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Immediate Annuity is a group immediate annuity product where the member pays a purchase price once and receives annuity for life. It offers 11 annuity options, monthly, quarterly, half-yearly or yearly payouts, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N081V06",
@@ -6584,7 +6584,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "ICICI Pru Group Term Plus is a non-participating, non-linked life group renewable pure risk product. It pays the member's Sum Assured on death during the coverage term, has no maturity benefit, and offers lump sum or income death benefit payout options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N135V05",
@@ -6860,7 +6860,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-11",
    "summary": "ICICI Pru Assured Savings Insurance Plan is a non-participating non-linked life individual savings product with sum assured equal to 10 times the annualized premium. The policy provides a maturity benefit of Guaranteed Maturity Benefit plus accrued Guaranteed Additions, and loans up to 80% of surrender value are available when a positive surrender value is payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N144V14",
@@ -7027,7 +7027,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Assured Savings Insurance Plan is a non-participating, non-linked limited pay savings plan that pays the Guaranteed Maturity Benefit plus Guaranteed Additions at the end of the term, with Guaranteed Additions of 10% to 20% of total premiums paid each year depending on the policy term. Death during the term pays the highest of Sum Assured (10 times the annualized premium) plus accrued Guaranteed Additions, the Guaranteed Maturity Benefit plus accrued Guaranteed Additions, 105% of Total Premiums Paid, or the Surrender Value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N147V03",
@@ -7166,7 +7166,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "ICICI Pru Group Suraksha Plus is an annually renewable group life savings product for employee benefit schemes with a guaranteed Sum Assured of Rs 10,000 on a member’s death. Contributions may be paid in one or more instalments in a policy year, and no riders or policy loans are allowed.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N148V02",
@@ -7302,7 +7302,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-01",
    "summary": "ICICI Pru Group Suraksha Plus Superannuation is an annual renewable group life master policy for defined contribution and defined benefit superannuation schemes. It provides scheme-rule benefits on death, retirement or leaving service, with assured benefits of 101% of contributions to a Member Account for DC schemes and 100.1% x contributions net of claims for DB schemes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N148V03",
@@ -7435,7 +7435,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-05",
    "summary": "ICICI Pru Group Suraksha Plus Superannuation is an annual renewable, non-participating non-linked pension group savings product for employer-employee superannuation schemes. It supports Defined Contribution and Defined Benefit schemes, has a 30-day free-look period, no policy loans and no riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N151V16",
@@ -7792,7 +7792,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "ICICI Pru Group Loan Secure is a non-participating, non-linked life group pure risk product for lender-borrower groups. It provides loan-linked death or terminal illness cover with optional AD, CI and TPD benefits, a 30-day free-look period and a 15 or 30-day grace period for Limited Pay.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N153V04",
@@ -7906,7 +7906,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-01",
    "summary": "ICICI Pru Future Perfect is a participating non-linked individual savings life product with death and maturity benefits based on guaranteed amounts, additions and bonuses. Premiums can be paid yearly, half-yearly or monthly, the free-look period is 30 days, and loans are available up to 80% of surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N153V05",
@@ -8048,7 +8048,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Future Perfect is a participating non-linked individual savings life plan with limited premium payment. It pays a death benefit based on the higher of the Sum Assured on Death with additions and bonuses or 105% of premiums received, and a maturity benefit based on the higher of guaranteed and bonus components or 100.1% of annualised premium.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N158V03",
@@ -9349,7 +9349,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Pru Guaranteed Pension Plan is a non-participating non-linked individual savings single premium general annuity product with immediate and deferred annuity options. It offers lifetime annuity payments with monthly, quarterly, half-yearly or annual payout frequencies, a 30-day free-look period and a 1 to 10 year deferment period for deferred annuities.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N182V12",
@@ -9635,7 +9635,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Guaranteed Income For Tomorrow is a non-participating non-linked life individual savings product with Lump sum, Income, Early Income and Single Pay Income plan options. It has a 30-day free-look period, grace periods of 15 days for monthly premiums and 30 days for other instalment frequencies, and policy loans up to 80% of surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N183V03",
@@ -10049,7 +10049,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Saral Pension is a single premium non-participating immediate annuity plan with two options, a single life or a joint life last survivor annuity, both returning 100% of the Purchase Price on death. Surrender is allowed only after six months on diagnosis of a listed critical illness, paying 95% of the Purchase Price, and loans are available after six months.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N185V17",
@@ -10566,7 +10566,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "A non-participating non-linked individual savings deferred annuity: premiums are paid for 2 to 15 years and a guaranteed annuity for life starts after a Deferment Period of up to 15 years, under one of seven single or joint life annuity options with or without return of premium. Guaranteed Additions accrue monthly during the Deferment Period, and on death during it the benefit is the higher of Total Premiums Paid plus accrued Guaranteed Additions or 105% of Total Premiums Paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N188V03",
@@ -10893,7 +10893,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Sukh Samruddhi is a participating non-linked savings plan with two plans: the Income Plan pays a Guaranteed Income after the premium payment term plus bonuses at maturity, and the Lump Sum Plan pays the Sum Assured on Maturity plus bonuses. On death the higher of Sum Assured on Death (10 times the Annualized Premium) plus bonuses, or 105% of total premiums paid, is payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N190V05",
@@ -11014,7 +11014,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-04",
    "summary": "ICICI Pru Gold is a participating non-linked individual savings life product with Immediate Income, Immediate Income with Booster and Deferred Income variants. It pays death benefit as Sum Assured on Death plus interim survival benefit if any plus terminal bonus if declared, and maturity benefit as Sum Assured on Maturity plus terminal bonus if declared.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N190V07",
@@ -11192,7 +11192,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Gold is a participating non-linked savings plan that pays a Guaranteed Income plus Cash Bonus, if declared, from the first policy year or after a deferment period, and a lump sum of Sum Assured on Maturity plus Terminal Bonus, if declared, at maturity. It has three plan variants, premiums are paid for 5 to 12 years and cover can run to age 99.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N193V02",
@@ -11510,7 +11510,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life iProtect Supreme is a non-participating, non-linked individual pure risk/savings life product with With Return of Premium and Without Return of Premium options. Death benefit is the highest of 7 times annualized premium, 105% of total premiums paid and the policy schedule sum assured, and the With Return of Premium option pays 100% of total premiums paid at maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N195V01",
@@ -11772,7 +11772,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life iProtect Smart Return of Premium is a non-participating, non-linked, individual life savings product with death benefit equal to the highest of 7 times annualized premium, 105% of total premiums paid, or sum assured. It returns 100% of total premiums paid at maturity for a fully paid policy and has a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N197V02",
@@ -12065,7 +12065,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life iProtect Super is a non-participating, non-linked individual pure risk life insurance product with death benefit equal to the highest of 7 times annualized premium, 105% of total premiums paid, and the sum assured. It has no maturity benefit, a 30-day free-look period, and grace periods of 15 days for monthly mode and 30 days for other frequencies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N198V01",
@@ -12330,7 +12330,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-17",
    "summary": "ICICI Pru GIFT Pro is a non-participating non-linked individual savings life product with guaranteed income payable after maturity. During the policy term, the death benefit is the highest of the Sum Assured on Death, 105% of total premiums paid, a death-benefit-factor formula and the surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N201V07",
@@ -12495,7 +12495,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life GIFT Pro is a non-participating non-linked individual savings life insurance product with death cover and maturity benefit paid as Guaranteed Income. The policy has a 30-day free-look period and a 15-day or 30-day grace period depending on premium payment frequency.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N202V03",
@@ -12671,7 +12671,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-11-14",
    "summary": "ICICI Pru Gold Pension Savings is a participating non-linked pension individual savings product with single pay, limited pay and regular pay options. Death and vesting benefits are based on 105% of total premiums paid plus applicable bonuses, less special withdrawals, and the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N203V02",
@@ -12812,7 +12812,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-08",
    "summary": "This is a group life savings single premium product for Master Policyholders compensating project affected persons under land acquisition or similar laws. It pays survival benefits during coverage, has three death benefit options, no maturity benefit, no exclusions and no policy loans.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N205V02",
@@ -13104,7 +13104,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life iProtect Smart Plus is a non-participating non-linked individual pure risk life insurance product with Life, Life Plus and Life Rebalancing variants. It pays no maturity benefit, has a 30-day free-look period, and provides terminal illness acceleration of the death benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N209V03",
@@ -13308,7 +13308,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life iProtect Care is a non-participating, non-linked pure risk term plan with two variants, Life and Enhanced Protection, that pays the highest of 7 times the Annualized Premium, 105% of Total Premiums Paid or the Sum Assured on death, with a Terminal Illness Benefit and no maturity benefit. Under Enhanced Protection the Sum Assured can be raised by 20% at each five-Policy Year interval up to 200%, and the Smart Exit Benefit returns Total Premiums Paid when the policy is cancelled after the 25th Policy Year at age 60 or more.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N223V03",
@@ -13409,7 +13409,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-06",
    "summary": "ICICI Pru GIFT Select is a non-participating, non-linked individual savings life insurance plan with guaranteed income and a guaranteed maturity benefit if applicable. The death benefit during the policy term is the highest of Sum Assured on Death, 105% of Total Premiums Paid, and surrender value; the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N223V06",
@@ -13579,7 +13579,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life GIFT Select is a non-participating, non-linked savings plan that pays a Guaranteed Income, level or rising 5% a year compounded, for a chosen Income Term, an optional Instant CashBack and a Guaranteed Maturity Benefit chosen as a percentage of the Annualized Premiums. On death it pays the highest of the Sum Assured on Death, 105% of Total Premiums Paid and the Surrender Value, and loans of up to 80% of the Surrender Value are allowed.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N224V03",
@@ -13748,7 +13748,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life GIFT Assure is a non-participating, non-linked savings plan with two variants, Gold and Platinum: Gold pays a Guaranteed Maturity Benefit at the end of the term and Platinum adds the Loyalty Maturity Additions accrued each policy year. Death during the term pays the highest of the Sum Assured on Death, 105% of Total Premiums Paid or the Surrender Value, and premiums are paid once (Gold only) or over a limited premium term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N225V02",
@@ -13918,7 +13918,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life SmartKid 360 is a non-participating non-linked savings plan on the parent's life that pays a Guaranteed Maturity Benefit and optional MoneyBack Benefits on dates chosen at inception. If the parent dies, the higher of the Sum Assured on Death and 105% of total premiums paid is paid, future premiums are waived and the planned payouts continue.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "105N226V03",
@@ -14062,7 +14062,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "ICICI Life Guaranteed Indexed Pension is a non-participating non-linked individual savings general annuity plan with Life Annuity, Life Annuity with Return of Balance Purchase Price and Life Annuity with Return of Purchase Price variants. Annuity can be immediate or deferred, paid monthly, quarterly, half-yearly or annual, and purchased by Single Pay or Limited Pay.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   }
  ]
 }

@@ -1077,7 +1077,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a non-linked critical illness rider attached to a base policy, with 10 CI, 30 CI and 60 CI options. It pays the Rider Sum Assured on covered critical illness diagnosis if the Life Assured survives 30 days, and no maturity benefit is payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "133B060V01",
@@ -1226,7 +1226,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-07",
    "summary": "Generali Central Non-Linked Term Rider is a non-linked individual life term rider that pays the Rider Sum Assured on death during the rider term. It has ROP and without ROP options, flexible death benefit payout options, and a grace period of 15 days for monthly premiums and 30 days in all other cases.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "133L033V02",
@@ -1990,7 +1990,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Generali Central Sampoorna Samadhaan Plan is an individual non-participating unit linked life insurance plan where the investment risk is borne by the policyholder. On death it pays the highest of the sum assured less deductible partial withdrawals, the fund value, or 105% of total premiums paid less deductible partial withdrawals, and on maturity it pays the fund value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "133N003V05",
@@ -3612,7 +3612,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is an individual, non-linked, non-participating savings life insurance plan with death and maturity benefits, not a ULIP. It offers guaranteed additions from the 8th policy year, a 30-day free-look period, and surrender value after completion of the first policy year if one full year premium has been received.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "133N086V04",
@@ -4174,7 +4174,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Generali Central Long Term Income Plan is an individual, non-linked, non-participating savings life insurance plan with death, survival and maturity benefits. It has Option 1 and Option 2, policy terms of 30, 40 or 50 years and limited-pay premium terms of 8, 10 or 12 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "133N101V02",
@@ -4831,7 +4831,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Generali Central Saral Ashray Yojana is an individual non-linked non-participating pure risk life insurance plan with death cover, accelerated critical illness benefit and accelerated accidental total and permanent disability benefit. It has no maturity benefit, no surrender value, no paid-up benefit and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "133N122V01",
@@ -5028,7 +5028,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Generali Central Sunehra Pension Plan is a participating, non-linked, pension, individual savings plan. The policy term can be 5 to 40 years, with death and vesting benefits based on total premiums paid and bonuses.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   }
  ]
 }

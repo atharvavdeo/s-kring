@@ -215,7 +215,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-07-01",
    "summary": "Digit Life Group Long Term Plan is a non-linked, non-participating group pure risk premium life insurance plan with death cover for members of employer-employee and non-employer-employee groups. It offers term insurance or term insurance with return of premium, with optional terminal illness, critical illness, hospitalization and accident benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N003V01",
@@ -372,7 +372,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-07-31",
    "summary": "Digit Life Group Micro Term Insurance is a non-linked non-participating group pure risk premium micro life insurance plan for EE and NEE groups. Death Benefit is payable as a lump sum sum assured, with Term Insurance or Term Insurance with Return of Premium options and inbuilt optional critical illness, hospitalization and accidental cover benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N004V01",
@@ -581,7 +581,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-09-07",
    "summary": "Digit Life Group Term Life Insurance is a group pure risk life insurance plan for employer-employee and non-employer-employee groups. It pays death benefit as lump sum or regular income and has optional terminal illness, critical illness, accidental death and accidental total and permanent disability benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N005V01",
@@ -771,7 +771,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-05-07",
    "summary": "Digit Glow Term Life Insurance is a non-linked non-participating individual pure risk premium life insurance plan with a lumpsum death benefit. It has no survival or maturity benefit, a 30 days free-look period, and optional accelerated terminal illness and accidental benefits chosen at inception for additional premium.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N006V01",
@@ -962,7 +962,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-05-07",
    "summary": "Digit Glow Lite Term Life Insurance is a non-linked non-participating individual pure risk premium micro life insurance plan with death benefit paid as a lump sum. It has no survival or maturity benefit, a 30-day free-look period, and optional inbuilt benefits for accidental death, accidental total and permanent disability and terminal illness.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N007V02",
@@ -1110,7 +1110,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-07",
    "summary": "Digit Glow Plus Term Life Insurance is a non-linked non-participating individual pure risk life insurance plan with Term Insurance and Term Insurance with Return of Premium variants. It pays the death benefit as a lump sum and includes an accelerated terminal illness benefit payable up to Rs. 2 Crore.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N007V03",
@@ -1311,7 +1311,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-31",
    "summary": "Digit Glow Plus Term Life Insurance is a non-linked non-participating individual pure risk life insurance plan with Term Insurance and Term Insurance with Return of Premium variants. It includes an inbuilt accelerated terminal illness benefit up to Rs. 2 Crore, a 30-day free-look period, and optional accidental death and accidental total and permanent disability benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N008V01",
@@ -1497,7 +1497,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-04-11",
    "summary": "Digit Life Group Micro Term Life Insurance is a group pure risk micro life insurance plan for Employer-Employee and Non-Employer-Employee groups. It offers lump-sum death cover with Term Insurance or TROP, with inbuilt optional critical illness, hospitalization and accident benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N011V03",
@@ -1644,7 +1644,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-09",
    "summary": "Digit Icon is a non-linked non-participating individual life insurance savings plan with Whole Life, Lumpsum, Income and Income Plus Lumpsum benefit variants. It has a 30 day free-look period, 15 or 30 day grace period depending on premium mode, and death benefit rules based on the highest of the policy's stated amounts.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N011V04",
@@ -1823,7 +1823,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-02-12",
    "summary": "Digit Icon is a non-linked, non-participating individual life insurance savings plan with Lumpsum, Income, Income Plus Lumpsum and Whole Life variants. It offers death cover, maturity or guaranteed income depending on the variant, inbuilt accidental death benefit and optional policy continuance, family income and senior citizen health benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "165N011V05",
@@ -2008,7 +2008,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Icon is a non-linked, non-participating individual savings life insurance plan from Go Digit Life Insurance with Lumpsum, Income, Income plus Lumpsum and Whole Life variants. The death benefit is at least 105% of total premiums paid, an inbuilt accidental death benefit equal to the Sum Assured on Death is added, and optional Policy Continuance, Family Income and Senior Citizen Health benefits can be chosen.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   }
  ]
 }

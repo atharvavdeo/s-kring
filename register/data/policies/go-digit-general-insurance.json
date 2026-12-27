@@ -43,7 +43,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a wellness benefit add-on under Digit Group Health Insurance Products with 17 listed services available as shown in the Policy Schedule. The insurer acts only as a facilitator for services through empanelled providers, and the insured pays service or provider costs directly.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLGA25036V012425",
@@ -98,7 +98,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a No Claim Discount add-on for health insurance policies that gives a renewal premium discount after a claim-free expiring policy period. The discount reduces after a claim and is lost if the policy is not renewed within the 30-day grace period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLGP24055V012324",
@@ -348,7 +348,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Supreme Care Policy is a health product with indemnity hospitalization sections and optional benefit sections including accident, critical illness, cancer, OPD, maternity, organ donor and electronic transaction covers. Hospitalization cover is within India by default, the policy term is one year, and the initial illness waiting period is 30 days unless amended in the schedule.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLGP24094V012324",
@@ -642,7 +642,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Life Healthy Group Policy is a group combi product combining Digit Health Plus Policy (Revision) and Digit Life Group Term Life Insurance. The health component has a 12 month group policy term, India-only treatment cover, a 30 day initial illness waiting period and optional covers such as OPD, maternity, organ donor and sum insured refill.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLGP24103V012324",
@@ -824,7 +824,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Group-Out Patient Care Insurance Policy is a group health indemnity product for OPD expenses, with sections such as OPD doctor consultations, lab tests, pharmacy, dental, ophthalmic, physiotherapy, preventive health check-ups and maternity care only if opted in the schedule. It excludes inpatient treatment and day care procedures, and waiting period options include initial waiting of 0, 7, 15 or 30 days, PED waiting of 0 to 3 years and specific illness waiting of nil to 2 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLGP24114V012324",
@@ -1009,7 +1009,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a group combi product made up of Digit Group Complete Secure Policy for health cover and Digit Life Group Long Term Plan for life cover. The health component has optional indemnity and benefit sections, including hospitalization, OPD, maternity, organ donor, AYUSH, air ambulance and sum insured refill.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLGP26042V022526",
@@ -1145,7 +1145,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Group Complete Secure Policy is a group health product with indemnity and benefit sections that apply only if the relevant cover is opted. The policy term is one year, except credit linked products where the term can extend up to the loan period not exceeding five years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLGP26043V022526",
@@ -1291,7 +1291,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Comprehensive Group Protect Policy is a group-health product with optional indemnity and benefit sections for accident, hospitalization, critical illness and related covers. Waiting periods and many sums insured depend on the policy schedule, with no claim-based renewal loading and a 60-month moratorium.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLGP26045V012526",
@@ -1436,7 +1436,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Aabhar Group Insurance Policy is a group-health product with modular benefit and indemnity sections for accident, hospitalization, critical illness and other covers. For health sections, claim settlement is within 15 days from submission of claim and the moratorium period is sixty continuous months.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLGP26047V012526",
@@ -1582,7 +1582,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Ultimate Group Protect Policy is a group insurance product with optional health, accident, critical illness, hospitalization, asset, home, burglary, motor-assistance and other sections. Health-section waiting periods, sums insured and many benefits depend on the cover and option stated in the Policy Schedule or Certificate of Insurance.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLIA23034V012223",
@@ -1640,7 +1640,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a Wellness Benefit Program add-on under Digit Individual Health Insurance Products with 17 services available as shown in the policy schedule. The insurer acts only as a facilitator and the insured pays the service providers directly for services availed.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLIA26040V022526",
@@ -1695,7 +1695,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "No Claim Discount is an add-on cover under individual health insurance products that gives a renewal premium discount instead of additional sum insured under cumulative bonus when the expiring policy is claim-free. The discount accrues cumulatively, reduces by the same percentage after a claim, and is lost if the policy is not renewed within the 30-day grace period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODHLIP23185V012223",
@@ -3507,7 +3507,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a one-year renewable personal accident cover for bank or post office account holders aged 18 to 70 years. It pays Rs. 2 Lakh for accidental death or specified major disability and Rs. 1 Lakh for specified partial disability.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODPAGP26041V022526",
@@ -3644,7 +3644,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-10-14",
    "summary": "Digit Group Janata Personal Accident Policy is a group personal accident benefit policy with accidental death, permanent total disability and permanent partial disability benefits. It pays 100% of the sum insured for accidental death or permanent total disability within 12 months and 50% for specified permanent partial disability.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODTGBA18084V011718",
@@ -3754,7 +3754,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit On-the-Move Group Policy is a group travel insurance policy for Individual Group Members, with single-trip and multi-trip policy variants. It covers travel risks such as trip cancellation, common carrier delay, baggage loss or delay, emergency medical or accidental treatment, personal accident and liability, with area covered selectable from India, Asia excluding Japan, Europe Schengen, or worldwide options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "GODTIBP26046V032526",
@@ -4500,7 +4500,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-10-18",
    "summary": "This is a commercial vehicle liability-only motor policy covering third-party liability in India and personal accident cover for the owner-driver up to ₹ 15 lakhs. The CIS states no limit for third-party death or bodily injury, and Legal Assistance Cover is available as an add-on.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RP0002V01201718",
@@ -4615,7 +4615,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-10-18",
    "summary": "Digit Private Car Liability Only Policy is a private car third-party liability policy with personal accident cover for the owner-driver. It covers third-party death or bodily injury with no limit, third-party property damage up to the policy schedule, and owner-driver personal accident cover up to INR 15 lakhs.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RP0002V01202021",
@@ -4775,7 +4775,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-10-18",
    "summary": "Digit Two-Wheeler Liability Only Policy is a two-wheeler liability-only motor policy covering third-party liability anywhere in India and personal accident cover for the owner-driver up to 15 lakh. The policy period is 1 Year, with optional Breakdown Assistance, Accidental Hospitalization Cover and Daily Hospital Cash Cover add-ons.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RP0003V01202021",
@@ -4927,7 +4927,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-05-22",
    "summary": "This is a long-term two-wheeler liability-only policy with policy period options of 2 Years or 3 Years. It covers third-party liability anywhere in India and owner-driver personal accident compensation up to ₹ 15lakhs, with optional Breakdown Assistance, Accidental Hospitalization Cover and Daily Hospital Cash Cover.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RP0004V02202122",
@@ -5239,7 +5239,7 @@
    "first_seen": "2026-12-23",
    "approved": "2018-01-31",
    "summary": "Digit Two-Wheeler Package Policy is a one-year two-wheeler package policy covering own damage perils, liability to third parties and personal accident cover for the owner-driver. It uses IDV as the sum insured, offers NCB from 20% to 50%, and has optional add-ons including parts depreciation protect, engine and gear box protect, return to invoice, breakdown assistance and EV Shield.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RP0007V01201718",
@@ -5386,7 +5386,7 @@
    "first_seen": "2026-12-23",
    "approved": "2018-01-31",
    "summary": "This is a long-term two-wheeler package policy covering loss or damage to the insured vehicle, third-party liability and personal accident cover for the owner-driver. The policy term options are 2 Years or 3 Years and optional add-ons include consumable cover, parts depreciation protect, engine and gear box protect, breakdown assistance, tyre protect, return to invoice, daily conveyance benefit, EV Shield, accidental hospitalization cover and daily hospital cash cover.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RP0008V01202223",
@@ -5572,7 +5572,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a personal accident cover for the owner-driver of a vehicle, paying for death, specified limb or eyesight loss or permanent total disablement caused by violent accidental external and visible means in direct connection with the owned vehicle. The policy period can be maximum 1 Year and the default sum insured is INR 15 Lakhs.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RP0063V01202021",
@@ -5867,7 +5867,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Extra Secure Cover is an indemnity product for vehicle-related opted sections such as motor extended warranty, breakdown assistance, tyre, rim, key, engine, EV, cyber and residual value covers. Cover is within India unless specifically agreed and mentioned in the policy schedule.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RPMS0008V01202526",
@@ -5997,7 +5997,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Motor Extended Warranty Policy indemnifies repair or replacement costs for an insured vehicle caused by breakdown or failure due to mechanical, electronic or electrical breakdown arising out of manufacturing defect. It has Plan A for new vehicles with manufacturer warranty in force and Plan B for vehicles with lapsed manufacturer warranty or pre-owned vehicles, with policy tenure up to 10 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RPMS0034V01202425",
@@ -6143,7 +6143,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Motor Secure Cover is a motor product where coverage is available only for the sections chosen in the policy schedule. It offers section-wise covers such as motor extended warranty, legal assistance, daily conveyance, accidental hospitalization, breakdown assistance, tyre and rim protection, key and lock protection, engine and gear box protection, electric shield, vehicle cyber risk cover and residual value insurance.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RPMT0003V02202627",
@@ -6445,7 +6445,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Two-Wheeler Package Policy – Multi Year covers two-wheeler own damage, third-party liability and owner-driver personal accident cover. Own-damage terms can be 2/3/4/5 years, third-party liability is 5 years, and the owner-driver personal accident cover limit is ₹15,00,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RPMT0035V01202425",
@@ -6581,7 +6581,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a multi-year private car package policy covering own damage, third-party liability and personal accident cover for the owner-driver. Own-damage can be 2 or 3 years, third-party liability is 3 years, and optional covers include Parts Depreciation Protect, Engine and Gearbox Protect, Tyre Protect, Breakdown Assistance and Return to Invoice.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RPMT0043V01202425",
@@ -6724,7 +6724,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Digit Commercial Vehicle Insurance covers commercial vehicles for own-damage perils, liability to third parties, towing disabled vehicles and PA owner-driver cover if opted. The vehicle sum insured is the Insured's Declared Value, and optional covers include consumables, parts depreciation protect, engine and gear box protect, breakdown assistance, return to invoice, NCB options and new vehicle replacement.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-27"
   },
   {
    "uin": "IRDAN158RPMT0045V02202425",
