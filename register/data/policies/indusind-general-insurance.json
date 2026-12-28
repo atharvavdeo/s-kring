@@ -22,272 +22,272 @@
     "claim_documents": {
      "label": "Claim documents",
      "say": "Claim form, doctor referral and prescriptions, original hospital/pharmacy/diagnostic bills and reports, indoor case papers, ambulance bill, FIR/final police report if applicable, and post mortem report if available",
-     "quote": "i. Duly completed and signed Claim Form, in original ii. Medical Practitioner’s referral letter ...",
+     "quote": "i. Duly completed and signed Claim Form, in original ii. ...",
      "clause": "6.3, p. 41",
-     "note": "This is the list for Hospitalization Covers; optional and benefit claims may ..."
+     "note": "This is the list for Hospitalization Covers; optional and ..."
     },
     "claim_settlement_time": {
      "label": "Claim settlement time promised",
      "say": "Within 15 days from receipt of last necessary document; 30 days if investigation is warranted",
-     "quote": "i. The Company shall settle or reject a claim, as the | case may be, within 15 days from the date ...",
+     "quote": "i. The Company shall settle or reject a claim, as the | ...",
      "clause": "p. 26"
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "Waiting-period exclusions, standard exclusions such as investigation, rest cure, obesity, gender change, cosmetic surgery, adventure sports, breach of law, excluded providers, substance abuse, wellness treatments, and product exclusions such as outpatient and overseas treatment",
-     "quote": "Pre-Existing Diseases (Code- Excl 01) ... Specific Waiting Period (Code- Excl 02) ... First Thirty ...",
+     "quote": "Pre-Existing Diseases (Code- Excl 01) ... Specific Waiting ...",
      "clause": "4.1.1, p. 30; 4.1.2, p. 30; 4.1.3, p. 31; 4.2.1, p. 33; 4.1."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Contact the company first; if not satisfied, contact the Grievance Redressal Officer",
-     "quote": "In case of any grievance the Insured Person may contact the Company through Website: ...",
+     "quote": "In case of any grievance the Insured Person may contact the ...",
      "clause": "5.1.17, p. 38"
     },
     "initial_waiting": {
      "label": "Initial waiting period",
      "say": "30 days",
-     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement ...",
+     "quote": "Expenses related to the treatment of any illness within 30 ...",
      "clause": "4.1.3, p. 31",
-     "note": "Does not apply if the insured person has continuous coverage for more than ..."
+     "note": "Does not apply if the insured person has continuous ..."
     },
     "ped_waiting": {
      "label": "Pre-existing disease waiting period",
      "say": "36 months",
-     "quote": "Expenses related to the treatment of a Pre-existing Disease (PED) and its direct complications ...",
+     "quote": "Expenses related to the treatment of a Pre-existing Disease ...",
      "clause": "4.1.1, p. 30",
-     "note": "Optional Reduction in Pre-Existing Waiting Period can reduce it to 24 or 12 ..."
+     "note": "Optional Reduction in Pre-Existing Waiting Period can ..."
     },
     "specific_waiting": {
      "label": "Specific illness waiting period",
      "say": "24 months",
-     "quote": "Expenses related to the treatment of the following listed conditions, surgeries/treatments shall be ...",
+     "quote": "Expenses related to the treatment of the following listed ...",
      "clause": "4.1.2(i), p. 30",
-     "note": "This exclusion does not apply for accident claims; if the disease/procedure ..."
+     "note": "This exclusion does not apply for accident claims; if the ..."
     },
     "specific_waiting_list": {
      "label": "Illnesses with a specific waiting period",
      "say": "24-month list includes ENT, gynaecological, orthopaedic, gastrointestinal, urogenital, eye and other listed conditions and procedures",
-     "quote": "24 months waiting period: ... Ear, Nose, Throat (ENT) | • Sinusitis • Rhinitis • Tonsillitis | • ...",
+     "quote": "24 months waiting period: ... Ear, Nose, Throat (ENT) | • ...",
      "clause": "4.1.2(v), p. 30",
-     "note": "The policy table also lists further surgeries/procedures such as nasal ..."
+     "note": "The policy table also lists further surgeries/procedures ..."
     },
     "moratorium": {
      "label": "Moratorium period",
      "say": "sixty continuous months",
-     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in ...",
+     "quote": "After completion of sixty continuous months of coverage ...",
      "clause": "5.1.12, p. 37",
-     "note": "For enhanced sum insured, sixty continuous months applies from the date of ..."
+     "note": "For enhanced sum insured, sixty continuous months applies ..."
     },
     "portability": {
      "label": "Portability",
      "say": "Allowed; apply at least 30 days before, but not earlier than 60 days from, the renewal date",
-     "quote": "The Insured Person will have the option to port the Policy to other insurers by applying to such ...",
+     "quote": "The Insured Person will have the option to port the Policy ...",
      "clause": "5.1.9, p. 36"
     },
     "lifelong_renewal": {
      "label": "Lifelong renewal",
      "say": "Yes",
-     "quote": "There is no maximum cover ceasing age on continuous renewals. ... The Policy shall ordinarily be ...",
+     "quote": "There is no maximum cover ceasing age on continuous ...",
      "clause": "p. 1; 5.1.10, p. 36"
     },
     "claim_loading": {
      "label": "Premium loading after claims",
      "say": "No loading on renewals based on individual claims experience",
-     "quote": "No loading shall apply on renewals based on individual claims experience.",
+     "quote": "No loading shall apply on renewals based on individual ...",
      "clause": "5.1.10, p. 36"
     },
     "territory": {
      "label": "Where it covers",
      "say": "India only",
-     "quote": "This Policy covers medical treatment taken within India, and payments under this Policy shall be ...",
+     "quote": "This Policy covers medical treatment taken within India, ...",
      "clause": "6.5, p. 44; 4.2.12, p. 34"
     },
     "free_look": {
      "label": "Free-look period",
      "say": "thirty days",
-     "quote": "The Insured Person shall be allowed free look period of thirty days from date of receipt of the ...",
+     "quote": "The Insured Person shall be allowed free look period of ...",
      "clause": "5.1.15, p. 37",
-     "note": "Applies to new individual health insurance policies, not renewals or ..."
+     "note": "Applies to new individual health insurance policies, not ..."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "15 days monthly; 30 days in all other cases",
-     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen ...",
+     "quote": "The grace period for payment of the premium for all types ...",
      "clause": "5.1.10, p. 36",
-     "note": "Monthly premium mode has 15 days; all other cases have 30 days."
+     "note": "Monthly premium mode has 15 days; all other cases have 30 ..."
     },
     "eligibility_entry_age": {
      "label": "Entry age",
      "say": "Adult: 18 years to 99 years; child: 91 days to 30 years",
-     "quote": "Policy can be availed by persons between the age of 18 years and 99 years, as Proposer, except for ...",
+     "quote": "Policy can be availed by persons between the age of 18 ...",
      "clause": "p. 1",
      "note": "From the prospectus."
     },
     "optional_covers": {
      "label": "Optional covers",
      "say": "Short Stay Treatment; Enhanced covers: Guaranteed Cumulative Bonus, Consumable Cover; Double Cover; Change in Room Rent limits; Reduction in Pre-Existing Waiting Period; Voluntary Aggregate Deductible; Voluntary Co-payment; Hospital Cash; Convenience Cover; Smart Cover; Family Care Cover; Mother and Child Care",
-     "quote": "Benefit -4.7-Optional Covers Benefit 4.7.1 | Short Stay Treatment | i. Same Documents as mentioned ...",
+     "quote": "Benefit -4.7-Optional Covers Benefit 4.7.1 | Short Stay ...",
      "clause": "p. 26"
     },
     "grace_cover": {
      "label": "Cover during the grace period",
      "say": "No cover during grace period except instalment premiums",
-     "quote": "Coverage is not available during the grace period, except in case where the premium is paid in ...",
+     "quote": "Coverage is not available during the grace period, except ...",
      "clause": "5.1.10, p. 36; 5.1.13, p. 37"
     },
     "room_rent": {
      "label": "Room rent limit",
      "say": "Plus: Single Private Air-Conditioned Room; Power and Prime: Actuals",
-     "quote": "Room Category | For Plus: Single Private Air-Conditioned Room For Power and Prime: Actuals",
+     "quote": "Room Category | For Plus: Single Private Air-Conditioned ...",
      "clause": "Annexure I, p. 45",
-     "note": "Optional Change in Room Rent Limits can alter the room category if opted and ..."
+     "note": "Optional Change in Room Rent Limits can alter the room ..."
     },
     "room_category": {
      "label": "Room category allowed",
      "say": "Plus: Single Private Air-Conditioned Room; Power and Prime: Actuals",
-     "quote": "Room Category | For Plus: Single Private Air-Conditioned Room For Power and Prime: Actuals",
+     "quote": "Room Category | For Plus: Single Private Air-Conditioned ...",
      "clause": "Annexure I, p. 45"
     },
     "icu_limit": {
      "label": "ICU limit",
      "say": "ICU charges included up to the Sum Insured",
-     "quote": "Hospitalization Expenses: | Upto the Sum Insured ... The Medical Expenses as mentioned above shall ...",
+     "quote": "Hospitalization Expenses: | Upto the Sum Insured ... The ...",
      "clause": "Annexure I, p. 45; 3.1.1, p. 7"
     },
     "proportionate_deduction": {
      "label": "Proportionate deduction",
      "say": "Yes, if room category/rent exceeds eligibility",
-     "quote": "the Associate Medical Expenses (and the Room Rent) incurred by the Insured Person pertaining to a ...",
+     "quote": "the Associate Medical Expenses (and the Room Rent) incurred ...",
      "clause": "6.4, p. 43; 6.4(i), p. 43; 6.4(d), p. 44",
-     "note": "No proportional reduction is applied in government hospitals and the insurer's ..."
+     "note": "No proportional reduction is applied in government ..."
     },
     "copay": {
      "label": "Co-payment",
      "say": "No co-pay except 20% when Zone B premium is paid and treatment is in Zone A",
-     "quote": "If the Insured Person has paid the premium for Zone A then Insured can avail treatment anywhere in ...",
+     "quote": "If the Insured Person has paid the premium for Zone A then ...",
      "clause": "p. 26"
     },
     "deductible": {
      "label": "Deductible",
      "say": "Not applicable unless optional Voluntary Aggregate Deductible is chosen",
-     "quote": "Deductible (It is a specified amount: • Up to which an insurance company will not pay any claim, ...",
+     "quote": "Deductible (It is a specified amount: • Up to which an ...",
      "clause": "3(v), p. 5; 3.7.7, p. 48",
      "note": "The optional deductible is an annual aggregate deductible."
     },
     "pre_hospitalisation": {
      "label": "Pre-hospitalisation cover",
      "say": "60 days",
-     "quote": "The Company shall indemnify the Policyholder/Insured Person for the Medical Expenses incurred in ...",
+     "quote": "The Company shall indemnify the Policyholder/Insured Person ...",
      "clause": "3.1.5, p. 9",
-     "note": "Optional Convenience Cover can change the pre-hospitalization period to 90 days ..."
+     "note": "Optional Convenience Cover can change the ..."
     },
     "post_hospitalisation": {
      "label": "Post-hospitalisation cover",
      "say": "90 days",
-     "quote": "The Company shall indemnify the Policyholder/Insured Person for the Medical Expenses incurred in ...",
+     "quote": "The Company shall indemnify the Policyholder/Insured Person ...",
      "clause": "3.1.6, p. 9",
-     "note": "Optional Convenience Cover can change the post-hospitalization period to 180 ..."
+     "note": "Optional Convenience Cover can change the ..."
     },
     "day_care": {
      "label": "Day-care treatments",
      "say": "Covered, within the Sum Insured",
-     "quote": "The Company shall indemnify the Policyholder/Insured Person for the Medical Expenses incurred ...",
+     "quote": "The Company shall indemnify the Policyholder/Insured Person ...",
      "clause": "3.1.1.2, p. 7; 3.1.1.2, p. 45",
-     "note": "Treatment normally taken on an out-patient basis is not included in the policy ..."
+     "note": "Treatment normally taken on an out-patient basis is not ..."
     },
     "domiciliary": {
      "label": "Treatment at home",
      "say": "Covered within the Sum Insured, subject to conditions",
-     "quote": "The Company shall indemnify the Policyholder/Insured Person up to an amount specified in the Policy ...",
+     "quote": "The Company shall indemnify the Policyholder/Insured Person ...",
      "clause": "3.1.3, p. 8",
-     "note": "Domiciliary claims are not payable for listed diseases including asthma, ..."
+     "note": "Domiciliary claims are not payable for listed diseases ..."
     },
     "ayush": {
      "label": "AYUSH treatment",
      "say": "Covered under Hospitalization Expenses",
-     "quote": "If the Insured Person is diagnosed with any Illness or suffers any Injury that requires ...",
+     "quote": "If the Insured Person is diagnosed with any Illness or ...",
      "clause": "3.1.1, p. 7"
     },
     "modern_treatments": {
      "label": "Modern treatments",
      "say": "Up to 100% of Base Sum Insured",
-     "quote": "The Company shall indemnify the Insured Person up to the limit as specified in the Policy Schedule ...",
+     "quote": "The Company shall indemnify the Insured Person up to the ...",
      "clause": "3.1.4, p. 9; 3.1.4, p. 46",
-     "note": "The listed methods also include Uterine Artery Embolization and HIFU, Balloon ..."
+     "note": "The listed methods also include Uterine Artery Embolization ..."
     },
     "organ_donor": {
      "label": "Organ donor expenses",
      "say": "Covered up to Sum Insured, including donor pre and post hospitalization expenses",
-     "quote": "The Company shall indemnify the Policyholder/Insured Person up to an amount specified in the Policy ...",
+     "quote": "The Company shall indemnify the Policyholder/Insured Person ...",
      "clause": "3.1.7, p. 9"
     },
     "ambulance": {
      "label": "Ambulance cover",
      "say": "Road ambulance: Plus up to Rs 1,500 per hospitalization; Power/Prime actuals; intercity beyond 100 km up to Rs 20,000 for Plus or actuals for Power/Prime",
-     "quote": "Domestic Road Ambulance | Upto 1,500 per hospitalization Intercity Ambulance cost (beyond 100km): ...",
+     "quote": "Domestic Road Ambulance | Upto 1,500 per hospitalization ...",
      "clause": "3.1.2, p. 45; 3.7.10.2, p. 48",
      "note": "Air Ambulance is an optional cover."
     },
     "restoration": {
      "label": "Restoration of sum insured",
      "say": "Unlimited reinstatement for subsequent related and unrelated claims",
-     "quote": "The Company shall reinstate the Base Sum Insured unlimited times, during the Policy Year, after ...",
+     "quote": "The Company shall reinstate the Base Sum Insured unlimited ...",
      "clause": "3.2.1, p. 9",
-     "note": "Reinstatement is available only for subsequent claims and only after Base Sum ..."
+     "note": "Reinstatement is available only for subsequent claims and ..."
     },
     "consumables": {
      "label": "Consumables and non-medical items",
      "say": "Consumables in hospitalization are covered; Annexure A non-payable items need optional Consumables Cover",
-     "quote": "The Medical Expenses as mentioned above shall mean the Reasonable and Customary Charges which ...",
+     "quote": "The Medical Expenses as mentioned above shall mean the ...",
      "clause": "3.1.1, p. 7; 4.2.10, p. 34; 3.7.3.2, p. 21"
     },
     "maternity": {
      "label": "Maternity cover",
      "say": "Excluded unless optional Maternity Cover is opted; optional limit 1 lakh or 2 lakhs depending on sum insured/option",
-     "quote": "Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean ...",
+     "quote": "Medical treatment expenses traceable to childbirth ...",
      "clause": "4.1.18, p. 33; 3.7.13.1, p. 28",
-     "note": "Optional cover is available only to female members aged 18 to 45 years and ..."
+     "note": "Optional cover is available only to female members aged 18 ..."
     },
     "newborn": {
      "label": "Newborn baby cover",
      "say": "Optional; from birth till 90 days, within the Maternity Limit",
-     "quote": "The Company shall indemnify the Insured Person up to the limits specified in the Policy Schedule ...",
+     "quote": "The Company shall indemnify the Insured Person up to the ...",
      "clause": "3.7.13.2, p. 28; 3.7.13.2(i), p. 28; 3.7.13.2(ii), p. 28",
-     "note": "This is an optional cover and falls within the Maternity Cover Sum Insured."
+     "note": "This is an optional cover and falls within the Maternity ..."
     },
     "health_checkup": {
      "label": "Health check-up",
      "say": "Rs 3,000 each Policy Year",
-     "quote": "In each Policy Year, the Company shall provide expenses for the listed diagnostic or preventive ...",
+     "quote": "In each Policy Year, the Company shall provide expenses for ...",
      "clause": "3.6.5.1, p. 19; 3.6.5.1(i), p. 19",
-     "note": "For floater policies, the medical check-up limit is available on floater basis."
+     "note": "For floater policies, the medical check-up limit is ..."
     },
     "opd": {
      "label": "Out-patient (OPD) cover",
      "say": "OPD excluded unless specified; optional maternity pre/post-natal OPD up to Rs 10,000",
-     "quote": "Outpatient Treatment: Treatment which has been done on an outpatient basis without any associated ...",
+     "quote": "Outpatient Treatment: Treatment which has been done on an ...",
      "clause": "4.2.11, p. 34; 3.7.13.1, p. 28",
-     "note": "The Rs 10,000 OPD benefit is part of the optional Maternity Cover."
+     "note": "The Rs 10,000 OPD benefit is part of the optional Maternity ..."
     },
     "cashless": {
      "label": "Cashless treatment",
      "say": "Available at Network Hospital",
-     "quote": "Cashless facility is available only at a Network Hospital and shall be available for ...",
+     "quote": "Cashless facility is available only at a Network Hospital ...",
      "clause": "6.1.2(i), p. 40; 6.1.2(c), p. 40; 6.1.2(g), p. 40"
     },
     "claims_handled_by": {
      "label": "Claims handled by",
      "say": "TPA/Company",
-     "quote": "the Policyholder/ Insured Person, must notify the TPA/Company either at the call center or in ...",
+     "quote": "the Policyholder/ Insured Person, must notify the ...",
      "clause": "6.1.1, p. 39; 6.3, p. 41"
     },
     "family_floater": {
      "label": "Family floater available",
      "say": "Yes",
-     "quote": "Floater Policy: In case of Family Floater, one family will share a single Sum Insured as per Plan ...",
+     "quote": "Floater Policy: In case of Family Floater, one family will ...",
      "clause": "p. 1",
-     "note": "Plus allows up to 2 adults and 6 children; Power up to 4 adults and 6 children; ..."
+     "note": "Plus allows up to 2 adults and 6 children; Power up to 4 ..."
     }
    },
    "documents": [
@@ -311,7 +311,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd HealthGain Policy is a health indemnity policy with Plus, Power and Prime plans and policy terms of 1 to 5 years. It has a 30 days initial waiting period, 36 months pre-existing disease waiting period, unlimited reinstatement of base sum insured and family floater availability.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103CP0001V01201213",
@@ -953,7 +953,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a student personal accident package with sponsor protection, accidental hospitalisation, compassionate visit and all risk cover for study items in India. It excludes treatment outside India and allows cancellation by the insured with short-period refunds only when no claim has been reported or settled.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103CP0052V01201920",
@@ -1077,7 +1077,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This product indemnifies the policyholder if the vehicle's actual re-sale value is lower than the Assured Value and the policyholder buys the vehicle at the Assured Value. It is for private four-wheeled vehicles with a certificate period up to 60 months and is ordinarily not renewable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103CPSU0002V01202526",
@@ -1284,7 +1284,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-09-18",
    "summary": "IndusInd Long Term Two Wheeler Package Policy is a two-wheeler package motor policy covering own damage perils, third-party liability and owner-driver personal accident. It uses IDV as the sum insured, has a Rs. 100 compulsory deductible for two-wheelers and offers add-ons such as nil depreciation, consumables, engine protector, EMI protection, daily allowance, hospital cash and helmet cover.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0001V01202324",
@@ -1535,7 +1535,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Health Global is a health indemnity policy with Global Cover for treatment outside India and optional India Cover. It has Elite, Elite+, Royal and Royal+ global plans, optional Basic and Comprehensive India plans, and a 20% co-payment when the insured first enters at age 61 years or above.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0001V02100001",
@@ -1696,7 +1696,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Private Car Policy-Bundled covers private car own damage for 1 year and third party liability for 3 years. The sum insured is the vehicle IDV and the policy offers add-ons including nil depreciation, consumables, engine protect, return to invoice, assistance covers and EV covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0002V01201213",
@@ -1929,7 +1929,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Two Wheeler Policy - Bundled covers own damage for 1 Year and third-party liability for 5 Years. It uses IDV as the sum insured, has a `100/- compulsory deductible for two wheelers, and offers add-ons such as nil depreciation, engine protector, return to invoice and assistance cover.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0004V01200001",
@@ -2016,7 +2016,7 @@
    "first_seen": "2026-12-23",
    "approved": "2001-05-10",
    "summary": "Motor Trade Insurance B covers accidental loss or damage to insured vehicles and third-party liability, with a separate Internal Risk wording for damage on premises and public risks. IDV is treated as the sum insured for the vehicle, and claims must be notified immediately or as soon as possible under the Internal Risk wording.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0004V01200708",
@@ -2258,7 +2258,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a third-party long-term two-wheeler insurance policy with 2 & 3 year terms. It covers third-party legal liability anywhere in India and a fixed owner-driver personal accident benefit up to Rs. 15 Lakh, with Motor Insured Declared Value and add-on cover stated as not applicable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0010V02100001",
@@ -2407,7 +2407,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Private Car Package Policy covers private car own damage and third-party liability, with personal accident cover for the owner-driver up to Rs. 15 lakhs. The prospectus states an Own Damage term of 1 Year and Third Party term of 3 Years, and the policy offers add-ons such as nil depreciation, engine protector, return to invoice and roadside assistance.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0012V02100001",
@@ -2550,7 +2550,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Commercial Vehicle Package Policy covers loss or damage to the insured commercial vehicle and liability to third parties. The sum insured is the IDV, PA owner-driver cover is up to Rs. 15 lakh, and add-ons include nil depreciation, engine protector, return to invoice, assistance, tyre protector, rim protector and key protect.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0013V01200102",
@@ -2818,7 +2818,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is an aviation personal accident policy for bodily injury caused by accidental violent external and visible means while entering, alighting from or being pilot, crew member or passenger in a licensed standard aircraft any where in the world. It pays the Capital Sum Insured for accidental death within twelve calendar months and specified disability benefits, including temporary total disablement at 1% of the Capital Sum Insured up to Rs.2500/- per week for up to 100 weeks.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0023V01100001",
@@ -3036,7 +3036,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a motor two-wheeler package for unregistered low-speed electric two-wheelers with vehicle own damage cover, optional third-party cover and optional owner-driver personal accident cover. The policy period is 1 YEAR, IDV is the sum insured, and add-ons include nil depreciation, consumables, helmet cover, electric motor protect, battery cover, EV charger cover and return to invoice.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RP0060V01202223",
@@ -3181,7 +3181,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Motor Accidental Medical Expenses covers medical expenses for the owner of a motor vehicle and family members after a Motor Accident in India. Base covers include accidental medical hospitalization, emergency road ambulance, post-hospitalization, accidental medical OPD and doctor referral, with Hospital Cash Cover optional.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RPMT0002V02202526",
@@ -3322,7 +3322,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is an extended warranty and protection policy for passenger and goods carrying commercial vehicles that are Hybrid or EV. It covers repair or replacement costs for opted warranty covers and selected accidental damage covers, with optional consumables, daily allowance and assistance covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RPMT0004V03202425",
@@ -3454,7 +3454,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a standalone own damage private car policy covering loss or damage to the insured vehicle from perils such as fire, theft, flood, accidental external means and transit. The sum insured is the IDV, with optional add-ons including nil depreciation, engine protector, consumables, return to invoice, assistance, tyre and rim protection, and EV covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RPMT0024V02202425",
@@ -3581,7 +3581,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a standalone own-damage two-wheeler policy covering loss or damage to the insured vehicle from fire, theft, riot, earthquake, flood, accidental external means, malicious act, terrorist activity, transit, landslide and rockslide. The IDV is the sum insured, the compulsory own-damage deductible for a two wheeler is Rs. 100, and optional add-ons include nil depreciation, consumables, engine protect, return to invoice, tyre/rim protect, assistance cover and pay-as-you-drive.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RPMT0052V02202425",
@@ -3697,7 +3697,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a two-wheeler extended warranty and protection policy for ICE and EV vehicles covering repair or replacement costs for opted covers such as electrical, mechanical or electronic breakdown and EV battery or screen damage. It has optional consumable expenses, daily allowance and assistance covers, requires loss intimation within 72 hours, and says claims are settled within 7 days from receipt of the survey report and necessary documents.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RPMT0053V02202425",
@@ -3847,7 +3847,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Private Car Package Policy – 3 Years is a private car package policy covering own damage perils and third-party liability for a three-year term. It uses IDV as the sum insured, has compulsory deductibles of Rs.1000/- or Rs. 2000/- based on engine capacity, and offers add-ons such as Nil Depreciation, Engine Protect, Return to Invoice and Assistance Covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RPMT0054V02202425",
@@ -3999,7 +3999,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a 5-year two-wheeler package policy covering own damage, third-party liability and personal accident cover for the owner-driver. The own-damage sum insured is the IDV, with a Rs. 100 compulsory deductible for two-wheelers and optional add-on covers such as nil depreciation, return to invoice, engine protect, assistance cover and tyre/rim/key covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RPMT0055V02202425",
@@ -4122,7 +4122,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a motor extended warranty and protection policy for private cars covering ICE, hybrid and EV vehicles. It covers selected repair or replacement costs for electrical, mechanical or electronic breakdown due to manufacturing defects, with optional consumables, daily allowance and assistance covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "IRDAN103RPMT0056V02202425",
@@ -4223,7 +4223,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is an extended warranty product for passenger and goods carrying commercial vehicles with ICE, covering repair or replacement costs for covered parts after electrical, mechanical or electronic breakdown due to manufacturing defects. It has mandatory base warranty cover with comprehensive or part-wise options, optional consumables, daily allowance and assistance add-ons, a 72-hour claim intimation deadline and a 5% no-claim bonus on renewal.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLGP08003V010708",
@@ -4398,7 +4398,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Critical Illness Policy is a health benefit policy for listed critical illnesses and surgeries, with a fixed compensation benefit stated in the schedule and an initial waiting period of more than 90 days. It covers 10 critical illnesses and surgeries in two categories, with survival periods of more than 30 days for Category 1 and more than 60 days for Category II.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLGP20137V011920",
@@ -4543,7 +4543,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Loanee Kavach Insurance (Group) is a benefit policy for borrowers covering 20 listed critical illnesses, personal accident and loss of job. The policy is single premium for 1 to 5 years, with events covered worldwide but payments made in India in Indian Rupees.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLGP21006V012021",
@@ -4701,7 +4701,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a group health indemnity policy for Yes Bank certificate holders that pays inpatient and day care medical expenses above the aggregate deductible up to the certificate sum insured. It has a 30 days initial waiting period, 24 months waiting periods for pre-existing diseases and specified diseases, maternity cover up to Rs. 1 lakh after 12 months, and cashless treatment at network hospitals.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLGP21161V012021",
@@ -4907,7 +4907,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a group health super top-up indemnity policy with Plan A and Plan B, paying covered hospital medical expenses only after an annual aggregate deductible is exceeded. It has a 30-day initial illness waiting period, 24/36-month pre-existing disease waiting period, 24-month specified disease waiting period, and cashless treatment at network hospitals.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLIA25036V012425",
@@ -4926,71 +4926,71 @@
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
-     "quote": "i) Within 24 hours from the date of emergency hospitalization required or before the Insured Person's discharge from Hospital, whichever is earlier. ii) At least 48 hours prior to admission in ...",
+     "quote": "i) Within 24 hours from the date of emergency hospitalization required or before the Insured Person's discharge from Hospital, whichever is earlier. ...",
      "clause": "8.3, p. 11"
     },
     "claim_documents": {
      "label": "Claim documents",
      "say": "Claim form, ID proofs, referral/prescription, bills and receipts, discharge summary, investigation reports, OT notes, implant invoice, indoor papers, ambulance bill, MLR/FIR if applicable, NEFT/KYC, legal heir papers if applicable, proof and clinic details of Surrogacy/Oocyte donation, and any other relevant document",
-     "quote": "i) Duly Completed claim form, in original ii) Photo Identity proof of the patient iii) Photo Identity proof of the Intending Couple or Intending Woman iv) Medical Practitioner’s referral letter ...",
+     "quote": "i) Duly Completed claim form, in original ii) Photo Identity proof of the patient iii) Photo Identity proof of the Intending Couple or Intending ...",
      "clause": "8.4, p. 12"
     },
     "claim_settlement_time": {
      "label": "Claim settlement time promised",
      "say": "30 days from the last necessary document; 45 days for investigated claims",
-     "quote": "i) The Company shall settle or reject a claim, as the case may be, within 30 days from the date of receipt of last necessary document. ... iii) However, where the circumstances of a claim warrant an ...",
+     "quote": "i) The Company shall settle or reject a claim, as the case may be, within 30 days from the date of receipt of last necessary document. ... iii) ...",
      "clause": "9.1.3(i), p. 13; 9.1.3(iii), p. 13"
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "Waiting period exclusions, diagnostics/evaluation, rest cure, obesity treatment not meeting conditions, change of gender, cosmetic surgery, professional hazardous sports, criminal breach of law, domiciliary and OPD treatment, treatment outside India, surrogacy or oocyte donation procedure outside India, screening/processing charges, and surrogacy/oocyte procedure costs with associated maternity expenses",
-     "quote": "i) Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered. ...",
+     "quote": "i) Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising ...",
      "clause": "6.2, p. 8; 6.1(i), p. 8; 6.3, p. 8; 7.1.1, p. 9; 7.1.2, p. 9"
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Company website/e-mail/fax/courier/branch first, then Grievance Redressal Officer, then Ombudsman or IRDAI IGMS",
-     "quote": "In case of any grievance the Insured Person may contact the Company through WEBSITE | Indusindinsurance.com Dedicated Senior Citiz | en helpline: | 022-33834185 (paid line) E-mail: | ...",
+     "quote": "In case of any grievance the Insured Person may contact the Company through WEBSITE | Indusindinsurance.com Dedicated Senior Citiz | en helpline: | ...",
      "clause": "p. 16"
     },
     "initial_waiting": {
      "label": "Initial waiting period",
      "say": "30 days",
-     "quote": "i) Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident, provided the same are covered.",
+     "quote": "i) Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising ...",
      "clause": "6.2, p. 8",
-     "note": "Not applicable for covered accident claims; does not apply if the Insured Person has Continuous ..."
+     "note": "Not applicable for covered accident claims; does not apply if the Insured Person has ..."
     },
     "ped_waiting": {
      "label": "Pre-existing disease waiting period",
      "say": "36 months",
-     "quote": "i) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of ...",
+     "quote": "i) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of ...",
      "clause": "6.1(i), p. 8; 6.1(iii), p. 8",
-     "note": "Coverage after 36 months requires the PED to have been declared at application and accepted; the ..."
+     "note": "Coverage after 36 months requires the PED to have been declared at application and ..."
     },
     "specific_waiting": {
      "label": "Specific illness waiting period",
      "say": "24 months",
-     "quote": "a) Expenses related to the treatment of the following listed conditions, surgeries/treatments shall be excluded until the expiry of 24 months of continuous coverage, as may be the case after the date ...",
+     "quote": "a) Expenses related to the treatment of the following listed conditions, surgeries/treatments shall be excluded until the expiry of 24 months of ...",
      "clause": "6.3, p. 8; p. 8",
-     "note": "36 months applies to Treatment for joint replacement unless arising from accident and Age-related ..."
+     "note": "36 months applies to Treatment for joint replacement unless arising from accident and ..."
     },
     "specific_waiting_list": {
      "label": "Illnesses with a specific waiting period",
      "say": "Benign ENT disorders, tonsillectomy, adenoidectomy, mastoidectomy, tympanoplasty, hysterectomy, benign tumours/cysts/polyps, benign prostate hypertrophy, cataract and age-related eye ailments, gastric/duodenal ulcer, gout and rheumatism, hernia, hydrocele, non infective arthritis, piles/fissures/fistula, pilonidal sinus/sinusitis, prolapse inter vertebral disc and spinal diseases, urinary/gall bladder/bile duct calculi, varicose veins/ulcers, internal congenital anomalies, joint replacement, and",
-     "quote": "1. Benign ENT disorders 2. Tonsillectomy 3. Adenoidectomy 4. Mastoidectomy 5. Tympanoplasty 6. Hysterectomy 7. All internal and external benign tumours, cysts, polyps of any kind, including benign ...",
+     "quote": "1. Benign ENT disorders 2. Tonsillectomy 3. Adenoidectomy 4. Mastoidectomy 5. Tympanoplasty 6. Hysterectomy 7. All internal and external benign ...",
      "clause": "p. 8; p. 8"
     },
     "moratorium": {
      "label": "Moratorium period",
      "say": "sixty continuous months",
-     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the insurer on grounds of non- ...",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall ...",
      "clause": "9.1.11, p. 14",
-     "note": "For enhanced sum insured, sixty continuous months applies from the date of enhancement only on the ..."
+     "note": "For enhanced sum insured, sixty continuous months applies from the date of enhancement ..."
     },
     "portability": {
      "label": "Portability",
      "say": "Yes, with accrued continuity benefits in waiting periods",
-     "quote": "The Insured Person will have the option to port the Policy to other insurers as per extant Guidelines related to portability. If such person is presently covered and has been continuously covered ...",
+     "quote": "The Insured Person will have the option to port the Policy to other insurers as per extant Guidelines related to portability. If such person is ...",
      "clause": "9.1.8, p. 14; 9.1.8(i), p. 14"
     },
     "lifelong_renewal": {
@@ -5002,9 +5002,9 @@
     "permanent_exclusions": {
      "label": "Permanent exclusions",
      "say": "Standard exclusions and specific exclusions including investigation/evaluation, rest cure, obesity/weight control, change-of-gender treatments, cosmetic/plastic surgery, hazardous/adventure sports, breach of law, excluded providers, substance abuse, health hydros/nature cure/spas, dietary supplements, refractive error, unproven treatments, sterility/infertility, maternity expenses, war, nuclear/chemical/biological attack, domiciliary/OPD, treatment outside India, specified existing diseases, out",
-     "quote": "Investigation & Evaluation (Code: Excl04) | 7.1.1 Rest Cure, rehabilitation and respite care (Code:Excl05) | 7.1.2 Obesity/ Weight Control (Code:Excl06) | 7.1.3 Change-of-Gender treatments (Code: ...",
+     "quote": "Investigation & Evaluation (Code: Excl04) | 7.1.1 Rest Cure, rehabilitation and respite care (Code:Excl05) | 7.1.2 Obesity/ Weight Control ...",
      "clause": "Row 6, p. 1; 7.1.8, p. 9",
-     "note": "For Excluded Providers, the policy wording provides a limited exception: in life threatening ..."
+     "note": "For Excluded Providers, the policy wording provides a limited exception: in life ..."
     },
     "territory": {
      "label": "Where it covers",
@@ -5015,14 +5015,14 @@
     "free_look": {
      "label": "Free-look period",
      "say": "thirty days",
-     "quote": "The insured shall be allowed a period of thirty days from date of receipt of the Policy to review the terms and conditions of the Policy, and to return the same if not acceptable.",
+     "quote": "The insured shall be allowed a period of thirty days from date of receipt of the Policy to review the terms and conditions of the Policy, and to ...",
      "clause": "9.1.13, p. 15",
      "note": "Applicable at inception of the Rider Policy and not at porting."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "thirty days",
-     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where premium payment mode is monthly and thirty days in all other cases.",
+     "quote": "The grace period for payment of the premium for all types of insurance policies shall be: fifteen days where premium payment mode is monthly and ...",
      "clause": "3.1(b)(iii), p. 2",
      "note": "fifteen days where premium payment mode is monthly and thirty days in all other cases."
     },
@@ -5035,7 +5035,7 @@
     "room_rent": {
      "label": "Room rent limit",
      "say": "Up to 2% of sum insured subject to maximum of 5000/- per day",
-     "quote": "i) Room Rent, Boarding, Nursing Expenses as provided by the Hospital /Nursing Home up to 2% of the sum insured subject to maximum of ` 5000/-, per day.",
+     "quote": "i) Room Rent, Boarding, Nursing Expenses as provided by the Hospital /Nursing Home up to 2% of the sum insured subject to maximum of ` 5000/-, per ...",
      "clause": "4.1(i), p. 6"
     },
     "icu_limit": {
@@ -5047,7 +5047,7 @@
     "proportionate_deduction": {
      "label": "Proportionate deduction",
      "say": "Yes, for room/ICU/ICCU rates above the limit, except cost of medicines",
-     "quote": "2. In case of admission to a room/lCU/ICCU at rates exceeding the aforesaid limits, the reimbursement/payment of all other expenses incurred at the Hospital, with the exception of cost of medicines, ...",
+     "quote": "2. In case of admission to a room/lCU/ICCU at rates exceeding the aforesaid limits, the reimbursement/payment of all other expenses incurred at the ...",
      "clause": "4.1(iv), p. 6"
     },
     "copay": {
@@ -5065,25 +5065,25 @@
     "disease_sublimits": {
      "label": "Disease or procedure sub-limits",
      "say": "Cataract up to 25% of Sum Insured or 40,000/- per eye; modern treatment up to 50% of Sum Insured",
-     "quote": "The Company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured or 40,000/-, whichever is lower, per each eye in one policy year. ... The ...",
+     "quote": "The Company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit of 25% of Sum Insured or 40,000/-, whichever is ...",
      "clause": "4.3, p. 7; 4.6, p. 7"
     },
     "pre_hospitalisation": {
      "label": "Pre-hospitalisation cover",
      "say": "30 days prior to the date of admissible hospitalization",
-     "quote": "The Company shall indemnify pre-hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 30 days prior to the date of ...",
+     "quote": "The Company shall indemnify pre-hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a ...",
      "clause": "4.4, p. 7"
     },
     "post_hospitalisation": {
      "label": "Post-hospitalisation cover",
      "say": "60 days from the date of discharge from the hospital",
-     "quote": "The Company shall indemnify post hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a fixed period of 60 days from the date of discharge ...",
+     "quote": "The Company shall indemnify post hospitalization medical expenses incurred, related to an admissible hospitalization requiring inpatient care, for a ...",
      "clause": "4.5, p. 7"
     },
     "day_care": {
      "label": "Day-care treatments",
      "say": "All the day care treatments; 24-hour limit does not apply",
-     "quote": "iv.All the day care treatments ... 1. Expenses of Hospitalization for a minimum period of 24 consecutive hours only shall be admissible. However, the time limit shall not apply in respect of Day Care ...",
+     "quote": "iv.All the day care treatments ... 1. Expenses of Hospitalization for a minimum period of 24 consecutive hours only shall be admissible. However, the ...",
      "clause": "4.1(iv), p. 6"
     },
     "domiciliary": {
@@ -5095,13 +5095,13 @@
     "ayush": {
      "label": "AYUSH treatment",
      "say": "Covered up to the sum insured in any AYUSH Hospital",
-     "quote": "The Company shall indemnify medical expenses incurred for inpatient care treatment under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy systems of medicines during each Policy Year up ...",
+     "quote": "The Company shall indemnify medical expenses incurred for inpatient care treatment under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy ...",
      "clause": "4.2, p. 7"
     },
     "modern_treatments": {
      "label": "Modern treatments",
      "say": "Covered up to 50% of Sum Insured",
-     "quote": "The following procedures will be covered (wherever medically indicated) either as in patient or as part of day care treatment in a hospital up to 50% of Sum Insured, specified in the Policy Schedule, ...",
+     "quote": "The following procedures will be covered (wherever medically indicated) either as in patient or as part of day care treatment in a hospital up to 50% ...",
      "clause": "4.6, p. 7"
     },
     "ambulance": {
@@ -5113,13 +5113,13 @@
     "consumables": {
      "label": "Consumables and non-medical items",
      "say": "Non-medical and inadmissible expenses not covered; listed non-payable items include gloves and masks.",
-     "quote": "The Insured Person shall, in any event, be required to settle all other non- medical and inadmissible expenses, co-payment and / or deductibles (if applicable), directly with the Hospital. ... 1. ...",
+     "quote": "The Insured Person shall, in any event, be required to settle all other non- medical and inadmissible expenses, co-payment and / or deductibles (if ...",
      "clause": "8.1(iv), p. 11; 11, p. 17"
     },
     "maternity": {
      "label": "Maternity cover",
      "say": "Excluded, except ectopic pregnancy",
-     "quote": "i) Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during hospitalization) except ectopic pregnancy; ii) expenses towards ...",
+     "quote": "i) Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred during hospitalization) ...",
      "clause": "7.1.15, p. 10; 7.2.8, p. 11"
     },
     "opd": {
@@ -5131,13 +5131,13 @@
     "cashless": {
      "label": "Cashless treatment",
      "say": "Yes, at network providers with pre-authorization by the Company or authorized TPA",
-     "quote": "i) Treatment may be taken in a network provider and is subject to pre-authorization by the Company or its authorized TPA ... If the procedure above is followed and the request for Cashless is ...",
+     "quote": "i) Treatment may be taken in a network provider and is subject to pre-authorization by the Company or its authorized TPA ... If the procedure above ...",
      "clause": "8.1(i), p. 11; 8.1(iii), p. 11; 8.1(vi), p. 11"
     },
     "claims_handled_by": {
      "label": "Claims handled by",
      "say": "Company or authorized TPA; TPA does not settle or reject claims",
-     "quote": "i) Treatment may be taken in a network provider and is subject to pre-authorization by the Company or its authorized TPA ... Servicing of claims, i.e., claim admissions and assessments, under this ...",
+     "quote": "i) Treatment may be taken in a network provider and is subject to pre-authorization by the Company or its authorized TPA ... Servicing of claims, ...",
      "clause": "8.1(i), p. 11; 8.5, p. 13"
     },
     "family_floater": {
@@ -5168,7 +5168,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is an indemnity health rider for a surrogate mother or oocyte donor with individual sum insured options of INR 5 Lakhs and 10 Lakhs. The policy period is 3 years for a Surrogate Mother and 1 year for an Oocyte Donor, with 30 days initial waiting and 36 months pre-existing disease waiting.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLIA25038V012425",
@@ -5282,7 +5282,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Multi Trip Rider is a travel insurance rider with both indemnity and benefit covers for medical expenses, trip events, baggage, passport loss and personal liability. It offers geography options of Worldwide including USA & Canada or Asia, maximum trip duration options of 30, 45, 60 or 90 days, and a maximum number of travel days of 180 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLIP07002V010607",
@@ -5404,7 +5404,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This policy covers a personal loan borrower for accidental death or permanent total disability and listed critical illnesses, with optional loss of employment and child care sections. The policy can be issued for up to 3 years, and cover ceases on expiry of the personal loan or the policy period, whichever is earlier.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLIP21093V012021",
@@ -5504,7 +5504,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Corona Rakshak Policy, IndusInd General is an individual benefit based health policy for COVID-19. It pays a one-time lump sum of 100% of the sum insured on positive diagnosis of COVID requiring continuous hospitalisation for at least 72 hours, with sum insured options from Rs. 50,000 to Rs. 2,50,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLIP23120V042223",
@@ -5513,299 +5513,7 @@
    "category": "health-indemnity",
    "page": "https://indiainsurances.com/policy/indusind-general-insurance/indusind-health-infinity-policy-relhlip23120v042223",
    "read": "once",
-   "facts": {
-    "policy_term": {
-     "label": "Policy term",
-     "say": "1 year / 2 years / 3 years; MoreTime can extend to 13 months or 26 months",
-     "quote": "This policy will be issued for a period of 1 year / 2 years ...",
-     "clause": "Section 3, p. 1; 3.2.1(i), p. 10"
-    },
-    "claim_intimation": {
-     "label": "Claim intimation deadline",
-     "say": "Planned: at least 48 hours before admission; emergency: within 24 hours of admission; contingent benefits: within 7 days of discharge",
-     "quote": "Immediately and in any event at least 48 hours prior to the ...",
-     "clause": "6.2, p. 29"
-    },
-    "claim_documents": {
-     "label": "Claim documents",
-     "say": "Claim form, bills, reports, diagnosis, detailed break-up, prescriptions, treatment records, accident papers, bank/KYC documents and other benefit-specific documents",
-     "quote": "a. The Company’s claim form duly completed and signed for ...",
-     "clause": "6.4(ii), p. 30",
-     "note": "The Company may call for any other documents required to ..."
-    },
-    "claim_settlement_time": {
-     "label": "Claim settlement time promised",
-     "say": "30 days from last necessary document; 45 days if investigation is required",
-     "quote": "The Company shall settle or reject a claim, as the case may ...",
-     "clause": "5.1.3(i), p. 25; 5.1.3(iii), p. 25",
-     "note": "Delay attracts interest at a rate 2% above the Bank Rate."
-    },
-    "exclusions_main": {
-     "label": "Main exclusions",
-     "say": "Main exclusions include PED, specific illness and 30-day waiting periods, investigation/evaluation, rest cure, obesity surgery outside conditions, gender change, cosmetic surgery, hazardous sports, substance abuse, dietary supplements, unproven treatments, infertility, maternity and overseas treatment unless MoreGlobal applies.",
-     "quote": "4.1.1 Pre-Existing Disease Waiting Period (Code: Excl01) ...",
-     "clause": "4.1.1, p. 20; 4.1.2, p. 20; 4.1.3, p. 21; 4.1.4, p. 21; 4.1."
-    },
-    "grievance": {
-     "label": "Grievance route",
-     "say": "Company service channels, then Grievance Redressal Officer, then Ombudsman/IRDAI IGMS",
-     "quote": "Insured Person may also approach the grievance cell at any ...",
-     "clause": "p. 28"
-    },
-    "initial_waiting": {
-     "label": "Initial waiting period",
-     "say": "30 days",
-     "quote": "Expenses related to the treatment of any illness within 30 ...",
-     "clause": "4.1.3, p. 21",
-     "note": "Does not apply to accident claims if covered; does not ..."
-    },
-    "ped_waiting": {
-     "label": "Pre-existing disease waiting period",
-     "say": "36 months",
-     "quote": "Expenses related to the treatment of a Pre-existing Disease ...",
-     "clause": "4.1.1, p. 20",
-     "note": "Optional Change in Pre-Existing Waiting Period may change ..."
-    },
-    "specific_waiting": {
-     "label": "Specific illness waiting period",
-     "say": "24 months",
-     "quote": "Expenses related to the treatment of the listed conditions, ...",
-     "clause": "4.1.2(i), p. 20",
-     "note": "Optional Reduction in Specific Illness Waiting Period may ..."
-    },
-    "specific_waiting_list": {
-     "label": "Illnesses with a specific waiting period",
-     "say": "ENT, gynaecological, orthopaedic, gastrointestinal, urogenital, eye, congenital internal disease, varicose vein surgery and benign tumour conditions listed in the policy",
-     "quote": "Ear, Nose, Throat (ENT) | • Sinusitis | • Adenoidectomy ... ...",
-     "clause": "4.1.2(vi), p. 20"
-    },
-    "moratorium": {
-     "label": "Moratorium period",
-     "say": "sixty continuous months",
-     "quote": "After completion of sixty continuous months of coverage ...",
-     "clause": "5.1.7, p. 26",
-     "note": "For enhanced sums insured, sixty continuous months applies ..."
-    },
-    "portability": {
-     "label": "Portability",
-     "say": "Portability allowed with waiting-period continuity credit",
-     "quote": "The Insured Person will have the option to port the Policy ...",
-     "clause": "5.1.13, p. 27; Section 16, p. 19",
-     "note": "Policy wording says apply at least 30 days before renewal ..."
-    },
-    "lifelong_renewal": {
-     "label": "Lifelong renewal",
-     "say": "Yes, no maximum cover ceasing age on continuous renewals",
-     "quote": "There is no maximum cover ceasing age on continuous | ...",
-     "clause": "Section 2, p. 1"
-    },
-    "claim_loading": {
-     "label": "Premium loading after claims",
-     "say": "No loading on renewal based on individual claims experience",
-     "quote": "No loading shall apply on renewals based on individual ...",
-     "clause": "5.1.8, p. 26"
-    },
-    "permanent_exclusions": {
-     "label": "Permanent exclusions",
-     "say": "Permanent exclusions include Excl04 to Excl18 and the policy’s specific exclusions such as alternative treatment except AYUSH, circumcision, dental treatment except covered cases, external congenital anomaly, overseas treatment except MoreGlobal and war.",
-     "quote": "4.1.4 Investigation & Evaluation (Code: Excl04) ... 4.1.5 ...",
-     "clause": "4.1.4, p. 21; 4.1.5, p. 21; 4.1.6, p. 21; 4.1.7, p. 22; 4.1.",
-     "note": "The policy may also apply permanent exclusions to listed ..."
-    },
-    "territory": {
-     "label": "Where it covers",
-     "say": "India only, unless MoreGlobal is opted and in force",
-     "quote": "This Policy only covers medical treatment taken within ...",
-     "clause": "5.2.1, p. 28"
-    },
-    "free_look": {
-     "label": "Free-look period",
-     "say": "30 days",
-     "quote": "The Insured Person shall be allowed free look period of ...",
-     "clause": "5.1.14, p. 27; 3.2.3(e), p. 2",
-     "note": "Policy wording says thirty days. CIS says: 'Free Look ..."
-    },
-    "grace_period": {
-     "label": "Grace period",
-     "say": "15 days where premium payment mode is monthly and 30 days in all other cases",
-     "quote": "The grace period for payment of the premium for all types ...",
-     "clause": "5.1.8, p. 26",
-     "note": "Norm uses the 30-day grace period for non-monthly modes; ..."
-    },
-    "eligibility_entry_age": {
-     "label": "Entry age",
-     "say": "91 days to 65 years; child dependent maximum entry age 30 years",
-     "quote": "This policy can be availed by persons in the age group 91 ...",
-     "clause": "Section 2, p. 1"
-    },
-    "optional_covers": {
-     "label": "Optional covers",
-     "say": "More options and add-on covers include MoreTime, MoreCover, MoreGlobal, co-pay, Limitless, Smart Protector, Mother and Child Care, OPD, Medical Equipment, Double Cover, Home Care, waiting-period changes, room-rent reduction and voluntary aggregate deductible",
-     "quote": "The Policyholder may choose any one of the following More ...",
-     "clause": "3.2, p. 10; 3.4, p. 13",
-     "note": "One More Options Benefit may be chosen without additional ..."
-    },
-    "grace_cover": {
-     "label": "Cover during the grace period",
-     "say": "Not available during grace period, except instalment premium cases",
-     "quote": "Coverage is not available during the grace period, except ...",
-     "clause": "5.1.8, p. 26"
-    },
-    "room_rent": {
-     "label": "Room rent limit",
-     "say": "Single Private A.C Room (upto Deluxe Room)",
-     "quote": "Eligible Room Rent Limit | Room Rent allowed as per policy ...",
-     "clause": "6.6(iii), p. 32",
-     "note": "Optional Reduction in Room Rent can set Room Category ..."
-    },
-    "room_category": {
-     "label": "Room category allowed",
-     "say": "Single Private A.C Room (upto Deluxe Room); optional Single Private A.C Room OR Twin Sharing Room",
-     "quote": "Eligible Room Rent Limit | Room Rent allowed as per policy ...",
-     "clause": "6.6(iii), p. 32; 3.4.11, p. 36"
-    },
-    "icu_limit": {
-     "label": "ICU limit",
-     "say": "ICU Charges covered; ICU charges shall not be proportionately reduced",
-     "quote": "Medical Expenses incurred for: ... iii) Intensive Care Unit ...",
-     "clause": "3.1.1, p. 7; 6.6(e), p. 33",
-     "note": "No separate ICU per-day cap is stated in the cited clauses."
-    },
-    "proportionate_deduction": {
-     "label": "Proportionate deduction",
-     "say": "Yes, for higher room category or room rent above sub-limit; ICU not proportionately reduced",
-     "quote": "The Associate Medical Expenses (and the Room Rent) incurred ...",
-     "clause": "6.6, p. 32; 6.6(i), p. 32; 6.6(ii), p. 32; 6.6(e), p. 33"
-    },
-    "copay": {
-     "label": "Co-payment",
-     "say": "Zone B to Zone A: 20%; voluntary co-payment 10% if opted",
-     "quote": "If the Insured Person has paid the premium for Zone B and ...",
-     "clause": "Section 9, p. 14; 3.4.1, p. 35; 3.4.5(x), p. 16; 3.4.5(b), p",
-     "note": "Zone A premium allows treatment anywhere in India without ..."
-    },
-    "deductible": {
-     "label": "Deductible",
-     "say": "None unless optional; voluntary aggregate deductible options 10000, 25000, 50000, 100000; MoreGlobal OPD deductible USD 100",
-     "quote": "Under this option, the Company shall provide a discount in ...",
-     "clause": "3.4.13, p. 20; 3.4.13, p. 36; p. 11",
-     "note": "The voluntary aggregate deductible is optional and annual."
-    },
-    "disease_sublimits": {
-     "label": "Disease or procedure sub-limits",
-     "say": "Special Treatment limit: 10 lakhs 50% of S.I; =10lakhs 100% of S.I",
-     "quote": "Special Treatment | Sum Insured Special Treatment limits ...",
-     "clause": "3.1.2, p. 34",
-     "note": "No separate cataract, knee replacement or similar procedure ..."
-    },
-    "pre_hospitalisation": {
-     "label": "Pre-hospitalisation cover",
-     "say": "90 days",
-     "quote": "Pre-Hospitalisation Medical Expenses incurred in the 90 ...",
-     "clause": "3.1.7, p. 9",
-     "note": "Expenses must be for the same illness or condition and the ..."
-    },
-    "post_hospitalisation": {
-     "label": "Post-hospitalisation cover",
-     "say": "180 days",
-     "quote": "Post-Hospitalisation Medical Expenses incurred in the 180 ...",
-     "clause": "3.1.8, p. 9",
-     "note": "Expenses must be for the same illness or condition and the ..."
-    },
-    "day_care": {
-     "label": "Day-care treatments",
-     "say": "Covered for surgical procedure, chemotherapy, radiotherapy or haemodialysis; diagnostic day care excluded",
-     "quote": "Medical Expenses incurred for Day Care Treatment which is a ...",
-     "clause": "3.1.3, p. 8"
-    },
-    "domiciliary": {
-     "label": "Treatment at home",
-     "say": "Covered if treatment continues for at least 3 continuous and completed days",
-     "quote": "Medical Expenses for Domiciliary Hospitalisation of the ...",
-     "clause": "3.1.4, p. 8; 3.1.4(i), p. 8"
-    },
-    "ayush": {
-     "label": "AYUSH treatment",
-     "say": "Covered within Sum Insured in an AYUSH Hospital",
-     "quote": "Expenses incurred on treatment taken in a Hospital under ...",
-     "clause": "3.1.6, p. 9",
-     "note": "Cashless facility for AYUSH is on a best-efforts basis."
-    },
-    "modern_treatments": {
-     "label": "Modern treatments",
-     "say": "Covered up to Coverage Summary/Schedule limits",
-     "quote": "The Medical Expenses incurred during the Policy Period on ...",
-     "clause": "3.1.2, p. 8",
-     "note": "Coverage Summary states Special Treatment limits are 50% of ..."
-    },
-    "organ_donor": {
-     "label": "Organ donor expenses",
-     "say": "Covered within Sum Insured for organ harvesting expenses",
-     "quote": "Medical Expenses for an organ donor’s treatment for the ...",
-     "clause": "3.1.5, p. 8; 3.1.5(i), p. 8; 3.1.5(ii), p. 8; 3.1.5(iii), p."
-    },
-    "ambulance": {
-     "label": "Ambulance cover",
-     "say": "Road ambulance within Sum Insured; intercity beyond 100km covered; optional air ambulance",
-     "quote": "Expenses incurred on an Ambulance used to transfer the ...",
-     "clause": "3.1.9, p. 9; 3.4.3.2, p. 35",
-     "note": "Air ambulance is an add-on under Smart Protector."
-    },
-    "consumables": {
-     "label": "Consumables and non-medical items",
-     "say": "Excluded unless optional Consumables Cover is opted; then List I optional items are covered within Sum Insured",
-     "quote": "Medicines, drugs and allowable consumables, ... Any ...",
-     "clause": "3.1.1, p. 7; p. 24; 3.4.2.1, p. 13"
-    },
-    "maternity": {
-     "label": "Maternity cover",
-     "say": "Optional; 12/24 months waiting; 1 lakh or 2 lakhs limit; only 3-year policy period",
-     "quote": "The Company will indemnify the Insured Person up to the ...",
-     "clause": "3.4.4.1, p. 14; 3.4.4.1, p. 35",
-     "note": "Optional add-on; base standard exclusion for maternity is ..."
-    },
-    "newborn": {
-     "label": "Newborn baby cover",
-     "say": "Optional; newborn treatment from birth to 90 days and vaccinations up to 90 days; 1 lac limit",
-     "quote": "The Company will indemnify the Insured Personup to the ...",
-     "clause": "3.4.4.2, p. 15; 3.4.4.2, p. 35",
-     "note": "Available only if the company has accepted the claim under ..."
-    },
-    "health_checkup": {
-     "label": "Health check-up",
-     "say": "Annual health check-up for renewal discount; cost borne by insured",
-     "quote": "The Insured Person will be entitled to a discount on the ...",
-     "clause": "3.3, p. 12; 3.3(vi), p. 12",
-     "note": "This is a discount feature, not a free check-up benefit."
-    },
-    "opd": {
-     "label": "Out-patient (OPD) cover",
-     "say": "Optional OPD Cover; Plan A and Plan B with selected OPD limits",
-     "quote": "Plan A: The Company will cover Reasonable and Customary ...",
-     "clause": "3.4.5, p. 15; 3.4.5(x), p. 16; 3.4.5(c), p. 16; 3.4.5(a), p.",
-     "note": "Coverage Summary shows Plan A OPD limits 10000 to 20000 and ..."
-    },
-    "cashless": {
-     "label": "Cashless treatment",
-     "say": "Cashless at network providers; non-network claims reimbursement only",
-     "quote": "For any planned treatment, consultation or procedure for ...",
-     "clause": "6.3, p. 29",
-     "note": "Planned cashless notice must be at least 48 hours before ..."
-    },
-    "claims_handled_by": {
-     "label": "Claims handled by",
-     "say": "RCareHealth: Claims and Care management",
-     "quote": "Name | RCareHealth: Claims and Care management",
-     "clause": "Annexure II, p. 36"
-    },
-    "family_floater": {
-     "label": "Family floater available",
-     "say": "Yes, Family Floater Sum Insured available",
-     "quote": "Family Floater Sum Insured: A maximum of 8 members can be | ...",
-     "clause": "Section 2, p. 1",
-     "note": "Allowed combinations include self and/or spouse with up to ..."
-    }
-   },
+   "facts": {},
    "documents": [
     {
      "kind": "wording",
@@ -5827,7 +5535,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Health Infinity Insurance is an indemnity health policy with sum insured options from 3 lakhs to 500 lakhs and policy terms of 1 year, 2 years or 3 years. It covers inpatient, day care, domiciliary, AYUSH, organ donor, ambulance, 90 days pre-hospitalisation, 180 days post-hospitalisation and one 100% restore benefit, with optional add-ons.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHLIP23197V012223",
@@ -5853,79 +5561,79 @@
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
-     "quote": "Notice with full particulars shall be sent to the Company/TPA (if applicable) as under: i) Within 24 hours from the date of emergency hospitalization ...",
+     "quote": "Notice with full particulars shall be sent to the Company/TPA (if applicable) as under: i) Within ...",
      "clause": "10.3, p. 19"
     },
     "claim_documents": {
      "label": "Claim documents",
      "say": "Claim form, photo ID, admission prescription, original itemised bills, receipts, discharge summary, investigation reports, OT notes or surgeon certificate, implant stickers/invoices, MLR/FIR if applicable, NEFT and cancelled cheque, KYC above Rs 1 Lakh, and any other relevant document",
-     "quote": "i) Duly Completed claim form. ii) Photo Identity proof of the patient iii) Medical practitioner's prescription advising admission. iv) Original bills ...",
+     "quote": "i) Duly Completed claim form. ii) Photo Identity proof of the patient iii) Medical practitioner's ...",
      "clause": "10.4, p. 19"
     },
     "claim_settlement_time": {
      "label": "Claim settlement time promised",
      "say": "30 days from last necessary document; 45 days if investigation is needed; delay interest 2% above bank rate",
-     "quote": "i) The Company shall settle or reject a claim as the case may be, 30 days from the date of receipt of last necessary document. ... iii) However, ...",
+     "quote": "i) The Company shall settle or reject a claim as the case may be, 30 days from the date of receipt ...",
      "clause": "9.1(i), p. 14; 9.1(iii), p. 14; 9.1(iv), p. 14"
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "First 30 days illness except accident; 24 months listed conditions; PED waiting period 48 months; existing-disability devices; outside India treatment; organ donation hospitalisation; war; nuclear weapons/materials; alternative or experimental treatment; self-injury/criminal acts; outpatient diagnostics/treatments; dental unless accidental hospitalisation; venereal/STD; stem cell storage; non-medically necessary treatment.",
-     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due ...",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement ...",
      "clause": "2, p. 10; 3(a), p. 10; Section 11, p. 21; Section 6, p. 11; "
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Write to the policy issuing office or regional office first",
-     "quote": "Grievance—In case of any grievance relating to servicing the Policy, the insured person may submit in writing to the Policy issuing office or ...",
+     "quote": "Grievance—In case of any grievance relating to servicing the Policy, the insured person may submit ...",
      "clause": "p. 17"
     },
     "initial_waiting": {
      "label": "Initial waiting period",
      "say": "30 days",
-     "quote": "a) Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising ...",
+     "quote": "a) Expenses related to the treatment of any illness within 30 days from the first policy ...",
      "clause": "2, p. 10",
      "note": "The table of benefits also states 90 days for lumpsum benefit under Section 7."
     },
     "ped_waiting": {
      "label": "Pre-existing disease waiting period",
      "say": "48 months",
-     "quote": "a) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 24 months for ...",
+     "quote": "a) Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications ...",
      "clause": "1(a), p. 10",
-     "note": "24 months applies for pre-existing disability; 48 months applies for all pre-existing ..."
+     "note": "24 months applies for pre-existing disability; 48 months applies for all ..."
     },
     "specific_waiting": {
      "label": "Specific illness waiting period",
      "say": "24 months",
-     "quote": "a) Expenses related to the treatment of the listed Conditions; surgeries/treatments shall be excluded until the expiry of 24 months as (mentioned in ...",
+     "quote": "a) Expenses related to the treatment of the listed Conditions; surgeries/treatments shall be ...",
      "clause": "3(a), p. 10"
     },
     "specific_waiting_list": {
      "label": "Illnesses with a specific waiting period",
      "say": "Benign ENT disorders, tonsillectomy, adenoidectomy, mastoidectomy, tympanoplasty, hysterectomy, benign tumours/cysts/polyps, benign prostate hypertrophy, cataract, gastric/duodenal ulcer, gout and rheumatism, hernia, hydrocele, non-infective arthritis, piles/fissures/fistula, pilonidal sinus/sinusitis, spinal diseases, urinary/gall bladder/bile duct calculi, varicose veins/ulcers",
-     "quote": "24 Months waiting period. 1. Benign ENT disorders 2. Tonsillectomy 3. Adenoidectomy 4. Mastoidectomy 5. Tympanoplasty 6. Hysterectomy 7. All internal ...",
+     "quote": "24 Months waiting period. 1. Benign ENT disorders 2. Tonsillectomy 3. Adenoidectomy 4. ...",
      "clause": "3(e), p. 10"
     },
     "moratorium": {
      "label": "Moratorium period",
      "say": "8 continuous years",
-     "quote": "After completion of eight continuous years under the policy no look back to be applied. This period of eight years is called as moratorium period. ...",
+     "quote": "After completion of eight continuous years under the policy no look back to be applied. This period ...",
      "clause": "12, p. 16",
      "note": "For enhanced limits, completion of 8 continuous years applies from the date of ..."
     },
     "portability": {
      "label": "Portability",
      "say": "Yes, to same product of other insurers with waiting-period continuity credit",
-     "quote": "The Insured Person will have the option to port the Policy to same product of other insurers as per extant Guidelines related to portability ... i. ...",
+     "quote": "The Insured Person will have the option to port the Policy to same product of other insurers as per ...",
      "clause": "p. 16",
-     "note": "Portability benefit is only to the extent of previous sum insured and accrued bonus, not ..."
+     "note": "Portability benefit is only to the extent of previous sum insured and accrued ..."
     },
     "lifelong_renewal": {
      "label": "Lifelong renewal",
      "say": "Yes, no maximum cover ceasing age on continuous renewals",
      "quote": "There is no maximum cover ceasing age on continuous renewals.",
      "clause": "Section 1, p. 1",
-     "note": "From the prospectus; the policy wording states ordinary renewal but does not print a ..."
+     "note": "From the prospectus; the policy wording states ordinary renewal but does not ..."
     },
     "claim_loading": {
      "label": "Premium loading after claims",
@@ -5936,7 +5644,7 @@
     "permanent_exclusions": {
      "label": "Permanent exclusions",
      "say": "Excl06 obesity/weight control where conditions are not met; existing-disability reconstructive/cosmetic/prosthesis/device; treatment outside India; organ donation hospitalisation; nuclear/radioactivity; war; nuclear weapons/materials; circumcision unless medically necessary/accident; alternative/experimental treatments; suicide/intentional self-injury/criminal acts; vaccination except post-bite; convalescence; outpatient diagnostics/treatments and domiciliary hospitalisation; dental unless accid",
-     "quote": "Excl06 Obesity/ Weight Control: Code- Excl06 ... Expenses related to the surgical treatment of obesity that does not fulfil all the below conditions: ...",
+     "quote": "Excl06 Obesity/ Weight Control: Code- Excl06 ... Expenses related to the surgical treatment of ...",
      "clause": "Excl06, p. 11; Section 6, p. 11; p. 13; 15(d), p. 13"
     },
     "territory": {
@@ -5948,168 +5656,168 @@
     "free_look": {
      "label": "Free-look period",
      "say": "fifteen days",
-     "quote": "The insured person shall be allowed free look period of fifteen days from date of receipt of the policy document to review the terms and conditions ...",
+     "quote": "The insured person shall be allowed free look period of fifteen days from date of receipt of the ...",
      "clause": "14, p. 16",
      "note": "Applicable on new individual health insurance policies and not renewals."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "30 days for yearly payment; 15 days for all other modes",
-     "quote": "Grace Period | For Yearly payment of mode, a fixed period of 30 days is to be allowed as Grace. Period and for all other modes of payment a fixed ...",
+     "quote": "Grace Period | For Yearly payment of mode, a fixed period of 30 days is to be allowed as Grace. ...",
      "clause": "Section 11, p. 21",
-     "note": "For instalment premiums, the policy also states: 'Grace Period of 15 days would be given ..."
+     "note": "For instalment premiums, the policy also states: 'Grace Period of 15 days would ..."
     },
     "eligibility_entry_age": {
      "label": "Entry age",
      "say": "Children: 1 year to 17 years; adults: 18 years to 55 years",
-     "quote": "Eligibility | Policy can be availed by availed on Individual basis. Age eligibility for adults: 18 years to 55 years Age eligibility for Children: 1 ...",
+     "quote": "Eligibility | Policy can be availed by availed on Individual basis. Age eligibility for adults: 18 ...",
      "clause": "Section 11, p. 21; Section 1, p. 1",
-     "note": "Prospectus says: 'Policy can be availed by adults between the age of 18 years and 65 ..."
+     "note": "Prospectus says: 'Policy can be availed by adults between the age of 18 years ..."
     },
     "optional_covers": {
      "label": "Optional covers",
      "say": "Co-pay waiver, if opted and premium is paid",
-     "quote": "Co-pay | 20% on all claims made under the policy unless waiver for Co-pay is opted and premium is paid for the same",
+     "quote": "Co-pay | 20% on all claims made under the policy unless waiver for Co-pay is opted and premium is ...",
      "clause": "Section 11, p. 21"
     },
     "grace_cover": {
      "label": "Cover during the grace period",
      "say": "Coverage is not available during the grace period",
-     "quote": "At the end of the Policy Period, the policy shall terminate and can be renewed within the Grace Period to maintain continuity of benefits without ...",
+     "quote": "At the end of the Policy Period, the policy shall terminate and can be renewed within the Grace ...",
      "clause": "10, p. 16",
-     "note": "For instalment premiums, coverage is not available from the instalment premium due date ..."
+     "note": "For instalment premiums, coverage is not available from the instalment premium ..."
     },
     "room_rent": {
      "label": "Room rent limit",
      "say": "1% of the Sum Insured per day",
-     "quote": "i) Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to maximum of 1% of the Sum Insured per day.",
+     "quote": "i) Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to maximum ...",
      "clause": "4.1, p. 8"
     },
     "room_category": {
      "label": "Room category allowed",
      "say": "Single Private A.C Room (upto Deluxe Room)",
-     "quote": "II | Eligible Room Rent Limit | Room Rent allowed as per policy is Single Private A.C Room (upto Deluxe Room)",
+     "quote": "II | Eligible Room Rent Limit | Room Rent allowed as per policy is Single Private A.C Room (upto ...",
      "clause": "10.6(ii), p. 20",
-     "note": "The main hospitalisation benefit caps room rent by amount, at 1% of the Sum Insured per ..."
+     "note": "The main hospitalisation benefit caps room rent by amount, at 1% of the Sum ..."
     },
     "icu_limit": {
      "label": "ICU limit",
      "say": "2% of Sum Insured per day",
-     "quote": "ii) Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up maximum of to 2% of Sum Insured per day.",
+     "quote": "ii) Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up maximum of to 2% of ...",
      "clause": "4.1, p. 8"
     },
     "proportionate_deduction": {
      "label": "Proportionate deduction",
      "say": "Yes, for higher room category or room rent above sub-limit; ICU charges are not proportionately reduced",
-     "quote": "the Associate Medical Expenses (and the Room Rent) incurred by the Insured Person pertaining to a Hospitalization shall be proportionately reduced ...",
+     "quote": "the Associate Medical Expenses (and the Room Rent) incurred by the Insured Person pertaining to a ...",
      "clause": "10.6, p. 20; 10.6(i), p. 20; 10.6(ii), p. 20; 10.6(iii), p. "
     },
     "copay": {
      "label": "Co-payment",
      "say": "20% on each admissible and payable claim; waiver available if opted and premium paid",
-     "quote": "Each and every claim under the Policy shall be subject to a Co-payment of 20% applicable to claim amount admissible and payable as per the terms and ...",
+     "quote": "Each and every claim under the Policy shall be subject to a Co-payment of 20% applicable to claim ...",
      "clause": "10.5, p. 20; Section 11, p. 21",
      "note": "Co-pay waiver is optional and requires premium payment."
     },
     "disease_sublimits": {
      "label": "Disease or procedure sub-limits",
      "say": "Cataract up to Rs.40,000/- per eye per policy year; listed modern treatments up to 50% of sum insured",
-     "quote": "The company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit of Rs.40,000/-, per each eye in one policy year. ...",
+     "quote": "The company shall indemnify medical expenses incurred for treatment of Cataract, subject to a limit ...",
      "clause": "4.6, p. 9; 4.7, p. 9"
     },
     "pre_hospitalisation": {
      "label": "Pre-hospitalisation cover",
      "say": "30 days prior to the date of admissible Hospitalization",
-     "quote": "The Company shall indemnify Pre-Hospitalization Medical Expenses incurred, related to an admissible Hospitalization requiring Inpatient care, for a ...",
+     "quote": "The Company shall indemnify Pre-Hospitalization Medical Expenses incurred, related to an admissible ...",
      "clause": "4.3, p. 8",
-     "note": "Claim is on reimbursement basis only and must relate to an admissible hospitalisation."
+     "note": "Claim is on reimbursement basis only and must relate to an admissible ..."
     },
     "post_hospitalisation": {
      "label": "Post-hospitalisation cover",
      "say": "60 days from the date of discharge",
-     "quote": "The Company shall indemnify Post Hospitalization Medical Expenses incurred, related to an admissible Hospitalization requiring Inpatient Care, for a ...",
+     "quote": "The Company shall indemnify Post Hospitalization Medical Expenses incurred, related to an ...",
      "clause": "4.4, p. 9",
-     "note": "Claim is on reimbursement basis only and must relate to an admissible hospitalisation."
+     "note": "Claim is on reimbursement basis only and must relate to an admissible ..."
     },
     "day_care": {
      "label": "Day-care treatments",
      "say": "All day care treatments; 24-hour time limit does not apply",
-     "quote": "iv) All day care treatments Note: a) Expenses of Hospitalization for a minimum period of 24 consecutive hours only shall be admissible. However, the ...",
+     "quote": "iv) All day care treatments Note: a) Expenses of Hospitalization for a minimum period of 24 ...",
      "clause": "p. 8"
     },
     "domiciliary": {
      "label": "Treatment at home",
      "say": "Not covered",
-     "quote": "Outpatient diagnostic, medical and surgical procedures or treatments, non-prescribed drugs and medical supplies, hormone replacement therapy and ...",
+     "quote": "Outpatient diagnostic, medical and surgical procedures or treatments, non-prescribed drugs and ...",
      "clause": "15(d), p. 13"
     },
     "ayush": {
      "label": "AYUSH treatment",
      "say": "Inpatient AYUSH treatment up to 50% of sum insured",
-     "quote": "The Company shall indemnify medical expenses incurred for inpatient care treatment under Ayurveda, Yoga and Naturopathy, Unani, Siddha and Homeopathy ...",
+     "quote": "The Company shall indemnify medical expenses incurred for inpatient care treatment under Ayurveda, ...",
      "clause": "4.2, p. 8"
     },
     "modern_treatments": {
      "label": "Modern treatments",
      "say": "Listed procedures up to 50% of Sum Insured",
-     "quote": "The following procedures will be covered (wherever medically indicated) either as In patient or as part of Day Care Treatment in a Hospital up to 50% ...",
+     "quote": "The following procedures will be covered (wherever medically indicated) either as In patient or as ...",
      "clause": "4.7, p. 9"
     },
     "organ_donor": {
      "label": "Organ donor expenses",
      "say": "Excluded for organ donation by an insured, including complications",
-     "quote": "2. Hospitalization for donation of any body organs by an Insured including complications arising from the donation of organs.",
+     "quote": "2. Hospitalization for donation of any body organs by an Insured including complications arising ...",
      "clause": "p. 13"
     },
     "ambulance": {
      "label": "Ambulance cover",
      "say": "Road ambulance up to Rs.2000/- per hospitalisation",
-     "quote": "The Company will reimburse Reasonable and Customary Charges for expenses incurred towards ambulance charges for transportation of an Insured person, ...",
+     "quote": "The Company will reimburse Reasonable and Customary Charges for expenses incurred towards ambulance ...",
      "clause": "4.5, p. 9",
      "note": "No air ambulance cover is stated."
     },
     "consumables": {
      "label": "Consumables and non-medical items",
      "say": "List-I non-medical items not covered, including GLOVES and MASK",
-     "quote": "17. Non-Payable items: The expenses that are not covered in this Policy are placed under List-I of Annexure-II ... List I - Items for which coverage ...",
+     "quote": "17. Non-Payable items: The expenses that are not covered in this Policy are placed under List-I of ...",
      "clause": "15(d), p. 13; Annexure II, p. 25"
     },
     "maternity": {
      "label": "Maternity cover",
      "say": "Excluded, except ectopic pregnancy; miscarriage covered only if due to accident",
-     "quote": "Maternity: Code Excl18 ... i) Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean sections incurred ...",
+     "quote": "Maternity: Code Excl18 ... i) Medical treatment expenses traceable to childbirth (including ...",
      "clause": "15, p. 13; 15(i), p. 13; 15(ii), p. 13"
     },
     "mental_illness": {
      "label": "Mental illness",
      "say": "Covered as an eligible disability category, subject to hospitalisation and policy terms",
-     "quote": "This policy is specially designed for. A) Covering Persons with Disability as per The Rights of Persons with Disabilities Act, 2016 and The Mental ...",
+     "quote": "This policy is specially designed for. A) Covering Persons with Disability as per The Rights of ...",
      "clause": "Section 1, p. 1; Section 2, p. 1",
      "note": "The wording does not print a separate mental-illness sub-limit."
     },
     "opd": {
      "label": "Out-patient (OPD) cover",
      "say": "OPD treatments not covered",
-     "quote": "Outpatient diagnostic, medical and surgical procedures or treatments, non-prescribed drugs and medical supplies, hormone replacement therapy and ...",
+     "quote": "Outpatient diagnostic, medical and surgical procedures or treatments, non-prescribed drugs and ...",
      "clause": "15(d), p. 13"
     },
     "cashless": {
      "label": "Cashless treatment",
      "say": "Yes, at network providers with Company/TPA preauthorization",
-     "quote": "i) Treatment may be taken in a network provider and is subject to preauthorization by the Company or its authorized TPA, ii) Cashless request form ...",
+     "quote": "i) Treatment may be taken in a network provider and is subject to preauthorization by the Company ...",
      "clause": "10.1, p. 18",
-     "note": "If cashless access is denied, treatment may be taken and documents submitted for ..."
+     "note": "If cashless access is denied, treatment may be taken and documents submitted ..."
     },
     "claims_handled_by": {
      "label": "Claims handled by",
      "say": "Company or its authorized TPA",
-     "quote": "Treatment may be taken in a network provider and is subject to preauthorization by the Company or its authorized TPA, ... Servicing of claims, i.e., ...",
+     "quote": "Treatment may be taken in a network provider and is subject to preauthorization by the Company or ...",
      "clause": "10.1, p. 18; 10.7, p. 21"
     },
     "family_floater": {
      "label": "Family floater available",
      "say": "No, individual basis only",
-     "quote": "Coverage Basis | Individual basis only Category of Cover | Indemnity Sum insured | On Individual basis - SI shall apply to each individual member",
+     "quote": "Coverage Basis | Individual basis only Category of Cover | Indemnity Sum insured | On Individual ...",
      "clause": "Section 11, p. 21"
     }
    },
@@ -6130,7 +5838,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Specially Abled Health Insurance is an individual indemnity health policy for persons with specified disability or HIV/AIDS, with sum insured options of 4 lacs and 5 lacs and a 1 Year policy period. It has a 30 days initial illness waiting period, 48 months PED waiting period for pre-existing diseases other than the pre-existing Disability and HIV/AIDS, 20% co-payment unless waiver is opted, room rent capped at 1% and ICU at 2% of sum insured per day.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELHUP07002V010607",
@@ -6306,7 +6014,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-09-30",
    "summary": "Group Personal Accident Insurance is a benefit policy covering accidental death, permanent total disability, permanent partial disability and temporary total disability. Temporary total disablement pays 1% of the Capital Sum Insured per week, up to Rs. 5,000 per week and not more than 100 weeks.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELPAGP23018V022223",
@@ -6479,7 +6187,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-09-30",
    "summary": "IndusInd Janata Personal Accident is a group benefit policy covering accidental death, permanent total disablement and permanent partial disablement. The sum insured range is Rs 10,000 to Rs 25,00,000, with worldwide accident cover and claim payment in India in Indian Rupees.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELPAIP01002V010001",
@@ -6643,7 +6351,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-09-30",
    "summary": "Personal Accident is a benefit policy paying fixed amounts for accidental death and disablement. It has no initial, pre-existing disease or specific waiting periods, and the optional medical expense cover is limited to 40% of compensation paid or 20% of the relevant sum insured, whichever is less.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELPAIP07003V010607",
@@ -6791,7 +6499,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a benefit policy for auto loan borrowers covering accidental death and permanent total disability, listed critical illnesses, loss of employment and child care allowance. The policy can be issued up to 3 years and has a 90-day initial waiting period for critical illness.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELPAIP08004V010708",
@@ -6925,7 +6633,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Home Loan Protect Policy is a home-loan protection benefit policy where Section A accidental death and permanent total disability is compulsory and Sections B to F are optional. It can be issued for up to 3 years, with a 30 days free look period and a 30 days grace period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELPAIP25035V022425",
@@ -7129,7 +6837,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a personal accident policy with at least one of Accidental Death, Permanent Total Disablement or Permanent Partial Disablement chosen as the base cover. It has no waiting period, covers base covers worldwide, and offers optional accident hospitalisation, OPD, daily cash, travel, family and personal shield covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELPAIP25037V012425",
@@ -7264,7 +6972,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Motor Personal Accident Policy is a benefit personal accident policy for death or injury connected with an accident to the policyholder’s motor vehicle in India. It pays 100% of the sum insured for accidental death or permanent total disablement and 50% for loss of one limb or sight of one eye.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELTGBP23139V012223",
@@ -7392,7 +7100,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is an inbound travel insurance policy for trips to India with Plan A for single trips and Plan B for multi-trip or long period trips. It covers medical, itinerary, baggage, passport, personal accident and assistance benefits, with trip duration up to 182 days under Plan A and 365 days under Plan B.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELTGBP23140V012223",
@@ -7485,7 +7193,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a group travel cancellation policy with Basic Cover mandatory and Package Cover, Convenience Fees Cover, Event Reschedule Cover and Travel Delay Cover available as additional covers. Claims reported more than Seven (7) days from cancellation are excluded, and cancellation by the Certificate Holder gives no premium refund.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELTIDP07001V010607",
@@ -7612,7 +7320,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Inland Travel Care Policy is a travel insurance policy with plans for rail travel, individuals and families, corporates, and Jet Airways customers. It covers emergency medical expenses, personal accident, trip cancellation and interruption, checked-in baggage total loss and other travel contingencies, with entry age from 3 months to 80 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELTIOP07004V010607",
@@ -7749,7 +7457,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a corporate travel insurance policy with short term and annual multi-trip plans for trips outside India. It covers emergency medical expenses, personal accident, trip cancellation or delay, baggage and passport loss, with medical emergency Sum Insured options from $25,000 to $500,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELTIOP08001V010708",
@@ -7832,7 +7540,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is an emigrant insurance policy for Indian citizens with emigration clearance staying abroad on a valid employment visa. It covers personal accident, hospitalisation and maternity expenses, repatriation or transport expenses, family hospitalisation in India and employment-related legal expenses for a two or three year term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "RELTIOP08002V010708",
@@ -7965,7 +7673,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndusInd Multi Trip Rider is an annual multi-trip overseas travel insurance product covering emergency medical expenses, baggage, passport, personal accident, liability, financial emergency, trip delay, trip cancellation and home burglary. The annual rider states entry age of 3 months to 70 years, no free-look cancellation, and life-saving pre-existing disease emergency measures only until medically stable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   }
  ]
 }

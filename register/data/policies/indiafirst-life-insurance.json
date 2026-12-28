@@ -122,7 +122,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndiaFirst Life Wealth Wise Plan is a non-participating, unit-linked, individual whole life insurance plan with policy term up to age 99 years. It offers 6 international fund options, 100% of fund value at maturity and death benefit of 105% of fund value up to age 60 and 100% after age 60.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143A020V01",
@@ -245,7 +245,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-07-30",
    "summary": "IndiaFirst Life Accidental Death Benefit Rider pays 100% of the Rider Policy Sum Assured as a lump sum on accidental death during the rider term. It has no maturity benefit, no loan, a 30-day free-look period, and a grace period of 15 days for monthly mode and 30 days for other premium payment modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143A020V02",
@@ -415,7 +415,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndiaFirst Life TULIP is a non-par, unit linked, individual savings life insurance plan with policy terms of 15 or 20 years and premium payment terms of 5 or 6 years. It pays maturity fund value, death benefit as the higher of fund value, sum assured or 105% of total premiums paid, offers 10 fund options, and has a 5-year lock-in.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143A022V01",
@@ -519,7 +519,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-07-30",
    "summary": "This is a unit-linked, non-participating, health, individual, pure risk rider that pays a lump sum benefit equal to 100% Rider Policy Sum Assured for total and permanent disability due to accident or sickness. No death benefit and no maturity benefit are payable under this rider.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143A023V01",
@@ -683,7 +683,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-11",
    "summary": "IndiaFirst Life Term Rider is a non-participating, unit linked, individual pure risk life rider that pays a lump sum equal to the rider sum assured on death during the rider policy term. It has no maturity or survival benefit, a 30-day free-look period, and only a suicide exclusion.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143B001V02",
@@ -838,7 +838,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-09-20",
    "summary": "IndiaFirst Term Rider is a non-linked, non-participating pure term assurance rider that adds a lump-sum death cover to a base plan. The rider term is 5 to 30 years and there is no maturity or survival benefit under the rider.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143B002V02",
@@ -956,7 +956,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Group Critical Illness Rider is a non-linked, non-participating group health pure risk rider with critical illness benefit options covering 40, 20 or 5 conditions. It pays a lump sum equal to the rider Sum Assured on covered critical illness diagnosis during the rider cover term, subject to a 90-day waiting period and a 28-day survival period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143B003V02",
@@ -1117,7 +1117,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Group Protection Rider is a non-linked, non-participating group pure-risk health rider with Accidental Death Benefit and Terminal Illness Benefit options. The rider has a 30 days free-look period, no maturity benefit, no paid-up benefits and no loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143B004V02",
@@ -1254,7 +1254,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Group Disability Rider is a non-linked, non-participating group health pure risk rider with disability benefit options. It pays a lump sum rider sum insured for ATPD or TPD, and 50% of rider sum insured on the first PPD event with the remaining 50% on the second event.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143B017V01",
@@ -1413,7 +1413,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-04-08",
    "summary": "IndiaFirst Life Waiver of Premium Rider is a non-linked, non-participating rider that waives future base policy premiums on death, accidental total permanent disability or critical illness depending on the option chosen. It has entry ages from 18 years to 55 years, no maturity benefit and a 30-day free-look period in the newer rider wording.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143B018V02",
@@ -1562,7 +1562,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "This is a non-linked, non-participating group pure risk rider with Term Rider Benefit and Spouse Cover Benefit. The rider sum assured cannot exceed the base policy death sum assured, and spouse cover is limited to 50% of that amount.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143B019V01",
@@ -1718,7 +1718,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "This is an accidental death benefit rider that pays 100% of the Rider Policy Sum Assured as a lump sum when accidental death occurs within the stated conditions. The rider has no maturity benefit, no loan, a 30 day free look period, and grace periods of 15 days for monthly mode and 30 days for other modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143B021V01",
@@ -1868,7 +1868,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "This is a Total and Permanent Disability rider with a rider sum assured up to Rs. 1,00,00,000 as per the sales brochure. It has no death benefit and no maturity benefit, and the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143G025V01",
@@ -2011,7 +2011,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-04-30",
    "summary": "IndiaFirst Life Pradhan Mantri Jeevan Jyoti Bima Yojana is an annually renewable group term life plan with yearly premium and Rs. 200,000 sum assured. It covers eligible savings bank account holders from age 18 to 50 up to age 55, with no maturity, surrender or paid-up value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143L013V02",
@@ -2210,7 +2210,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-07-30",
    "summary": "IndiaFirst Employee Benefit Plan is a non-participating unit-linked fund-based group insurance plan for Gratuity and Leave Encashment schemes. The current wording states a 1-year yearly renewable policy term, INR 10,000 life cover per member, four fund options and no allocation or policy administration charge.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143L017V07",
@@ -2395,7 +2395,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-19",
    "summary": "IndiaFirst Life Money Balance Plan is a unit linked, non-participating, individual savings life insurance plan. It has four fund options and permits partial withdrawals only after completion of the first 5 Policy Years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143L029V05",
@@ -2578,7 +2578,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "IndiaFirst Life Wealth Maximizer Plan is a unit linked non-participating individual savings life insurance plan with single, limited or regular premium options. It has a 5 year lock-in period, a 30 day free look period and seven fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143L060V01",
@@ -2748,7 +2748,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-12-11",
    "summary": "IndiaFirst Life Group UL Superannuation Plan is a non-participating unit-linked fund based group superannuation plan with a 1 year term renewable yearly. It offers Defined Benefit and Defined Contribution schemes with three fund options and documents conflict on whether the optional additional death benefit is INR 10,000 or Rs. 5,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143L067V01",
@@ -2761,7 +2761,7 @@
     "plan_variants": {
      "label": "Plans and variants",
      "say": "Life Option; Extra Shield Option; Family Care Option",
-     "quote": "• Life Option Upon the Life Assured’s death highest of the following benefits are payable by us to the Nominee(s)/ Appointee/ Legal Heir during the policy term provided the life cover is in force: ... • Extra Shield Option In case of death due to accident, an additional amount equal to sum assured, ...",
+     "quote": "• Life Option Upon the Life Assured’s death highest of the following benefits are payable by us to the Nominee(s)/ Appointee/ Legal Heir during the policy term provided the life cover is in force: ...",
      "clause": "1(a), p. 10; 1(a)(ii), p. 10"
     },
     "policy_term": {
@@ -2780,25 +2780,25 @@
     "claim_documents": {
      "label": "Claim documents",
      "say": "Death claim documents include proof of age if not admitted, claim forms, death certificate, original policy, PAN/Form 60, identity/address proof and bank proof; additional police, post-mortem and hospital documents are needed for unnatural death; maturity claims need the listed maturity form and KYC/bank documents.",
-     "quote": "In case of natural death i. Proof of Age of the Life Assured, if the Age of the life assured has not been admitted by us. ii. Claimant’s statement and claim intimation report duly filled and signed by claimant/nominee. iii. Death certificate issued under section 12/17 of registration of Births and ...",
+     "quote": "In case of natural death i. Proof of Age of the Life Assured, if the Age of the life assured has not been admitted by us. ii. Claimant’s statement and claim intimation report duly filled and signed ...",
      "clause": "11(a)(vii), p. 20"
     },
     "claim_settlement_time": {
      "label": "Claim settlement time promised",
      "say": "Death claim requirements: 15 Days; death claim decision without investigation: 30 Days; with investigation: 120 Days; maturity claim: Due Date",
-     "quote": "Processing of Maturity claim / penal interest not paid | Due Date ... Raising claim requirements after lodging the Death claim | 15 Days ... Death claim decision without investigation requirement | 30 Days ... Death claim decision with Investigation requirement | 120 Days",
+     "quote": "Processing of Maturity claim / penal interest not paid | Due Date ... Raising claim requirements after lodging the Death claim | 15 Days ... Death claim decision without investigation requirement | ...",
      "clause": "1(c), p. 24; 1(d), p. 24"
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "Main exclusions and non-benefits include suicide within 12 months being limited to fund value, no policy loans, no policyholder-death benefit in specified minor-life situations, risk cover ceasing on discontinuance during lock-in, and no withdrawals/switching in specified settlement periods.",
-     "quote": "In case of death due to suicide within 12 months from the date of commencement of the policy or from the date of revival of the policy, as applicable, the nominee or the beneficiary of the policyholder shall be entitled to the fund value ... Under this policy, you are not entitled to receive any ...",
+     "quote": "In case of death due to suicide within 12 months from the date of commencement of the policy or from the date of revival of the policy, as applicable, the nominee or the beneficiary of the ...",
      "clause": "Part F, p. 21; 13, p. 14; 2(a), p. 11; 5(a), p. 12; 5(d), p."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "First: branch or Customer Care; then Grievance Officer / grievance.redressal@indiafirstlife.com if not satisfied or no response within 15 days",
-     "quote": "You may contact us in case of any grievance at any of our branches or at Customer Care, IndiaFirst Life Insurance Company Ltd ... Contact No.: 1800 209 8700, Email id: customer.first@indiafirstlife.com. ... if you are not satisfied with our resolution provided or have not received any response ...",
+     "quote": "You may contact us in case of any grievance at any of our branches or at Customer Care, IndiaFirst Life Insurance Company Ltd ... Contact No.: 1800 209 8700, Email id: ...",
      "clause": "1(I), p. 24; 1(I)(b), p. 25"
     },
     "sum_assured": {
@@ -2811,19 +2811,19 @@
     "death_benefit": {
      "label": "Death benefit",
      "say": "Life: higher of Sum Assured less recent partial withdrawals or Fund Value, minimum 105% of total premiums paid less recent partial withdrawals; Extra Shield: additional accident benefit equal to sum assured, max Rs. 1 Cr; Family Care: higher of Sum Assured or 105% of total premiums paid plus future premiums funded",
-     "quote": "Upon the Life Assured’s death highest of the following benefits are payable by us to the Nominee(s)/ Appointee/ Legal Heir during the policy term provided the life cover is in force: ... Sum Assured less partial withdrawals made during two years immediately preceding the death of the life assured ...",
+     "quote": "Upon the Life Assured’s death highest of the following benefits are payable by us to the Nominee(s)/ Appointee/ Legal Heir during the policy term provided the life cover is in force: ... Sum Assured ...",
      "clause": "1(a), p. 10; 1(a)(i), p. 10; 1(a)(ii), p. 10"
     },
     "maturity_benefit": {
      "label": "Maturity benefit",
      "say": "Fund value at maturity + total mortality charges deducted + Y% of Annualized Premium / percentage of Single Premium, subject to partial withdrawal reduction",
-     "quote": "In case the Life Assured survives till the end of policy term or policy anniversary on which the Life Assured turns 99 years (age last birthday) (if the term is so chosen), the Fund value, as on that Maturity Date plus an amount equal to total mortality charges deducted throughout the policy term ...",
+     "quote": "In case the Life Assured survives till the end of policy term or policy anniversary on which the Life Assured turns 99 years (age last birthday) (if the term is so chosen), the Fund value, as on that ...",
      "clause": "Part C(iii), p. 10"
     },
     "premium_paying_term": {
      "label": "Premium paying term",
      "say": "Regular: equal to Policy Term; Limited: PPT 5, 7, 10, 15, 20 years; Single: One Pay",
-     "quote": "Premium Payment Term | Equal to Policy Term for Regular Premium For Limited Premium PPT | Minimum Policy Term PPT Minimum Policy Term 5 | 10 5 10 7 | 10 7 10 10 | 15 10 15 15 | 20 15 20 20 | 25 20 25 One Pay for Single Term",
+     "quote": "Premium Payment Term | Equal to Policy Term for Regular Premium For Limited Premium PPT | Minimum Policy Term PPT Minimum Policy Term 5 | 10 5 10 7 | 10 7 10 10 | 15 10 15 15 | 20 15 20 20 | 25 20 25 ...",
      "clause": "2, p. 4",
      "note": "From the sales brochure."
     },
@@ -2837,25 +2837,25 @@
     "suicide_clause": {
      "label": "Suicide clause",
      "say": "Within 12 months from commencement or revival: fund value on date of intimation, with non-FMC and guarantee charges recovered after death added back",
-     "quote": "In case of death due to suicide within 12 months from the date of commencement of the policy or from the date of revival of the policy, as applicable, the nominee or the beneficiary of the policyholder shall be entitled to the fund value, as available on the date of intimation of death. Further any ...",
+     "quote": "In case of death due to suicide within 12 months from the date of commencement of the policy or from the date of revival of the policy, as applicable, the nominee or the beneficiary of the ...",
      "clause": "Part F, p. 21"
     },
     "surrender": {
      "label": "Surrender value",
      "say": "Surrender anytime; during lock-in, proceeds paid at end of lock-in or date of surrender whichever is later; after lock-in, proceeds/fund value payable",
-     "quote": "You also have the option to surrender the policy anytime and proceeds of the discontinued policy shall be payable at the end of lock-in period or date of surrender whichever is later. ... In case of Single premium policies, the policyholder has an option to surrender anytime during the lock in ...",
+     "quote": "You also have the option to surrender the policy anytime and proceeds of the discontinued policy shall be payable at the end of lock-in period or date of surrender whichever is later. ... In case of ...",
      "clause": "5(c)(iii), p. 12; 5(d), p. 12; Part D(ii), p. 12"
     },
     "paid_up": {
      "label": "Paid-up value",
      "say": "After lock-in: reduced paid-up sum assured = original sum assured × premiums paid / premiums payable; during lock-in, risk cover ceases on discontinuance",
-     "quote": "If you have not paid the due premiums (Regular/ Limited) by the end of the grace period, the policy shall be discontinued due to non-payment of premium and the fund value after deducting the applicable discontinuance charges, shall be credited to the discontinued policy fund and the risk cover ...",
+     "quote": "If you have not paid the due premiums (Regular/ Limited) by the end of the grace period, the policy shall be discontinued due to non-payment of premium and the fund value after deducting the ...",
      "clause": "5(a), p. 12; 6, p. 12; Part D, p. 12"
     },
     "revival": {
      "label": "Revival period",
      "say": "3 years from first unpaid premium or end of policy term, whichever is earlier",
-     "quote": "Revival Period | The period of 3 (Three) consecutive years from the date of first unpaid premium of Policy or end of policy term whichever is earlier, during which you can pay the due unpaid Premiums to us and comply with the conditions specified in this document as the case may be, for reviving ...",
+     "quote": "Revival Period | The period of 3 (Three) consecutive years from the date of first unpaid premium of Policy or end of policy term whichever is earlier, during which you can pay the due unpaid Premiums ...",
      "clause": "p. 6; 5(a), p. 12; 5(a)(i), p. 12; 5(a)(ii), p. 12; 5(a)(iii"
     },
     "riders_available": {
@@ -2867,20 +2867,20 @@
     "section45": {
      "label": "Claims after 3 years (Section 45)",
      "say": "After 3 years: no questioning on any ground; within 3 years: fraud or material misstatement/suppression with stated conditions",
-     "quote": "No policy of life insurance shall be called in question on any ground whatsoever after the expiry of three years from the date of the policy ... A policy of life insurance may be called in question at any time within three years ... on the ground of fraud: Provided that the insurer shall have to ...",
+     "quote": "No policy of life insurance shall be called in question on any ground whatsoever after the expiry of three years from the date of the policy ... A policy of life insurance may be called in question ...",
      "clause": "1(a)(vii), p. 23"
     },
     "free_look": {
      "label": "Free-look period",
      "say": "30 days",
-     "quote": "You have a free look period of 30 days from receipt of your policy document whether received electronically or otherwise, to review terms and conditions, you shall have an option to return the policy to us.",
+     "quote": "You have a free look period of 30 days from receipt of your policy document whether received electronically or otherwise, to review terms and conditions, you shall have an option to return the policy ...",
      "clause": "12, p. 13; 21, p. 19",
-     "note": "The sales brochure says: \"within 15 days from the date of receipt of the policy. The free-look period for policies ..."
+     "note": "The sales brochure says: \"within 15 days from the date of receipt of the policy. The free-look ..."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "30 days for other premium payment modes; 15 days for monthly mode",
-     "quote": "You are provided a Grace Period of 15 days under monthly mode and 30 days for other premium payment modes, in case you miss paying your Premium on the due dates. All your Policy benefits continue during the Grace Period.",
+     "quote": "You are provided a Grace Period of 15 days under monthly mode and 30 days for other premium payment modes, in case you miss paying your Premium on the due dates. All your Policy benefits continue ...",
      "clause": "3, p. 11",
      "note": "Monthly mode has 15 days; yearly, half-yearly and quarterly modes have 30 days."
     },
@@ -2900,7 +2900,7 @@
     "lock_in": {
      "label": "Lock-in period",
      "say": "five consecutive completed years",
-     "quote": "Lock-in period means the period of five consecutive completed years from the date of commencement of the policy, during which period the proceeds of the policies cannot be paid by the insurer to the policyholder or to the insured, as the case may be, except in the case of death or upon the ...",
+     "quote": "Lock-in period means the period of five consecutive completed years from the date of commencement of the policy, during which period the proceeds of the policies cannot be paid by the insurer to the ...",
      "clause": "p. 6"
     },
     "policy_admin_charge": {
@@ -2912,14 +2912,14 @@
     "mortality_charge": {
      "label": "Mortality charge",
      "say": "Monthly cancellation of units; guaranteed rates; standard annual rates per Rs 1,000 of sum at risk by age",
-     "quote": "We will levy Mortality Charges for providing insurance coverage on the life of the Life Assured by cancellation of Units at the beginning of each Policy month. The Mortality Charge is guaranteed throughout the Policy Term. ... Mortality Charge per Rs 1,000 of Sum at Risk (Sum at Risk is Sum Assured ...",
+     "quote": "We will levy Mortality Charges for providing insurance coverage on the life of the Life Assured by cancellation of Units at the beginning of each Policy month. The Mortality Charge is guaranteed ...",
      "clause": "1.1, p. 28; 1.4, p. 28",
      "note": "For transgender lives, male rate applies; substandard lives may have different charges."
     },
     "discontinuance_charge": {
      "label": "Discontinuance charge",
      "say": "RP/LP: year 1 lower of 20%/6% of AP or FV capped Rs. 3,000/Rs. 6,000; year 2 lower of 15%/4% capped Rs. 2,000/Rs. 5,000; year 3 lower of 10%/3% capped Rs. 1,500/Rs. 4,000; year 4 lower of 5%/2% capped Rs. 1,000/Rs. 2,000; year 5 onwards Nil. Single pay: separate 2.0%/1.0%, 1.5%/0.7%, 1.0%/0.5%, 0.5%/0.35% capped table; year 5 onwards Nil.",
-     "quote": "For Regular Premium or Limited Premium, then, we will levy the following Discontinuance Charges: Where the Policy is discontinued during the Policy year | Charges for the policies having annualized premium up to Rs. 50,000/- Charges for the policies having annualized premium above Rs. 50,000/- 1 | ...",
+     "quote": "For Regular Premium or Limited Premium, then, we will levy the following Discontinuance Charges: Where the Policy is discontinued during the Policy year | Charges for the policies having annualized ...",
      "clause": "6, p. 29",
      "note": "AP means annualized premium, SP means single premium and FV means fund value as used in the table."
     }
@@ -2945,7 +2945,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-03-29",
    "summary": "This is a unit linked non-participating individual life insurance endowment plan with Life, Extra Shield and Family Care options. It has a 5-year lock-in, no premium allocation or policy administration charges, and offers fund options with market risk borne by the policyholder.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143L072V02",
@@ -3111,7 +3111,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-13",
    "summary": "IndiaFirst Life Term with Unit Linked Insurance Plan is a non-par, unit linked, individual savings life insurance plan with limited premiums and 15 or 20 year policy terms. It has a 5 year lock-in, a 30 day free-look period, a 15 day grace period for monthly mode and a 30 day grace period for other premium payment modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143L073V02",
@@ -3268,7 +3268,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-06",
    "summary": "IndiaFirst Life Term with ULIP Plus is a non-par, unit linked, individual savings life insurance plan with limited premiums and optional Accidental Death Benefit and Total and Permanent Disability riders. It has a 5-year lock-in and pays the highest of sum assured on death, fund value or 105% of total premiums paid on death while the policy is in force.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143L076V02",
@@ -3445,7 +3445,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-21",
    "summary": "IndiaFirst Life Smart Retirement Plan is a non-participating unit-linked individual savings pension plan with Retire Smart and Retire Secure options. It has a 5-year lock-in, no premium allocation charge, no policy administration charge and four pension fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143L077V01",
@@ -3612,7 +3612,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-11",
    "summary": "IndiaFirst Life TULIP Pro Plan is a non-participating, unit linked, individual savings life insurance plan with limited premium payment. It has a 5-year lock-in period, 30-day free-look period, no policy loans, and death benefit is the highest of sum assured on death, fund value, or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N006V06",
@@ -3757,7 +3757,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-06-09",
    "summary": "IndiaFirst Group Term Plan is a non-linked, non-participating, yearly renewable group term insurance plan providing life cover to members. It pays the Sum Assured on member death, has no maturity, surrender or paid-up value, and cover ends by age 86 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N007V03",
@@ -3925,7 +3925,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-10-21",
    "summary": "IndiaFirst Life Plan is a non-linked, non-participating pure term insurance plan. It pays a lump sum equal to the Sum Assured on death during the term and has no maturity or survival benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N024V05",
@@ -4111,7 +4111,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "IndiaFirst Life Cash Back Plan is a non-participating, non-linked individual life savings product with limited premium terms and policy terms of 9, 12, 15 or 18 years. It pays survival benefits of 20% of sum assured on maturity at two policy years, maturity benefit of 60% of sum assured on maturity plus guaranteed additions, and death benefit during the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N026V02",
@@ -4287,7 +4287,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Guaranteed Retirement Plan is a participating pension plan with single, limited or regular premium options. On vesting, the benefit is the higher of the sum assured with additions and bonuses or the defined assured benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N027V02",
@@ -4449,7 +4449,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Immediate Annuity Plan is a non-linked, non-participating individual immediate annuity plan bought with a single lump sum purchase price. It offers life, return of purchase price, joint life last survivor and annuity certain options, with monthly, quarterly, half-yearly or yearly annuity instalments and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N035V02",
@@ -4618,7 +4618,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Little Champ Plan is a non-linked, participating, individual life savings plan with limited premium payment. It offers guaranteed payouts of 101% to 125% of Sum Assured on Maturity depending on the payout option, with Simple Reversionary Bonus and Terminal Bonus if declared.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N039V02",
@@ -4766,7 +4766,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Group HospiCare (Microinsurance) Plan is a non-linked, non-participating group fixed-benefit pure-risk health micro-insurance plan with a 12-month policy period. It pays fixed hospital cash per hospitalisation or a fixed cash benefit for first diagnosis of COVID-19, and has no death, maturity, paid-up, surrender, revival or loan benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N040V02",
@@ -4912,7 +4912,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Group Living Benefits Plan is a one year renewable group fixed benefit health insurance plan. No death benefit, maturity benefit, paid-up benefit, surrender benefit, loan or revival is available under the policy.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N049V01",
@@ -5041,7 +5041,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-02-19",
    "summary": "IndiaFirst Life Waiver of Premium Rider waives future premiums of the base policy on death, accidental total permanent disability or critical illness as per the chosen option. It has no maturity or surrender value, allows entry from 18 to 55 years, and has a free-look period of 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N050V07",
@@ -5209,7 +5209,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-12-10",
    "summary": "IndiaFirst Life Guaranteed Annuity Plan is a non-linked, non-participating general savings annuity plan bought with a single lump-sum purchase price. The policy wording says annuity is payable for life under the stated annuity options and gives a 30 days free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N051V04",
@@ -5391,7 +5391,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "IndiaFirst Life Smart Pay Plan is a non-linked participating individual money-back savings life insurance plan. It pays a 103% annualized-premium survival benefit in the stated payout year, a maturity benefit of guaranteed sum assured at maturity plus declared bonuses, and death benefit as the higher of the stated death-cover formula or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N052V03",
@@ -5528,7 +5528,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Micro Bachat Plan is a non-linked, participating, individual savings life insurance plan with policy terms shown as 10 or 15 years. It pays death benefit as the higher of the guaranteed sum assured on death with bonuses or 105% of total premiums paid, and has a 30 day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N053V03",
@@ -5697,7 +5697,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-08-18",
    "summary": "IndiaFirst Life Group Micro Insurance Plan is a non-linked, non-participating group micro life insurance plan that provides life cover to members, with level or reducing cover and ATPD or CI coverage options. The sales brochure states sum assured from Rs. 5,000 to Rs. 2,00,000 per member, and the policy has no maturity or paid-up benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N054V06",
@@ -5882,7 +5882,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "This is a non-linked, non-participating, limited premium individual savings life insurance plan with Definite Income and Whole of Life Income options. It provides guaranteed income after the policy term for 20 or 30 years or up to age 99 years, and the policy wording states that death benefit is the higher of Sum Assured on Death or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N055V02",
@@ -6081,7 +6081,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-05-16",
    "summary": "IndiaFirst Life Group Loan Protect Plan is a non-linked, non-participating, yearly renewable group credit linked pure risk life plan for members linked to loans. It offers level or decreasing loan cover, has no maturity or paid-up benefit, and the free-look period differs between two policy wordings.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N056V08",
@@ -6267,7 +6267,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-02",
    "summary": "IndiaFirst Life Guaranteed Benefit Plan is a non-participating, non-linked individual savings life insurance plan with Lumpsum Benefit and Income Benefit options. It has a 30-day free-look period, a 15-day monthly or 30-day other-mode grace period, and death benefit is the higher of sum assured on death, 105% of total premiums paid or surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N056V10",
@@ -6448,7 +6448,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-03-18",
    "summary": "IndiaFirst Life Guaranteed Benefit Plan is a non-participating, non-linked individual savings life insurance plan with Lumpsum Benefit and Income Benefit options. It provides a death benefit, guaranteed maturity benefit, 30-day free look period, grace period of 30 days for non-monthly modes and 15 days for monthly mode, and policy loan up to 80% of acquired surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N057V03",
@@ -6605,7 +6605,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life “INSURANCE KHATA” Plan is a non-linked, non-participating individual life micro insurance savings plan with single premium payment. The policy term is 5, 7 or 10 years, with death benefit as the higher of sum assured on death, sum assured on maturity or 125% of the single premium.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N059V03",
@@ -6775,7 +6775,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "IndiaFirst Life Mahajeevan Plus Plan is a non-linked, participating individual money-back endowment life insurance plan with a 12-year premium paying term and policy term options shown as 15 years and 20 years. It pays 103% of annualized premium as survival benefit at the end of the 3rd, 7th and 11th policy years, and bonus rates are not fixed or guaranteed unless declared.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N063V02",
@@ -6952,7 +6952,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-25",
    "summary": "IndiaFirst Life Saral Bachat Bima Plan is a non-linked, non-participating, limited premium, individual savings life insurance plan. It has policy terms of 12 or 15 years and guaranteed additions of 4.75% or 5.50% of total premiums paid depending on the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N065V03",
@@ -7112,7 +7112,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "IndiaFirst Life Fortune Plus Plan is a non-linked, participating, individual life limited premium savings plan. It offers death, maturity and survival benefits, with policy terms of 15 or 20 years and premium paying terms of 6 to 12 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N066V04",
@@ -7295,7 +7295,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "IndiaFirst Life Guaranteed Pension Plan is a non-linked, non-participating, individual savings deferred annuity plan with whole life annuity payouts after the premium paying term. It offers five annuity options, limited premium terms of 5 to 10 years, a 30 day free-look period and grace periods of 15 days for monthly mode and 30 days for other modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N066V06",
@@ -7477,7 +7477,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-02-22",
    "summary": "IndiaFirst Life Guaranteed Pension Plan is a non-linked, non-participating individual savings deferred annuity plan with five annuity options. It pays annuity after the premium paying term, has a 30-day free-look period, and allows policy loans during the deferment period up to 80% of surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N068V04",
@@ -7651,7 +7651,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "IndiaFirst Life Guaranteed Single Premium Plan is a non-linked, non-participating savings life insurance plan with a single premium and policy terms of 5 years, 10 years, 15 years, 20 years, 25 years or 30 years. Death benefit is higher of Sum Assured on Death or surrender value, and maturity benefit is Sum Assured on Maturity if the policy is in force.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N070V01",
@@ -7811,7 +7811,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-05-17",
    "summary": "IndiaFirst Life Elite Term Plan is a non-linked, non-participating regular-premium individual pure term insurance plan. It pays the sum assured on death during the policy term as a lump sum or 5-year monthly instalments and has no maturity, surrender, paid-up, loan or rider benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N071V01",
@@ -7960,7 +7960,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-05-30",
    "summary": "IndiaFirst Life Group Benefit Plan is a non-linked, non-participating, fund based group life insurance plan for employer employee benefit schemes. It pays scheme-rule benefits from the policy account value and an additional Rs 10,000 death benefit per member where applicable or opted.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N074V01",
@@ -8091,7 +8091,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-26",
    "summary": "IndiaFirst Life Protect Shield Plan is a non-linked, non-participating individual pure risk life plan with death benefit during the policy term. It has no maturity, survival, surrender, paid-up, loan or rider benefits, and the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N075V01",
@@ -8290,7 +8290,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-04-15",
    "summary": "IndiaFirst Life Super Protection Plan is a non-linked, non-participating individual pure risk savings plan with Life Option and Life with Return of Premium Option. Death benefit is paid during the policy term, with the Return of Premium Option paying 100% of Total Premiums Paid at maturity and a free look period of 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N078V01",
@@ -8471,7 +8471,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndiaFirst Life Protect Shield Plus Plan is a non-linked, non-participating, individual pure risk plan with death benefit equal to the higher of sum assured on death, 10 times annualized premium, or 105% of total premiums paid. It has no maturity, survival, surrender or paid-up benefit, and the sales brochure shows sum assured from Rs. 1,00,000 to Rs. 10,00,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N079V01",
@@ -8644,7 +8644,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndiaFirst Life Group Credit Protect Plan is a non-linked, non-participating group pure-risk life insurance plan that provides life cover against loans to members. It offers level or decreasing cover, five base benefit options, no maturity or paid-up benefits, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N080V03",
@@ -8826,7 +8826,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-03",
    "summary": "IndiaFirst Life Guarantee Of Life Dreams Plan is a non-linked, non-participating individual savings limited premium paying life insurance plan with Immediate Income, Intermediate Income and Deferred Income options. It offers policy terms of 20, 30 or 40 years, premium payment terms of 6, 8 or 10 years, regular income, maturity benefit and death benefit based on the stated formula.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N101V01",
@@ -8942,7 +8942,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-04-03",
    "summary": "IndiaFirst Life Assured Income for Milestones Plan is a non-participating, non-linked individual savings life insurance plan with Income, Income Plus and Income with Enhanced Maturity options. It offers assured income for up to 40 years, premium payment terms of 6/8/10/12 years, and optional riders at additional cost.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   },
   {
    "uin": "143N102V01",
@@ -9105,7 +9105,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "IndiaFirst Life Growth of Life Dreams Plus Plan is a non-linked participating individual life insurance savings plan with Immediate Income and Deferred Income options. It offers Single Pay or limited pay of 6, 8, 10 or 12 years, optional Goal Protection Benefit, a 30-day free look period and a 15-day monthly or 30-day other-mode grace period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-28"
   }
  ]
 }

@@ -95,7 +95,7 @@
    500000,
    1500000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.caalley.com/irdai_mc/MC_Protection_of_Policyholders_interests_2024.pdf": {
@@ -109,7 +109,7 @@
    "IN:AWARD-LATE"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "DownloadCancelledError"
  },
  "https://www.jkbank.com/pdfs/fid/PMJJBY/PMJJBY%20Policy%20Details.pdf": {
@@ -118,7 +118,7 @@
    "IN:PMJJBY"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.indusind.bank.in/content/dam/indusind-platform-images/home/pdf/final-rules-PMSBY.pdf": {
@@ -146,7 +146,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.sgcms.com/regulatory-updates/wp-content/uploads/2026/07/Employees-Depoist-Linked-Insurance-Scheme-2026.pdf": {
@@ -223,7 +223,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://pmvbry.epfindia.gov.in/insurance-scheme-edli/": {
@@ -258,7 +258,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "Ignoring non-200 response"
  },
  "https://egazette.gov.in/WriteReadData/2026/273957.pdf": {
@@ -376,7 +376,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "the site's certificate could not be verified"
  },
  "https://egazette.gov.in/WriteReadData/2026/273951.pdf": {
@@ -1326,7 +1326,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "the site's certificate could not be verified"
  },
  "https://egazette.gov.in/WriteReadData/2020/222111.pdf": {
@@ -1481,7 +1481,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "the site's certificate could not be verified"
  },
  "https://egazette.gov.in/WriteReadData/2026/272366.pdf": {
@@ -1632,7 +1632,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "the site's certificate could not be verified"
  },
  "https://www.gconnect.in/gc22/wp-content/uploads/2025/12/Press-Release-Key-changes-Exit-Regulations-.pdf": {
@@ -1692,7 +1692,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://jansuraksha.gov.in/Files/APY/ENGLISH/APY.pdf": {
@@ -2069,7 +2069,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "the site's certificate could not be verified"
  },
  "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=8894": {
@@ -2149,7 +2149,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.sebi.gov.in/sebi_data/attachdocs/jul-2026/1784869499027.pdf": {
@@ -2235,7 +2235,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025117686801.pdf": {
@@ -2330,7 +2330,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238637": {
@@ -2338,7 +2338,7 @@
   "rules": [
    "IN:RAHAT"
   ],
-  "hash": "5185c9b6aa6eb760",
+  "hash": "305d1d563e0f3484",
   "figures": [
    1.5,
    2,
@@ -2367,17 +2367,17 @@
    2489,
    12018,
    36112,
-   40915,
+   41029,
    150000,
    2238637
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "page changed",
   "figures_gone": [
-   40801
+   40915
   ],
   "figures_new": [
-   40915
+   41029
   ]
  },
  "https://morth.gov.in/backend/documents/uploaded/1775644469_VjM3VV638p.pdf": {
@@ -2442,7 +2442,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://api.sci.gov.in/officereport/2025/30733/30733_2025_2026-03-19.pdf": {
@@ -2510,7 +2510,7 @@
   ],
   "last_read": "2026-12-23",
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://egazette.gov.in/WriteReadData/2019/210413.pdf": {
@@ -2519,7 +2519,7 @@
    "IN:NO-FAULT"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "the site's certificate could not be verified"
  },
  "https://taxguru.in/?p=808189": {
@@ -2625,24 +2625,8 @@
    6500,
    9000
   ],
-  "last_read": "2026-12-27",
-  "state": "page changed",
-  "figures_gone": [
-   56,
-   68,
-   148,
-   2023
-  ],
-  "figures_new": [
-   1.04,
-   67,
-   80,
-   153,
-   154,
-   200,
-   269,
-   270
-  ]
+  "last_read": "2026-12-28",
+  "state": "same"
  },
  "https://www.Kotak.com/content/dam/Kotak/form/Revised-claim-procedure-PMSBY.pdf": {
   "name": "PMSBY claims procedure, 10 June 2021",
@@ -2650,7 +2634,7 @@
    "IN:PMSBY-HURT"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353019&reg=48&lang=2": {
@@ -2658,7 +2642,7 @@
   "rules": [
    "IN:PMJAY"
   ],
-  "hash": "bd48612e7e5a7269",
+  "hash": "7dc115297d09f6e6",
   "figures": [
    0,
    1.41,
@@ -2668,24 +2652,24 @@
    4.5,
    5,
    6,
-   9,
+   8,
    12,
    14.11,
+   20,
    22,
    25.61,
-   26,
+   27,
    30,
-   35,
    37,
    38,
    40,
    70,
-   599,
+   642,
    2024,
    2026,
    5881.43,
+   7611,
    14555,
-   56641,
    110001,
    219000,
    500000,
@@ -2699,19 +2683,21 @@
    120000000,
    141100000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "page changed",
   "figures_gone": [
-   20,
-   25,
-   544,
-   7611
-  ],
-  "figures_new": [
+   9,
    26,
    35,
    599,
    56641
+  ],
+  "figures_new": [
+   8,
+   20,
+   27,
+   642,
+   7611
   ]
  },
  "https://irdai.gov.in/documents/37343/365525/%e0%a4%b8%e0%a5%8d%e0%a4%b5%e0%a4%be%e0%a4%b8%e0%a5%8d%e0%a4%a5%e0%a5%8d%e0%a4%af+%e0%a4%ac%e0%a5%80%e0%a4%ae%e0%a4%be+%e0%a4%b5%e0%a5%8d%e0%a4%af%e0%a4%b5%e0%a4%b8%e0%a4%be%e0%a4%af+%e0%a4%aa%e0%a4%b0+%e0%a4%ae%e0%a4%be%e0%a4%b8%e0%a5%8d%e0%a4%9f%e0%a4%b0+%e0%a4%aa%e0%a4%b0%e0%a4%bf%e0%a4%aa%e0%a4%a4%e0%a5%8d%e0%a4%b0+_+Master+Circular++on+Health++Insurance+Business++29052024.pdf/5e707a91-b5de-1ec1-cf18-b66273a6839d?t=1716962621002&version=1.0": {
@@ -2723,7 +2709,7 @@
    "IN:FIVE-YEARS"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "Forbidden by robots.txt"
  },
  "https://www.cioins.co.in/Complaint": {
@@ -2741,7 +2727,7 @@
    90,
    5000000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11693&Mode=0": {
@@ -2773,7 +2759,7 @@
    2019,
    2021
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13140&Mode=0": {
@@ -3369,7 +3355,7 @@
    2500000,
    10000000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13155&Mode=0": {
@@ -3498,7 +3484,7 @@
    160017,
    1000000000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13154&Mode=0": {
@@ -3593,7 +3579,7 @@
    30000,
    100000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13543": {
@@ -3659,7 +3645,7 @@
    40000,
    50000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://rbi.org.in/Scripts/FAQView.aspx?Id=153": {
@@ -3722,7 +3708,7 @@
    500000000,
    1000000000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.law.cornell.edu/cfr/text/20/404.391": {
@@ -3747,7 +3733,7 @@
    21929,
    34481
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.law.cornell.edu/cfr/text/20/404.335": {
@@ -3782,7 +3768,7 @@
    1990,
    1991
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.law.cornell.edu/cfr/text/20/404.350": {
@@ -3826,7 +3812,7 @@
    34481,
    38363
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.va.gov/burials-memorials/veterans-burial-allowance/": {
@@ -3898,7 +3884,7 @@
    5365,
    53547
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.va.gov/family-and-caregiver-benefits/survivor-compensation/dependency-indemnity-compensation/survivor-rates/": {
@@ -3955,7 +3941,7 @@
    3813.82,
    4034
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.law.cornell.edu/uscode/text/29/1165": {
@@ -4044,7 +4030,7 @@
    10103,
    10107
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.usa.gov/unclaimed-money": {
@@ -4058,7 +4044,7 @@
    2024,
    2025
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.law.cornell.edu/uscode/text/42/1395dd": {
@@ -4227,7 +4213,7 @@
    167000000,
    250000000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/know-your-rights/insurance": {
@@ -4245,7 +4231,7 @@
    2022,
    3059
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/": {
@@ -4265,7 +4251,7 @@
    72,
    180
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.healthcare.gov/appeal-insurance-company-decision/external-review/": {
@@ -4289,7 +4275,7 @@
    6205,
    14534
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/dispute-bill": {
@@ -4312,7 +4298,7 @@
    2022,
    2372
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.law.cornell.edu/cfr/text/26/1.501(r)-1": {
@@ -4366,7 +4352,7 @@
    2010,
    4959
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.law.cornell.edu/cfr/text/29/825.110": {
@@ -4399,7 +4385,7 @@
    1250,
    4301
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.dfs.ny.gov/consumers/auto_insurance/nofault_faqs": {
@@ -4429,7 +4415,7 @@
    7800,
    50000
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://ovc.ojp.gov/topics/victim-compensation": {
@@ -4439,7 +4425,7 @@
   ],
   "hash": "5c08f1661adfec5f",
   "figures": [],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html": {
@@ -4448,7 +4434,7 @@
    "CA:CA-CPP-DEATH"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html": {
@@ -4457,7 +4443,7 @@
    "CA:CA-CPP-SURVIVOR"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html": {
@@ -4466,7 +4452,7 @@
    "CA:CA-CPP-CHILD"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.canada.ca/en/services/benefits/ei/ei-sickness/apply.html": {
@@ -4475,7 +4461,7 @@
    "CA:CA-EI-SICK"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.canada.ca/en/services/benefits/ei/caregiving.html": {
@@ -4484,7 +4470,7 @@
    "CA:CA-EI-CARE"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/eligibility.html": {
@@ -4493,7 +4479,7 @@
    "CA:CA-CPP-DISABILITY"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://www.icbc.com/claims/injury/if-the-crash-resulted-in-a-death": {
@@ -4510,7 +4496,7 @@
    4533,
    10839
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://olhi-oap.ca/en/search-for-a-policy/search-for-a-policy-of-a-deceased-person/": {
@@ -4523,7 +4509,7 @@
    2,
    3
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  },
  "https://www.canada.ca/en/services/benefits/ei/ei-sickness/after-applying.html": {
@@ -4532,7 +4518,7 @@
    "CA:CA-REFUSED"
   ],
   "state": "not readable",
-  "last_try": "2026-12-27",
+  "last_try": "2026-12-28",
   "why": "no answer"
  },
  "https://olhi-oap.ca/en/complaints/": {
@@ -4544,7 +4530,7 @@
   "figures": [
    90
   ],
-  "last_read": "2026-12-27",
+  "last_read": "2026-12-28",
   "state": "same"
  }
 }

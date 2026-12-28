@@ -1,0 +1,695 @@
+{
+ "date": "2026-12-28",
+ "new": [],
+ "gone": [],
+ "back": [],
+ "changed": [
+  {
+   "uin": "ICIHLIP25043V052425",
+   "name": "Health AdvantEdge",
+   "insurer": "icici-lombard-general-insurance",
+   "what": [
+    {
+     "what": "plan_variants",
+     "from": "Apex Plus Plan; Royal Plus Plan",
+     "to": null
+    },
+    {
+     "what": "policy_term",
+     "from": "1 year, 2 years or 3 years",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Cashless: 48 hours before planned hospitalisation or within 24 hours of emergency; reimbursement: immediately and within 10 days of hospitalisation",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, original hospital bills/receipts/discharge certificate, chemist bills with prescription, investigation reports and receipts, indoor case papers, referral letter for non-accident hospitalisation, and any other required document",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "15 days from receipt of claim with claim form; if investigated, 45 days from receipt of last necessary document",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "Deductible amount or Co-payment amount; Pre-Existing Diseases - Code- Excl01; Specified Disease/Procedure Waiting Period/Specific Waiting Period",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "ICICI Lombard website/toll-free/email/address or branch grievance cell, then grievance officer, then IRDAI or Insurance Ombudsman",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "0 Months/24 months depending on plan opted",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "0 months/24months depending on plan opted",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Listed conditions include ulcers, BPH, sinuses, hemorrhoids, dysfunctional uterine bleeding, endometriosis, stones, ENT surgeries, cataracts, hernia/hydrocele, fistula/fissure, fibromyoma, hysterectomy, skin surgery, tumours/cysts/nodules/polyps, dialysis for chronic renal failure, joint replacement, D&C, varicose veins/ulcers, non-infective arthritis, gout/rheumatism and spinal diseases",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "five continuous years",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Allowed; apply at least 30 days before and not earlier than 60 days from renewal due date; waiting-period credits transfer subject to underwriting",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, no maximum age limit for Renewal",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading on renewals based on individual claims experience",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Permanent exclusions include Excl04 to Excl18 and specific exclusions such as war, nuclear/chemical/biological attack, OPD unless BeFit, treatment outside India unless SI is Rs. 25 lakhs and above, and intentional self-injury",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only; worldwide treatment for Annual Sum Insured INR25 Lakh and above",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "15 days for monthly premium payment mode and 30 days in all other cases",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "6 years to 65 years; children 91 days to 5 years only under floater; dependent children up to 25 years under floater",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Maternity, newborn baby, newborn vaccinations, critical illness, personal accident, nursing at home, compassionate visit, BeFit, claim protector, sum insured protector, voluntary co-payment, voluntary deductible, worldwide cover, preventive health check-up reimbursement and room rent capping",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Renewal grace period: no coverage; instalment premium grace period: coverage offered if premium is paid in instalments during the policy period",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "Up to Rs. 4 Lakhs: 1% of Annual Sum Insured; Rs. 5 Lakhs and above: no room rent capping, unless Room Rent Capping cover applies",
+     "to": null
+    },
+    {
+     "what": "room_category",
+     "from": "Single Private AC Room for Annual Sum Insured Rs. 5 Lakhs to Rs. 20 Lakhs where room rent capping applies",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "Up to Rs. 4 Lakhs: 2% of Annual Sum Insured; Rs. 5 Lakhs and above: no ICU capping",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, associated medical expenses are reduced rateably if a higher room is used; not applicable for ICU charges",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "None unless Voluntary Co-payment is opted; options 10%/20%",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "None unless Voluntary Deductible is opted; aggregate basis; Rs. 25,000/50,000/75,000/1,00,000",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "60 days before Admission",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "180 days following discharge",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "Covered up to Annual Sum Insured; includes but not limited to IV chemotherapy, radiotherapy, hemodialysis and other therapeutic procedures; OPD/diagnostics excluded",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Covered if advised in writing and continues for at least 3 consecutive days",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "Covered up to Annual Sum Insured at an AYUSH Hospital or AYUSH Day Care Centre",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered up to Annual Sum Insured for listed modern treatments including robotic surgeries, oral chemotherapy, immunotherapy and stem cell therapy",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Covered up to Annual Sum Insured for organ donor inpatient harvesting expenses",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Road ambulance: 1% of Annual Sum Insured up to INR 10,000 on reimbursement, actuals on cashless; air ambulance: up to Annual Sum Insured",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "Up to 100% reset; once below Rs. 10 Lakhs, unlimited at Rs. 10 Lakhs and above; not first claim; not same illness/relapse within 45 days",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Base covers consumables except Annexure II non-medical items; Claim Protector can make List I non-payables payable up to Sum Insured",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Excluded unless optional cover is opted; A: 10% of ASI up to INR 1 Lakhs after 24 months; B: 10% of ASI up to INR 10 Lakhs after 9 months",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Optional; newborn hospitalisation up to 90 days from birth, up to twice the maternity sum insured",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "Once per policy year; up to 0.5% of Annual Sum Insured, maximum INR 10,000 per policy, for adults aged 18 years and above",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "Base OPD excluded; BeFit optional OPD cover available on cashless basis",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Available at Network Providers subject to pre-authorisation",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "Company or in house claim processing team",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, floater cover available for immediate family under one sum insured",
+     "to": null
+    }
+   ]
+  },
+  {
+   "uin": "ICIHLIP27056V062627",
+   "name": "HealthAdvantEdge - ApexPlus",
+   "insurer": "icici-lombard-general-insurance",
+   "what": [
+    {
+     "what": "plan_variants",
+     "from": "Apex Plus Plan; Prime Plus Plan",
+     "to": null
+    },
+    {
+     "what": "policy_term",
+     "from": "One year, two years or three years",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Cashless: 48 hours before planned hospitalisation or within 24 hours of emergency; reimbursement: immediately and within 10 days of hospitalisation",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, original hospital bills/receipts/discharge certificate, chemist bills with prescription, investigation reports and receipts, indoor case papers, referral letter for non-accident hospitalisation, and any other required document",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "15 days from receipt of claim with claim form; investigation within 30 days from last necessary document; delay beyond 45 days attracts 2% above bank rate",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "PED, specific waiting-period conditions, 30-day illness waiting period, investigation and evaluation, rest cure/rehabilitation/respite care, obesity not meeting conditions, change of gender, cosmetic surgery, hazardous sports, breach of law, excluded providers, alcohol/drug abuse, sterility and infertility, maternity unless optional cover applies, treatment outside India unless eligible, and intentional self-injury",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "First contact ICICI Lombard by website, 1800 2666, customersupport@icicilombard.com, address or branch grievance cell; then grievance officer, IRDAI/Bima Bharosa/IGCC, and Insurance Ombudsman",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "24 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "24 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Listed specific diseases/procedures include ulcers, BPH, sinuses, hemorrhoids, endometriosis, stones, ENT surgery, cataract, hernia/hydrocele, fistula/fissure, hysterectomy, skin surgery, tumours/cysts/nodules/polyps, chronic renal failure dialysis, joint replacement, D&C, varicose veins/ulcers, non-infective arthritis, gout/rheumatism, spinal diseases, plus 90-day waiting for hypertension, diabetes and cardiac conditions",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "five continuous years",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Can port to another insurer with transfer of credits, subject to underwriting; apply 30 to 60 days before renewal due date",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, no maximum age limit for Renewal",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No individual claim-based renewal loading; portfolio-level loadings only",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only; worldwide treatment for Annual Sum Insured INR25 Lakh and above",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "15 days for monthly mode; 30 days in all other cases",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "Individual: 6 years to 65 years; children 91 days to 5 years only under floater; dependent children up to 25 years under floater",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Maternity, newborn baby, newborn vaccination, critical illness, personal accident, nursing at home, compassionate visit, BeFit, claim protector, sum insured protector, voluntary co-payment, voluntary deductible, worldwide cover, preventive health check-up reimbursement, and room rent capping",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Renewal grace: coverage not available; instalment premium grace: coverage offered if premium is paid in instalments during the policy period",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "Up to Rs. 4 Lakhs: 1% of Annual Sum Insured; Rs. 5 Lakhs and above: no room rent capping; optional Rs. 5 Lakhs to Rs. 20 Lakhs cap to Single Private AC Room",
+     "to": null
+    },
+    {
+     "what": "room_category",
+     "from": "Single Private AC Room if Room Rent Capping cover applies for Rs. 5 Lakhs to Rs. 20 Lakhs; otherwise no room category cap for Rs. 5 Lakhs and above in policy wording",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "Up to Rs. 4 Lakhs: 2% of Annual Sum Insured; Rs. 5 Lakhs and above: no ICU capping",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, if room category/limit is higher; not applicable for ICU charges or where differential billing is not used",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "None stated unless Voluntary Co-payment is opted; optional 10%/20%",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "None stated unless Voluntary Deductible is opted; optional Rs. 25,000/50,000/75,000/1,00,000 on aggregate basis",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "60 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "180 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "Covered up to Annual Sum Insured, including but not limited to intravenous chemotherapy, radiotherapy, hemodialysis or any other therapeutic procedure",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Domiciliary hospitalisation covered after at least 3 consecutive days; Home Care Treatment up to 5% of Annual Sum Insured, maximum INR 1 Lacs",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "Covered up to Annual Sum Insured at an AYUSH Hospital or AYUSH Day Care Centre",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered up to Annual Sum Insured for listed modern treatments including immunotherapy, stem cell therapy for bone marrow transplant, oral chemotherapy and robotic surgeries",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Covered up to Annual Sum Insured for organ donor in-patient harvesting expenses",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Road ambulance: 1% of Annual Sum Insured up to INR 10,000 on reimbursement, actuals on cashless; air ambulance: up to Annual Sum Insured",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "Up to 100% reset; once if SI below Rs. 10 Lakhs, unlimited if SI Rs. 10 Lakhs and above; not for first claim or same illness relapse within 45 days",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Base covers medicines, drugs and consumables other than excluded non-medical items; optional Claim Protector can pay List I non-payables up to Sum Insured",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Excluded unless optional Maternity Cover is opted; A: 10% ASI max INR 1 Lakhs, 24 months; B: 10% ASI max INR 10 Lakhs, 9 months",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Optional; newborn hospitalisation up to 90 days from birth, limit twice the maternity sum insured",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "Up to 0.5% of Annual Sum Insured, maximum INR 10,000 per policy; once per Policy Year per adult insured person",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "Base OPD excluded; animal bite vaccination up to Rs. 10,000 and tele-consultations included; optional BeFit covers OPD services on cashless basis subject to plan limits",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Available at Network Providers, subject to pre-authorisation",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "ICICI Lombard / in-house claim processing team",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, floater cover available for immediate family under the same sum insured",
+     "to": null
+    }
+   ]
+  },
+  {
+   "uin": "RELHLIP23120V042223",
+   "name": "IndusInd Health Infinity Policy",
+   "insurer": "indusind-general-insurance",
+   "what": [
+    {
+     "what": "policy_term",
+     "from": "1 year / 2 years / 3 years; MoreTime can extend to 13 months or 26 months",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Planned: at least 48 hours before admission; emergency: within 24 hours of admission; contingent benefits: within 7 days of discharge",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, bills, reports, diagnosis, detailed break-up, prescriptions, treatment records, accident papers, bank/KYC documents and other benefit-specific documents",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "30 days from last necessary document; 45 days if investigation is required",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "Main exclusions include PED, specific illness and 30-day waiting periods, investigation/evaluation, rest cure, obesity surgery outside conditions, gender change, cosmetic surgery, hazardous sports, substance abuse, dietary supplements, unproven treatments, infertility, maternity and overseas treatment unless MoreGlobal applies.",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "Company service channels, then Grievance Redressal Officer, then Ombudsman/IRDAI IGMS",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "36 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "24 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "ENT, gynaecological, orthopaedic, gastrointestinal, urogenital, eye, congenital internal disease, varicose vein surgery and benign tumour conditions listed in the policy",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "sixty continuous months",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Portability allowed with waiting-period continuity credit",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, no maximum cover ceasing age on continuous renewals",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading on renewal based on individual claims experience",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Permanent exclusions include Excl04 to Excl18 and the policy’s specific exclusions such as alternative treatment except AYUSH, circumcision, dental treatment except covered cases, external congenital anomaly, overseas treatment except MoreGlobal and war.",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only, unless MoreGlobal is opted and in force",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "15 days where premium payment mode is monthly and 30 days in all other cases",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "91 days to 65 years; child dependent maximum entry age 30 years",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "More options and add-on covers include MoreTime, MoreCover, MoreGlobal, co-pay, Limitless, Smart Protector, Mother and Child Care, OPD, Medical Equipment, Double Cover, Home Care, waiting-period changes, room-rent reduction and voluntary aggregate deductible",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Not available during grace period, except instalment premium cases",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "Single Private A.C Room (upto Deluxe Room)",
+     "to": null
+    },
+    {
+     "what": "room_category",
+     "from": "Single Private A.C Room (upto Deluxe Room); optional Single Private A.C Room OR Twin Sharing Room",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "ICU Charges covered; ICU charges shall not be proportionately reduced",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, for higher room category or room rent above sub-limit; ICU not proportionately reduced",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "Zone B to Zone A: 20%; voluntary co-payment 10% if opted",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "None unless optional; voluntary aggregate deductible options 10000, 25000, 50000, 100000; MoreGlobal OPD deductible USD 100",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Special Treatment limit: 10 lakhs 50% of S.I; =10lakhs 100% of S.I",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "90 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "180 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "Covered for surgical procedure, chemotherapy, radiotherapy or haemodialysis; diagnostic day care excluded",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Covered if treatment continues for at least 3 continuous and completed days",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "Covered within Sum Insured in an AYUSH Hospital",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered up to Coverage Summary/Schedule limits",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Covered within Sum Insured for organ harvesting expenses",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Road ambulance within Sum Insured; intercity beyond 100km covered; optional air ambulance",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Excluded unless optional Consumables Cover is opted; then List I optional items are covered within Sum Insured",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Optional; 12/24 months waiting; 1 lakh or 2 lakhs limit; only 3-year policy period",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Optional; newborn treatment from birth to 90 days and vaccinations up to 90 days; 1 lac limit",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "Annual health check-up for renewal discount; cost borne by insured",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "Optional OPD Cover; Plan A and Plan B with selected OPD limits",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Cashless at network providers; non-network claims reimbursement only",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "RCareHealth: Claims and Care management",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, Family Floater Sum Insured available",
+     "to": null
+    }
+   ]
+  }
+ ],
+ "failed": []
+}

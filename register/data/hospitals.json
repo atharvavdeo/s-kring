@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "insurers": {
   "acko-general-insurance": {
    "name": "Acko General Insurance",
@@ -156,7 +156,7 @@
    "website": "https://www.newindia.co.in/",
    "list": "https://www.newindia.co.in/hospitals-list",
    "words": "",
-   "why": "the site was too slow"
+   "why": "the site did not answer"
   },
   "niva-bupa-health-insurance": {
    "name": "Niva Bupa Health Insurance",
@@ -170,7 +170,7 @@
    "full": "The Oriental Insurance Company Limited",
    "website": "https://www.orientalinsurance.org.in/",
    "list": null,
-   "why": "no hospital list linked from the home page"
+   "why": "the site did not answer"
   },
   "prudential-hcl-health-insurance": {
    "name": "Prudential HCL Health Insurance",
