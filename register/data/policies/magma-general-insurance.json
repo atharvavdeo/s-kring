@@ -472,7 +472,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a liability only third-party long term two-wheeler policy covering legal liability for death or bodily injury to third parties and third-party property damage. It includes owner-driver personal accident cover up to Rs.15 Lakhs and offers extra-cost legal liability and bifuel-kit covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "IRDAN149RP0002V01201920",
@@ -541,7 +541,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a stand-alone own damage policy for two wheelers that indemnifies loss or damage to the insured vehicle and its accessories from listed perils such as fire, theft, flood, accidental external means and transit. Claims must be intimated immediately in writing, and the company will decide a claim within seven days of receipt of the survey report or fifteen days from allocation to the surveyor, whichever is earlier.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "IRDAN149RP0003V01201314",
@@ -738,7 +738,7 @@
    "first_seen": "2026-12-23",
    "approved": "2018-05-04",
    "summary": "Magma General Insurance two-wheeler policy filed under this UIN as the bundled 5-year Act only (third-party) and 1-year Own Damage cover, with mandatory personal accident cover for the individual owner-insured. The Insured's Declared Value is the sum insured, no claim bonus runs from 20% to 50% of the own-damage premium, and the company decides a claim within seven days of the survey report.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "IRDAN149RP0007V01201213",
@@ -920,7 +920,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Motor Trade Package Policy covers loss or damage to the insured vehicle and third-party liability. The sum insured is the IDV, and the claim decision time stated is within seven days of receipt of the survey report or after fifteen days from allocation to the surveyor, whichever is earlier.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "IRDAN149RP0015V01201213",
@@ -1031,7 +1031,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Motor Trade Internal Risk Policy covers damage to insured vehicles on the premises and liability to public risks, subject to the policy limits and exclusions. Claim intimation must be given as soon as possible, and the company says it will decide claims within seven days of the survey report or fifteen days from allocation to the surveyor, whichever is earlier.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "IRDAN149RP0017V02201213",
@@ -1355,7 +1355,7 @@
    "first_seen": "2026-12-23",
    "approved": "2018-05-04",
    "summary": "Private Car Package Policy - 3 Year is a motor package policy for a private car with own-damage, third-party liability and owner-driver personal accident sections. Own-damage sum insured is the IDV, owner-driver personal accident cover is Rs.15 lakhs, and add-ons include nil depreciation, engine protect, return to invoice, roadside assistance and consumables.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "IRDAN149RPMT0072V02202627",
@@ -1458,7 +1458,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Motor Act Only Policy is a liability only motor policy covering legal liability for third-party death, bodily injury and third-party property damage. It also includes owner-driver personal accident cover up to Rs.15 Lakhs and the policy wording allows cancellation with proportionate refund for the unexpired policy period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLGP21234V022021",
@@ -1653,7 +1653,7 @@
    "first_seen": "2026-12-23",
    "approved": "2018-08-27",
    "summary": "This is a group health insurance policy for members of a group with indemnity and benefit base covers such as inpatient care, day care treatment, hospital cash, outpatient cover, critical illness cover and corona protection cover. The prospectus states no minimum and maximum entry age, a policy tenure of 1 year or up to 5 years for credit linked policies, and a minimum sum insured of Rs 5,000 with no maximum limit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLGP25037V042425",
@@ -1826,7 +1826,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-11-03",
    "summary": "Loan Guard is a group credit linked health insurance policy for loan borrowers with critical illness, infectious disease, personal accident, EMI cover and hospital cash sections. Policy tenure can run up to the loan tenure subject to a maximum of 5 years, and the minimum sum insured is Rs 10,000 with no stated maximum beyond the loan amount.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLIP14003V011314",
@@ -1936,7 +1936,7 @@
    "first_seen": "2026-12-23",
    "approved": "2014-03-28",
    "summary": "MHDI Individual Loan Protect Policy is a loan-linked policy with One Star, Two Star, Three Star and Four Star critical illness plans. It has single premium, entry age 18 to 65 years, maximum policy period of 3 years, a 90-day initial illness exclusion and a 15-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLIP23047V012223",
@@ -1967,7 +1967,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "OneHealth Extra Cover is an indemnity health policy with individual and family floater options, aggregate deductibles, and sum insured options from 5L to 100L. It has no room rent capping, 60 days pre-hospitalisation, 90 days post-hospitalisation, and recharge of sum insured up to 5 times in a policy year.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLIP23189V012223",
@@ -1976,259 +1976,7 @@
    "category": "health-indemnity",
    "page": "https://indiainsurances.com/policy/magma-general-insurance/saksham-health-insurance-maghlip23189v012223",
    "read": "once",
-   "facts": {
-    "plan_variants": {
-     "label": "Plans and variants",
-     "say": "Individual basis only",
-     "quote": "Coverage Basis | Individual basis only ... Sum insured | On ...",
-     "clause": "15(II)(h), p. 20",
-     "note": "No named plan variants are stated."
-    },
-    "policy_term": {
-     "label": "Policy term",
-     "say": "1 Year",
-     "quote": "Policy Period | 1 Year",
-     "clause": "15(II)(h), p. 20"
-    },
-    "claim_intimation": {
-     "label": "Claim intimation deadline",
-     "say": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
-     "quote": "Notice with full particulars shall be sent to the ...",
-     "clause": "15(II)(c)(vi), p. 19; 20, p. 5",
-     "note": "The CIS says: \"Please contact us at least 72 hours before ..."
-    },
-    "claim_documents": {
-     "label": "Claim documents",
-     "say": "Claim form, ID proof, admission prescription, original itemised bills, receipts, discharge summary, diagnostic reports, OT notes, implant invoices, MLR/FIR if applicable, NEFT/cancelled cheque, KYC, legal heir certificate if applicable, and any other relevant document",
-     "quote": "i. Duly Completed claim form. ii. Photo Identity proof of ...",
-     "clause": "15(II)(c)(vi), p. 19; 15(II)(c)(vii), p. 20; 15(II)(c)(viii)"
-    },
-    "claim_settlement_time": {
-     "label": "Claim settlement time promised",
-     "say": "30 days from last necessary document; 45 days if investigation is warranted",
-     "quote": "The Company shall settle or reject a claim, as may be the ...",
-     "clause": "15(i), p. 15; 15(iii), p. 15; 20, p. 5",
-     "note": "The CIS says: \"the Claims shall be settled or rejected, as ..."
-    },
-    "exclusions_main": {
-     "label": "Main exclusions",
-     "say": "PED and waiting-period exclusions; investigation/evaluation, rest cure, obesity surgery unless conditions met, gender-change treatment, cosmetic surgery, professional hazardous/adventure sports, criminal breach of law, excluded providers, maternity, treatment outside India, organ donation hospitalization, and OPD/domiciliary-related expenses",
-     "quote": "Expenses related to the treatment of a pre-existing Disease ...",
-     "clause": "Excl01(a), p. 11; Excl03, p. 11; Excl02(a), p. 11; Excl04, p"
-    },
-    "grievance": {
-     "label": "Grievance route",
-     "say": "Customer Care/Branch GRO first; then Grievance Officer; then Bima Bharosa or Insurance Ombudsman after 30 days",
-     "quote": "In case of any grievance, the Insured Person, including ...",
-     "clause": "15(I)(b)(v), p. 17"
-    },
-    "initial_waiting": {
-     "label": "Initial waiting period",
-     "say": "30 days",
-     "quote": "Expenses related to the treatment of any illness within 30 ...",
-     "clause": "Excl03, p. 11",
-     "note": "Does not apply to accident claims; not applicable if the ..."
-    },
-    "ped_waiting": {
-     "label": "Pre-existing disease waiting period",
-     "say": "36 months",
-     "quote": "Expenses related to the treatment of a pre-existing Disease ...",
-     "clause": "Excl01(a), p. 11",
-     "note": "24 months for pre-existing disability; applies to declared ..."
-    },
-    "specific_waiting": {
-     "label": "Specific illness waiting period",
-     "say": "24 months",
-     "quote": "Expenses related to the treatment of the following listed ...",
-     "clause": "Excl02(a), p. 11",
-     "note": "Does not apply for claims arising due to an accident."
-    },
-    "specific_waiting_list": {
-     "label": "Illnesses with a specific waiting period",
-     "say": "20 listed conditions and procedures including ENT disorders, tonsillectomy, cataract, hernia, piles, spinal diseases, urinary/gall bladder calculi, varicose veins and internal congenital anomalies",
-     "quote": "24 Months waiting period 1. Benign ENT disorders 2. ...",
-     "clause": "Excl02(e), p. 11"
-    },
-    "moratorium": {
-     "label": "Moratorium period",
-     "say": "sixty continuous months",
-     "quote": "After completion of sixty continuous months of coverage ...",
-     "clause": "15(I)(b)(v), p. 17",
-     "note": "For enhanced sum insured, sixty continuous months applies ..."
-    },
-    "portability": {
-     "label": "Portability",
-     "say": "Porting allowed with waiting-period continuity credit",
-     "quote": "The Insured Person will have the option to port the Policy ...",
-     "clause": "15(I)(b)(iii), p. 16"
-    },
-    "lifelong_renewal": {
-     "label": "Lifelong renewal",
-     "say": "Yes, lifetime renewability",
-     "quote": "• Lifetime renewability.",
-     "clause": "1, p. 2",
-     "note": "The policy wording states renewal is subject to product ..."
-    },
-    "claim_loading": {
-     "label": "Premium loading after claims",
-     "say": "No claim-based renewal loading",
-     "quote": "No loading shall be applied at the time of Renewal on the ...",
-     "clause": "3, p. 9",
-     "note": "From the prospectus."
-    },
-    "permanent_exclusions": {
-     "label": "Permanent exclusions",
-     "say": "Includes nuclear equipment, war, nuclear weapons/materials, circumcision unless necessary, alternative or experimental treatment, intentional self-injury, vaccination except post-bite treatment, convalescence/rest cure, outpatient procedures, dental unless accidental hospitalisation, STDs other than HIV/AIDS, stem cell storage, service charges, personal comfort items, non-payable items and non-medically necessary treatment.",
-     "quote": "d) nuclear equipment or any part of that equipment. 4. War, ...",
-     "clause": "15(d), p. 14"
-    },
-    "territory": {
-     "label": "Where it covers",
-     "say": "India only",
-     "quote": "Any medical treatment taken outside India.",
-     "clause": "15(i), p. 13"
-    },
-    "free_look": {
-     "label": "Free-look period",
-     "say": "thirty days",
-     "quote": "The insured shall be allowed a free look provision of ...",
-     "clause": "15(I)(b)(v), p. 17",
-     "note": "Applies on new individual health insurance policies, not ..."
-    },
-    "grace_period": {
-     "label": "Grace period",
-     "say": "fifteen days for monthly mode; thirty days in all other cases",
-     "quote": "The grace period for payment of the premium for all types ...",
-     "clause": "3.1(d)(iv), p. 4",
-     "note": "Default answer uses the shortest grace period for sorting; ..."
-    },
-    "eligibility_entry_age": {
-     "label": "Entry age",
-     "say": "Adults: 18 years to 65 years; children: Newborn to 17 years",
-     "quote": "Eligibility | Policy can be availed on Individual basis. ...",
-     "clause": "15(II)(h), p. 20; 1, p. 2",
-     "note": "The current prospectus says: \"Age eligibility for adults: ..."
-    },
-    "optional_covers": {
-     "label": "Optional covers",
-     "say": "Co-payment waiver by paying an additional premium",
-     "quote": "Each and Every payment under the policy shall be subject to ...",
-     "clause": "15(II)(h), p. 20"
-    },
-    "grace_cover": {
-     "label": "Cover during the grace period",
-     "say": "Coverage is not available during the grace period",
-     "quote": "At the end of the Policy Period, the policy shall terminate ...",
-     "clause": "15(I)(b)(iii), p. 16; 15(I)(b)(iv), p. 17; 11, p. 12",
-     "note": "The prospectus says: \"Coverage shall be available during ..."
-    },
-    "room_rent": {
-     "label": "Room rent limit",
-     "say": "1% of the Sum Insured per day",
-     "quote": "Room Rent, Boarding, Nursing Expenses as provided by the ...",
-     "clause": "4.1, p. 9"
-    },
-    "icu_limit": {
-     "label": "ICU limit",
-     "say": "2% of Sum Insured per day",
-     "quote": "Intensive Care Unit (ICU) / Intensive Cardiac Care Unit ...",
-     "clause": "4.1, p. 9"
-    },
-    "copay": {
-     "label": "Co-payment",
-     "say": "20% on all claims unless co-pay waiver is opted and premium is paid",
-     "quote": "Each and Every payment under the policy shall be subject to ...",
-     "clause": "15(II)(h), p. 20"
-    },
-    "disease_sublimits": {
-     "label": "Disease or procedure sub-limits",
-     "say": "Cataract up to Rs.40,000/- per eye per policy year; modern treatments up to 50% of Sum Insured",
-     "quote": "The company shall indemnify medical expenses incurred for ...",
-     "clause": "4.6, p. 10; 4.7, p. 10",
-     "note": "Modern treatment listed procedures include Uterine Artery ..."
-    },
-    "pre_hospitalisation": {
-     "label": "Pre-hospitalisation cover",
-     "say": "30 days",
-     "quote": "The Company shall indemnify Pre-Hospitalization Medical ...",
-     "clause": "4.3, p. 10",
-     "note": "Claimed on reimbursement basis only."
-    },
-    "post_hospitalisation": {
-     "label": "Post-hospitalisation cover",
-     "say": "60 days",
-     "quote": "The Company shall indemnify Post Hospitalization Medical ...",
-     "clause": "4.4, p. 10",
-     "note": "Claimed on reimbursement basis only."
-    },
-    "day_care": {
-     "label": "Day-care treatments",
-     "say": "All day care treatments",
-     "quote": "iv) All day care treatments. Note: 1. Expenses of ...",
-     "clause": "4.1, p. 9"
-    },
-    "domiciliary": {
-     "label": "Treatment at home",
-     "say": "Not covered",
-     "quote": "Outpatient diagnostic, medical and surgical procedures or ...",
-     "clause": "15(d), p. 14"
-    },
-    "ayush": {
-     "label": "AYUSH treatment",
-     "say": "Covered up to 100% of sum insured in any AYUSH Hospital",
-     "quote": "The Company shall indemnify medical expenses incurred for ...",
-     "clause": "4.2, p. 10"
-    },
-    "modern_treatments": {
-     "label": "Modern treatments",
-     "say": "Covered for listed procedures up to 50% of Sum Insured",
-     "quote": "The following procedures will be covered (wherever ...",
-     "clause": "4.7, p. 10"
-    },
-    "organ_donor": {
-     "label": "Organ donor expenses",
-     "say": "Not covered for donation hospitalization by an insured",
-     "quote": "Hospitalization for donation of any body organs by an ...",
-     "clause": "15(i), p. 13"
-    },
-    "ambulance": {
-     "label": "Ambulance cover",
-     "say": "Road ambulance up to Rs. 2,000/- per hospitalisation",
-     "quote": "Expenses incurred on road Ambulance subject to a maximum of ...",
-     "clause": "4.5, p. 10",
-     "note": "Air ambulance is not stated."
-    },
-    "consumables": {
-     "label": "Consumables and non-medical items",
-     "say": "No separate consumables/non-medical items cover; List I items not covered",
-     "quote": "List I – Item for which coverage in not available in the ...",
-     "clause": "Annexure II, p. 26"
-    },
-    "maternity": {
-     "label": "Maternity cover",
-     "say": "Not covered, except ectopic pregnancy and miscarriage due to accident as stated",
-     "quote": "Maternity expenses (Code- Excl18) ... i) medical treatment ...",
-     "clause": "15, p. 13; 15(i), p. 13"
-    },
-    "opd": {
-     "label": "Out-patient (OPD) cover",
-     "say": "OPD procedures or treatments not covered",
-     "quote": "Outpatient diagnostic, medical and surgical procedures or ...",
-     "clause": "15(d), p. 14"
-    },
-    "cashless": {
-     "label": "Cashless treatment",
-     "say": "Cashless at network providers, subject to preauthorisation by Company/TPA",
-     "quote": "Treatment may be taken in a network provider and is subject ...",
-     "clause": "15(II)(c)(i), p. 19"
-    },
-    "family_floater": {
-     "label": "Family floater available",
-     "say": "No, individual basis only",
-     "quote": "Coverage Basis | Individual basis only ... Sum insured | On ...",
-     "clause": "15(II)(h), p. 20"
-    }
-   },
+   "facts": {},
    "documents": [
     {
      "kind": "wording",
@@ -2250,7 +1998,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Saksham Health Insurance is an indemnity health policy issued on an individual basis for persons with disability and individuals with HIV/AIDS. It has Rs. 4 Lacs and Rs. 5 Lacs sum insured options, a 1 year policy period, 20% co-payment unless waived by optional premium, and room and ICU limits of 1% and 2% of sum insured per day.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLIP25035V012425",
@@ -2424,7 +2172,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Double Suraksha is a hospital cash health policy offered as an Individual Policy or a Family Floater Policy with sickness hospital cash sum insured options from Rs. 1,000 to Rs. 10,000 per day. It has a 30-day initial waiting period, 36-month pre-existing disease waiting period that can be reduced to 24 months, and optional covers including day care treatment cash, worldwide hospital cash and deductible changes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLIP25038V062425",
@@ -2455,7 +2203,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-04-09",
    "summary": "OneHealth is an indemnity health insurance policy available as individual or family floater cover in Support, Secure, Support Plus, Shield and Premium plans. It has a 30 day initial waiting period, 24 month specific disease waiting period, unlimited 100% recharge from the second claim subject to conditions, and plan based room rent limits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLIP27039V072627",
@@ -2486,7 +2234,7 @@
    "first_seen": "2026-12-23",
    "approved": "2019-12-31",
    "summary": "OneHealth is a health insurance product offered as an individual policy or family floater with Support, Secure, Support Plus, Shield and Premium plans. The policy has 1, 2 or 3 year terms, lifetime renewability, 30 day free look, 30 day first illness waiting period and unlimited 100% recharge from the second claim subject to conditions.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLIP27040V012627",
@@ -2517,7 +2265,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "OneHealth 10.0 is a health indemnity policy available as Individual, Family Floater or Multi Individual cover with policy terms of 1, 2, 3, 4 or 5 years. It has single private AC room eligibility, 30 days initial waiting, 36 months pre-existing disease waiting, 24 months specific disease waiting, 100% unlimited recharge from the 2nd claim and many optional covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLIP27041V012627",
@@ -2680,7 +2428,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "OneClick OPD is a health policy for outpatient expenses at Network Facilities in India, with Sum Insured options of Unlimited Cashless / 20k / 30k / 40k / 50k / Unlimited. The policy can run for 1 year, 2 years or 3 years, and its optional covers include additional pharmacy, physiotherapy sessions, OP procedure, dental care, maternity coverage and increase in Pre-Existing Disease waiting period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGHLIP27042V022627",
@@ -2711,7 +2459,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-03-07",
    "summary": "OneHealth Senior is a health indemnity policy for persons aged 56 years and above, available as an individual policy or a two-member spousal floater in Gold and Platinum plans. It has a 12-month pre-existing disease waiting period, a 30% co-payment except accident claims, and optional covers including OPD, recharge of sum insured and cumulative bonus.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGPAGP14002V011314",
@@ -2826,7 +2574,7 @@
    "first_seen": "2026-12-23",
    "approved": "2014-03-26",
    "summary": "This is a group personal accident policy with Basic Cover, Wider Cover and Comprehensive Cover options for accidental death and disability. The geographical scope is worldwide, claims are settled in India in Indian rupees, and medical expenses and hospital confinement allowance are optional covers for additional premium.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGPAIP14001V011314",
@@ -3003,7 +2751,7 @@
    "first_seen": "2026-12-23",
    "approved": "2014-02-12",
    "summary": "Individual Personal Accident Policy pays defined benefits for accidental death and disability under Basic, Wider and Comprehensive Cover. It has a one year policy tenure, worldwide geographical scope with claims settled in India in Indian rupees, and optional medical expenses and hospital confinement covers.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "MAGPAIP25036V012425",
@@ -3150,7 +2898,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "OneProtect is a personal accident policy with Secure, Support Plus and Shield variants and sum insured options from 2.5L to 10Crs. It covers accidental death, disability and selected accident-related expenses, with optional covers such as coma, burns, broken bones, income loss, loan secure and air ambulance.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   }
  ]
 }

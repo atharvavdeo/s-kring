@@ -135,7 +135,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-12-19",
    "summary": "LIC’s Linked Accidental Death Benefit Rider is an add-on rider to a base linked policy that pays a sum equal to the Accident Benefit Sum Assured if an accident causes death within 180 days. It has no maturity benefit, no surrender value, no paid-up value, and a 30 days free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512A212V02",
@@ -273,7 +273,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-01-10",
    "summary": "LIC’s New Critical Illness Benefit Rider is a non-linked, non-participating individual health rider that pays the Critical Illness Sum Assured on first diagnosis of one of 15 critical illnesses. It has no death or maturity benefit, a 90-day waiting period and a 30-day survival period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512B203V03",
@@ -418,7 +418,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-12-19",
    "summary": "This rider pays a sum equal to the Accident Benefit Sum Assured if an in-force rider accident causes death within 180 days. No maturity benefit, surrender value or loan is available under the rider.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512B204V04",
@@ -547,7 +547,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "LIC’s Premium Waiver Benefit Rider is an Individual, Non-Linked, Life Rider attached to an eligible base policy. On the proposer’s death before the rider expires, base policy premiums due until the expiry of the rider term are waived, and no maturity, surrender, paid-up value or loan is available under the rider.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512B205V01",
@@ -675,7 +675,7 @@
    "first_seen": "2026-12-23",
    "approved": "2007-01-25",
    "summary": "LIC's Premium Waiver Benefit Rider (with Auto Cover) waives Basic Plan premiums falling due after the proposer’s death, including premiums due and unpaid during Auto Cover. It has no maturity value, surrender value, paid-up value or loan, and the sales brochure states entry age 18 to 55 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512B209V02",
@@ -817,7 +817,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-12-19",
    "summary": "LIC’s Accidental Death and Disability Benefit Rider is an add-on rider to a base policy that pays the Accident Benefit Sum Assured on accidental death and pays disability benefit in monthly instalments over 10 years. It has no maturity benefit, no loan, no paid-up value, and no surrender value except specified refunds of rider premium for single or limited premium policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512B210V02",
@@ -959,7 +959,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "LIC's New Term Assurance Rider is an individual non-linked term assurance rider that can be attached to a non-linked base policy at inception for additional death cover. It pays no maturity benefit, has a 30-day free look period, and the sales brochure states entry ages 18 to 60 years and rider sum assured Rs. 100,000 to Rs. 25,00,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512B213V01",
@@ -1084,7 +1084,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-04-13",
    "summary": "LIC’s Group Accident Benefit Rider is a non-linked group life rider that pays the Accident Benefit Sum Assured on accidental death when the rider is in force and death occurs within 180 days of the accident. It is annually renewable, has a maximum accident benefit sum assured of Rs. 1 Crore per member across LIC group policies with Accident Benefit, and cover ceases at age 70 years nearer birthday.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512B226V01",
@@ -1229,7 +1229,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-26",
    "summary": "LIC's Female Critical Illness Benefit Rider is an individual non-linked health rider with Module 1 cancer, Module 2 common surgeries or illnesses in women and Module 3 pregnancy complications and congenital anomalies. It pays no death or maturity benefit and the total critical illness benefit is capped at 50% of the base plan sum assured on death or Rs 5 lakh, whichever is lower.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512B227V01",
@@ -1371,7 +1371,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-04",
    "summary": "LIC's Critical Illness Health Rider is an individual non-linked health rider attached to a base life policy, with Option 1 covering 15 major critical illnesses and Option 2 covering 40 major critical illnesses inclusive of Assisted Living Benefit. It has a 90-day waiting period, a 30-day survival period, no death or maturity benefit, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512G300V01",
@@ -1552,7 +1552,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-18",
    "summary": "LIC’s Group Assurance Plan is a non-linked, non-participating group savings life plan under a Government Scheme with single premium and 20 to 35 years Period of Coverage. It pays no maturity or surrender benefit, and on death pays Rs.10,000 plus Family Income Benefit for the outstanding Period of Coverage.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512L301V03",
@@ -1742,7 +1742,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-01",
    "summary": "LIC’s New Endowment Plus is a unit linked life individual savings plan with a policy term of 10 to 20 years and premium paying term the same as the policy term. It has a 5 year lock-in, four fund options, death cover based on the highest of basic sum assured, fund value or 105% of premiums, and maturity benefit equal to unit fund value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512L317V02",
@@ -1931,7 +1931,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-14",
    "summary": "LIC’s Nivesh Plus is a non-par, linked, life, individual savings plan with investment risk borne by the policyholder. It is a single premium ULIP with a five-year lock-in, two Basic Sum Assured options and four fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512L334V02",
@@ -2324,7 +2324,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-08-23",
    "summary": "LIC's New Pension Plus is a unit linked pension plan with single or regular premium options and a 5-year lock-in. On vesting, the Unit Fund Value is used to buy an annuity, with up to 60% commutation, and the in-force death benefit is the higher of Unit Fund Value and 105% of total premiums received after specified partial-withdrawal reductions.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512L354V01",
@@ -2709,7 +2709,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC’s Protection Plus is a non-par, linked, life, individual savings plan where the investment risk in the investment portfolio is borne by the policyholder. It has a 5 year lock-in period, six fund options and a 30 day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N049V01",
@@ -2865,7 +2865,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-28",
    "summary": "LIC’s New Group Superannuation Cash Accumulation Plan is an annually renewable non-linked, non-participating pension group savings plan for defined contribution or defined benefit superannuation schemes. Benefits on death, resignation, retirement or termination are based on the Individual Policy Account or the Scheme Rules from the Group Policy Account, and the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N275V04",
@@ -3057,7 +3057,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "LIC's New One Year Renewable Group Term Assurance Plan-I is a non-par, non-linked, life, group, pure risk plan with annually renewable cover. It pays Sum Assured on Death in lump sum, has no maturity or surrender value, and has a 30 days free look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N276V04",
@@ -3254,7 +3254,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-01",
    "summary": "This is a non-linked, non-par, group pure risk life plan with an annually renewable policy term. It pays the Sum Assured on Death in lump sum during the policy term and pays no survival or maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N277V03",
@@ -3626,7 +3626,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-01",
    "summary": "LIC’s New Money Back Plan – 25 YEARS is a par, non-linked, life, individual savings plan with a 25-year policy term and 20-year premium paying term. It pays 15% of Basic Sum Assured at the end of the 5th, 10th, 15th and 20th policy years and 40% of Basic Sum Assured on maturity, with death benefit as the higher of 125% of Basic Sum Assured or 7 times annualized premium plus bonuses.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N279V03",
@@ -4158,7 +4158,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "LIC’s New Group Gratuity Cash Accumulation Plan is a non-linked, non-participating life group savings plan for gratuity benefits with member life cover. The policy is annually renewable, has a 30-day free-look period, and life cover can reduce to Rs.10000/- per member if renewal is not completed within 30 days after ARD.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N282V04",
@@ -4308,7 +4308,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "LIC’s New Group Leave Encashment Plan is a non-par, non-linked life group savings plan with an annually renewable policy term. It pays leave encashment benefit as per the scheme rules and death Sum Assured, with life cover reduced to Rs. 10,000 per member if renewal is not completed within 30 days from ARD.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N283V03",
@@ -4467,7 +4467,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "LIC's Single Premium Endowment Plan is a par, non-linked, individual life savings plan with a single premium and policy terms of 10 to 25 years. It pays a death benefit as Sum Assured on Death with bonuses if any and a maturity benefit as Basic Sum Assured with vested Simple Reversionary Bonuses and Final Additional Bonus if any.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N284V02",
@@ -4611,7 +4611,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-01",
    "summary": "LIC’s New Bima Bachat is a non-linked, participating individual life assurance savings plan with a single premium and policy terms of 9, 12 or 15 years. It pays survival benefits of 15% of Basic Sum Assured at specified intervals and returns the single premium for the base policy on maturity with Loyalty Addition, if any.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N287V04",
@@ -4762,7 +4762,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-03-01",
    "summary": "LIC’s New Jeevan Mangal is a non-linked, non-participating, individual life micro insurance term plan with return of premiums on maturity. It offers regular premium policy terms of 10 to 15 years or single premium policy terms of 5 to 10 years, with sum assured from Rs. 50,000 to Rs. 2,00,000 per life.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N292V04",
@@ -4907,7 +4907,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-03-01",
    "summary": "LIC’s Bhagya Lakshmi is a non-linked, non-participating individual life micro insurance term plan with return of 110% of premiums on maturity. Death benefit is the highest of 7 times annualised premium, 105% of total premiums paid up to death or the Sum Assured.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N296V03",
@@ -5446,7 +5446,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-01",
    "summary": "LIC's Single Premium Group Insurance Plan is a non-par, non-linked, life, group, pure risk plan with single premium cover for group members. It pays Sum Assured on Death as the higher of the Sum Assured and 1.25 times the single premium, and pays no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N299V03",
@@ -5802,7 +5802,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-01",
    "summary": "LIC's Group Credit Life Insurance Plan is a non-par, non-linked, life, group pure risk plan with single premium cover for members during the period of coverage. Death benefit follows the Risk Cover Schedule or, for Options 1 and 3, a minimum multiple of single premium, and no maturity benefit is payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N304V03",
@@ -6148,7 +6148,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-08-01",
    "summary": "LIC’s Aadhaar Shila is a non-linked, participating, individual savings life insurance plan. The sales brochure states a policy term of 10 to 20 years and Basic Sum Assured from 2,00,000 to 5,00,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N310V03",
@@ -6299,7 +6299,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-08-01",
    "summary": "LIC’s Aadhaar Stambh is a non-linked, participating, individual savings life insurance plan. It has a policy term of 10 to 20 years, Basic Sum Assured of Rs. 2,00,000 to Rs. 5,00,000, and premiums payable for the same term as the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N312V02",
@@ -6456,7 +6456,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-01",
    "summary": "LIC’s Jeevan Umang is a non-linked, participating, individual life assurance savings whole life plan with policy term of 100 minus age at entry years. It pays 8% of Basic Sum Assured each year after the premium paying term while the life assured survives before maturity, and maturity is at age 100.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N312V03",
@@ -6822,7 +6822,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-04-26",
    "summary": "LIC's Cancer Cover is a regular premium health plan that pays 25% of the Applicable Sum Insured on first diagnosis of a specified Early Stage Cancer and 100% (less earlier early-stage claims) plus 1% a month for 10 years on a Major Stage Cancer, with premiums waived after a claim. It pays no death, maturity or surrender value, and a 180-day waiting period and a 7-day survival period apply.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N315V02",
@@ -6994,7 +6994,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-01",
    "summary": "LIC’s Jeevan Shiromani is a non-linked participating individual life assurance savings plan with survival, maturity, death and inbuilt critical illness benefits. The sales brochure states policy terms of 14, 16, 18 and 20 years, premium paying term as policy term minus 4 years, and minimum Basic Sum Assured of Rs.1,00,00,000 with no maximum limit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N316V03",
@@ -7178,7 +7178,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-18",
    "summary": "LIC’s Bima Shree is a participating non-linked individual savings life plan with limited premium payment and policy terms of 14, 16, 18, 20, 24 and 28 years. It pays survival benefits during the term, maturity benefit with Guaranteed Additions and Loyalty Addition if any, and death benefit based on the higher of 125% of Basic Sum Assured or 7 times annualised premium.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N318V01",
@@ -7343,7 +7343,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-05-05",
    "summary": "LIC’s Arogya Rakshak is a non-linked, non-participating, individual health insurance plan that pays fixed benefits for hospitalisation, specified surgeries, day care procedures, medical management and extended hospitalisation. On death of the Original Principal Insured, eligible surviving insured members may get Auto Health Cover with base policy premiums waived for up to 15 years or specified ages.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N329V03",
@@ -7514,7 +7514,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "LIC’s Micro Bachat is a par, non-linked, individual, savings, life micro insurance plan with regular premiums and a policy term of 10 to 15 years. Basic Sum Assured is Rs. 100,000 to Rs. 200,000, and maturity pays Sum Assured on Maturity equal to Basic Sum Assured with Loyalty Addition, if any.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N335V01",
@@ -7717,7 +7717,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-03-18",
    "summary": "LIC’s One Year Renewable Group Micro Term Assurance Plan is a non-par, non-linked, group pure risk life micro insurance plan for employer-employee and non-employer-employee groups. The policy is annually renewable, has no maturity or surrender value, and total sum assured under all in-force policies issued to a member under all versions of this plan shall not exceed Rs 2 Lakh.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N337V07",
@@ -8245,7 +8245,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-14",
    "summary": "LIC’s Bima Jyoti is a non-par, non-linked individual savings life plan with policy terms of 15 to 20 years and premium paying term of policy term minus 5 years. It pays Sum Assured on Death plus accrued Guaranteed Additions on death and Basic Sum Assured plus accrued Guaranteed Additions at maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N341V01",
@@ -8580,7 +8580,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-01",
    "summary": "LIC's Saral Pension is a single premium individual immediate annuity plan with single life and joint life return of purchase price options. Annuity is payable in arrears for life, there is no maturity benefit, and the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N343V01",
@@ -8739,7 +8739,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-12-07",
    "summary": "LIC's Dhan Rekha is a non-linked, non-participating individual savings life insurance plan with death, survival and maturity benefits. It offers policy terms of 20, 30 or 40 years, single or limited premium options, guaranteed additions and policy loan facility.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N345V02",
@@ -8920,7 +8920,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-01",
    "summary": "LIC's Bima Ratna is a non-par, non-linked individual savings life plan with policy terms of 15, 20 and 25 years and limited premium payment terms of 11, 16 and 21 years. It pays death benefit, survival benefits, maturity benefit and guaranteed additions, with loan and surrender options after the first policy year subject to conditions.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N346V01",
@@ -9084,7 +9084,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-05-17",
    "summary": "LIC's Dhan Sanchay is a non-linked, non-participating individual savings life insurance plan with regular, limited and single premium options. It pays a death benefit during the policy term and maturity benefit as Guaranteed Income Benefit with Guaranteed Terminal Benefit, with an option to take maturity in lumpsum.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N348V02",
@@ -9271,7 +9271,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-01",
    "summary": "LIC’s Jeevan Azad is a non-par, non-linked individual savings life plan with limited premium payment. It pays death benefit as higher of Basic Sum Assured or 7 times Annualized Premium and maturity benefit equal to Basic Sum Assured, with Basic Sum Assured from Rs. 2,00,000 to Rs. 5,00,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N350V02",
@@ -9456,7 +9456,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-18",
    "summary": "LIC's New Jeevan Amar is a pure risk term life policy that pays the Sum Assured on Death during the policy term and pays no maturity benefit. It offers Level Sum Assured or Increasing Sum Assured death benefit options, single, regular or limited premium payment, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N351V02",
@@ -9811,7 +9811,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-05-02",
    "summary": "This is an annually renewable plan with Rs. 10,000 life cover per member. It pays the sum assured on death before retirement and post-retirement medical benefits on retirement or exit as per scheme rules, subject to the Group Policy Account.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N353V01",
@@ -9982,7 +9982,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-07-27",
    "summary": "LIC's Jeevan Kiran is a non-linked, non-participating individual savings life insurance plan with single premium and regular premium options. It pays a death benefit during the policy term and returns total premiums paid or single premium paid on maturity, excluding taxes, rider premiums and extra premiums.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N355V02",
@@ -10543,7 +10543,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-06",
    "summary": "LIC’s Yuva Credit Life is an individual pure risk plan with Single Premium and Limited Premium payment options. It pays the Sum Assured on Death as per a Risk Cover Schedule and has no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N358V01",
@@ -10706,7 +10706,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-06",
    "summary": "LIC’s Digi Credit Life is an individual pure risk decreasing term life plan with death benefit as per the Risk Cover Schedule. It has no maturity benefit, no policy loan and no paid-up value, and the policy document gives a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N359V01",
@@ -10882,7 +10882,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-07",
    "summary": "LIC's Single Premium Group Micro Term Insurance Plan is a non-par, non-linked, group pure-risk life micro insurance plan with single premium cover for members and an optional joint life cover for eligible spouses. Death benefit is payable as sum assured on death in lump sum, the total sum assured is capped at Rs 2 Lakh, and no maturity benefit is payable.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N360V01",
@@ -11050,7 +11050,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC’s Bima Kavach is a non-par, non-linked, individual pure risk life plan with level or increasing death benefit options. It pays no maturity benefit and offers single, regular or 5, 10 or 15 year limited premium payment.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N363V02",
@@ -11590,7 +11590,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC's Group Term Ease Plan is a non-participating, non-linked group pure risk life plan with monthly renewable cover. It pays the Sum Assured on Death in lump sum under an in-force policy and has no maturity, surrender, paid-up, loan, free-look or grace period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N367V01",
@@ -11745,7 +11745,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC’s Group Benefits Secure Plan is an annually renewable non-par, non-linked life group savings plan. Life cover is an absolute Sum Assured on Death as per Scheme Rules, with entry ages from 18 years completed to 75 years nearer birthday and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N368V01",
@@ -11917,7 +11917,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC’s Jeevan Raksha is a non-par, non-linked, individual pure risk life plan. It pays a death benefit during the policy term and pays no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N369V01",
@@ -12061,7 +12061,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC's Health Shield is a non-par, non-linked health individual pure risk fixed-benefit plan with a 15-year policy term and Initial Daily Benefit from ` 2,500 to `10,000. It pays fixed hospital cash and surgery or illness benefits and has no maturity, paid-up, surrender or loan value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N370V01",
@@ -12202,7 +12202,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC's New Cancer Cover is a non-par, non-linked health individual pure risk plan that pays fixed benefits on specified early stage or major stage cancer. It offers Level Sum Assured and Increasing Sum Assured options, has a 10 to 15 year policy term, and pays no death benefit or maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N386V01",
@@ -12381,7 +12381,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-18",
    "summary": "LIC’s Smart Pension is a non-linked, non-participating immediate annuity plan available as individual and group variants. It is bought with a single premium and offers single-life and joint-life annuity options with no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N387V02",
@@ -12568,7 +12568,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-15",
    "summary": "LIC’s Nav Jeevan Shree is a non-par, non-linked individual savings life plan with Option I and Option II for Sum Assured on Death. It pays death or maturity benefits with Guaranteed Additions, and the policy can acquire paid-up value after one full year’s premium is paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N388V01",
@@ -12735,7 +12735,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-15",
    "summary": "LIC's Jan Suraksha is a non-par, non-linked, individual savings life micro insurance plan with death and maturity benefits. The policy term is 12 to 20 years, the premium paying term is policy term minus 5 years, and the Basic Sum Assured range is ` 1,00,000 to ` 2,00,000.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N389V01",
@@ -12919,7 +12919,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-15",
    "summary": "LIC's Bima Lakshmi is a non-par, non-linked, individual savings life plan for females with a 25-year policy term and limited premium payment. It pays survival benefits under Option A, B or C, maturity benefit equal to Basic Sum Assured plus accrued Guaranteed Additions, and death benefit as Sum Assured on Death plus accrued Guaranteed Additions.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N390V01",
@@ -13104,7 +13104,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-04",
    "summary": "LIC’s Nav Jeevan Shree - Single Premium is a non-par, non-linked individual savings plan with a single premium and a policy term of 5 to 20 years. It pays Sum Assured on Maturity with guaranteed additions of Rs. 85 per thousand Basic Sum Assured, and death cover depends on Option I or Option II.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N392V01",
@@ -13277,7 +13277,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC’s Jeevan Utsav Single Premium is a non-par, non-linked, individual savings whole life insurance plan paid by single premium. It pays death or maturity benefits based on the higher of Basic Sum Assured or 1.25 times Tabular Single Premium, guaranteed additions, and survival benefits under Regular Income Benefit or Flexi Income Benefit options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N393V01",
@@ -13433,7 +13433,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC’s New Jeevan Sathi - Single Premium is a non-par, non-linked, individual savings plan for joint lives with a single premium. It has Option I and Option II death benefit choices, guaranteed additions of Rs 70 per thousand Basic Sum Assured each policy year, and a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N394V01",
@@ -13622,7 +13622,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC’s New Jeevan Sathi – Limited Premium is a non-par, non-linked individual savings plan for married joint lives with policy terms of 10, 15, 20 and 25 years. It pays the Sum Assured on Death on first death and, on second death, the Sum Assured on Death with accrued Guaranteed Additions at 7.00% of Total Tabular Annual Premium in respect of premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N395V01",
@@ -13795,7 +13795,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-02-01",
    "summary": "LIC’s New Bima Jyoti is a non-par, non-linked individual savings life plan with policy terms of 15 to 20 years and limited premium payment of policy term minus 5 years. It pays death or maturity benefits with Guaranteed Additions at 6% of Total Annualized Premiums in respect of Premiums Paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N397V01",
@@ -13979,7 +13979,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "LIC’s Bima Platinum is a non-par, non-linked individual savings life plan with limited premium payment terms of 7, 10, 12, 15 or 18 years. It pays a death benefit based on the higher of Basic Sum Assured or 11 times annualized premium plus accrued Guaranteed Additions, and has Regular Income Benefit of 10% and Booster Income Benefit of 70% of Basic Sum Assured.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   },
   {
    "uin": "512N398V01",
@@ -14157,7 +14157,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-12-11",
    "summary": "LIC's New Jeevan Dhara II is a non-par, non-linked, individual savings deferred annuity plan with guaranteed annuity rates at policy inception and annuities payable after the deferment period for life. It offers regular and single premium choices, single and joint life annuity variants, a 30-day free-look period and no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-29"
   }
  ]
 }
