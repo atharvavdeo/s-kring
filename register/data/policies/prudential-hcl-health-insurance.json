@@ -186,7 +186,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "PRUHealth Group is a group health policy from Prudential HCL Health Insurance, for treatment in India, whose sections (hospitalisation, daily hospital cash, loss of pay and out-patient) can be chosen separately, with an individual or floater sum insured set in the schedule. Its hospitalisation section covers in-patient, AYUSH, day care, home care and domiciliary treatment and in-patient mental illness, with standard waiting periods of 30 days, 24 months for listed conditions and 3 years for pre-existing diseases.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   {
    "uin": "PRUHLIP27035V012627",
@@ -521,7 +521,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "PRUHealth Edge is a health indemnity policy available on an individual or family floater basis with Edge sum insured options from 2L to 1 Cr. It has a 30-day initial waiting period, 36-month pre-existing disease waiting period, 24-month specified disease waiting period, 60 days of pre-hospitalisation cover and 180 days of post-hospitalisation cover.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   {
    "uin": "PRUHLIP27036V012627",
@@ -845,7 +845,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "PRUHealth Guardian is an indemnity health insurance policy available on individual and family floater basis with sum insured options of 5L, 7.5L, 10L, 15L and 25L. It has 30 days initial waiting period, 24 months PED and specified disease waiting periods, and restoration of 100% of base sum insured with a conflict between policy wording and prospectus on same-illness use.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   {
    "uin": "PRUPAGP27038V012627",
@@ -997,7 +997,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "PRUHealth Group Accident Protect is a group accident policy in which each insured person takes at least one of Accidental Death, Permanent Total Disability and Permanent Partial Disability, with amounts set in the Policy Schedule or Certificate of Insurance. Accidents are covered anywhere in the world, but expense-reimbursing benefits pay only for expenses incurred in India, and optional covers include temporary total disablement (up to 104 weeks), accidental hospitalisation, broken bones, burns and coma.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   }
  ]
 }

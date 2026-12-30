@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "insurers": {
   "acko-general-insurance": {
    "name": "Acko General Insurance",
@@ -156,7 +156,7 @@
    "website": "https://www.newindia.co.in/",
    "list": "https://www.newindia.co.in/hospitals-list",
    "words": "",
-   "why": "the site did not answer"
+   "why": "the site was too slow"
   },
   "niva-bupa-health-insurance": {
    "name": "Niva Bupa Health Insurance",
@@ -247,7 +247,7 @@
    "full": "Zurich Kotak General Insurance Company (India) Limited",
    "website": "https://www.zurichkotak.com/",
    "list": null,
-   "why": "the link answered 403"
+   "why": "the site answered 403"
   }
  }
 }

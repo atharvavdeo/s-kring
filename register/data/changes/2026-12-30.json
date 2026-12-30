@@ -1,0 +1,927 @@
+{
+ "date": "2026-12-30",
+ "new": [],
+ "gone": [],
+ "back": [],
+ "changed": [
+  {
+   "uin": "NIAHLIP25039V102425",
+   "name": "New India Floater Mediclaim Policy (Cashless facility available)",
+   "insurer": "new-india-assurance",
+   "what": [
+    {
+     "what": "plan_variants",
+     "from": "Basic Plan; Uplift Plan",
+     "to": null
+    },
+    {
+     "what": "policy_term",
+     "from": "1 Year or 2 Years or 3 Years",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Immediately or 48 hours before hospitalisation; within 24 hours for emergency hospitalisation",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, illness records, hospital bill/receipt and discharge card, cash memos with prescriptions, test reports, surgeon certificate and bill, doctors' bills and diagnosis certificate, previous policy details if needed",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "Within 15 days of receipt of the last necessary document; delay interest 2% above bank rate",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "PED waiting period, specific waiting periods, first 30 days illness waiting period, investigation/evaluation, rest cure, cosmetic surgery, professional hazardous sports, maternity expenses, domiciliary hospitalisation, treatment outside India",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "Company website/toll-free/e-mail/branch grievance cell first; then grievance officer; then Insurance Ombudsman or IRDAI IGMS",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "36 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "90 Days",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Diabetes Mellitus, Hypertension, Cardiac Conditions; listed 24-month and 36-month conditions including cataract, hernia, joint replacement, mental illness, ARMD, genetic diseases and congenital diseases",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "60 continuous months",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Port to other insurers with continuity credit, applying at least 30 days before and not earlier than 60 days from renewal date",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, no age limit for renewal",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading on renewal based on individual claims experience",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Excl04 to Excl18 and specific exclusions such as acupuncture, domiciliary hospitalisation, treatment outside India and OPD procedures",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "Only in India",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "Adults 18 years to 65 years; children 3 months to 25 years if dependent",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Revision in Cataract Limit; Day 1 Protection Rider; CB Protect Rider; Restoration of Sum Insured Rider; Maternity Rider; Enhanced Cataract Limit Rider; Modern Treatment Rider; Non-Medical Expenses Rider; Durable Medical Devices Rider",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Coverage is not available during the grace period",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "Basic: 1% of SI per day up to Rs. 15,000; Uplift Rs. 25L/50L/1Cr: 1% of SI per day up to Rs. 30,000; Uplift Rs. 2Cr/3Cr/5Cr: Actuals",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "Basic: 2% of SI per day; Uplift Rs. 25L/50L/1Cr: up to Rs. 50,000 per day; Uplift Rs. 2Cr/3Cr/5Cr: Actuals",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Applicable on associated medical expenses if a higher room is chosen; not on pharmacy/consumables, implants/devices or diagnostics",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "20% if Zone 2 insured is treated in Zone 1; no co-pay for Zone 1, accidents or treatments with sub-limit",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "Not Applicable",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Named treatment caps apply to cataract, artificial life maintenance, puberty and menopause related disorders, ARMD, genetic diseases, mental illness and congenital external disease or defects or anomalies.",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "up to 30 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "up to 60 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "Specified procedures/treatments in Annexure-I, less than 24 hours",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Not covered",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "Covered up to 100% of the Sum Insured",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered for listed procedures with per-policy-period limits",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Donor hospitalisation expenses covered, excluding cost of organ, within recipient's sum insured",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "1% of SI per insured event; Basic max Rs. 15000, Uplift Rs. 25L/50L max Rs. 25,000, Rs. 1 Crore and above max Rs. 30,000",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "Rider: refills 100% of Sum Insured after base cover and bonuses are exhausted; covers same illness or new conditions.",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Cost of Pharmacy and Consumables covered; listed non-medical items such as GLOVES and MASK not covered",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Not covered, except ectopic pregnancy; miscarriage only if due to accident",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Covered from birth under mother's available SI; till policy expiry after 24 months mother's cover, otherwise till 90 days or policy expiry",
+     "to": null
+    },
+    {
+     "what": "mental_illness",
+     "from": "Covered after 36 months, up to 25% of SI subject to plan maximum",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "Once in 3 claim-free years; Basic not covered; Uplift up to Rs 10,000 or Rs 20,000 per family",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "OPD not covered",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Available at network hospitals with pre-authorisation accepted by TPA",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "TPA",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, the entire family can be covered under a Single Sum Insured",
+     "to": null
+    }
+   ]
+  },
+  {
+   "uin": "NIAHLIP25048V042425",
+   "name": "New India Premier Mediclaim Policy (Cashless facility available)",
+   "insurer": "new-india-assurance",
+   "what": [
+    {
+     "what": "plan_variants",
+     "from": "Plan A and Plan B",
+     "to": null
+    },
+    {
+     "what": "policy_term",
+     "from": "One year from the date of inception",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Planned: immediately or 48 hours before hospitalisation; emergency: within 24 hours from hospitalisation",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Hospital bills/receipts/discharge card, pharmacy cash memos with prescriptions, pathology reports with doctor’s note, surgeon’s certificate and bill, attending doctors’ bills and diagnosis certificate, originals and authorisation for records",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "Settlement within 15 days from submission of claim; payment within 7 working days after acceptance, part of 30 days period",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "Waiting-period exclusions for PED, first 30 days and listed 24 / 36 month conditions, plus exclusions including investigation/evaluation, domiciliary hospitalisation, treatment outside India, vaccination, dental treatment unless accident and hospitalisation, self-inflicted injury/attempted suicide, criminal act, durable equipment, non-specified stem cell implantation/surgery, acupressure/acupuncture/magnetic therapies and hospital service or luxury charges.",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "Company Regional Office Grievance Cells first; senior citizens: seniorcitizencare.ho@newindia.co.in",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "36 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "90 Days",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "90 days: Diabetes Mellitus, Hypertension, Cardiac Conditions. 24 months: listed benign tumours/cysts/polyps, ENT disorders, prostate hypertrophy, cataract/age-related eye ailments, ulcer, gout/rheumatism, hernia, hydrocele, arthritis, piles/fissures/fistula, pilonidal sinus/sinusitis, PIVD/spinal diseases, renal disorders, skin disorders, gall/bile stones, urinary stones, menorrhagia/fibromyoma/myoma/prolapsed uterus, varicose veins/ulcers, puberty/menopause disorders, behavioural/neuro-developm",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "sixty continuous months",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Porting allowed to other insurers; apply at least 30 days before and not earlier than 60 days from renewal date",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, no age limit for renewal",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading on renewals based on individual claims experience",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Permanent exclusions include investigation/evaluation, unrelated diagnostics, terminally ill services, domiciliary hospitalisation, treatment outside India, vaccination, self-inflicted injury/attempted suicide, criminal act, external or durable equipment, non-specified stem cell implantation/surgery, acupressure/acupuncture/magnetic therapies, hospital service or luxury charges, braces/prosthetic/vision/hearing items, circumcision unless medically necessary or accident-related, and RFQMR/ECP/EEC",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "Adults: 18 years to 65 years; children: 3 months to 18 years with parent covered; dependent children: 18 years to 25 years",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Extra riders: Durable Medical Devices; Non - Medical Expenses; Modern Treatment Rider; Pre - Post Hospitalisation - 90 / 180 days; Critical Illness Benefit",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "No coverage during the Grace Period",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "Room Rent and ICU expenses actually incurred",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "Room Rent and ICU expenses actually incurred",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "Not Applicable",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "Not Applicable",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Cataract: Plan A Rs. 75,000, Plan B Rs. 1,00,000 per eye; puberty/menopause disorders up to 25% of SI; ARMD Rs. 1,00,000; genetic diseases/disorders 25% of SI; psychiatric/psychosomatic disorders Plan B up to 5% of SI; obesity Plan B up to Rs. 5,00,000",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "upto sixty days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "ninety days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "Specified/listed day care procedures in Annexure I, including cataract, chemotherapy, haemodialysis and radiotherapy",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Not covered: Any expenses incurred on Domiciliary Hospitalization",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "AYUSH covered up to 100% of the Sum Insured",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered with sub-limits: Uterine Artery Embolization and HIFU Rs. 2 Lakh; Balloon Sinuplasty Rs. 2 Lakh; Deep Brain stimulation Rs. 5 Lakh; Oral chemotherapy Rs. 1 Lakh; Immunotherapy Rs. 2 Lakh; Intravitreal injections Rs. 75,000; Robotic surgeries Rs. 5 Lakh; Stereotactic radio surgeries Rs. 3 Lakh; Bronchial Thermoplasty Rs. 2.5 Lakh; Vaporisation of the prostrate Rs. 2.5 Lakh; ONM Rs. 50,000; Stem cell therapy Rs. 2.5 Lakh",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Yes, donor hospitalisation expenses excluding cost of organ, within available Sum Insured",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Ambulance including Air Ambulance up to Rs. 1,00,000 for Any One Illness; post-discharge ambulance home up to Rs. 10,000",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Many non-medical items excluded; sterilized gloves payable, unsterilized gloves not payable; needles and syringes not payable as separate consumables",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "After 36 months; Plan A Rs. 50,000, Plan B Rs. 1,00,000",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Covered from date of birth till policy expiry for illness or injury; exclusions apply",
+     "to": null
+    },
+    {
+     "what": "mental_illness",
+     "from": "Plan B only: inpatient psychiatric and psychosomatic disorders up to 5% of Sum Insured; 36 months waiting period for mental illness/stress/psychological/neurodegenerative disorders",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "After every 2 continuous Claim Free Years, OPD cover includes Health Check-up: Plan A Rs. 5,000, Plan B Rs. 10,000",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "After every 2 continuous Claim Free Years: Plan A Rs. 5,000, Plan B Rs. 10,000 for dental, health check-up, consultation, drugs/medicines and investigations",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Cashless at Network Providers, subject to pre-authorisation approval and TPA acceptance",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "TPA processes cashless and reimbursement claims; reimbursement payment by the insurer",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, individual as well as floater basis",
+     "to": null
+    }
+   ]
+  },
+  {
+   "uin": "NIAHLIP25059V032425",
+   "name": "Yuva Bharat Health Policy (Cashless facility available)",
+   "insurer": "new-india-assurance",
+   "what": [
+    {
+     "what": "plan_variants",
+     "from": "Base Plan; Gold Plan; Platinum Plan",
+     "to": null
+    },
+    {
+     "what": "policy_term",
+     "from": "1 Year or 2 Years or 3 Years",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "48 hours before planned hospitalisation; within 24 hours for emergency hospitalisation",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Hospital bill, receipt and discharge card; cash memos with prescriptions; pathology receipts and reports; surgeon’s certificate and bill; treating doctors’ bills and diagnosis certificate",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "Within 15 days from receipt of the last necessary document; delay interest 2% above bank rate",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "PED 24 months; specific waiting periods 90 days/12/24 months; first 30 days illness waiting period; investigation, rest cure, change of gender, cosmetic surgery, professional hazardous sports, breach of law, substance abuse, unproven treatments, maternity, domiciliary hospitalisation and treatment outside India exclusions",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "Contact New India through grievance website, toll-free 1800-209-1415, branch grievance cell or grievance officer before Ombudsman",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "24 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "90 days",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Diabetes, hypertension and cardiac conditions have 90 days; listed benign tumours, ENT disorders, cataract, ulcers, hernia and other listed conditions have 12 months; congenital external disease, joint replacement, mental illness, ARMD, genetic disorders, birth right, infertility and maternity have 24 months",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "60 continuous months",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Porting allowed; apply at least 30 days before, but not earlier than 60 days from, renewal date",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, lifelong",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading on renewals based on individual claims experience",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Includes investigation and evaluation, rest cure, obesity/weight control outside conditions, change-of-gender treatments, cosmetic surgery, unproven treatments, sterility and infertility, treatment outside India, vaccination, external prosthetic devices/spectacles/hearing aids, dental treatment unless accident-related inpatient treatment, acupressure/acupuncture/magnetic therapies, domiciliary hospitalisation, non-covered stem cell implantation/surgery, and nuclear, chemical or biological attack",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "30 days; 15 days for monthly premium payment mode",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "Adults 18 years to 45 years; dependent children 3 months to 25 years",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Enhanced Maternity Limit of Rs. 50,000, Rs.75,000 or Rs. 1,00,000 at additional premium",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Renewal: no cover during grace; instalment premium: cover available during grace",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "Single AC room for Rs. 5,00,000/10,00,000/15,00,000 SI; Deluxe AC room for Rs. 25,00,000/50,00,000/75,00,000/1Cr SI",
+     "to": null
+    },
+    {
+     "what": "room_category",
+     "from": "Single AC room or Deluxe AC room, depending on sum insured",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "Covered up to Sum Insured; no separate ICU per-day sub-limit stated",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Applies to associated medical expenses if a higher room than eligible category is chosen",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "10% co-pay if Zone II is opted and treatment is taken in Zone I; otherwise no co-pay as stated",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "Not applicable",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Cataract Rs. 50,000 to Rs. 1,50,000; artificial life maintenance 25% SI and 15 days; puberty/menopause 25% SI; ARMD 20% SI; genetic disorders 25% SI; mental illness 25% SI",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "60 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "90 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "Listed day-care treatments in Annexure I are covered for less than 24 hours",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Not covered",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "Up to 100% of the Sum Insured",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "12 listed modern treatments covered with procedure-wise limits",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Donor hospitalisation expenses covered within Sum Insured, excluding organ cost and pre/post hospitalisation",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Road ambulance up to Rs. 5,000 to Rs. 20,000; Gold/Platinum air ambulance up to Rs. 50,000 to Rs. 2,00,000",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "Base: one reinstatement after full utilisation for different illness/injury; Gold/Platinum: auto top-up 10% for same illness/injury and double reinstatement",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Consumables covered, but listed non-medical items such as GLOVES and MASK are not covered",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Platinum Plan only; 24 months waiting; single baby Rs. 25,000/Rs. 37,500/Rs. 50,000 by SI, twin babies Rs. 37,500/Rs. 50,000/Rs. 62,500",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Covered from birth within mother’s Sum Insured after 24 months continuous coverage; excludes post-natal, pre-term and pre-mature care",
+     "to": null
+    },
+    {
+     "what": "mental_illness",
+     "from": "Covered after 24 months, up to 25% of Sum Insured per policy period",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "Every two Claim Free Years; Rs. 3,500 to Rs. 10,000 by sum insured",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "No general OPD; Platinum infertility treatment includes OPD within its limit",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Cashless at Network Hospital if applied before treatment and accepted by TPA",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "Third Party Administrator (TPA)",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, Individual or Floater Basis",
+     "to": null
+    }
+   ]
+  },
+  {
+   "uin": "RSAHLIP27045V032627",
+   "name": "Arogya Sanjeevani Policy, Royal Sundaram General Insurance Co. Limited",
+   "insurer": "royal-sundaram-general-insurance",
+   "what": [
+    {
+     "what": "plan_variants",
+     "from": "Individual and family floater cover options",
+     "to": null
+    },
+    {
+     "what": "policy_term",
+     "from": "1 year",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, identity proof, admission prescription, bills, receipts, discharge summary, test reports, OT notes, implant invoices, MLR/FIR if applicable, NEFT/cancelled cheque, KYC above Rs. 1 Lakh, legal heir certificate if applicable, and other relevant documents",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "Within 15 days from receipt of last necessary document; delay interest at 2% above bank rate",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "Main exclusions include PED for 36 months, first 30 days illness waiting period, 24/36 months specific waiting periods, diagnostics-only admission, rest cure, obesity treatment outside conditions, change of gender, cosmetic surgery, professional hazardous sports, breach of law, sterility and infertility, maternity, domiciliary/OPD treatment, and treatment outside India",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "Complain to Royal Sundaram first; escalate to manager.care@royalsundaram.in, head.cs@royalsundaram.in, then gro@royalsundaram.in/GRO",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "36 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "24 months; 36 months for listed joint replacement and age-related osteoarthritis/osteoporosis",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Listed 24-month and 36-month specific waiting period conditions",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "five continuous years",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Can port to other insurers with accrued waiting-period continuity benefits",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No claim-based renewal loading",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Permanent exclusions include Excl04 to Excl18 plus war, nuclear/chemical/biological attack, domiciliary and OPD treatment, treatment outside India, and schedule-specified ICD code exclusions",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "15 days for monthly mode; 30 days in all other cases",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "Adults: 18 years to 65 years; children: 3 months to 25 years",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Coverage available during grace period for instalment premium; otherwise coverage need not be available if no premium is received",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "Up to 2% of sum insured, maximum Rs.5000/- per day",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "Up to 5% of sum insured, maximum Rs. 10,000/- per day",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, for room/ICU/ICCU above limits; all other expenses except medicines reduced proportionately",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "5% of every admissible and payable claim",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "Not applicable",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Cataract: 25% of sum insured or Rs.40,000/-, whichever is lower, per eye per policy year; modern treatments: up to 50% of sum insured",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "60 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "All day care treatment covered",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Excluded",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "Covered up to sum insured for inpatient AYUSH treatment in any AYUSH Hospital",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered up to 50% of sum insured for listed procedures including oral chemotherapy, immunotherapy, robotic surgeries and stem cell therapy",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Road ambulance up to Rs.2000/- per hospitalisation",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "No restoration stated; cover terminates on exhaustion of sum insured and cumulative bonus for the policy year",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "List I non-medical items not covered; some other items are subsumed into room/procedure/treatment costs",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Excluded, except ectopic pregnancy; miscarriage covered only if due to accident",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "New born children can be added at renewal",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "Excluded",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Available at network providers, subject to pre-authorisation by Company/TPA",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "Company/authorised TPA; TPA does not settle or reject claims",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, family floater cover option available",
+     "to": null
+    }
+   ]
+  }
+ ],
+ "failed": []
+}
