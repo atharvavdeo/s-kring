@@ -1,0 +1,438 @@
+{
+ "date": "2026-12-31",
+ "new": [],
+ "gone": [],
+ "back": [],
+ "changed": [
+  {
+   "uin": "SBIHLGP27038V022627",
+   "name": "Arogya Sanjeevani Policy - SBI General Insurance Company Limited - (Group)",
+   "insurer": "sbi-general-insurance",
+   "what": [
+    {
+     "what": "policy_term",
+     "from": "1 year",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Emergency: within 24 hours; planned: at least 72 hours before admission",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, photo ID, admission advice, original itemised bills and receipts, discharge summary, test reports, bank details",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "15 days from receipt of claim submission",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "Waiting periods (PED 36 months, listed conditions 24/36 months, first 30 days), standard exclusions, maternity, OPD and domiciliary, treatment outside India",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "head.customercare@sbigeneral.in or gro@sbigeneral.in, toll free 1800 102 1111",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "36 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "24 months (36 months for some)",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "ENT, tonsils, hysterectomy, benign tumours, prostate, cataract, ulcers, hernia, piles, stones, varicose veins and others (24 months); joint replacement, osteoarthritis (36 months)",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "60 months",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Yes, apply at least 30 days (not earlier than 60 days) before renewal",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, no exit age",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading for claims",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Excl04 to Excl18 as printed, war, nuclear/chemical/biological attack, domiciliary and OPD, treatment outside India, specified ICD codes",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "30 days (15 days for monthly instalments)",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "18 to 65 years (children 3 months to 25 years)",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Yes for instalments; not at renewal",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "2% of sum insured, up to Rs 5,000 per day",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "5% of sum insured, up to Rs 10,000 per day",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, except medicines",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "5% on every claim",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Cataract 25% of SI or Rs 40,000 per eye; listed modern procedures 50% of SI",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "60 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "All day care treatments",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Not covered",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "In-patient, up to the sum insured",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered up to 50% of sum insured",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Road ambulance up to Rs 2,000 per hospitalisation",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Not covered (Annexure A List I)",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Not covered",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "No, children from 3 months",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "Not covered",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Yes, at network hospitals",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "The insurer or its TPA",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, individual or floater",
+     "to": null
+    }
+   ]
+  },
+  {
+   "uin": "SBIHLIP26038V012526",
+   "name": "SBI General Health Alpha",
+   "insurer": "sbi-general-insurance",
+   "what": [
+    {
+     "what": "policy_term",
+     "from": "1 Year, 2 Years, 3 Years, 4 Years and 5 Years",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Cashless: within 24 hours for emergency or at least 72 hours before planned hospitalization; reimbursement: within 48 hours of admission or before discharge, whichever is earlier",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, hospitalization referral, discharge summary, final bills, investigation reports, ambulance/cab receipt, pre/post consultation bills, FIR/police report if applicable, postmortem report if available and KYC documents",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "Within 15 days from receipt of claim submission; interest at bank rate plus 2 percent if delayed",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "Waiting-period exclusions plus standard exclusions including investigation and evaluation, rest cure, obesity, change of gender, cosmetic surgery, hazardous sports, breach of law, excluded providers, substance abuse, wellness, sterility and infertility, and maternity if not specifically opted",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "Write to head.customercare@sbigeneral.in or gro@sbigeneral.in, or call 1800 102 1111; final response within 14 days",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "24 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "24 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Listed illnesses include cataract, gall bladder disease, kidney/urinary stones, hernia, joint replacement, varicose veins, fibroids, sinusitis, tonsillitis, benign prostate hyperplasia and other listed conditions and surgeries",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "sixty continuous months",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Portability allowed; apply at least 30 days before and not earlier than 60 days from renewal date, with transfer of waiting-period and other credits",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Lifelong",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading on renewals based on individual claims experience",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Standard exclusions include Investigation & Evaluation, Excluded Providers, Rest Cure, Substance Abuse and Alcohol, Obesity/Weight Control, Change of Gender treatments, Cosmetic or Plastic Surgery, Hazardous or Adventure sports, Breach of law, Refractive Error, Unproven Treatments, Sterility and Infertility and Maternity; policy-specific exclusions include permanent exclusions in the Policy Schedule, artificial life maintenance without recovery/restoration, circumcision except when medically nec",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only, except optional Global Cover covers outside India and anywhere across the world",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "30 days; 15 days for monthly instalment option",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "Minimum: adult 18 years, dependent child 91 days to 25 years; maximum: no limit for Hospitalization Cover, 65 years for Personal Accident",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Optional covers include ambulance, organ donor, modern treatments, consumables, restore benefit, OPD, global cover, critical illness, maternity and child care, room-rent and waiting-period modifiers, voluntary deductible and voluntary co-payment",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Instalment grace period: coverage available; renewal grace period: coverage not available",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "Actuals, Single Private A.C Room or Twin Sharing Room, as opted",
+     "to": null
+    },
+    {
+     "what": "room_category",
+     "from": "Actuals, Single Private A.C Room or Twin Sharing Room",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, if room category or rent is higher than eligibility; not applicable for ICU",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "Voluntary co-payment if opted; 20% Zone B to Zone A; 10% Preferred Partner to Non-Preferred Partner",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "None unless opted; optional Annual Aggregate Deductible or Per Claim Deductible",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Optional treatment sub-limits include organ donor, modern treatments, home health care and adventure sports up to 25%/50%/75%/100% of Sum Insured, reconstructive surgery and prosthetics up to 5 Lacs, gender reassignment up to 10 Lacs, vision correction up to 50,000/1 Lac, maternity up to 50,000 to 5,00,000 and assisted reproduction up to 1/3/5 Lacs",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "30/60/90 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "60/90/120/180 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "All Day Care Procedures covered; admission for 2 hours or more, including angiography, dialysis, radiotherapy or chemotherapy for cancer",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Covered, if treatment at home continues for at least three continuous and completed days",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "Covered up to Policy Schedule limit in an AYUSH Hospital or AYUSH Day Care Centre",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Optional cover up to Policy Schedule limit for listed modern treatments including oral chemotherapy, immunotherapy, robotic surgeries and stem cell therapy",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Optional cover up to Policy Schedule limit; donor pre/post, donor screening and other donor harvesting-related expenses excluded",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Optional Road Ambulance up to 2500 to 1,00,000 per hospitalization; optional Air Ambulance up to 2 lacs to 10 Lacs",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "Optional; restores Base Sum Insured unlimited times, to the extent of claim amount, for subsequent related or unrelated claims",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Optional Consumables Cover pays Annexure II items if medically necessary and prescribed",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Optional; 24 months waiting period; up to 50,000/75,000/1,00,000/2,00,000/3,00,000/5,00,000",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Optional; newborn covered from day one up to 90 days, if mother is covered and maternity claim accepted",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "Optional; once in a Policy Year for adult members above 18 years",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "Optional OPD Cover up to Policy Schedule limit, including consultation, diagnostic, pharmacy, surgical, dental and physiotherapy expenses",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Cashless available only at network providers; insurer pays authorized amount directly to the network provider",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "SBI General Accident & Health Claims team, with TPA channels for cashless/network information",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, Family Floater basis",
+     "to": null
+    }
+   ]
+  }
+ ],
+ "failed": []
+}

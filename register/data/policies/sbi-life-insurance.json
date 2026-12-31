@@ -151,7 +151,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-03",
    "summary": "SBI Life - Accident Benefit Rider - Linked is an individual linked non-participating accident benefit rider that attaches to a base policy and offers Accidental Death Benefit and Accidental Partial Permanent Disability Benefit options. The rider has no maturity benefit, a 30 day free-look period, entry age 18 to 65 years and maximum maturity age 75 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111A049V01",
@@ -303,7 +303,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SBI Life - Waiver of Premium Rider - Linked waives future premiums for the base policy and attached riders on covered contingencies during the rider premium payment term. The rider has no maturity benefit, no surrender value, no paid-up value and no loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111B041V01",
@@ -438,7 +438,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-03",
    "summary": "The rider pays the Rider Sum Assured as a lumpsum for in-force accidental death under the AD Benefit. It has no maturity benefit, no loan, and a 30 day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111B043V01",
@@ -572,7 +572,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SBI Life – Group Accidental Death Benefit Rider is a group pure risk rider that pays the rider sum assured on accidental death in addition to the master policy cover. The sales brochure states a 1 year rider term, entry ages 18 to 65 years and rider sum assured from `10,000 to `2,00,00,000 per member.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111B044V01",
@@ -705,7 +705,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a group accidental total permanent disability rider that pays the rider sum assured on total permanent disability due to accident. The rider has no death benefit, no maturity benefit, and a 30-day free-look period as per the CIS.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111B045V01",
@@ -837,7 +837,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SBI Life – Group Accidental Partial Permanent Disability Rider is a group, non-linked, non-participating, health insurance pure risk rider that pays a percentage of rider sum assured for accidental partial permanent disability. The brochure states entry age 18 years to 65 years, rider term 1 year, rider sum assured `10,000 to `1,50,00,000 per member, and no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111B046V01",
@@ -969,7 +969,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a group non-linked non-participating health insurance pure risk rider that pays the Critical Illness sum assured in lump sum on diagnosis of specified critical illnesses. The rider has a 90-day waiting period, a 30-day survival period and no maturity or death benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111B047V01",
@@ -1100,7 +1100,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SBI Life – Group Accelerated Critical Illness Rider is a group, non-linked, non-participating health insurance pure risk rider that pays the Critical Illness Sum Assured in lumpsum on diagnosis of specified critical illnesses. The sales brochure states a 1 year term, entry age 18 years to 65 years, rider sum assured from `10,000 to `1,00,00,000, a 90 days waiting period and a 30 days survival period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111B048V01",
@@ -1246,7 +1246,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SBI Life - Waiver of Premium Rider waives future premiums of the base policy and attached riders on covered contingencies during the rider term. The covered contingencies include accidental total permanent disability and covered critical illness, and death of the proposer when the proposer and life assured are different.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111L135V02",
@@ -1420,7 +1420,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-25",
    "summary": "SBI Life - Retire Smart Plus is an individual unit-linked, non-participating pension savings product where the policyholder bears the investment risk. It offers 7 fund options, a 5 year lock-in period, death benefit of the higher of fund value plus terminal addition or 105% of total premiums paid, and maturity proceeds that must generally be used for annuity purchase with permitted commutation.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111L142V01",
@@ -1606,7 +1606,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-25",
    "summary": "SBI Life - Smart Fortune Builder is an individual unit-linked non-participating life insurance savings product with 12 fund options and a 5-year lock-in period. It offers Regular Pay, Limited Pay and Single Pay options, with death benefit as the highest of fund value, sum assured less applicable partial withdrawals, or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111L143V01",
@@ -1802,7 +1802,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-25",
    "summary": "SBI Life – Smart Privilege Plus is an individual unit-linked non-participating life insurance savings product with Regular Pay, Limited Pay and Single Pay plan types. It offers 12 fund options, a death benefit based on the highest of specified values, and a 5-year lock-in period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111L144V01",
@@ -1980,7 +1980,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-25",
    "summary": "SBI Life - Smart Scholar Plus is an individual unit-linked non-participating life insurance savings product with a 5-year lock-in and 12 unit-linked fund options. The death benefit for an in-force policy is the higher of the Sum Assured or 105% of total premiums paid, and maturity pays the Fund Value in lump sum.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111L146V01",
@@ -2172,7 +2172,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-27",
    "summary": "SBI Life - Smart Elite Plus is an individual unit-linked, non-participating life insurance savings product with Gold Option and Platinum Option. It has a 5 year lock-in period, 13 segregated fund options, and an inbuilt Accident Benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111L147V01",
@@ -2358,7 +2358,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "SBI Life - eWealth Plus is an individual, unit-linked, non-participating life insurance savings product with two investment strategies. It has a 5-year lock-in period, nil premium allocation charge, and a death benefit equal to the highest of fund value, sum assured less applicable partial withdrawals, or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111L151V01",
@@ -2531,7 +2531,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SBI Life – Group Pension Plus is a Unit-Linked, Non-Participating, Group, Pension, Savings Product for superannuation schemes. It is one year renewable, offers three group pension funds, and optional life cover of Rs.10,000 per member.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111L153V01",
@@ -2709,7 +2709,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "An individual unit-linked, non-participating savings plan with monthly premiums, paying the highest of the fund value, the sum assured less recent withdrawals, or 105% of premiums paid on death, and the fund value at maturity. Guaranteed additions as a percentage of annualized premium are added at the end of year 10 and every five years after, and premiums can be invested in 14 funds.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N067V08",
@@ -2883,7 +2883,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-01",
    "summary": "SBI Life – CapAssure Gold is a non-linked, non-participating, group fund based life insurance product for employer-employee groups. It provides benefits as per scheme rules plus a Rs. 10,000 per member death sum assured, with a 30 days free-look period and no policy loans.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N126V08",
@@ -3056,7 +3056,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-11-04",
    "summary": "SBI Life Saral Jeevan Bima has policy terms from 5 to 40 years and basic sum assured from Rs. 5,00,000 to Rs. 25,00,000. Death benefit is paid as a lump sum, and the policy has no maturity benefit, paid-up benefit, surrender value or policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N129V05",
@@ -3210,7 +3210,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-25",
    "summary": "SBI Life – New Smart Samriddhi is an Individual, Non-Linked, Non-Participating Life Insurance Savings Product with policy terms of 12, 15 and 20 years and limited premium payment terms of 6, 7 and 10 years. It pays Basic Sum Assured plus accrued Guaranteed Additions on maturity and Sum Assured on Death plus accrued Guaranteed Additions on death, with no exclusion other than suicide.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N130V03",
@@ -3364,7 +3364,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-12-04",
    "summary": "SBI Life – Saral Pension is a single premium, individual, non-linked, non-participating immediate annuity product with single-life and joint-life last-survivor return-of-100%-purchase-price options. It has no maturity benefit, allows surrender or policy loan after six months subject to conditions, and has a 15-day free-look period with 30 days for electronic or distance policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N131V11",
@@ -3535,7 +3535,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-11",
    "summary": "SBI Life - Swarna Jeevan Plus is a non-linked, non-participating general annuity group product with single premium and 12 annuity options. It has no maturity benefit, no grace period, no policy loan, and surrender is available only for deferred annuity options during the deferment period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N132V02",
@@ -3716,7 +3716,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-11",
    "summary": "SBI Life – Smart Platina Plus is an individual non-linked non-participating life insurance savings product with Life Income and Guaranteed Income options. It pays guaranteed income during the payout period and refunds 110% of Total Premiums Paid at the end of the policy term if the policy is in force.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N134V10",
@@ -3885,7 +3885,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-05-26",
    "summary": "SBI Life - Smart Annuity Plus is an individual, non-linked, non-participating general annuity product with single premium payment and immediate or deferred annuity plan choices. It has 14 annuity options, a 30-day free-look period, no maturity benefit, no grace period or policy loan, and surrender only for annuity options with full refund of purchase price.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N136V02",
@@ -4041,7 +4041,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-27",
    "summary": "SBI Life – Smart Lifetime Saver is an individual, non-linked, participating whole life savings product with policy term equal to 100 minus age at entry. It offers limited premium payment terms of 10, 12 or 15 years, survival income, maturity benefit, surrender value, policy loan and optional accident benefit or waiver of premium riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N137V02",
@@ -4193,7 +4193,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-12",
    "summary": "SBI Life – Group Micro Shield – SP is a group non-linked non-participating pure risk micro life insurance product with single premium and policy term 1 month to 120 months. It offers Level Cover and Reducing Cover, with basic sum assured Rs. 5,000 to Rs. 2,00,000 and no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N138V02",
@@ -4349,7 +4349,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-12",
    "summary": "SBI Life – Group Micro Shield is a group, non-linked, non-participating, pure risk, one year renewable micro life insurance product. It pays a death benefit equal to the sum assured in lump sum and has no maturity benefit, surrender benefit, paid-up value or policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N139V02",
@@ -4504,7 +4504,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "SBI Life – Saral Swadhan Supreme is an individual non-linked non-participating life insurance savings product with return of premium. It pays the highest of Basic Sum Assured, 11 times Annualized Premium or 105% of Total Premiums Paid on death, and 100% of Total Premiums Paid on maturity if in force.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N140V02",
@@ -4660,7 +4660,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "SBI Life – Smart Swadhan Supreme is an individual non-linked non-participating life insurance savings product with return of premium. It pays the highest of Basic Sum Assured, 11 times Annualized Premium or 105% of Total Premiums Paid on death, and 100% of Total Premiums Paid on maturity if the policy is in-force.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N141V02",
@@ -4833,7 +4833,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-07-06",
    "summary": "SBI Life - eShield Insta is an individual non-linked non-participating life insurance product with Plan A Pure Term Insurance and Plan B Term Insurance with Return of Premium. The policy term is 10 years, with sum assured choices from Rs. 10,00,000 to Rs. 60,00,000 and death benefit paid as a lump sum.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N145V01",
@@ -5011,7 +5011,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-25",
    "summary": "SBI Life - Smart Shield Premier is an individual, non-linked, non-participating pure risk term life policy with Level Cover and Increasing Cover benefit options. It has minimum sum assured Rs. 2,00,00,000, cover available up to age 85, no maturity benefit, and death benefit payout choices of lump sum, monthly instalments or a mix.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N148V01",
@@ -5152,7 +5152,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-18",
    "summary": "SBI Life - Smart Swadhan Neo is an individual, non-linked, non-participating life insurance savings product with return of premium. It offers policy terms from 15 years to 30 years, sum assured from `5,00,000 to `24,90,000, and optional accident benefit and waiver of premium riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N149V07",
@@ -5301,7 +5301,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-17",
    "summary": "SBI Life – Smart Annuity Income is an individual, non-linked, non-participating general annuity product with single premium and five annuity options. It pays annuity instalments at the chosen yearly, half-yearly, quarterly or monthly frequency, with return of purchase price, surrender value and policy loan available only under the return-of-purchase-price options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N150V01",
@@ -5478,7 +5478,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-06",
    "summary": "SBI Life – Smart Shield Plus is an individual non-linked non-participating pure risk life insurance product with three plan options: Level Cover Benefit, Increasing Cover Benefit and Level Cover with Future Proofing Benefit. It has no maturity benefit, pays the Sum Assured on Death if death occurs during the policy term while in force, and allows Single, Yearly, Half-yearly and Monthly premium modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N152V01",
@@ -5627,7 +5627,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SBI Life – Group Cover Shield is a group, non-linked, non-participating, pure risk, one-year renewable life insurance product. It pays the applicable Sum Assured on death, has no maturity benefit, and has a 30 day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N170V01",
@@ -5810,7 +5810,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-05",
    "summary": "SBI Life – Smart Bachat Plus is an individual, non-linked, participating life insurance savings product with Life and Life Plus benefit options. It pays a lump-sum maturity benefit of Sum Assured on Maturity plus vested reversionary bonus and terminal bonus if declared, and Life Plus adds in-built accidental death and accidental total permanent disability benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N171V04",
@@ -5980,7 +5980,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-05",
    "summary": "SBI Life – Smart Platina Supreme is an individual non-linked non-participating life insurance savings product with life cover during the policy term and maturity benefit as guaranteed income plus 110% of total premiums paid. It offers Level or Increasing Guaranteed Income plan options, limited premium payment terms of 7, 8 or 10 years, and optional Accident Benefit and Waiver of Premium riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N172V01",
@@ -6134,7 +6134,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-06",
    "summary": "SBI Life – Smart Future Star is an individual, non-linked, participating life insurance savings product for a child with policy terms of 15 to 25 years and limited premium terms of 7, 10 or 12 years. On maturity it pays the sum assured on maturity plus declared bonuses, and the in-force death benefit is the higher of sum assured on death plus declared bonuses or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N173V03",
@@ -6288,7 +6288,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-18",
    "summary": "SBI Life – Smart Platina Young Achiever is an individual non-linked non-participating life insurance savings product for a child. It has policy terms of 15 to 25 years, premium paying terms of 7 or 10 years, maturity benefit of sum assured on maturity plus accrued guaranteed additions, and an in-built waiver of premium benefit on proposer death or accidental total permanent disability.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N174V02",
@@ -6461,7 +6461,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-09",
    "summary": "SBI Life – Smart Money Back Plus is an individual, non-linked, participating life insurance savings product with limited premium payment terms. It pays survival benefits at specified policy years, Sum Assured on Maturity equal to 40% of Sum Assured plus declared bonuses on maturity, and a death benefit based on the higher of Sum Assured on Death plus declared bonuses or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N175V03",
@@ -6606,7 +6606,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SBI Life – Smart Platina Advantage is an individual, non-linked, non-participating life insurance savings product with policy terms of 15, 20 or 30 years and limited premium payment terms of 7 or 10 years. It pays death benefit as the higher of sum assured on death plus accrued guaranteed additions or 105% of total premiums paid, and maturity benefit as sum assured on maturity plus accrued guaranteed additions.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "111N176V01",
@@ -6756,7 +6756,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SBI Life - Smart Money Back Saver is an individual, non-linked, participating life insurance savings product with regular premium payment and a policy term of 20 to 25 years. It pays survival benefits totalling 130% of Sum Assured over the term and the death benefit is the higher of Sum Assured on Death with bonuses or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   }
  ]
 }

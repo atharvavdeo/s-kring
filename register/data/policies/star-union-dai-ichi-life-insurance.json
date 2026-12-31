@@ -123,7 +123,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-09",
    "summary": "SUD Life Accidental Death Benefit Rider is a linked non-participating accidental death benefit rider offered as an add-on to a base plan. It has Without Return of Premium and With Return of Premium options, a 10 to 40 year rider policy term, and pays an accidental death lump sum equal to the highest of Rider Sum Assured, 10 times Annualized Rider Premium, or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142A025V01",
@@ -272,7 +272,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-09",
    "summary": "SUD Life Accidental Total & Permanent Disability Rider is a Unit Linked Non-Participating Rider that pays an ATPD benefit in lump sum as the highest of rider sum assured, 10 times annualized rider premium, or 105% of total premiums paid. It has Without Return of Premium and With Return of Premium options, entry ages 18 Years to 65 Years, policy terms 10 Years to 40 Years, and no death benefit under the rider.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142A026V01",
@@ -424,7 +424,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SUD Life Total CritiCare Rider is an individual linked non-participating health rider that pays fixed benefits on covered critical illnesses. It has With Return of Premium and Without Return of Premium options, with 25% of Rider Sum Assured for Early-Stage Cancer and 100% or 75% for other covered critical illnesses depending on prior Early-Stage Cancer claim.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142B005V01",
@@ -578,7 +578,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-05-13",
    "summary": "This is an individual non-linked non-participating rider that pays the rider sum assured on accidental death or accidental total and permanent disability while the base policy is in force. It has no maturity benefit, and the current policy wording gives a 30 day free-look period and grace periods of 30 days for non-monthly modes and 15 days for monthly mode.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142B006V01",
@@ -730,7 +730,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-05-13",
    "summary": "This is a non-linked non-participating group rider that adds accidental death and dismemberment benefits to a Group Term Insurance Scheme Master Policy. Accidental death pays 100% of Rider Sum Assured subject to maximum 50 lakhs, and the rider sum assured is minimum Rs. 10,000 and maximum Rs. 50, 00,000 per member.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142B007V01",
@@ -889,7 +889,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-05-13",
    "summary": "SUD Life Family Income Benefit Rider - Traditional is a non-linked non-participating individual term rider attached to a base policy. On death while the rider and base policy are in force, it pays a monthly income equal to (10% of Rider Sum Assured) divided by 12 for 10 years, with no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142C004V02",
@@ -978,7 +978,7 @@
    "first_seen": "2026-12-23",
    "approved": "2009-02-19",
    "summary": "SUD Life Critical Illness Benefit Rider is an add-on critical illness rider that pays the rider basic sum assured on diagnosis of one of the specified diseases, subject to a 30-day survival period. The rider sum assured is Rs.10,000 to Rs.20,00,000, with Multiple Sclerosis capped at Rs.10,00,000 across policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142G047V02",
@@ -1144,7 +1144,7 @@
    "first_seen": "2026-12-23",
    "approved": "2018-09-01",
    "summary": "SUD Life Pradhan Mantri Jeevan Jyoti Bima Yojana is a non-linked non-participating one-year renewable group term insurance scheme with a death benefit of Rs. 200,000 per member. The current policy wording states a 30-day free-look period, a 30-day grace period and no maturity, paid-up, surrender or loan benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142L042V05",
@@ -1315,7 +1315,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-10-06",
    "summary": "SUD Life Wealth Builder Plan is an individual unit linked non-participating life insurance plan with single premium, a 5 to 30 year policy term and a 5 year lock-in. It pays the highest of sum assured, fund value or 105% of premiums on death, and fund value on maturity.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142L049V01",
@@ -1463,7 +1463,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-09-14",
    "summary": "This is a non-participating unit linked group insurance plan for employer-employee gratuity or leave encashment schemes. It has fixed life cover of Rs. 10,000 per insured member, four fund options, no maturity benefit, no partial withdrawals and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142L077V01",
@@ -1640,7 +1640,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-01",
    "summary": "SUD Life Wealth Creator is a unit linked non-participating individual life insurance plan with a five year lock-in period. The death benefit is the highest of sum assured less relevant partial withdrawals, fund value, or 105% of total base premiums paid, and maturity pays fund value with return of mortality charges if conditions are met.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142L082V03",
@@ -1830,7 +1830,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-05",
    "summary": "SUD Life e-Wealth Royale is a Unit Linked Individual Life Insurance Plan with Platinum and Platinum Plus options. It has no premium allocation charge, a five-year lock-in, twelve fund options, and no policy loan or rider benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142L091V01",
@@ -1984,7 +1984,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-09",
    "summary": "SUD Life STAR TULIP is a unit linked non-participating individual life insurance plan where the investment risk is borne by the policyholder. It has a 5-year lock-in, a 30-day free-look period, no policy loan facility and a death benefit based on the highest of adjusted sum assured, fund value or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142L093V02",
@@ -2164,7 +2164,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-02",
    "summary": "SUD Life Pension Plus is a unit-linked non-participating individual pension plan with vesting benefit equal to fund value at prevailing NAV and death benefit equal to the higher of fund value or 105% of premiums paid after specified partial withdrawals. It has a 5-year lock-in, no premium allocation, policy administration or mortality charge, and five listed pension fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142L099V02",
@@ -2353,7 +2353,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-04",
    "summary": "SUD Life Retirement Royale is a unit-linked non-participating individual pension plan with Growth Plus and Secure Plus benefit options. It has a 5 year lock-in period, five pension fund options, no riders, no policy loan and nil mortality charges.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142L104V01",
@@ -2542,7 +2542,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SUD Life Wealth PRO is a unit linked non-participating individual life insurance plan with Growth PRO and Loyalty PRO plan options. It has a 5 year lock-in, no premium allocation charge, a 30 day free-look period, and no policy loan or rider benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N036V06",
@@ -2722,7 +2722,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "Star Union Dai-ichi’s Guaranteed Money Back Plan is an Individual Non-Linked Non Participating Savings Life Insurance Plan with policy terms of 15 or 20 years and a 10-year premium paying term. It pays 200% of annualized premium as survival benefit every five years during the term and guaranteed additions of 5% or 6% of annualized premium depending on the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N045V04",
@@ -2884,7 +2884,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-08-07",
    "summary": "SUD Life Assured Income Plan is an individual non-linked non-participating savings life insurance plan with guaranteed annual payouts and guaranteed maturity benefit. Premiums can be paid for 10 or 15 years, and no policy loan is available.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N046V04",
@@ -3098,7 +3098,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-02-09",
    "summary": "SUD Life Group Term Insurance Plus is a non-linked non-participating group term insurance plan with a one-year renewable master policy. It pays the death benefit during cover, has no maturity benefit, and has suicide exclusion for voluntary employer-employee and non-employer-employee groups for 12 months.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N048V09",
@@ -3281,7 +3281,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-06-24",
    "summary": "SUD Life Immediate Annuity Plus is a non-linked, non-participating single premium immediate annuity with three plan options: Plan Option A with nine annuity options for buyers using savings or pension proceeds, Plan Option B for reverse mortgage loan proceeds, and Plan Option C as the NPS default. Surrender is allowed only under the return of purchase price options on a listed critical illness (or reverse mortgage foreclosure), at 95% to 100% of the purchase price, and there is no loan, revival or maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N048V10",
@@ -3473,7 +3473,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-09",
    "summary": "SUD Life Immediate Annuity Plus is a non-linked non-participating individual immediate annuity plan with Plan Options A, B and C. It is a single premium plan with monthly, quarterly, half-yearly or yearly annuity payouts and no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N050V01",
@@ -3638,7 +3638,7 @@
    "first_seen": "2026-12-23",
    "approved": "2015-10-09",
    "summary": "SUD Life AAYUSHMAAN is a non-linked deferred participating savings life insurance plan with policy terms of 15, 20, 25 and 30 years. It pays a maturity benefit at the end of the policy term and then provides an extended life cover equal to the Basic Sum Assured for the remaining life time of the Life Assured.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N052V01",
@@ -3806,7 +3806,7 @@
    "first_seen": "2026-12-23",
    "approved": "2016-05-09",
    "summary": "SUD Life Guaranteed Pension Plan is an individual non-linked non-participating deferred pension plan with policy terms from 5 to 20 years depending on the premium-paying option. It pays an assured vesting benefit on survival and a death benefit as the higher of 105% of premiums paid or premiums accumulated at 6% per annum.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N053V02",
@@ -3956,7 +3956,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-01-17",
    "summary": "SUD Life AASHIRWAAD is an individual non-linked non-participating savings life insurance plan with policy terms from 10 to 20 years depending on the premium payment term. On death during the policy term it pays the Death Sum Assured immediately, waives future premiums, and also pays the maturity benefit at the end of the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N054V04",
@@ -4113,7 +4113,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "SUD Life AADARSH is an individual non-linked non-participating savings life insurance plan with a fixed Policy Term of 10 years and Premium Paying Term of 5 years. It pays Guaranteed Maturity Benefit equal to the Basic Sum Assured on survival, and the death benefit is the Death Sum Assured for normal death or twice the Death Sum Assured for accidental death subject to POS-P waiting-period rules.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N056V01",
@@ -4277,7 +4277,7 @@
    "first_seen": "2026-12-23",
    "approved": "2017-05-12",
    "summary": "SUD Life Praptee is a non-linked non-participating savings life insurance plan with money back benefits every 3 years and maturity benefit equal to Basic Sum Assured. The sales brochure states policy terms of 12, 15 and 18 years, premium payment terms of 6, 8 and 10 years, and entry age 8 to 50 years.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N057V02",
@@ -4427,7 +4427,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-06",
    "summary": "SUD Life Samriddhi is an individual non-linked deferred participating savings life insurance plan with limited premium terms of 10 or 15 years and policy terms of 15, 20 or 25 years. It pays a maturity benefit of Basic Sum Assured plus accrued additions and bonuses, and on accidental death pays an additional benefit equal to the Sum Assured on Death.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N058V05",
@@ -4583,7 +4583,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "POS - SUD Life Sanchay is an individual non-linked non-participating savings life insurance plan with a fixed policy term and premium payment term of 10 years. It pays guaranteed maturity benefit in 10 annual instalments of 150% of annualized premium from the 11th to 20th year and has a 90-day waiting period for death due to causes other than accident.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N059V03",
@@ -4740,7 +4740,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-08-07",
    "summary": "SUD Life Elite Assure Plus is an individual non-linked non-participating savings life insurance plan with limited premium terms of 5 or 7 years and policy terms of 15 or 21 years. It pays survival monthly and annual payouts after the deferment period, a guaranteed maturity benefit of 40 or 60 times the monthly payout, and death benefit based on the highest of the stated sum assured rules.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N074V05",
@@ -4893,7 +4893,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "SUD Life Century Plus is an individual non-linked non-participating savings life insurance plan with a 5 year premium paying term and policy terms from 10 Years to 16 Years. It pays a guaranteed maturity benefit on survival and a lump-sum death benefit during the policy term.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N075V04",
@@ -5061,7 +5061,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "SUD Life Century Star is an Individual Non-Linked Non-Participating Savings Life Insurance Plan with a fixed premium payment term of 7 years and policy term of 12 to 16 years. It pays a Guaranteed Maturity Benefit on survival and a death benefit based on the higher of 10 times annualized premium or 105% of total premiums paid, with a 90-day waiting period for POS-P policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N076V01",
@@ -5208,7 +5208,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-02-07",
    "summary": "SUD Life Akshay is an individual non-linked deferred participating savings life insurance plan with policy terms of 40/45/50 years and premium paying terms of 10/15/20 years. It pays a death benefit of 11 times annualized premium with bonuses, subject to a 105% of premiums minimum, and a maturity benefit of sum assured on maturity with cash back and bonuses.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N079V01",
@@ -5384,7 +5384,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-01-20",
    "summary": "SUD Life Saral Jeevan Bima is a non-linked non-participating individual pure risk term life plan with no maturity benefit and no rider benefits. It offers Rs. 5 lakhs to Rs. 25 lakhs cover, policy terms from 5 to 40 years, a 45-day waiting period for non-accidental death, and the death benefit is payable as a lump sum.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N081V02",
@@ -5561,7 +5561,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-02",
    "summary": "SUD Life Saral Pension is a non-linked non-participating single premium individual immediate annuity plan with single-life and joint-life return-of-purchase-price annuity options. It has no maturity benefit, allows policy loan after six months, and allows surrender after six months on specified critical illness at 95% of the Purchase Price subject to loan deductions.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N083V05",
@@ -5723,7 +5723,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-16",
    "summary": "SUD Life Century Royale is an individual non-linked non-participating savings life insurance plan with guaranteed income during the policy term and a guaranteed maturity benefit at the end of the policy term. It offers premium paying terms of 7, 10 or 12 years, policy terms up to 45 years, a 30-day free look period, and policy loans up to 70% of surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N084V02",
@@ -5874,7 +5874,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-12-15",
    "summary": "SUD Life Sampoorna Loan Suraksha Plus is a single premium group credit life plan with reducing or level cover linked to a borrower's loan. It has a 30 day free-look period, no maturity benefit, no grace period and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N085V02",
@@ -6050,7 +6050,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-07-21",
    "summary": "SUD Life Fortune Royale is a non-linked participating individual savings life insurance plan with Income Benefit, Lumpsum Benefit and Child Future Secure options. Sum Assured on Death is 10.5 times the Annualized Premium, and no riders are available under the product.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N087V04",
@@ -6220,7 +6220,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-07",
    "summary": "SUD Life Century Gold is a non-linked non-participating individual savings life insurance plan with Goal Sure and Edu Sure plan options. It offers guaranteed maturity benefit, death benefit during the policy term, 30 days free-look, and grace period of 30 days for yearly, half-yearly or quarterly mode and 15 days for monthly mode.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N088V03",
@@ -6385,7 +6385,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-08-06",
    "summary": "SUD Life Protect Shield Plus is a non-linked non-participating pure risk premium individual life insurance plan with death benefit payable in lump sum. It has no maturity benefit, no rider benefits, and no policy loan facility.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N089V01",
@@ -6536,7 +6536,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-08-10",
    "summary": "SUD Life Smart Healthcare is a non-linked non-participating individual fixed benefit critical illness health insurance plan with Cancer Cover, Heart Cover, or Heart, Cancer, Liver & Kidney Cover options. It pays 25% of Sum Insured for Minor CI Conditions and 100% less minor claims for Major CI Conditions, with no death benefit, maturity benefit, rider benefit, surrender benefit or loan facility.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N090V01",
@@ -6721,7 +6721,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-07",
    "summary": "SUD Life e-Lifeline Term Insurance Plan is a non-linked non-participating pure risk individual life insurance plan with sum assured from ₹ 25,00,000 to ₹ 1,00,00,000 and policy term from 10 Years to 40 Years. It pays death benefit as a lump-sum, has no maturity, surrender or paid-up value, no riders, and only the suicide exclusion.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N092V03",
@@ -6894,7 +6894,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-11-22",
    "summary": "This is a non-linked non-participating pure risk individual life insurance plan with sum assured from ₹ 25,00,000 to ₹ 1,00,00,000 and policy terms from 10 to 40 years. It pays death benefit as a lump sum, has no maturity benefit, and has only the suicide exclusion.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N094V01",
@@ -7096,7 +7096,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-25",
    "summary": "SUD Life Group Micro Term Insurance Plan is a one-year renewable group pure term micro insurance plan with death benefit equal to the Sum Assured and no maturity benefit. Entry age is 18 to 79 years, maximum maturity age is 80 years, and no rider is available under the policy.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N095V01",
@@ -7279,7 +7279,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SUD Life Simple Term Plan is a non-linked non-participating pure risk premium individual life insurance plan with death benefit paid as a lump sum and no maturity benefit. The brochure states entry age 18 to 45 years, sum assured ₹ 5,00,000 to ₹ 20,00,000, policy terms 5 and 10 years, annual premium mode, and no riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N096V01",
@@ -7455,7 +7455,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-17",
    "summary": "SUD Life Smart Term Plan is an individual non-linked non-participating pure term life insurance plan with no maturity benefit and no rider benefits. The base sum assured starts at ₹ 25,00,000, death benefit can be taken as lump sum, monthly income or lump sum plus monthly income, and Life Stage Upgrade can increase cover for specified life events.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N097V01",
@@ -7636,7 +7636,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SUD Life Smart Term Plan Return of Premium is an individual non-linked non-participating term life insurance plan with return of total premiums paid at maturity. It offers death benefit payout as lump sum, monthly income, or a mix, and no rider benefits are available under the policy.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N098V01",
@@ -7802,7 +7802,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SUD Life Health Assure is an individual non-linked non-participating fixed benefit health insurance plan with With Return of Premium and Without Return of Premium benefit types. It can cover hospital cash, accidental death, accidental total and permanent disability and comprehensive critical illness, and no rider benefits are available.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N100V03",
@@ -7968,7 +7968,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-03",
    "summary": "SUD Life Century Income is a non-linked non-participating individual savings life insurance plan with Immediate Income, Deferred Income and Twin Income options. It has limited premium terms of 7/10/12 years, policy terms of 15/20/25 years, a 30-day free-look period and no riders.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N101V02",
@@ -8124,7 +8124,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "SUD Life Centurion is a non-linked non-participating individual savings life insurance plan with a single premium and a 100 Months policy term. It has Option 1 and Option 2 death benefit choices, pays a Guaranteed Maturity Benefit on survival, and has no rider benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N103V01",
@@ -8283,7 +8283,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SUD Life Sarva Suraksha Bima Plan is an individual non-linked non-participating pure risk term life insurance plan with annual premium payment and no rider benefits. It pays a lump sum death benefit during the policy term and has no maturity benefit, surrender benefit, paid-up value or policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N105V01",
@@ -8422,7 +8422,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-01-29",
    "summary": "This is a non-linked non-participating yearly renewable group savings insurance product for employer-funded gratuity, leave encashment, superannuation and post-retirement medical benefit schemes. It has a flat Rs. 10,000 per member life cover for benefits other than superannuation, no grace period, no policy loans and a 30 day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N106V01",
@@ -8607,7 +8607,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SUD Life YUVA Smart Term is an individual non-linked non-participating pure term life plan for entry ages 18 to 65, with a policy term of 10 to 50 years and no maturity benefit. The death benefit can be paid as a lump sum, as monthly income for 125 months, or both, and the plan offers a Life Stage Upgrade option and a Special Exit Value of 100% of total premiums paid at ages 60 to 62 under conditions.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N122V03",
@@ -8792,7 +8792,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-13",
    "summary": "SUD Life Guarantee Royale is a non-linked, non-participating savings plan with premiums for 7 or 10 years and terms of 15 to 30 years, paying a Guaranteed Maturity Benefit of the Sum Assured on Maturity plus Guaranteed Additions (10% of one annual premium a year during the premium term, 50% after) plus a Maturity Loyalty Addition of 100% to 400% of one annual premium. The death benefit is the highest of 10.5 times the annual premium plus additions, a factor times the maturity benefit, or 105% of premiums paid, and suicide within 12 months is the only exclusion.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N123V01",
@@ -8966,7 +8966,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-20",
    "summary": "SUD Life Smart Guaranteed Pension Plan is a non-linked non-participating individual pension plan with vesting benefit at the end of the policy term and death benefit during the term. Entry age is 30 to 60 years, premium payment terms are 7, 10 or 15 years, and no rider benefits are available under the policy.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N124V01",
@@ -9128,7 +9128,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-08",
    "summary": "SUD Life Fortune Plus is a non-linked participating individual savings life insurance plan with Goal Plus, Child Plus and Retire Plus options. Sum Assured on Death is 10.5 times the Annualized Premium, and no riders are available under the product.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N126V01",
@@ -9300,7 +9300,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-11-10",
    "summary": "SUD Life Smart Income Plan is a non-linked non-participating individual savings life insurance plan with nine plan options. It pays guaranteed income during the policy term, has no riders, and the death benefit is the higher of 10.5 times annualized premium or 105% of total premiums paid.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N127V01",
@@ -9462,7 +9462,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SUD Life Assured Returns Plan is an individual non-linked non-participating savings life insurance plan with limited premium payment and a maturity benefit paid at the end of the policy term. It has no riders, no survival benefit apart from maturity, a 30-day free look period, and grace periods of 30 days for yearly, half-yearly and quarterly modes and 15 days for monthly mode.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N128V01",
@@ -9622,7 +9622,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "SUD Life Century Assure is an individual non-linked non-participating savings life insurance plan with three plan options: Future Sure, Family Sure and Goal Sure. Policy terms are 20, 25 or 30 years, premium paying terms are 7, 10 or 12 years, and no rider benefit is available under the policy.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "142N129V01",
@@ -9813,7 +9813,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "A non-linked, non-participating savings plan with five plan options that pay guaranteed income after the policy term (and, under some options, during it), with a return of premium lump sum of 110% of annualized premium x premium paying term under three options. The sum assured on death is 10.5 times the annualized premium, and the With Policy Continuation Benefit option waives future premiums on death while the scheduled benefits continue.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   }
  ]
 }

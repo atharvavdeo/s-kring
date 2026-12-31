@@ -894,7 +894,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-19",
    "summary": "Tata AIA Health Secure is an individual health rider with HospiCash, SurgiCash, CritiCash and OPD benefit options. It has 30-day free look in the policy wording, but the CIS says free look is not applicable because it is a unit deducting rider.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110B033V04",
@@ -1161,7 +1161,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "This is a non-linked, non-participating pure risk individual health rider with term, accidental death, accidental disability, critical illness, terminal illness and waiver benefit options. It has a 30-day free-look period, a 15-day monthly and 30-day other-mode grace period, and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110B045V03",
@@ -1552,7 +1552,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-26",
    "summary": "Tata AIA Benefit Protection Rider is a non-linked, non-participating individual pure risk health rider with Benefit Assure and Benefit Assure Plus options. It waives future Base Plan premiums on death or terminal illness, and Benefit Assure Plus also covers accidental total and permanent disability.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110L111V05",
@@ -1915,7 +1915,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-16",
    "summary": "Tata AIA Life Insurance Fortune Pro is a non-participating unit linked individual life insurance savings plan. It has a 5 year lock-in, a 30 day free-look period, and death benefit rules that differ for regular, limited and single pay policies.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110L113V09",
@@ -2066,7 +2066,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-16",
    "summary": "Tata AIA Life Insurance Fortune Maxima is a non-participating unit linked individual life insurance savings plan with death and maturity benefits. It has a five-year lock-in period, multiple fund options, a 30-day free-look period and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110L114V05",
@@ -2384,7 +2384,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-11-22",
    "summary": "Tata AIA Life Insurance Group Employee Benefit Plan is a unit linked, non-participating group insurance plan with five fund options. The policy term and premium payment term are 1 year annually renewable, and death benefit pays the Basic Sum Assured plus an amount under the Scheme Rules by cancellation of units.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110L156V04",
@@ -3032,7 +3032,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-17",
    "summary": "Tata AIA i Systematic Insurance Plan is a non-participating, unit-linked individual life insurance savings plan with iSIP Wealth and iSIP Young Genius options. It has a 5-year lock-in period, a 30-day free-look period and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110L168V04",
@@ -3372,7 +3372,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-17",
    "summary": "Tata AIA Smart Sampoorna Raksha Pro is a non-participating unit-linked individual life insurance savings plan with Classic and Optima options and Single Pay, Limited Pay and Regular Pay premium payment types. It has a 5-year lock-in, a 30-day free-look period, death benefit based on the highest of the stated sum assured, fund value or 105% of premiums, and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110L174V02",
@@ -3513,7 +3513,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-06-21",
    "summary": "Tata AIA Smart SIP is a non-participating, unit linked, individual life insurance savings plan with Single Pay, Limited Pay and Regular Pay options. It offers four benefit options and a 5-year lock-in period; the maturity benefit is the Fund Value including Top-Up Premium Fund Value, if any.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110L177V01",
@@ -3839,7 +3839,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-17",
    "summary": "Tata AIA Smart Sampoorna Raksha Supreme is a non-participating unit-linked individual life insurance savings plan with Classic and Optima options. It has a 5-year lock-in period, a 30-day free-look period and no policy loan.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110L180V01",
@@ -3976,7 +3976,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-19",
    "summary": "Tata AIA Health Pro is a non-participating unit-linked individual health insurance plan with accidental total and partial permanent disability benefit and life cover. It has a 5 year lock-in period, optional Cancer Care, optional Family Cover, and multiple unit-linked fund options.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110L182V03",
@@ -4506,7 +4506,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-23",
    "summary": "Tata AIA Health SIP is a non-participating, unit-linked, individual health savings insurance plan with Wealth Secure, Goal Secure, Future Secure and Family Secure base options and Plus or Pro sub-options. It has a 5-year lock-in, a 30-day free-look period, annual, half-yearly, quarterly and monthly premium modes, and no fund switching charge.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N004V05",
@@ -4787,7 +4787,7 @@
    "first_seen": "2026-12-23",
    "approved": "2001-05-16",
    "summary": "Tata AIA Life Insurance Group Term Life is a pure risk yearly renewable group term product with a 1 year renewable policy term. It pays the applicable sum assured on death during the coverage term and has no maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N120V12",
@@ -4914,7 +4914,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-15",
    "summary": "Tata AIA Life Insurance Fortune Guarantee is a non-linked, non-participating individual life insurance savings plan. It pays a maturity sum assured on survival and a death benefit equal to the higher of the basic sum assured, 105% of total premiums paid up to death, or the maturity sum assured.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N120V13",
@@ -5068,7 +5068,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Tata AIA Life Insurance Fortune Guarantee is a non-linked, non-participating individual life insurance savings plan with single, limited or regular premium payment options. It pays a maturity sum assured on survival and on death pays the highest of the basic sum assured, 105% of total premiums paid and the maturity sum assured, with a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N123V04",
@@ -5373,7 +5373,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-11-22",
    "summary": "Group Loan Protect is a non-linked, non-participating group pure risk credit life insurance plan for loan borrowers. It provides level or reducing cover for death or accelerated terminal illness, with optional critical illness, total permanent disability and accidental death benefits, and no maturity or survival benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N132V04",
@@ -5696,7 +5696,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-04-16",
    "summary": "Tata AIA Life Insurance Diamond Savings Plan is a limited premium, non-linked participating individual life insurance savings plan with Guaranteed Income and maturity and death benefits including declared bonuses. Premiums may be paid annually, half-yearly, quarterly or monthly, with a 30-day free-look period and grace periods of 15 days for monthly mode and 30 days for other modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N133V06",
@@ -5877,7 +5877,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Tata AIA Life Insurance Diamond Savings Plan is a limited premium paying, non-linked, participating individual life insurance savings plan. It pays Guaranteed Income during the policy term, maturity as the last Guaranteed Income instalment plus declared bonuses, and death benefit of Sum Assured on Death plus declared bonuses subject to at least 105% of total premiums received.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N134V04",
@@ -6523,7 +6523,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-09-15",
    "summary": "Tata AIA Life Guaranteed Return Insurance Plan is an individual, non-linked, non-participating life insurance savings plan with Endowment, Regular Income and Whole Life Income options. It provides guaranteed maturity or income benefits by option, a 30-day free-look period and surrender value after the stated premium-payment conditions are met.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N153V03",
@@ -6661,7 +6661,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-31",
    "summary": "Tata AIA Life Value Income Plan is an individual, non-linked, participating endowment assurance insurance plan. It pays a death benefit based on the highest of stated amounts and has a 30-day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N153V04",
@@ -7392,7 +7392,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-06-04",
    "summary": "Tata AIA Life Insurance Fortune Guarantee Plus is an Individual, Non-linked, Non-participating Life Insurance Savings plan with Regular Income and Regular Income with an inbuilt Critical Illness benefit options. It pays guaranteed annual income after maturity and a return of premium benefit at the end of the income period, with a 30-day free-look period and a 5-year revival period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N159V10",
@@ -7728,7 +7728,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-11-06",
    "summary": "Tata AIA Life Insurance Fortune Guarantee Pension is a non-linked, non-participating individual annuity plan with immediate and deferred life annuity options available on single-life or joint-life basis. It has a 30-day free-look period, a grace period of 15 days for monthly premiums and 30 days for other modes, and death benefits vary by option.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N161V13",
@@ -7920,7 +7920,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Tata AIA Life Insurance Fortune Guarantee Pension is a non-linked, non-participating individual annuity plan with immediate and deferred life annuity options. It has a 30-day free-look period, grace period of 30 days except 15 days for monthly premium mode, and policy loans are available under Options 2, 3 and 4 after 6 months.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N162V03",
@@ -8241,7 +8241,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-04-24",
    "summary": "Tata AIA Fortune Guarantee Supreme is an individual, non-linked, non-participating life insurance savings plan with Option 1 Immediate Income and Option 2 My Income. It has a 30-day free-look period, grace period of 15 days for monthly mode and 30 days for other modes, and policy loan up to 80% of surrender value after the policy acquires surrender value.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N165V02",
@@ -8420,7 +8420,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-09-21",
    "summary": "Tata AIA Bharat Suraksha Cover Micro Insurance Plan is an Individual, Non-Linked Non-Participating individual micro term insurance plan. It pays a lump sum death benefit during the policy term, has no maturity benefit, and has a 30 day free-look period.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N170V02",
@@ -9229,7 +9229,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-06-08",
    "summary": "Tata AIA Group Sampoorna Raksha Supreme is a non-linked, non-participating group protection-oriented life insurance plan for employer-employee and non-employer-employee groups. It pays the applicable sum assured on death during the coverage term and allows level or reducing cover with optional benefits such as critical illness, accident, hospital cash and waiver benefits.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N175V03",
@@ -9380,7 +9380,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-25",
    "summary": "Tata AIA Fortune Guarantee Retirement Ready is an individual, non-linked, non-participating pension plan with Option 1 My Pension, Option 2 Partner Pension and Option 3 Partner Pension Plus Joint Life Coverage. It provides assured benefit on death or at vesting, with a 30-day free-look period and a grace period of 15 days for monthly mode or 30 days for other recurring modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N175V04",
@@ -9567,7 +9567,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Tata AIA Fortune Guarantee Retirement Ready is an individual non-linked non-participating pension plan with My Pension, Partner Pension and Partner Pension Plus plan options. It pays an Assured Benefit on Vesting at maturity and has a 30 day free-look period, with a 15 day grace period for monthly mode and 30 days for other modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N176V09",
@@ -10542,7 +10542,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-08-05",
    "summary": "Tata AIA Health Buddy is a non-participating, non-linked individual health product with benefit options such as HospiCash, SurgiCash, critical illness, cancer care, cardiac care, terminal illness, disability and OPD. It has a 30-day free-look period and a premium grace period of 15 days for monthly mode and 30 days for other modes.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N189V01",
@@ -10704,7 +10704,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Tata AIA Life Insurance Group Critical Illness is a non-linked, non-participating group pure risk health insurance plan with CI 4, CI 11 and CI 35 options. It pays 100% of the Sum Assured on diagnosis of a covered critical illness after a 90-day waiting period and 30-day survival period, and has no death or maturity benefit.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N206V03",
@@ -10834,7 +10834,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-04-24",
    "summary": "Tata AIA Fortune Guarantee Secure is an individual, non-linked, non-participating life insurance savings plan with Regular Income, Regular Income ROP, Regular Income Plus and Early Income Plus options. The death benefit is the highest of the stated premium multiple, 105% of total premiums paid, or sum assured on death, and the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N206V04",
@@ -10977,7 +10977,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-03",
    "summary": "Tata AIA Fortune Guarantee Secure is an individual non-linked, non-participating life insurance savings plan with four benefit options. The death benefit is the highest of the stated premium multiple, 105% of total premiums paid, or Sum Assured on Death, and the free-look period is 30 days.",
-   "checked": "2026-12-23"
+   "checked": "2026-12-31"
   },
   {
    "uin": "110N207V02",
