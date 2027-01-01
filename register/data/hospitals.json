@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "insurers": {
   "acko-general-insurance": {
    "name": "Acko General Insurance",
@@ -98,7 +98,7 @@
    "full": "Kiwi General Insurance Limited",
    "website": "https://www.kiwiinsurance.com/",
    "list": null,
-   "why": "the site answered 403"
+   "why": "no hospital list linked from the home page"
   },
   "kshema-general-insurance": {
    "name": "Kshema General Insurance",
@@ -170,7 +170,7 @@
    "full": "The Oriental Insurance Company Limited",
    "website": "https://www.orientalinsurance.org.in/",
    "list": null,
-   "why": "the site did not answer"
+   "why": "no hospital list linked from the home page"
   },
   "prudential-hcl-health-insurance": {
    "name": "Prudential HCL Health Insurance",

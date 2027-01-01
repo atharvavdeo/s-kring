@@ -1,0 +1,932 @@
+{
+ "date": "2027-01-01",
+ "new": [],
+ "gone": [],
+ "back": [],
+ "changed": [
+  {
+   "uin": "UIIHLIP26046V072526",
+   "name": "Family Medicare Policy",
+   "insurer": "united-india-insurance",
+   "what": [
+    {
+     "what": "policy_term",
+     "from": "1 year, renewable annually",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, doctor's certificate, bills with break-up and receipts, discharge summary, cash memos, doctors' receipts, implant bills and stickers, any other document asked for",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "15 days from the last necessary document (45 days if investigated)",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "PED 36 months, listed conditions 24/36 months, illness in the first 30 days, diagnostic-only admissions, rest cure, obesity surgery outside the conditions, gender change, cosmetic surgery, professional hazardous sports, substance abuse, infertility, maternity, domiciliary hospitalisation, OPD, sleep disorders, external congenital defects, self-inflicted injury",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "UIIC customer care (1800 425 333 33, customercare@uiic.co.in) or branch grievance cell, then the grievance officer, then the Insurance Ombudsman",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "36 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "24 months (36 months for Table B conditions)",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Table A, 24 months: arthritis, piles and fistula, ENT disorders, disc disorders, prostate, skin disorders, cataract, calculus, acid peptic diseases, uterine conditions, gout, varicose veins, hernia, PCOD, hydrocele, internal congenital anomaly, benign tumours; Table B, 36 months: joint replacement, osteoarthritis and osteoporosis, ARMD, named mental illnesses, neurodegenerative disorders",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "60 months",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Yes, with accrued continuity benefits in waiting periods",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No claim-based loading at renewal",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Standard exclusions Excl04 to Excl18 plus war, nuclear/chemical/biological attack, domiciliary hospitalisation, OPD, non-medical items, sleep disorders, life support in a vegetative state, external congenital defects, hearing aids, dental, self-inflicted injury, spectacles, stem cell and growth hormone therapy, RFQMR/EECP and similar, vaccinations",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "30 days (15 days for monthly payment)",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "Adults 18 to 60 years; children 91 days to 17 years",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Maternity Expenses and New Born Baby Cover; Daily Cash Allowance on Hospitalisation",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Not covered during the grace period, except for instalment payers",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "1% of Sum Insured per day (SI Rs. 5 Lakhs and above: 1% or single AC room, whichever is higher)",
+     "to": null
+    },
+    {
+     "what": "room_category",
+     "from": "Single occupancy standard AC room (SI Rs. 5 Lakhs and above); rupee limit below that",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "2% of Sum Insured per day (actuals for SI Rs. 5 Lakhs and above)",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, associated medical expenses reduced in proportion",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "None",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "Only on the optional Daily Cash Allowance (first 24 hours' allowance)",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Cataract 10% of SI up to Rs. 50,000 per eye; named mental illnesses 25% of SI up to Rs. 3,00,000; pre and post hospitalisation 10% of SI combined",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "60 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "All day care treatments covered",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Excluded; home care for epidemics/pandemics up to 10% of SI or Rs. 30,000",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered (listed procedures, no separate cap printed)",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Yes, donor's harvesting hospitalisation; plus 10% of SI lump sum if the insured donates",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Road: 0.5% of SI up to Rs. 2,500 per event; 1% of SI up to Rs. 5,000 per policy period",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "100% of Sum Insured, once a year, unrelated illness only",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Not covered (non-medical items list), unless specifically covered",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Optional: after 24 months, 10% of SI up to Rs. 40,000 (normal) / Rs. 60,000 (caesarean)",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Optional: day one to 90 days, up to 10% of SI",
+     "to": null
+    },
+    {
+     "what": "mental_illness",
+     "from": "Covered; named illnesses up to 25% of SI, max Rs. 3,00,000, after 36 months",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "Every 3 claim-free years: 1% of average SI, max Rs. 5,000 per person / Rs. 10,000 floater",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "Not covered",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Yes, at network/PPN hospitals via the TPA",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "TPA processes claims; insurer settles or rejects",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes",
+     "to": null
+    }
+   ]
+  },
+  {
+   "uin": "UIIHLIP24090V052324",
+   "name": "Revised Family Medicare Policy (New policies issued after 1st April 2024)",
+   "insurer": "united-india-insurance",
+   "what": [
+    {
+     "what": "policy_term",
+     "from": "One Year. Renewable annually.",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Emergency: within 24 hours or before discharge, whichever is earlier; planned: at least 48 hours before admission",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, medical practitioner/surgeon certificate, medical history, bills and receipts, discharge summary, diagnostic/hospital/chemist cash memos, doctors/surgeons/anesthetists receipts, implant bills/receipts/stickers, and any other document required by company/TPA",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "30 days from last necessary document; 45 days if investigation is needed",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "PED, specified disease/procedure waiting, 30-day waiting, investigation and evaluation, rest cure, change of gender, cosmetic/plastic surgery, hazardous sports, alcoholism/drug abuse, domiciliary hospitalisation, OPD, self-inflicted injury or attempted suicide",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "UIIC website/toll-free/e-mail/courier or branch grievance cell, then grievance officer at customercare@uiic.co.in",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "48 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "24 months and 48 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Table A two-year conditions and Table B four-year conditions as listed in the policy",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "eight continuous years",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Porting allowed; apply at least 45 days before and not earlier than 60 days from renewal date",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, ordinarily life-long renewable",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading on renewals based on individual claims experience",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Excl04 to Excl18 plus specific permanent exclusions including domiciliary hospitalisation, OPD and intentional self-inflicted injury or attempted suicide",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India only",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "15 days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "Adults: 18 years to 65 years; Dependent Children: 91 days to 17 years",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Maternity Expenses and New Born Baby Cover; Daily Cash Allowance on Hospitalisation",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Coverage is not available during the grace period",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "Rs. 5 Lacs: 1% of Sum Insured per day; Rs. 5 Lacs and above: 1% of Sum Insured or Single Occupancy Standard AC Room Charges, whichever is higher",
+     "to": null
+    },
+    {
+     "what": "room_category",
+     "from": "Rs. 5 Lacs and above: Single Occupancy Standard AC Room Charges, if higher than 1% of Sum Insured",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "Rs. 5 Lacs: 2% of Sum Insured per day; Rs. 5 Lacs and above: Actuals",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, associated medical expenses are reduced in the same proportion if room rate exceeds the limit",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "10% co-payment for persons with age of entry above 60 years",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "Optional Daily Cash Allowance: deductible equal to first 24 hours Daily Cash Allowance on each hospitalisation",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Cataract: 10% of Sum Insured up to Rs. 50,000 per eye; named mental illnesses: 25% of Sum Insured up to Rs. 3,00,000 per policy period",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "60 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "All Day Care treatments covered",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Not covered",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "CIS: Ayurvedic/Homeopathic/Unani in registered AYUSH Hospital up to Rs. 10,000 / Rs. 15,000 / Rs. 25,000 by sum insured",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered; listed modern treatments include robotic surgeries, oral chemotherapy, immunotherapy, deep brain stimulation and others",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Covered for donor in-patient hospitalisation expenses for harvesting the donated organ",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Road ambulance: 0.5% of Sum Insured up to Rs. 2,500 per event and 1% up to Rs. 5,000 per policy period",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "100% restoration, once per policy period, for unrelated illness; available for SI from Rs. 3 lakhs and above",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Non-medical items are not payable unless specifically covered; sterilized gloves payable, unsterilized gloves not payable",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Optional: after 24 months, 10% of SI up to Rs. 40,000 normal / Rs. 60,000 caesarean, SI above Rs. 3 Lacs",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Optional: newborn covered from day one up to 90 days, inpatient only, up to 10% of SI",
+     "to": null
+    },
+    {
+     "what": "mental_illness",
+     "from": "Covered for listed mental illnesses up to 25% of SI, maximum Rs. 3,00,000 per policy period",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "Every three claim-free years: up to 1% of average SI, max Rs. 5,000 per person / Rs. 10,000 per floater policy period",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "OPD treatment excluded",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Available in network hospitals, subject to TPA pre-authorisation",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "TPA for preauthorisation/processing if opted; settlement/rejection not by TPA",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, Family Floater basis available",
+     "to": null
+    }
+   ]
+  },
+  {
+   "uin": "ZUNHLIP26041V032526",
+   "name": "Zuno HealthPlus",
+   "insurer": "zuno-general-insurance",
+   "what": [
+    {
+     "what": "policy_term",
+     "from": "1, 2 or 3 years",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Planned: at least 72 hours before; emergency: within 24 hours of hospitalisation or before discharge, whichever is earlier",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, policy or ID copy, discharge summary, itemised hospital bill and receipts, prescriptions, investigation reports, surgeon's certificate, medicine and implant bills, FIR or MLC for accidents",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "15 days from submission of the claim (reimbursement); cashless: 1 hour for pre-authorisation, 3 hours for the final bill",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "Waiting periods (Excl01 to Excl03), standard exclusions such as Excl04, Excl06, Excl08, Excl09, Excl12, Excl16 to Excl18, self-inflicted injury, OPD unless opted, war, treatment outside the territory unless opted",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "Customer service (1800-12000, support@hizuno.com), then the Grievance Cell (grievance@hizuno.com), then the Grievance Redressal Officer (grievanceofficer@hizuno.com); grievances addressed within 14 days",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days (accidents covered)",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "36 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "90 days for diabetes, hypertension and cardiac disorders; 24 months for the main list (cataract, hernia, joint replacement and others)",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Joint and spine disorders, benign ENT disorders, prostate, cataract, piles and fistula, hernia, hysterectomy, tumours and cysts, stones, fibroids, varicose veins (24 months); diabetes, hypertension, cardiac disorders (90 days)",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "Five continuous years",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Yes, apply 30 to 60 days before renewal; waiting-period credit is kept",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, no upper age limit and no cover ceasing age",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading on renewal for claims",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Standard exclusions Excl04 to Excl18, and named diseases permanently excluded when pre-existing or disclosed at first proposal",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India; worldwide with the optional Worldwide cover",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "30 days from receipt of the policy",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "30 days; 15 days for monthly instalments",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "91 days to no upper limit (proposer 18 years)",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Hospital cash, restoration and recharge, ambulance, organ donor, worldwide cover, maternity and newborn, OPD, personal accident, critical illness, room rent capping, voluntary co-pay and deductible, and others",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Conflicting: cover in the grace period for instalment premiums is both granted and denied",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "No limit unless the optional Room rent capping is chosen (1% to 5% of sum insured per day)",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "No limit unless the optional Room rent capping is chosen (1% to 10% of sum insured per day)",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, only if the optional Room rent capping is chosen",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "None in your own zone; 10% or 20% when treated in a higher zone; optional 10%, 20% or 30%",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "None unless opted",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "None",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "30 days (default)",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "60 days (default)",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "All day care treatments, up to the sum insured",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Yes, up to the sum insured",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "Covered up to the sum insured",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered up to the sum insured",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Optional cover: 25%, 50%, 75% or 100% of sum insured",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Optional cover: Rs. 2,500 to Rs. 1,00,000 per event",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "Optional: 100% once a year, unrelated illnesses only",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Covered as in-patient expenses; List I items excluded",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Optional cover: 12 months waiting, up to 2 deliveries",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Optional cover: day one to 90 days",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "Optional cover only: 5 to 20 consultations a year, plus optional dental",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Yes, at network hospitals after pre-authorisation",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "The Company (claim forms mention Company / TPA)",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes",
+     "to": null
+    }
+   ]
+  },
+  {
+   "uin": "ZUKHLIP25038V012425",
+   "name": "Health 360",
+   "insurer": "zurich-kotak-general-insurance",
+   "what": [
+    {
+     "what": "plan_variants",
+     "from": "Silver, Gold, Platinum, Diamond",
+     "to": null
+    },
+    {
+     "what": "policy_term",
+     "from": "1/2/3 years",
+     "to": null
+    },
+    {
+     "what": "claim_intimation",
+     "from": "Planned cashless: at least 48 hours before; emergency cashless: within 24 hours; reimbursement: within 30 days of discharge",
+     "to": null
+    },
+    {
+     "what": "claim_documents",
+     "from": "Claim form, discharge summary, consultation papers, original bills and receipts, chemist bills, investigation reports, indoor papers, implant sticker, ambulance invoice, FIR/MLC, post mortem report and KYC documents",
+     "to": null
+    },
+    {
+     "what": "claim_settlement_time",
+     "from": "Within 15 days from receipt of claim with claim form and necessary documents",
+     "to": null
+    },
+    {
+     "what": "exclusions_main",
+     "from": "Waiting-period exclusions plus permanent exclusions including investigation/evaluation, rest cure, obesity/weight control, change of gender, cosmetic surgery, hazardous sports, breach of law, excluded providers, alcohol/drug abuse, sterility/infertility and treatment outside India unless opted",
+     "to": null
+    },
+    {
+     "what": "grievance",
+     "from": "Company website/toll-free/email/courier/branch first; then grievanceofficer@zurichkotak.com",
+     "to": null
+    },
+    {
+     "what": "initial_waiting",
+     "from": "30 days",
+     "to": null
+    },
+    {
+     "what": "ped_waiting",
+     "from": "36 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting",
+     "from": "24 months",
+     "to": null
+    },
+    {
+     "what": "specific_waiting_list",
+     "from": "Arthritis/joint and spinal disorders, benign ENT, nasal septum/sinusitis, BPH, cataract, D&C, fissure/fistula/piles/ulcers, genito-urinary surgery, hernia/hydrocele, hysterectomy, tumours/cysts/polyps, stones/lithotripsy, myomectomy, varicose veins/ulcers and Parkinson's/Alzheimer's/dementia",
+     "to": null
+    },
+    {
+     "what": "moratorium",
+     "from": "sixty continuous months",
+     "to": null
+    },
+    {
+     "what": "portability",
+     "from": "Allowed; apply at least 30 days before and not earlier than 60 days from renewal, with waiting-period continuity benefits",
+     "to": null
+    },
+    {
+     "what": "lifelong_renewal",
+     "from": "Yes, life-long renewal",
+     "to": null
+    },
+    {
+     "what": "claim_loading",
+     "from": "No loading on renewals based on individual claims experience",
+     "to": null
+    },
+    {
+     "what": "permanent_exclusions",
+     "from": "Excl04 to Excl18 and product exclusions such as routine check-ups, external devices, personal comfort items, dental treatment, non-AYUSH non-allopathic treatment, circumcision, vaccination, self-injury, external congenital anomaly, sleep disorder, outside-India treatment unless opted and OPD treatment",
+     "to": null
+    },
+    {
+     "what": "territory",
+     "from": "India, unless Global Cover or another specific provision applies",
+     "to": null
+    },
+    {
+     "what": "free_look",
+     "from": "thirty days",
+     "to": null
+    },
+    {
+     "what": "grace_period",
+     "from": "atleast 30 days for renewal",
+     "to": null
+    },
+    {
+     "what": "eligibility_entry_age",
+     "from": "Minimum: 91 Days for Child and 18 years for Adult; maximum: No Age Limit",
+     "to": null
+    },
+    {
+     "what": "optional_covers",
+     "from": "Global Cover, Cumulative Bonus Booster, Double Cover, Cash Bag, Step Up Benefit, One Plus Benefit, Convalescence Benefit, Home Nursing Benefit, Hospital Daily Cash, Daily Cash for Accompanying an Insured Child, Compassionate Visit, Essential Equipment Cover, Maternity Benefit, Critical Illness Cover, Personal Accident Cover, waiting-period modifications, Smart Select, Cap on Room Rent, Room Category Modification, Deductible and Voluntary Co-pay",
+     "to": null
+    },
+    {
+     "what": "grace_cover",
+     "from": "Renewal grace: no coverage; instalment grace: coverage available",
+     "to": null
+    },
+    {
+     "what": "room_rent",
+     "from": "No limit, or as opted/specified; optional Silver 5 lacs cap",
+     "to": null
+    },
+    {
+     "what": "room_category",
+     "from": "No limit/as opted; optional Shared Room or Single Private AC Room",
+     "to": null
+    },
+    {
+     "what": "icu_limit",
+     "from": "Up to Sum Insured opted or as specified in the Policy Schedule",
+     "to": null
+    },
+    {
+     "what": "proportionate_deduction",
+     "from": "Yes, for Associated Medical Expenses when room rent is above the eligible room rent; not for ICU Charges",
+     "to": null
+    },
+    {
+     "what": "copay",
+     "from": "Zone co-pay: 10% or 20% for higher-zone treatment; optional Smart Select 20%; optional voluntary co-pay as specified",
+     "to": null
+    },
+    {
+     "what": "deductible",
+     "from": "None unless opted; aggregate deductible per policy year",
+     "to": null
+    },
+    {
+     "what": "disease_sublimits",
+     "from": "Modern Treatment and Bariatric surgery have plan-specific caps",
+     "to": null
+    },
+    {
+     "what": "pre_hospitalisation",
+     "from": "60 days",
+     "to": null
+    },
+    {
+     "what": "post_hospitalisation",
+     "from": "90 days",
+     "to": null
+    },
+    {
+     "what": "day_care",
+     "from": "All Day-care Surgeries & Procedures; OPD not covered under this benefit",
+     "to": null
+    },
+    {
+     "what": "domiciliary",
+     "from": "Covered up to Sum Insured/Covered, if home treatment would otherwise require hospitalisation and lasts at least 3 consecutive days",
+     "to": null
+    },
+    {
+     "what": "ayush",
+     "from": "Covered up to Sum Insured/Covered for AYUSH inpatient or day care treatment",
+     "to": null
+    },
+    {
+     "what": "modern_treatments",
+     "from": "Covered for listed advanced technology methods; caps vary from 50% of SI up to 5 lacs to up to 50 lacs",
+     "to": null
+    },
+    {
+     "what": "organ_donor",
+     "from": "Covered for donor inpatient hospitalisation expenses for organ harvesting",
+     "to": null
+    },
+    {
+     "what": "ambulance",
+     "from": "Road: up to INR 20000 per event / up to Sum Insured / Covered; Air: up to 2.5 lac, 5 lac or 10 lac",
+     "to": null
+    },
+    {
+     "what": "restoration",
+     "from": "Restoration up to the Base Sum Insured unlimited times in a Policy Year; not first claim; not Any one Illness",
+     "to": null
+    },
+    {
+     "what": "consumables",
+     "from": "Covered for listed Non-Medical items, within Base Sum Insured and Cumulative Bonus",
+     "to": null
+    },
+    {
+     "what": "maternity",
+     "from": "Not covered unless optional Maternity Benefit is opted; optional cover after 24 months",
+     "to": null
+    },
+    {
+     "what": "newborn",
+     "from": "Optional; newborn hospitalisation within Maternity Sum Insured after accepted maternity claim",
+     "to": null
+    },
+    {
+     "what": "health_checkup",
+     "from": "Annual health check-up once during a Policy Year per Insured Person",
+     "to": null
+    },
+    {
+     "what": "opd",
+     "from": "OPD treatment excluded; e-consultations and discounted OPD access available",
+     "to": null
+    },
+    {
+     "what": "cashless",
+     "from": "Available at Network Provider of the Company",
+     "to": null
+    },
+    {
+     "what": "claims_handled_by",
+     "from": "Insurer or TPA; Family Health Plan (TPA) Ltd named for claim documents",
+     "to": null
+    },
+    {
+     "what": "family_floater",
+     "from": "Yes, Individual/ Family Floater",
+     "to": null
+    }
+   ]
+  }
+ ],
+ "failed": []
+}
