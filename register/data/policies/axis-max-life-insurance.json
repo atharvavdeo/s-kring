@@ -3107,7 +3107,7 @@
    "first_seen": "2026-12-23",
    "approved": "2014-02-18",
    "summary": "Axis Max Life Shiksha Plus Super is a unit linked non-participating individual life insurance plan for a parent who has a child aged 0 days to 18 years, with a 10 year term (5 Pay) or a 15 to 25 year term (Regular Pay). On the parent's death it pays a lump sum, a Family Income Benefit of 10% of Sum Assured each policy anniversary, and funds the remaining premiums so the Fund Value is paid at maturity.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104L087V02",
@@ -4302,7 +4302,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-02-17",
    "summary": "Axis Max Life Smart Term with Additional Returns ULIP is a unit linked non-participating individual life plan with a Life Secure Variant (death benefit is the highest of Sum Assured, 105% of premiums paid or Fund Value) and a 3D Life Secure Variant (lump sum, monthly income of 20% of annual premium for 10 years and funding of 1, 2 or 3 times future premiums). It offers 31 funds, a 5-year lock-in, entry ages 18 to 60, Guaranteed Loyalty Additions, Guaranteed Wealth Boosters and return of mortality, allocation and administration charges.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104L131V03",
@@ -5175,7 +5175,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-07-15",
    "summary": "Axis Max Life Guaranteed Lifetime Income Plan is a non-linked non-participating individual annuity plan that pays a guaranteed income for life on a single or joint life, starting immediately or after a deferment of 1 to 10 years. It is bought by single premium or, for deferred options, limited pay of 5 to 10 years; options with a death benefit return the premium (at least 105% of premiums for deferred options).",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N088V04",
@@ -5628,7 +5628,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-10-01",
    "summary": "",
-   "checked": "2026-12-23"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N111V03",
@@ -5959,7 +5959,7 @@
    "first_seen": "2026-12-23",
    "approved": "2018-08-06",
    "summary": "Axis Max Life Savings Advantage Plan is a non-linked participating individual savings plan with Single, Limited and Regular Pay variants. It adds Guaranteed Additions of 5.5% of the Guaranteed Sum Assured on Maturity for the first 5 years and pays 110% of that sum on maturity plus bonuses.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N112V04",
@@ -5973,7 +5973,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-05-24",
    "summary": "",
-   "checked": "2026-12-23"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N114V03",
@@ -6336,7 +6336,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-03-05",
    "summary": "Axis Max Life Smart Wealth Plan is a non-linked non-participating individual savings plan with four variants (Lumpsum, Short Term Income, Long Term Income, Whole Life Income); these facts cover the Lumpsum variant. It pays a guaranteed death benefit equal to the highest of 11 times the Annualised Premium, 105% of premiums paid or premiums accumulated at 8% a year, and on maturity the Guaranteed Sum Assured on Maturity plus Guaranteed Additions.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N117V02",
@@ -6527,7 +6527,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-09",
    "summary": "Axis Max Life Saral Jeevan Bima is a non-linked non-participating pure risk term plan that pays a lump sum on death, with sum assured of Rs 5 lakhs to Rs 25 lakhs, entry ages 18 to 65 and cover to age 70. Only accidental death is covered in the first 45 days (other deaths return 100% of premiums paid), and there is no maturity benefit, surrender value, loan or rider.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N118V11",
@@ -6891,7 +6891,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-02-26",
    "summary": "Axis Max Life Smart Secure Plus Plan is a non-linked non-participating individual pure risk term plan with level or increasing cover, a minimum base Sum Assured of Rs. 20,00,000 and cover up to age 85. It accelerates up to Rs. 1 Crore on terminal illness and offers optional Return of Premium, Accidental Death, Joint Life, Premium Break and Sum Assured top-up options.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N119V04",
@@ -7079,7 +7079,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-09-09",
    "summary": "Axis Max Life Saral Pension is a non-linked, non-participating single premium immediate annuity for entry ages 40 to 80, paying a lifelong annuity on a single life or on two spouses (joint life), with 100% of the Purchase Price returned on the death of the annuitant or the last survivor. Surrender is allowed after six months only on diagnosis of a listed critical illness and pays 95% of the Purchase Price, and loans are available after six months.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N120V03",
@@ -7235,161 +7235,161 @@
     "plan_variants": {
      "label": "Plans and variants",
      "say": "Early Income; Early Income with Guaranteed Money Back; Deferred Income",
-     "quote": "One of the following Survival Benefit options may be chosen by You: ... i) “Early Income Option” as specifed in Clause 1.2.1 of Part C ... ii) “Early Income with Guaranteed Money Back Option” as specifed in Clause 1.2.2 of Part C ... iii) “Deferred Income Option” as specifed in Clause 1.2.3 of Part ...",
+     "quote": "One of the following Survival Benefit options may be chosen by You: ... i) “Early Income Option” as specifed in Clause 1.2.1 of Part C ... ii) “Early Income with Guaranteed Money Back Option” as ...",
      "clause": "47, p. 7; 1, p. 1; p. 2",
      "note": "Each option can be taken with or without the optional Policy Continuance Benefit."
     },
     "policy_term": {
      "label": "Policy term",
      "say": "Maturity age (60, 65, 70, 75, 85 or 100) minus age at entry",
-     "quote": "Policy Term is defined as (Chosen Maturity Age minus Age at Entry) of the Life Insured. ... The Age of the Life Insured on the Maturity Date cannot exceed 60 (sixty) years, 65 (sixty-five) years, 70 (seventy) years, 75 (seventy-five) years, 85 (eighty-five) years or 100 (one hundred) years, as may ...",
+     "quote": "Policy Term is defined as (Chosen Maturity Age minus Age at Entry) of the Life Insured. ... The Age of the Life Insured on the Maturity Date cannot exceed 60 (sixty) years, 65 (sixty-five) years, 70 ...",
      "clause": "p. 4; 1.4, p. 15; 27, p. 7",
-     "note": "Maturity age 100 is not available with Policy Continuance Benefit. The policy wording says the term is as specified in ..."
+     "note": "Maturity age 100 is not available with Policy Continuance Benefit. The policy wording says the term ..."
     },
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "At the earliest possible time, with the necessary documents",
-     "quote": "The Claimant is required to intimate Us along with necessary documents as mentioned above, regarding a claim under the Policy, at the earliest possible time either in person or through online mode or Our distribution channel or authorized call centre.",
+     "quote": "The Claimant is required to intimate Us along with necessary documents as mentioned above, regarding a claim under the Policy, at the earliest possible time either in person or through online mode or ...",
      "clause": "3.5, p. 16",
      "note": "No fixed number of days is given."
     },
     "claim_documents": {
      "label": "Claim documents",
      "say": "Death claim: claim form A, original policy, death certificate, medical records, police and post mortem reports for unnatural death, claimant ID and bank proof, and others; maturity: NEFT form, cancelled cheque, ID proof",
-     "quote": "a) claimant’s statement in the prescribed form (death claim application form -form A); ... b) original Policy document; ... c) A copy of police complaint/ first information report (in the case of death by accident or unnatural death or suicidal death of the Life Insured); ... d) All medical/ ...",
+     "quote": "a) claimant’s statement in the prescribed form (death claim application form -form A); ... b) original Policy document; ... c) A copy of police complaint/ first information report (in the case of ...",
      "clause": "3.1.1, p. 15; 3.1.2, p. 16",
-     "note": "The death claim list also asks for CGHS/medical booklet details for defence and central government staff, foreign-death ..."
+     "note": "The death claim list also asks for CGHS/medical booklet details for defence and central government ..."
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "Suicide within 12 months of risk start or revival (only surrender value or premiums paid returned)",
-     "quote": "if the Life Insured commits suicide, within 12 (Twelve) months from the Date of Commencement of Risk or from the date of Revival of this Policy, as applicable, all risks and benefits under this Policy shall cease and the Policy shall terminate immediately and We shall only pay the following to the ...",
+     "quote": "if the Life Insured commits suicide, within 12 (Twelve) months from the Date of Commencement of Risk or from the date of Revival of this Policy, as applicable, all risks and benefits under this ...",
      "clause": "6, p. 16; 6.1, p. 16; 7, p. 16; p. 2",
-     "note": "Suicide is the only exclusion printed in the policy and the CIS. The policy states there are no restrictions on travel ..."
+     "note": "Suicide is the only exclusion printed in the policy and the CIS. The policy states there are no ..."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Agent or customer helpdesk (1860 120 5577) first; then the Grievance Redressal Officer if no reply within 14 days; then IRDAI or the Insurance Ombudsman",
-     "quote": "All consumer grievances and/or queries may be first addressed to Your agent or Our customer helpdesk as mentioned below: ... Helpline No. – 1860 120 5577, Email: service.helpdesk@axismaxlife.com, or ... b) To any office of Axis Max Life Insurance Limited. ... If Our response is not satisfactory or ...",
+     "quote": "All consumer grievances and/or queries may be first addressed to Your agent or Our customer helpdesk as mentioned below: ... Helpline No. – 1860 120 5577, Email: service.helpdesk@axismaxlife.com, or ...",
      "clause": "1.1, p. 18; 1.2, p. 18; 1.2.1, p. 18; 1.2.2, p. 18; 1.3, p. "
     },
     "sum_assured": {
      "label": "Sum assured",
      "say": "Sum Assured on Maturity from Rs. 500,000, no maximum; Sum Assured on Death is the higher of 11 times the Annualised Premium or 105% of premiums paid",
-     "quote": "Sum assured | All Options with/ without Policy Continuance Benefit | Rs. 500,000 | No Limit, subject to board approved ... No limit, subject to board approved underwriting policy ... will be higher of the following: ... a) 11 (Eleven) times the sum of Annualised Premium plus Underwriting Extra ...",
+     "quote": "Sum assured | All Options with/ without Policy Continuance Benefit | Rs. 500,000 | No Limit, subject to board approved ... No limit, subject to board approved underwriting policy ... will be higher ...",
      "clause": "p. 4; p. 3; 43, p. 7",
-     "note": "Minimum and maximum Sum Assured on Maturity are from the prospectus (and sales brochure); the policy wording only ..."
+     "note": "Minimum and maximum Sum Assured on Maturity are from the prospectus (and sales brochure); the ..."
     },
     "death_benefit": {
      "label": "Death benefit",
      "say": "Sum Assured on Death plus Terminal Bonus, if any (higher of 11 times Annualised Premium or 105% of premiums paid)",
-     "quote": "upon death of the Life Insured, during the Policy Term, We will pay Sum Assured on Death and Terminal Bonus, if any (“Death Benefit”) to the Claimant. ... will be higher of the following: ... a) 11 (Eleven) times the sum of Annualised Premium plus Underwriting Extra Premium, if any; or ... b) 105% ...",
+     "quote": "upon death of the Life Insured, during the Policy Term, We will pay Sum Assured on Death and Terminal Bonus, if any (“Death Benefit”) to the Claimant. ... will be higher of the following: ... a) 11 ...",
      "clause": "1.1.1, p. 8; 43, p. 7; 1.1.2, p. 8; 1.1.3(a), p. 8; 2.1, p. ",
-     "note": "With the optional Policy Continuance Benefit: Sum Assured on Death is paid at once and future survival and maturity ..."
+     "note": "With the optional Policy Continuance Benefit: Sum Assured on Death is paid at once and future ..."
     },
     "maturity_benefit": {
      "label": "Maturity benefit",
      "say": "Sum Assured on Maturity + Terminal Bonus, if any + accrued survival benefits, as a lump sum",
-     "quote": "on survival of the Life Insured on the Maturity Date, if the insurance cover under this Policy is in force and the Policy is not under Reduced Paid Up Mode, We will pay the sum total of the following in lumpsum to the Claimant: ... a) Sum Assured on Maturity; ... b) Terminal Bonus, if any; and ... ...",
+     "quote": "on survival of the Life Insured on the Maturity Date, if the insurance cover under this Policy is in force and the Policy is not under Reduced Paid Up Mode, We will pay the sum total of the following ...",
      "clause": "1.3, p. 8; 2.2, p. 9",
-     "note": "A Reduced Paid Up policy pays the Reduced Paid Up Sum Assured on Maturity, plus accrued survival benefits if the ..."
+     "note": "A Reduced Paid Up policy pays the Reduced Paid Up Sum Assured on Maturity, plus accrued survival ..."
     },
     "premium_paying_term": {
      "label": "Premium paying term",
      "say": "6, 8, 10 or 12 years (Deferred Income: 8, 10, 12 or 15 years)",
-     "quote": "Early Income | 6, 8, 10 and 12 years ... Early Income with Guaranteed Money | 6, 8, 10 and 12 years ... Deferred Income | 8, 10, 12 and 15 years ... * Premium Payment Term of 6 years, shall not be available if You have chosen Deferred Income Option. # Premium Payment Term of 15 years, shall be ...",
+     "quote": "Early Income | 6, 8, 10 and 12 years ... Early Income with Guaranteed Money | 6, 8, 10 and 12 years ... Deferred Income | 8, 10, 12 and 15 years ... * Premium Payment Term of 6 years, shall not be ...",
      "clause": "p. 4; 1.3, p. 15"
     },
     "maturity_age": {
      "label": "Maximum maturity age",
      "say": "100 years (85 years with Policy Continuance Benefit)",
-     "quote": "The Age of the Life Insured on the Maturity Date cannot exceed 60 (sixty) years, 65 (sixty-five) years, 70 (seventy) years, 75 (seventy-five) years, 85 (eighty-five) years or 100 (one hundred) years, as may be chosen by You in the Proposal Form. However, in Policies with Age at maturity as 100 ...",
+     "quote": "The Age of the Life Insured on the Maturity Date cannot exceed 60 (sixty) years, 65 (sixty-five) years, 70 (seventy) years, 75 (seventy-five) years, 85 (eighty-five) years or 100 (one hundred) years, ...",
      "clause": "1.4, p. 15; p. 4",
-     "note": "Maturity ages 60, 65 and 70 are available only with Early Income and Deferred Income (not with Early Income with ..."
+     "note": "Maturity ages 60, 65 and 70 are available only with Early Income and Deferred Income (not with ..."
     },
     "suicide_clause": {
      "label": "Suicide clause",
      "say": "Within 12 months of start or revival: higher of Surrender Value or premiums paid; premiums paid if no surrender value",
-     "quote": "if the Life Insured commits suicide, within 12 (Twelve) months from the Date of Commencement of Risk or from the date of Revival of this Policy, as applicable, all risks and benefits under this Policy shall cease and the Policy shall terminate immediately and We shall only pay the following to the ...",
+     "quote": "if the Life Insured commits suicide, within 12 (Twelve) months from the Date of Commencement of Risk or from the date of Revival of this Policy, as applicable, all risks and benefits under this ...",
      "clause": "6, p. 16; 6.1, p. 16; 6.2, p. 16; 6.4, p. 10",
      "note": "Refunds on suicide are net of any survival benefit paid."
     },
     "surrender": {
      "label": "Surrender value",
      "say": "After the first Policy Year: higher of Guaranteed Surrender Value (30.00% to 90.00% of premiums paid less survival benefits) and Special Surrender Value",
-     "quote": "The Surrender Value will be equal to the higher of Guaranteed Surrender Value or Special Surrender Value. ... This Policy shall acquire a Guaranteed Surrender Value provided all the due Premiums for the first 2 (Two) Policy Year have been received in full ... a) Guaranteed Surrender Value factors ...",
+     "quote": "The Surrender Value will be equal to the higher of Guaranteed Surrender Value or Special Surrender Value. ... This Policy shall acquire a Guaranteed Surrender Value provided all the due Premiums for ...",
      "clause": "1.3, p. 11; 1.6.1, p. 11; 1.6.2, p. 11; p. 11; 1.7.3, p. 11;",
-     "note": "Accrued survival benefits not yet paid are added. Special Surrender Value factors may be revised by the insurer. The ..."
+     "note": "Accrued survival benefits not yet paid are added. Special Surrender Value factors may be revised by ..."
     },
     "paid_up": {
      "label": "Paid-up value",
      "say": "Reduced Paid Up after surrender value is acquired: sums assured cut in proportion to premiums paid; death benefit at least 105% of premiums paid",
-     "quote": "If this Policy has acquired a Surrender Value, then, in the event of non-payment of the due Premiums by You to Us, on the expiry of Grace Period, this Policy will not lapse and will continue with reduced paid-up benefits ... “Reduced Paid Up Sum Assured on Death” means an amount equal to the Sum ...",
+     "quote": "If this Policy has acquired a Surrender Value, then, in the event of non-payment of the due Premiums by You to Us, on the expiry of Grace Period, this Policy will not lapse and will continue with ...",
      "clause": "2, p. 9; 33, p. 7; 35, p. 7; 2.1, p. 9; 2.3, p. 9; 2.5, p. 9",
-     "note": "Policy Continuance Benefit does not apply in Reduced Paid Up Mode. If the reduced paid up sum assured is below Rs. ..."
+     "note": "Policy Continuance Benefit does not apply in Reduced Paid Up Mode. If the reduced paid up sum ..."
     },
     "revival": {
      "label": "Revival period",
      "say": "5 years from the due date of the first unpaid premium",
-     "quote": "“Revival Period” means a period of 5 (Five) consecutive years from the due date of the first unpaid Premium; ... A Lapsed Policy or a Policy under Reduced Paid Up Mode can be revived as per the Underwriting Policy, within the Revival Period: ... if You produce an evidence of insurability (in form ...",
+     "quote": "“Revival Period” means a period of 5 (Five) consecutive years from the due date of the first unpaid Premium; ... A Lapsed Policy or a Policy under Reduced Paid Up Mode can be revived as per the ...",
      "clause": "38, p. 7; 3.1, p. 12; 3.1.2, p. 12; 3.1.3, p. 12; 3.5, p. 12",
-     "note": "Current revival interest: nil up to 60 days, RBI Bank Rate + 1% (7.75%) for 61-180 days, RBI Bank Rate + 3% (9.75%) ..."
+     "note": "Current revival interest: nil up to 60 days, RBI Bank Rate + 1% (7.75%) for 61-180 days, RBI Bank ..."
     },
     "riders_available": {
      "label": "Riders available",
      "say": "Waiver of Premium Plus; Accidental Death and Dismemberment; Term Plus; Critical Illness and Disability",
-     "quote": "Axis Max Life Waiver of Premium Plus Rider (UIN: 104B029V06), which provides waiver of all future premiums in case of Critical Illness or dismemberment or Death. This rider shall not be available in case Policy Continuance Benefit option is chosen under this base plan. ... Axis Max Life Accidental ...",
+     "quote": "Axis Max Life Waiver of Premium Plus Rider (UIN: 104B029V06), which provides waiver of all future premiums in case of Critical Illness or dismemberment or Death. This rider shall not be available in ...",
      "clause": "1, p. 15; 2, p. 15; 3, p. 15; 4, p. 15",
-     "note": "Waiver of Premium Plus Rider is not available with Policy Continuance Benefit. The optional Policy Continuance Benefit ..."
+     "note": "Waiver of Premium Plus Rider is not available with Policy Continuance Benefit. The optional Policy ..."
     },
     "section45": {
      "label": "Claims after 3 years (Section 45)",
      "say": "Cannot be questioned on any ground after 3 years; within 3 years only for fraud or material misstatement",
-     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 yrs from a. the date of issuance of policy or b. the date of commencement of risk or c.the date of revival of policy or d. the date of rider to the policy, whichever is later. ... On the ground of ...",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 yrs from a. the date of issuance of policy or b. the date of commencement of risk or c.the date of ...",
      "clause": "Section 45, p. 21",
      "note": "If repudiated for misstatement and not fraud, premiums collected are refunded within 90 days."
     },
     "free_look": {
      "label": "Free-look period",
      "say": "30 days",
-     "quote": "“Freelook” means a period of 30 days beginning from the date of receipt of the Policy , to review the terms and conditions of the Policy, ... You shall be entitled to a refund of the Premium received by Us after deducting the proportionate risk Premium for the period of cover, stamp duty charges ...",
+     "quote": "“Freelook” means a period of 30 days beginning from the date of receipt of the Policy , to review the terms and conditions of the Policy, ... You shall be entitled to a refund of the Premium received ...",
      "clause": "6, p. 13; 6.4, p. 10",
-     "note": "Refund is less proportionate risk premium, stamp duty and medical examination costs, and net of any survival benefit ..."
+     "note": "Refund is less proportionate risk premium, stamp duty and medical examination costs, and net of any ..."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "30 days (15 days for monthly mode)",
-     "quote": "The Grace Period for payment of the premium for this Policy shall be 15 (Fifteen) days where You are paying on a monthly basis and 30 (Thirty) days in all other cases; ... The insurance coverage continues during the Grace Period. However, if the overdue Premium is not paid even in the Grace Period, ...",
+     "quote": "The Grace Period for payment of the premium for this Policy shall be 15 (Fifteen) days where You are paying on a monthly basis and 30 (Thirty) days in all other cases; ... The insurance coverage ...",
      "clause": "11, p. 6; 7.2, p. 10",
-     "note": "15 days for monthly premium mode. Cover continues during the grace period; the due premium is deducted from the death ..."
+     "note": "15 days for monthly premium mode. Cover continues during the grace period; the due premium is ..."
     },
     "eligibility_entry_age": {
      "label": "Entry age",
      "say": "91 days to 60 years (minimum 18 years with Policy Continuance Benefit)",
-     "quote": "The minimum Age of the Life Insured on the Date of Commencement of Risk should be 91 (Ninety-One) days. However, if the Policy Continuance Benefit has been chosen, the minimum Age of the Life Insured on the Date of Commencement of Risk should be 18 (Eighteen) years. ... The maximum Age of the Life ...",
+     "quote": "The minimum Age of the Life Insured on the Date of Commencement of Risk should be 91 (Ninety-One) days. However, if the Policy Continuance Benefit has been chosen, the minimum Age of the Life Insured ...",
      "clause": "1.2, p. 15; 1.3, p. 15; 1, p. 6",
-     "note": "Maximum entry age ranges from 35 (15-year premium term, maturity age 60) to 60 (8 or 10-year premium term, maturity age ..."
+     "note": "Maximum entry age ranges from 35 (15-year premium term, maturity age 60) to 60 (8 or 10-year ..."
     },
     "premium_type": {
      "label": "Premium payment type",
      "say": "Limited premium (6 to 15 years of premiums; cover runs to the chosen maturity age)",
-     "quote": "Early Income | 6, 8, 10 and 12 years ... Deferred Income | 8, 10, 12 and 15 years ... Policy Term is defined as (Chosen Maturity Age minus Age at Entry) of the Life Insured. ... Further, the minimum policy term as per variant combination is as follows: ... Not Opted | 6 | 18 | 16 | 16 | 21 | 30 | 45",
+     "quote": "Early Income | 6, 8, 10 and 12 years ... Deferred Income | 8, 10, 12 and 15 years ... Policy Term is defined as (Chosen Maturity Age minus Age at Entry) of the Life Insured. ... Further, the minimum ...",
      "clause": "p. 4; p. 3",
-     "note": "The documents do not use the words 'limited premium'; it follows from premium payment terms of 6 to 15 years against ..."
+     "note": "The documents do not use the words 'limited premium'; it follows from premium payment terms of 6 to ..."
     },
     "guaranteed_benefits": {
      "label": "Guaranteed benefits",
      "say": "Sum Assured on Maturity and on Death; Guaranteed Income of 0.07% to 4.70% of Sum Assured on Maturity a year for up to 25 years, or 3 Guaranteed Money Backs of 6.00% to 11.00%",
-     "quote": "“Sum Assured on Death” means an absolute amount of benefit, which is guaranteed to become, payable ... “Sum Assured on Maturity” means an absolute amount of benefit which is guaranteed to become payable at the end of the Policy Term ... “Guaranteed Income” means a fixed income, calculated as a ...",
+     "quote": "“Sum Assured on Death” means an absolute amount of benefit, which is guaranteed to become, payable ... “Sum Assured on Maturity” means an absolute amount of benefit which is guaranteed to become ...",
      "clause": "43, p. 7; 44, p. 7; 12, p. 6; 13, p. 6; 14, p. 6; Appendix A",
-     "note": "Rates depend on option, premium payment term and Policy Continuance Benefit (Appendix A). Early Income rates are 0.07% ..."
+     "note": "Rates depend on option, premium payment term and Policy Continuance Benefit (Appendix A). Early ..."
     },
     "money_back": {
      "label": "Survival or money-back payouts",
      "say": "Yearly or monthly income (Guaranteed Income and Cash Bonus) from year 2, or from 2 years after premiums end (Deferred Income); Money Back option pays 3 lump sums after premiums end",
-     "quote": "Cash Bonus, if any, payable starting from the 2nd (Second) Policy Year till end of Policy Term; and, ... b) Guaranteed Income, payable starting from 2nd (Second) Policy Year, during the Guarantee Period. ... b) Guaranteed Money Back, payable at the end of 1st (First), 6th (Sixth) and 11th ...",
+     "quote": "Cash Bonus, if any, payable starting from the 2nd (Second) Policy Year till end of Policy Term; and, ... b) Guaranteed Income, payable starting from 2nd (Second) Policy Year, during the Guarantee ...",
      "clause": "1.2.1(a), p. 8; 1.2.1(b), p. 8; 1.2.2(b), p. 8; 1.2.3(a), p.",
-     "note": "Paid in arrears by default or in advance if chosen. Survival benefits may instead be left to accrue at the RBI repo ..."
+     "note": "Paid in arrears by default or in advance if chosen. Survival benefits may instead be left to accrue ..."
     }
    },
    "documents": [
@@ -7413,7 +7413,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-10-29",
    "summary": "Axis Max Life Smart Wealth Income Plan is a non-linked participating savings plan with three options (Early Income, Early Income with Guaranteed Money Back, Deferred Income), premiums paid for 6 to 15 years and cover to a chosen maturity age of up to 100. It pays Guaranteed Income or three Guaranteed Money Backs plus non-guaranteed Cash Bonus, and Sum Assured on Maturity plus Terminal Bonus at maturity, with an optional Policy Continuance Benefit that keeps benefits paying after death without further premiums.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N122V22",
@@ -7919,7 +7919,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-02-25",
    "summary": "Axis Max Life Smart Guaranteed Pension Plan is a non-linked non-participating single premium immediate annuity plan, sold to individuals and groups, that pays a fixed annuity for life on a single or joint life. With the Death Benefit variants the Single Premium plus any Top Up Premium is returned on the death of the annuitant or last survivor, and top ups of at least Rs. 1,00,000 can be paid on policy anniversaries in the first 10 policy years.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N123V06",
@@ -8247,7 +8247,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-05-26",
    "summary": "Axis Max Life Smart Fixed-return Digital Plan is a non-linked non-participating individual savings plan with three variants: Gold (single premium, 5 or 10 year term) and Platinum and Titanium (premiums for 5 or 10 years, terms of 5 to 30 years). It pays a guaranteed lump sum at maturity, with Guaranteed Additions under Titanium, and the Sum Assured on Death is 1.25 or 10 times the single premium for Gold and 11 times the annualised premium for Platinum and Titanium.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N124V15",
@@ -8388,163 +8388,163 @@
     "plan_variants": {
      "label": "Plans and variants",
      "say": "Wealth For Milestones, Regular Wealth, Long Term Wealth, Early Wealth, Lifelong Wealth",
-     "quote": "“Policy Variants” means the ‘Wealth For Milestones Variant’, ‘Regular Wealth Variant’ or ‘Long Term Wealth Variant’ or ‘Early Wealth Variant’ or Lifelong Wealth Variant’ of this Policy ... the choice of Policy Variants can only be made on the Date of Commencement of Risk and these cannot be changed",
+     "quote": "“Policy Variants” means the ‘Wealth For Milestones Variant’, ‘Regular Wealth Variant’ or ‘Long Term Wealth Variant’ or ‘Early Wealth Variant’ or Lifelong Wealth Variant’ of this Policy ... the choice ...",
      "clause": "44, p. 6",
-     "note": "Variant is chosen at inception and cannot be changed. Each variant also has premium payment variants (single, limited ..."
+     "note": "Variant is chosen at inception and cannot be changed. Each variant also has premium payment ..."
     },
     "policy_term": {
      "label": "Policy term",
      "say": "5 to 30 years (Wealth for Milestones); PPT + deferment + income period (Regular, Long Term Wealth); 10 to 45 years (Early Wealth); 100 less entry age (Lifelong Wealth)",
-     "quote": "1-Wealth for Milestones^ | Single Pay | NA | NA | 5 to 10 | 5 ... 12 | 17 to 20, 25, 30 | 17 ... Policy term will be the sum of “Premium payment term + Income deferment period + Income period”. ... Policy term will be the sum of “Premium Payment Term + Deferment period + Income Period”. ... 4-Early ...",
+     "quote": "1-Wealth for Milestones^ | Single Pay | NA | NA | 5 to 10 | 5 ... 12 | 17 to 20, 25, 30 | 17 ... Policy term will be the sum of “Premium payment term + Income deferment period + Income period”. ... ...",
      "clause": "p. 4; p. 11",
-     "note": "From the prospectus. Regular Wealth income periods 5, 10 or 15 years; Long Term Wealth 20, 25 or 30 years; deferment 0 ..."
+     "note": "From the prospectus. Regular Wealth income periods 5, 10 or 15 years; Long Term Wealth 20, 25 or 30 ..."
     },
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "At the earliest possible time",
-     "quote": "The Claimant is required to intimate Us along with necessary documents as mentioned above, regarding a claim under the Policy, at the earliest possible time either in person or through online mode or Our distribution channel or authorized call centre.",
+     "quote": "The Claimant is required to intimate Us along with necessary documents as mentioned above, regarding a claim under the Policy, at the earliest possible time either in person or through online mode or ...",
      "clause": "2.5, p. 18",
      "note": "Helpline 1860 120 5577, service.helpdesk@axismaxlife.com."
     },
     "claim_documents": {
      "label": "Claim documents",
      "say": "Death claim: claimant's statement (Form A), original policy, death certificate, medical records, police and post-mortem reports for accidental or unnatural death, bank details and others; maturity or survival: NEFT form and cancelled cheque",
-     "quote": "a) claimant’s statement in the prescribed form (death claim application form -form A); ... b) original Policy document; ... c) A copy of police complaint/ first information report (in the case of death by accident or unnatural death or suicidal death of the Life Insured); ... d) All medical/ ...",
+     "quote": "a) claimant’s statement in the prescribed form (death claim application form -form A); ... b) original Policy document; ... c) A copy of police complaint/ first information report (in the case of ...",
      "clause": "2.1.1, p. 18; 2.1.2, p. 18; 2.1.3, p. 18",
-     "note": "Also for deaths abroad: body transfer certificate / embassy documents and complete passport copy; medical booklet / ..."
+     "note": "Also for deaths abroad: body transfer certificate / embassy documents and complete passport copy; ..."
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "Suicide within 12 months (premium refund only); non-accidental death in the 90-day POS waiting period; plus exclusions on the Additional Accidental Death benefit (self-injury, drugs or alcohol, war, military operations, non-airline flying, crime, prior injury, hazardous sports, nuclear)",
-     "quote": "if the Life Insured commits suicide, whether minor/major, whether sane or insane ... We shall only pay the following to the Claimant ... Higher of the Surrender Value as on the date of death or the sum of (Total Premiums Paid ... In case of death of life insured due to suicide within 12 months from ...",
+     "quote": "if the Life Insured commits suicide, whether minor/major, whether sane or insane ... We shall only pay the following to the Claimant ... Higher of the Surrender Value as on the date of death or the ...",
      "clause": "5, p. 19; 5.1, p. 19; p. 35; 72, p. 7; 1.1.4(i), p. 9; 6, p.",
-     "note": "The policy wording's suicide clause (Part F clause 5) is garbled and omits the period; the 12 months come from the ..."
+     "note": "The policy wording's suicide clause (Part F clause 5) is garbled and omits the period; the 12 ..."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Agent or customer helpdesk (1860 120 5577) first; then Grievance Redressal Officer if no satisfactory reply in 14 days; then Ombudsman",
-     "quote": "All consumer grievances and/or queries may be first addressed to Your agent or Our customer helpdesk as mentioned below: ... Helpline No. – 1860 120 5577, Email: service.helpdesk@axismaxlife.com, Or ... b) To any office of Axis Max Life Insurance Limited. ... If Our response is not satisfactory or ...",
+     "quote": "All consumer grievances and/or queries may be first addressed to Your agent or Our customer helpdesk as mentioned below: ... Helpline No. – 1860 120 5577, Email: service.helpdesk@axismaxlife.com, Or ...",
      "clause": "1.1, p. 21; 1.2, p. 21; 1.2.1, p. 21; 1.2.2, p. 21; 1.3, p. ",
-     "note": "Ombudsman may be approached if there is no response within 1 month or within 1 year after rejection of the complaint. ..."
+     "note": "Ombudsman may be approached if there is no response within 1 month or within 1 year after rejection ..."
     },
     "sum_assured": {
      "label": "Sum assured",
      "say": "11 times Annualised Premium (1.25 or 10 times Single Premium for single pay); minimum Rs. 55,000 (Rs. 62,500 single pay); maximum per underwriting",
-     "quote": "a) For Single Premium Payment Variant- Death Benefit Multiple times Single Premium (plus Underwriting Extra Premium, if any) ... b) For Regular Premium Payment Variant/ Limited Premium Payment Variant-11 times Annualised Premium (plus Underwriting Extra Premium, if any) ... The available Death ...",
+     "quote": "a) For Single Premium Payment Variant- Death Benefit Multiple times Single Premium (plus Underwriting Extra Premium, if any) ... b) For Regular Premium Payment Variant/ Limited Premium Payment ...",
      "clause": "64, p. 7; 15, p. 5; p. 4",
-     "note": "Minimums and maximum from the prospectus. Policies sold through POS persons: maximum Sum Assured on Death Rs. 25 lacs. ..."
+     "note": "Minimums and maximum from the prospectus. Policies sold through POS persons: maximum Sum Assured on ..."
     },
     "death_benefit": {
      "label": "Death benefit",
      "say": "Highest of Sum Assured on Death, 105% of total premiums paid or 125% of surrender value (single pay: higher of Sum Assured on Death or 125% of surrender value); plus 50% of Sum Assured on Death (max Rs. 1 crore) on accidental death after the premium term",
-     "quote": "We will pay a lump sum guaranteed Death Benefit as follows: ... a) For Single Premium Payment Variant, higher of: i) Sum Assured on Death; ii) 125% of the Surrender Value applicable as on the date of death of the Life Insured. ... b) For Regular Premium Payment Variant and Limited Premium Payment ...",
+     "quote": "We will pay a lump sum guaranteed Death Benefit as follows: ... a) For Single Premium Payment Variant, higher of: i) Sum Assured on Death; ii) 125% of the Surrender Value applicable as on the date of ...",
      "clause": "1.1.1, p. 8; 1.1.3, p. 8; 4, p. 5",
-     "note": "With the optional Policy Continuance Benefit (not single pay or Lifelong Wealth): higher of Sum Assured on Death or ..."
+     "note": "With the optional Policy Continuance Benefit (not single pay or Lifelong Wealth): higher of Sum ..."
     },
     "maturity_benefit": {
      "label": "Maturity benefit",
      "say": "Sum Assured on Maturity plus Guaranteed Additions (Wealth For Milestones, Early Wealth); none (Regular Wealth); return of Total Premiums Paid (Long Term Wealth); 100% of Total Premiums Paid (Lifelong Wealth)",
-     "quote": "a) In case You have chosen Wealth For Milestones Variant, We will pay Sum Assured on Maturity and accrued Guaranteed Additions. ... b) In case You have chosen Regular Wealth Variant, We will not pay any Maturity Benefit. ... c) In case You have chosen Long Term Wealth Variant, We will pay the Sum ...",
+     "quote": "a) In case You have chosen Wealth For Milestones Variant, We will pay Sum Assured on Maturity and accrued Guaranteed Additions. ... b) In case You have chosen Regular Wealth Variant, We will not pay ...",
      "clause": "1.3.1, p. 9",
-     "note": "Payable only if the policy is in force and fully paid. Any accrued unpaid income and Loyalty Income Boosters are paid ..."
+     "note": "Payable only if the policy is in force and fully paid. Any accrued unpaid income and Loyalty Income ..."
     },
     "premium_paying_term": {
      "label": "Premium paying term",
      "say": "Single pay or 5, 6, 8, 10, 12 years (Early Wealth: 5, 6, 7, 8, 10, 12, 15, 20 years)",
-     "quote": "1-Wealth For Milestones | Single Pay, 5,6,8,10,12 ... 2-Regular Wealth | 5,6,8,10,12 ... 3-Long Term Wealth | 5,6,8,10,12 ... 4-Early Wealth | 5,6,7,8,10,12,15,20 ... 5-Lifelong Wealth | 5,6,8,10,12 ... 2-Regular Wealth | 5, 6, 8, 10, 12 ... 4-Early Wealth | 10 | NA | 5 | 10 | 10 ... 12 | 5, 7 | 12 ...",
+     "quote": "1-Wealth For Milestones | Single Pay, 5,6,8,10,12 ... 2-Regular Wealth | 5,6,8,10,12 ... 3-Long Term Wealth | 5,6,8,10,12 ... 4-Early Wealth | 5,6,7,8,10,12,15,20 ... 5-Lifelong Wealth | 5,6,8,10,12 ...",
      "clause": "p. 3; p. 4",
      "note": "From the prospectus. Single pay only under Wealth For Milestones."
     },
     "maturity_age": {
      "label": "Maximum maturity age",
      "say": "Up to age 100 (Long Term Wealth, Lifelong Wealth); 95 Early Wealth; 90 Wealth for Milestones; 85 Regular Wealth",
-     "quote": "The minimum maturity age for all available variants is 18 years (age last birthday). ... 1-Wealth for Milestones | Single Pay | 1.25x DB Multiple: 75 years 10x DB Multiple: 55 years | NA 5,6,8,10,12 | 90 | 85 2-Regular Wealth | 5,6,8,10,12 | 85 | 80 3-Long Term Wealth | 5,6,8,10,12 | 100 | 95 ...",
+     "quote": "The minimum maturity age for all available variants is 18 years (age last birthday). ... 1-Wealth for Milestones | Single Pay | 1.25x DB Multiple: 75 years 10x DB Multiple: 55 years | NA 5,6,8,10,12 ...",
      "clause": "p. 4",
-     "note": "From the prospectus (age last birthday). Single pay Wealth for Milestones: 75 (1.25x multiple) or 55 (10x multiple). ..."
+     "note": "From the prospectus (age last birthday). Single pay Wealth for Milestones: 75 (1.25x multiple) or ..."
     },
     "suicide_clause": {
      "label": "Suicide clause",
      "say": "Within 12 months: higher of Surrender Value or total premiums paid (premiums paid if no surrender value acquired)",
-     "quote": "In case of death of life insured due to suicide within 12 months from the date of inception of the policy (date of commencement of risk under the policy) or from the date of revival of policy, as applicable, the policy shall terminate immediately. ... Higher of the Surrender Value as on the date of ...",
+     "quote": "In case of death of life insured due to suicide within 12 months from the date of inception of the policy (date of commencement of risk under the policy) or from the date of revival of policy, as ...",
      "clause": "p. 35; 5.1, p. 19; 5.2, p. 19",
-     "note": "The policy wording (Part F clause 5) is garbled: its text breaks off after 'within' and omits the period; the ..."
+     "note": "The policy wording (Part F clause 5) is garbled: its text breaks off after 'within' and omits the ..."
     },
     "surrender": {
      "label": "Surrender value",
      "say": "Higher of Guaranteed or Special Surrender Value; single pay at once, other policies after the first full year's premium",
-     "quote": "The Surrender Value will be equal to the higher of Guaranteed Surrender Value or Special Surrender Value. ... a) For Single Premium Payment Variant: Immediately upon receipt of Single Premium ... b) Limited Premium Payment Variant / Regular Premium Payment Variant: On receipt of complete Premiums ...",
+     "quote": "The Surrender Value will be equal to the higher of Guaranteed Surrender Value or Special Surrender Value. ... a) For Single Premium Payment Variant: Immediately upon receipt of Single Premium ... b) ...",
      "clause": "1.3, p. 13; 1.6.1, p. 13; 1.7.2, p. 13",
-     "note": "Guaranteed Surrender Value factors on premiums paid (regular/limited pay): 0% year 1, 30% year 2, 35% year 3, 50% years ..."
+     "note": "Guaranteed Surrender Value factors on premiums paid (regular/limited pay): 0% year 1, 30% year 2, ..."
     },
     "paid_up": {
      "label": "Paid-up value",
      "say": "Reduced Paid Up once a surrender value is acquired: benefits scaled by premiums paid / premiums payable; no Loyalty Income Boosters",
-     "quote": "If this Policy has acquired a Surrender Value as specified under Clause 1 of Part D and for other than Single Premium Payment Variant, in the event of non-payment of the due Premiums by You to Us on the expiry of the Grace Period this Policy, will not become a Lapsed Policy and will continue under ...",
+     "quote": "If this Policy has acquired a Surrender Value as specified under Clause 1 of Part D and for other than Single Premium Payment Variant, in the event of non-payment of the due Premiums by You to Us on ...",
      "clause": "3, p. 10; 53, p. 6; p. 15",
-     "note": "Same ratio applies to Sum Assured on Death, Income Benefit (Regular, Long Term, Lifelong Wealth) and Money Back; Wealth ..."
+     "note": "Same ratio applies to Sum Assured on Death, Income Benefit (Regular, Long Term, Lifelong Wealth) ..."
     },
     "revival": {
      "label": "Revival period",
      "say": "5 years from the due date of the first unpaid premium",
-     "quote": "“Revival Period” means a period of 5 (Five) consecutive years from the due date of the first unpaid Premium; ... A Lapsed Policy or a Policy under Reduced Paid Up Mode can be revived as per the Underwriting Policy, within the Revival Period:",
+     "quote": "“Revival Period” means a period of 5 (Five) consecutive years from the due date of the first unpaid Premium; ... A Lapsed Policy or a Policy under Reduced Paid Up Mode can be revived as per the ...",
      "clause": "57, p. 7; 3.1, p. 14",
-     "note": "Late fee: nil for 0-60 days; RBI Bank Rate + 1% (7.75%) for 61-180 days; RBI Bank Rate + 3% (9.75%) beyond 180 days. ..."
+     "note": "Late fee: nil for 0-60 days; RBI Bank Rate + 1% (7.75%) for 61-180 days; RBI Bank Rate + 3% (9.75%) ..."
     },
     "riders_available": {
      "label": "Riders available",
      "say": "Waiver of Premium plus, Accidental Death and Dismemberment, Term plus, Critical Illness and Disability riders",
-     "quote": "Axis Max Life Waiver of Premium plus Rider (UIN: 104B029V06) ... Axis Max Life Accidental Death and Dismemberment Rider (UIN: 104B027V05) ... Axis Max Life Term plus Rider (UIN: 104B026V04) ... Axis Max Life Critical Illness and Disability Rider (UIN: 104B033V02) ... No riders will be available ...",
+     "quote": "Axis Max Life Waiver of Premium plus Rider (UIN: 104B029V06) ... Axis Max Life Accidental Death and Dismemberment Rider (UIN: 104B027V05) ... Axis Max Life Term plus Rider (UIN: 104B026V04) ... Axis ...",
      "clause": "p. 32",
-     "note": "No riders for POS policies. The leaflet prints the Waiver of Premium plus Rider UIN as 104B029V05. An Additional ..."
+     "note": "No riders for POS policies. The leaflet prints the Waiver of Premium plus Rider UIN as 104B029V05. ..."
     },
     "section45": {
      "label": "Claims after 3 years (Section 45)",
      "say": "No challenge on any ground after 3 years; within 3 years only for fraud or material mis-statement",
-     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 yrs from a. the date of issuance of policy or b. the date of commencement of risk or c. the date of revival of policy or d. the date of rider to the policy, whichever is later. ... On the ground of ...",
+     "quote": "No Policy of Life Insurance shall be called in question on any ground whatsoever after expiry of 3 yrs from a. the date of issuance of policy or b. the date of commencement of risk or c. the date of ...",
      "clause": "Section 45, p. 23; Section 45(a), p. 23",
-     "note": "Simplified version in Annexure 1 of the policy. If repudiated for mis-statement (not fraud), premiums collected are ..."
+     "note": "Simplified version in Annexure 1 of the policy. If repudiated for mis-statement (not fraud), ..."
     },
     "free_look": {
      "label": "Free-look period",
      "say": "30 days",
      "quote": "“Free look” means a period of 30 days beginning from the date of receiving the Policy to review the terms and conditions of the Policy.",
      "clause": "p. 15",
-     "note": "Refund after deducting proportionate risk premium, stamp duty and medical examination costs, net of any income benefit ..."
+     "note": "Refund after deducting proportionate risk premium, stamp duty and medical examination costs, net of ..."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "30 days (15 days for monthly mode)",
-     "quote": "The grace period is a period of 15 (Fifteen) days from the due date of the first unpaid Premium for monthly Premium payment mode and 30 (Thirty) days from the due date of the first unpaid Premium for annual, semi-annual or quarterly premium payment modes;",
+     "quote": "The grace period is a period of 15 (Fifteen) days from the due date of the first unpaid Premium for monthly Premium payment mode and 30 (Thirty) days from the due date of the first unpaid Premium for ...",
      "clause": "17, p. 5",
-     "note": "15 days for monthly mode. Cover continues during the grace period; unpaid premium is deducted from the death benefit."
+     "note": "15 days for monthly mode. Cover continues during the grace period; unpaid premium is deducted from ..."
     },
     "eligibility_entry_age": {
      "label": "Entry age",
      "say": "91 days to 65 years less premium term; Lifelong Wealth from 40; single pay 8 to 65 (or 45)",
-     "quote": "1-Wealth For Milestones | Single Pay | 8 years | NA ... 5,6,8,10,12 | 91 days | 18 years ... 5-Lifelong Wealth | 5 | 40 years | NA ... 1-Wealth For Milestones | Single Pay | 1.25x DB Multiple: 65 years 10x DB Multiple: 45 years | NA ... 5,6,8,10,12 | 65 years less PPT | 60 years less PPT",
+     "quote": "1-Wealth For Milestones | Single Pay | 8 years | NA ... 5,6,8,10,12 | 91 days | 18 years ... 5-Lifelong Wealth | 5 | 40 years | NA ... 1-Wealth For Milestones | Single Pay | 1.25x DB Multiple: 65 ...",
      "clause": "p. 3",
-     "note": "From the prospectus (age last birthday). With Policy Continuance Benefit the minimum is 18 and the maximum is 60 less ..."
+     "note": "From the prospectus (age last birthday). With Policy Continuance Benefit the minimum is 18 and the ..."
     },
     "premium_type": {
      "label": "Premium payment type",
      "say": "Single, limited or regular pay",
-     "quote": "Premium Payment Variant: Single/ Limited/ Regular ... Variant 1: “Wealth for Milestones”: This has both single pay, and limited pay options. ... Variant 4: “Early Wealth”: This is a limited / regular pay variant",
+     "quote": "Premium Payment Variant: Single/ Limited/ Regular ... Variant 1: “Wealth for Milestones”: This has both single pay, and limited pay options. ... Variant 4: “Early Wealth”: This is a limited / regular ...",
      "clause": "p. 3; p. 11",
-     "note": "Single pay only under Wealth For Milestones; regular pay only under Early Wealth; other variants are limited pay."
+     "note": "Single pay only under Wealth For Milestones; regular pay only under Early Wealth; other variants ..."
     },
     "guaranteed_benefits": {
      "label": "Guaranteed benefits",
      "say": "Fully guaranteed: Sum Assured on Death, Sum Assured on Maturity, Guaranteed Additions of 12% (Wealth for Milestones) or 25% (Early Wealth) of Sum Assured on Maturity",
-     "quote": "Fully guaranteed benefits to help you plan and meet your planned milestones. ... “Sum Assured on Death” means an absolute amount of benefit which is guaranteed to become payable on the death of the Life Insured ... “Sum Assured on Maturity” means an absolute amount of benefit, which is guaranteed ...",
+     "quote": "Fully guaranteed benefits to help you plan and meet your planned milestones. ... “Sum Assured on Death” means an absolute amount of benefit which is guaranteed to become payable on the death of the ...",
      "clause": "1, p. 1; 64, p. 7; 65, p. 7; 18, p. 5",
-     "note": "Guaranteed Additions accrue in the last four policy years (Wealth for Milestones) or last four years of the premium ..."
+     "note": "Guaranteed Additions accrue in the last four policy years (Wealth for Milestones) or last four ..."
     },
     "money_back": {
      "label": "Survival or money-back payouts",
      "say": "Income Benefit during the income period, plus Loyalty Income Boosters of 20% (Regular Wealth) or 40% (Long Term, Lifelong Wealth); Lifelong Wealth also 50% of Sum Assured on Maturity at age 85; none for Wealth For Milestones",
-     "quote": "No Income Benefit is available under the Wealth For Milestones Variant; ... b) Loyalty Income Boosters (equivalent to 20% of the Income Benefit) shall accrue after the completion of the Premium Payment Term ... In case You have chosen Long Term Wealth Variant, We will pay the following Survival ...",
+     "quote": "No Income Benefit is available under the Wealth For Milestones Variant; ... b) Loyalty Income Boosters (equivalent to 20% of the Income Benefit) shall accrue after the completion of the Premium ...",
      "clause": "21, p. 5; 1.2.1, p. 9; 1.2.2, p. 9; 1.2.3, p. 9; 1.2.4(b), p",
-     "note": "Income can be paid yearly, half-yearly, quarterly or monthly, in arrears or advance, or accrued at the RBI repo rate. ..."
+     "note": "Income can be paid yearly, half-yearly, quarterly or monthly, in arrears or advance, or accrued at ..."
     }
    },
    "documents": [
@@ -8568,7 +8568,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-09-29",
    "summary": "Axis Max Life Smart Wealth Advantage Guarantee Plan is a non-linked non-participating individual savings plan with five variants: Wealth For Milestones, Regular Wealth, Long Term Wealth, Early Wealth and Lifelong Wealth. Death cover is 11 times the annualised premium (1.25 or 10 times for single pay), with an extra 50% on accidental death after the premium term, and benefits are guaranteed.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N125V08",
@@ -8946,7 +8946,7 @@
    "first_seen": "2026-12-23",
    "approved": "2023-12-08",
    "summary": "Axis Max Life Smart Total Elite Protection Term Plan is a non-linked non-participating individual pure risk term plan with level cover, a minimum Sum Assured of Rs 20,00,000 and cover up to age 85, with Single, Limited, Regular or Pay Till 60 premium payment. It pays no maturity benefit, includes a Terminal Illness benefit of up to Rs. 1 Crore, a Cover Continuance Benefit, Insta Payment on claim intimation and a free Special Exit Value from policy year 30, with an optional Accidental Death benefit and two riders.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N126V01",
@@ -8960,7 +8960,7 @@
    "first_seen": "2026-12-23",
    "approved": "2024-12-01",
    "summary": "",
-   "checked": "2026-12-23"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N127V04",
@@ -9512,7 +9512,7 @@
    "first_seen": "2026-12-23",
    "approved": "2025-01-28",
    "summary": "Axis Max Life Smart Term Plan Plus is a non-linked non-participating individual pure risk life insurance plan with eight plan variants in the prospectus (seven in the policy wording), including Return of Premium, Whole Life Cover to age 100, Income Protection Cover and a reducing Credit Protect Cover. It has a built-in Terminal Illness benefit of up to Rs. 1 Crore, a 30-day free-look period, a Cover Continuance Benefit that defers premiums for up to 12 months, and optional Maternity and Accident covers.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "104N135V03",

@@ -3615,7 +3615,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-05-31",
    "summary": "Star Cardiac Care Insurance Policy is a hospitalisation policy for people aged 10 to 65 who have had heart procedures such as PTCA or CABG, with Silver and Gold plans and a sum insured of Rs.3,00,000 or Rs.4,00,000. Cardiac ailments (Section 2) are covered after a 90-day waiting period, while non-cardiac illness (Section 1) has a 30-day initial wait and a 36-month pre-existing disease wait, and the policy adds out-patient cover and an accidental death benefit.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP22033V022122",
@@ -4241,7 +4241,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-05-31",
    "summary": "Super Surplus Insurance Policy is a Star Health top-up plan for treatment in India with an individual sum insured and two plans: Silver pays above a Rs. 3,00,000 deductible per hospitalisation (sum insured Rs. 7,00,000 or 10,00,000), Gold pays above an aggregate defined limit of Rs. 3,00,000 to 25,00,000 per policy period (sum insured up to Rs. 1,00,00,000). Pre-existing diseases wait 36 months under Silver and 12 months under Gold, and there is no co-payment.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP22140V012122",
@@ -4403,7 +4403,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-08-06",
    "summary": "Star Critical Illness Multipay is an individual policy that pays a lump sum on diagnosis of any of 37 Major Diseases in 4 groups, for entry ages 18 to 65 and sums insured of Rs. 5,00,000 to Rs. 25,00,000. It pays one claim per group, up to 4 claims and 400% of the sum insured over a lifetime, after a 90 day waiting period and a 15 day survival period.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP22226V012122",
@@ -4642,7 +4642,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-03-11",
    "summary": "Star Health Premier Insurance Policy is an indemnity hospitalisation policy for a primary member aged 50 or above, with sum insured options from Rs.10,00,000 to Rs.1,00,00,000 on individual or floater basis for one, two or three years. Pre-existing diseases and listed conditions wait 24 months, room rent is capped at 1% of sum insured up to Rs.20,000 a day, and people who join above age 65 pay a 20% co-payment on every claim.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP22231V012122",
@@ -5248,7 +5248,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-08-14",
    "summary": "Star Health's Diabetes Safe Insurance Policy is for people aged 18 to 65 with Type 1 or Type 2 diabetes and pays hospital bills for declared complications of diabetes and for other illness and accidents, with outpatient cover and an accidental death benefit. It has Plan A (medical examination required) and Plan B (no examination), sums insured of Rs.3,00,000 to Rs.10,00,000 and a 36-month pre-existing disease wait for regular hospitalisation.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP23170V062223",
@@ -5702,7 +5702,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Smart Health Pro is a Star Health indemnity health policy sold online on an individual or floater basis, with sums insured from Rs. 5 lakh to Rs. 1 crore, terms of one to three years, a Private Single A/c Room, no co-pay and cover in India only. It pays 60 days before and 180 days after hospitalisation, restores the sum insured once a year by 100%, has a 36 month pre-existing disease wait and a 24 month wait for listed conditions, and offers five optional covers including consumables and unlimited restoration.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP23182V012223",
@@ -6010,97 +6010,97 @@
      "say": "1, 2 or 3 years, renewable",
      "quote": "Policy Term: The policy is available for 1/2/3 year which can be renewed.",
      "clause": "p. 1",
-     "note": "From the prospectus. Long term discount: 10% on the 2nd year premium for a 2-year term; 10% and 12.5% on the 2nd and ..."
+     "note": "From the prospectus. Long term discount: 10% on the 2nd year premium for a 2-year term; 10% and ..."
     },
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "Emergency: within 24 hours; planned: at least 48 hours before",
-     "quote": "Emergency Hospitalization (Cashless / Reimbursement): Within 24 hours of date and time of Hospitalization if the Insured Person has been hospitalized in an Emergency. ... Planned Hospitalization (Cashless / Reimbursement): At least 48 hours prior to the proposed treatment or date and time of ...",
+     "quote": "Emergency Hospitalization (Cashless / Reimbursement): Within 24 hours of date and time of Hospitalization if the Insured Person has been hospitalized in an Emergency. ... Planned Hospitalization ...",
      "clause": "p. 19; p. 19; 35(e), p. 20",
-     "note": "The Company may relax the time limit depending on the merits of the case. Reimbursement claim documents must be filed ..."
+     "note": "The Company may relax the time limit depending on the merits of the case. Reimbursement claim ..."
     },
     "claim_documents": {
      "label": "Claim documents",
      "say": "Claim form, original discharge summary, bills and receipts, test reports, doctor's certificate, PAN, Aadhaar, KYC, NEFT details and others",
-     "quote": "i) Duly completed claim form, and ii) Pre Admission investigations and treatment papers in original iii) Discharge Summary in original from the hospital iv) Cash receipts in original from hospital, chemists v) Cash receipts and reports for tests done in original vi) Receipts from doctors, surgeons, ...",
+     "quote": "i) Duly completed claim form, and ii) Pre Admission investigations and treatment papers in original iii) Discharge Summary in original from the hospital iv) Cash receipts in original from hospital, ...",
      "clause": "35(c), p. 20",
-     "note": "Reimbursement claims. The Company may call for additional documents; the full list is on the insurer's website."
+     "note": "Reimbursement claims. The Company may call for additional documents; the full list is on the ..."
     },
     "claim_settlement_time": {
      "label": "Claim settlement time promised",
      "say": "Cashless: pre-authorisation within 1 hr, final bill within 3 hrs of all documents",
-     "quote": "TAT for preauthorization of cashless facility: Within 1 hr from the time of receipt of all necessary relevant documents ... TAT for cashless final bill authorization: Within 3 hrs from the time of receipt of all necessary relevant documents",
+     "quote": "TAT for preauthorization of cashless facility: Within 1 hr from the time of receipt of all necessary relevant documents ... TAT for cashless final bill authorization: Within 3 hrs from the time of ...",
      "clause": "p. 13",
      "note": "From the CIS. No time limit for settling reimbursement claims is printed."
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "PED (12 months), listed diseases (24 months), first 30 days, plus standard and product exclusions",
-     "quote": "excluded until the expiry of 12 months of continuous coverage ... excluded until the expiry of 24 months of continuous coverage ... Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident ... ...",
+     "quote": "excluded until the expiry of 12 months of continuous coverage ... excluded until the expiry of 24 months of continuous coverage ... Expenses related to the treatment of any illness within 30 days ...",
      "clause": "Excl01, p. 14; p. 15; p. 16; 4, p. 16; 5, p. 16; 6, p. 16; 7",
-     "note": "Excl 01, Excl 02 and Excl 03 are waiting periods. Other exclusions include unproven treatments, hospitalisations that ..."
+     "note": "Excl 01, Excl 02 and Excl 03 are waiting periods. Other exclusions include unproven treatments, ..."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Star Health: gro@starhealth.in, 044-69006900 / 1800 425 2255; then grievance officer 044-43664600",
-     "quote": "In case of any grievance the insured person may contact the Company through Website : www.starhealth.in, E-mail : gro@starhealth.in, grievances@starhealth.in ... Ph. No. : 044-69006900 | Toll Free No. ... 1800 425 2255 Senior Citizens ... may call at 044-69007500 ... lnsured person may also ...",
+     "quote": "In case of any grievance the insured person may contact the Company through Website : www.starhealth.in, E-mail : gro@starhealth.in, grievances@starhealth.in ... Ph. No. : 044-69006900 | Toll Free ...",
      "clause": "p. 24; p. 24",
-     "note": "Courier: 4th Floor, Balaji Complex, No.15, Whites Lane, Whites Road, Royapettah, Chennai 600014. IRDAI Bima Bharosa is ..."
+     "note": "Courier: 4th Floor, Balaji Complex, No.15, Whites Lane, Whites Road, Royapettah, Chennai 600014. ..."
     },
     "initial_waiting": {
      "label": "Initial waiting period",
      "say": "30 days",
      "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement date shall be excluded except claims arising due to an accident",
      "clause": "p. 16",
-     "note": "Does not apply with continuous coverage for more than twelve months; applies afresh to an enhanced Sum Insured. The ..."
+     "note": "Does not apply with continuous coverage for more than twelve months; applies afresh to an enhanced ..."
     },
     "ped_waiting": {
      "label": "Pre-existing disease waiting period",
      "say": "12 months",
-     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 12 months of continuous coverage after the date of inception of the first policy with insurer.",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 12 months of continuous coverage after the date of inception of ...",
      "clause": "Excl01, p. 14",
-     "note": "Applies afresh to an increase in Sum Insured. Pre-existing diseases that fall under Excl 02 wait 24 months (the longer ..."
+     "note": "Applies afresh to an increase in Sum Insured. Pre-existing diseases that fall under Excl 02 wait 24 ..."
     },
     "specific_waiting": {
      "label": "Specific illness waiting period",
      "say": "24 months",
-     "quote": "shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy with us. This exclusion shall not be applicable for claims arising due to an accident.",
+     "quote": "shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first policy with us. This exclusion shall not be applicable for claims arising due to an ...",
      "clause": "p. 15",
-     "note": "Single tier. If a listed disease is also a pre-existing disease, the longer of the two waiting periods applies."
+     "note": "Single tier. If a listed disease is also a pre-existing disease, the longer of the two waiting ..."
     },
     "specific_waiting_list": {
      "label": "Illnesses with a specific waiting period",
      "say": "Cataract, ENT, thyroid, joints and spine, gall bladder and kidney stones, hernia, prostate, gynaecological diseases, piles and fistula, varicose veins, transplants and others",
-     "quote": "i) Treatment of Cataract and diseases of the anterior and posterior chamber of the Eye, Diseases of ENT, and Diseases related to Thyroid, Benign diseases of the breast. ii) Subcutaneous Benign Lumps, Sebaceous cyst, Dermoid cyst, Mucous cyst lip / cheek, Carpal Tunnel Syndrome, Trigger Finger, ...",
+     "quote": "i) Treatment of Cataract and diseases of the anterior and posterior chamber of the Eye, Diseases of ENT, and Diseases related to Thyroid, Benign diseases of the breast. ii) Subcutaneous Benign Lumps, ...",
      "clause": "p. 15"
     },
     "moratorium": {
      "label": "Moratorium period",
      "say": "60 months",
-     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the insurer on grounds of non-disclosure, misrepresentation, except on grounds of established fraud.",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in health insurance policy, no policy and claim shall be contestable by the insurer on grounds of ...",
      "clause": "35(II), p. 23",
-     "note": "For an enhanced Sum Insured, the sixty months run from the date of enhancement on the enhanced limits only."
+     "note": "For an enhanced Sum Insured, the sixty months run from the date of enhancement on the enhanced ..."
     },
     "portability": {
      "label": "Portability",
      "say": "Yes, apply 30 to 60 days before renewal; waiting-period credits transfer",
-     "quote": "The Policyholder has the choice to port his / her policy from one Insurer to another by applying to such Insurer to port the entire policy along with all the members of the family, if any, at least 30 days before, but not earlier than 60 days from the policy renewal date as per IRDAI guidelines ...",
+     "quote": "The Policyholder has the choice to port his / her policy from one Insurer to another by applying to such Insurer to port the entire policy along with all the members of the family, if any, at least ...",
      "clause": "35(b), p. 22",
      "note": "Migration to another Star Health policy with the same credits is also allowed."
     },
     "lifelong_renewal": {
      "label": "Lifelong renewal",
      "say": "Yes, renewals continue beyond 75; no maximum renewal age printed",
-     "quote": "Beyond 75 years, only renewals are allowed. ... The policy shall be renewable provided the product is not withdrawn, except in case of established fraud or non-disclosure or misrepresentation by the Policyholder.",
+     "quote": "Beyond 75 years, only renewals are allowed. ... The policy shall be renewable provided the product is not withdrawn, except in case of established fraud or non-disclosure or misrepresentation by the ...",
      "clause": "p. 1; 35(b), p. 22",
-     "note": "No maximum renewal age is printed. Renewal can be refused for established fraud, non-disclosure or misrepresentation, ..."
+     "note": "No maximum renewal age is printed. Renewal can be refused for established fraud, non-disclosure or ..."
     },
     "permanent_exclusions": {
      "label": "Permanent exclusions",
      "say": "Standard exclusions (investigation, rest cure, obesity, gender change, cosmetic, adventure sports, addiction, maternity, infertility and others) plus product exclusions such as dental, cochlear implants, EECP and similar therapies",
-     "quote": "Investigation & Evaluation ... Rest Cure, rehabilitation and respite ... surgical treatment of obesity that does not fulfil all the below conditions ... Change-of-Gender treatments ... Cosmetic or plastic Surgery ... necessitated due to participation as a professional in hazardous or adventure ...",
+     "quote": "Investigation & Evaluation ... Rest Cure, rehabilitation and respite ... surgical treatment of obesity that does not fulfil all the below conditions ... Change-of-Gender treatments ... Cosmetic or ...",
      "clause": "4, p. 16; 5, p. 16; 6, p. 16; 7, p. 17; 8, p. 17; Excl09, p.",
-     "note": "Codes printed run Excl 04 to Excl 38 with gaps (no Excl 23, 30 or 33). The wording says exclusion Nos. 15, 17, 18, 29, ..."
+     "note": "Codes printed run Excl 04 to Excl 38 with gaps (no Excl 23, 30 or 33). The wording says exclusion ..."
     },
     "territory": {
      "label": "Where it covers",
@@ -6113,7 +6113,7 @@
      "say": "30 days",
      "quote": "The Policyholder shall be allowed free look period of thirty days from date of receipt of the policy document whether electronically or otherwise to review the terms and conditions of the policy.",
      "clause": "p. 24",
-     "note": "New individual policies only, not renewals, porting or migration; only if no claim made. Refund less proportionate risk ..."
+     "note": "New individual policies only, not renewals, porting or migration; only if no claim made. Refund ..."
     },
     "grace_period": {
      "label": "Grace period",
@@ -6139,15 +6139,15 @@
     "grace_cover": {
      "label": "Cover during the grace period",
      "say": "Not covered on renewal grace; covered for instalment premiums",
-     "quote": "While coverage is not available during the Grace Period, if the policy is renewed during the Grace Period, all the credits ... For premium paid in instalments during the Policy Period, coverage is available during the Grace Period also.",
+     "quote": "While coverage is not available during the Grace Period, if the policy is renewed during the Grace Period, all the credits ... For premium paid in instalments during the Policy Period, coverage is ...",
      "clause": "35(b), p. 22; 35(viii), p. 24"
     },
     "room_rent": {
      "label": "Room rent limit",
      "say": "1% of Sum Insured per day (up to Rs.5,00,000 SI); Rs.6,000 to Rs.10,000 per day above",
-     "quote": "Rs.1,00,000/- to Rs.5,00,000/- | Up to1% of the Sum Insured ... Rs.7,50,000/- and Rs.10,00,000/- | Up to Rs.6,000/- ... Rs.15,00,000/- | Up to Rs.7,000/- ... Rs.20,00,000/- | Up to Rs.8,500/- ... Rs.25,00,000/- | Up to Rs.10,000/-",
+     "quote": "Rs.1,00,000/- to Rs.5,00,000/- | Up to1% of the Sum Insured ... Rs.7,50,000/- and Rs.10,00,000/- | Up to Rs.6,000/- ... Rs.15,00,000/- | Up to Rs.7,000/- ... Rs.20,00,000/- | Up to Rs.8,500/- ... ...",
      "clause": "2, p. 6",
-     "note": "ICU: up to 2% of Sum Insured per day for Rs.1,00,000 to Rs.10,00,000, actuals for Rs.15,00,000 to Rs.25,00,000. ..."
+     "note": "ICU: up to 2% of Sum Insured per day for Rs.1,00,000 to Rs.10,00,000, actuals for Rs.15,00,000 to ..."
     },
     "copay": {
      "label": "Co-payment",
@@ -6159,16 +6159,16 @@
     "disease_sublimits": {
      "label": "Disease or procedure sub-limits",
      "say": "Cataract Rs.15,000 to Rs.40,000; cardiac, cancer, stroke, renal, long bone fractures Rs.75,000 to Rs.5,00,000; major surgeries Rs.60,000 to Rs.3,50,000; modern treatments Rs.10,000 to Rs.5,00,000",
-     "quote": "Sum Insured (Rs.) | Cataract | Cerebro vascular Accident, Cardio vascular Diseases, Cancer (Including Chemotherapy / Radiotherapy) Medical Renal Diseases (Including Dialysis) Treatment of Breakage of Long Bones | All other major surgeries ... 1,00,000/- | 15,000/- | 75,000/- | 60,000/- ... ...",
+     "quote": "Sum Insured (Rs.) | Cataract | Cerebro vascular Accident, Cardio vascular Diseases, Cancer (Including Chemotherapy / Radiotherapy) Medical Renal Diseases (Including Dialysis) Treatment of Breakage of ...",
      "clause": "2, p. 6; Row 2(b), p. 1; p. 5; p. 6; p. 8",
-     "note": "Specific disease limits are per person per policy period for each disease (wording table 2J). Modern treatment caps and ..."
+     "note": "Specific disease limits are per person per policy period for each disease (wording table 2J). ..."
     },
     "pre_policy_checkup": {
      "label": "Medical tests before buying",
      "say": "May be required; at least 50% of cost reimbursed if accepted",
-     "quote": "The company may ask the members to be proposed to undergo medical underwriting either through medical tests or any other medium viz tele underwriting etc. This will vary/depend upon the Sum Insured/ Medical History/ Zone and Age. If we accept the proposal, we will reimburse at least 50% of the ...",
+     "quote": "The company may ask the members to be proposed to undergo medical underwriting either through medical tests or any other medium viz tele underwriting etc. This will vary/depend upon the Sum Insured/ ...",
      "clause": "p. 1",
-     "note": "From the prospectus. A 10% premium discount applies if Stress Thallium, BP, sugar and blood urea and creatinine reports ..."
+     "note": "From the prospectus. A 10% premium discount applies if Stress Thallium, BP, sugar and blood urea ..."
     },
     "pre_hospitalisation": {
      "label": "Pre-hospitalisation cover",
@@ -6185,23 +6185,23 @@
     "restoration": {
      "label": "Restoration of sum insured",
      "say": "No: cover ends when the Sum Insured is exhausted",
-     "quote": "The insurance under this policy with respect to each relevant Insured Person shall expire immediately on the earlier of the following events ... Upon exhaustion of the Sum Insured under the policy. ... Company’s liability in respect of all claims admitted during the period of insurance shall not ...",
+     "quote": "The insurance under this policy with respect to each relevant Insured Person shall expire immediately on the earlier of the following events ... Upon exhaustion of the Sum Insured under the policy. ...",
      "clause": "p. 10; 35(II)(b), p. 26",
      "note": "No restoration, recharge or reinstatement benefit is described."
     },
     "cashless": {
      "label": "Cashless treatment",
      "say": "Yes, at network hospitals",
-     "quote": "Cashless facility can be availed only in networked Hospitals. ... In non-network hospitals payment must be made up-front and then reimbursement will be effected on submission of documents. ... Claims of Out Patient Consultations / treatments will be settled on Cashless basis. ... Insured can avail ...",
+     "quote": "Cashless facility can be availed only in networked Hospitals. ... In non-network hospitals payment must be made up-front and then reimbursement will be effected on submission of documents. ... Claims ...",
      "clause": "p. 13; 35(h), p. 20; 35(j), p. 20; 2, p. 3",
-     "note": "Cashless pre-authorisation within 1 hr and final bill within 3 hrs (CIS). Home care treatment is also available ..."
+     "note": "Cashless pre-authorisation within 1 hr and final bill within 3 hrs (CIS). Home care treatment is ..."
     },
     "claims_handled_by": {
      "label": "Claims handled by",
      "say": "Insurer (in-house)",
      "quote": "This form is submitted to the Company. ... The Company will process the request and call for additional documents",
      "clause": "35(e), p. 20; 35(f), p. 20",
-     "note": "Condition 30 says an authorized Third-Party Administrator (TPA) may make or follow up reimbursement claims; no TPA is ..."
+     "note": "Condition 30 says an authorized Third-Party Administrator (TPA) may make or follow up reimbursement ..."
     },
     "family_floater": {
      "label": "Family floater available",
@@ -6232,7 +6232,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-08-14",
    "summary": "Senior Citizens Red Carpet is a Star Health indemnity policy for people aged 60 to 75 at entry, with Sum Insured from Rs.1,00,000 to Rs.25,00,000 on individual basis (floater from Rs.10,00,000) and out-patient consultations at network hospitals. Every claim carries a 30% co-payment, pre-existing diseases wait 12 months, listed diseases wait 24 months, and cataract, cardiac, cancer, major surgeries and modern treatments have fixed sub-limits.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP26042V012526",
@@ -6501,7 +6501,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-05-14",
    "summary": "Young Star Insurance Policy is a Star Health indemnity health policy for adults aged 18 to 40 at entry, sold as Silver and Gold plans on individual or floater basis with sum insured from Rs.5 lakh to Rs.1 crore, a single private A/C room and no co-payment. Pre-existing diseases and listed conditions wait 12 months, the sum insured is restored once by 100% a year, and the Gold Plan adds delivery cover up to Rs.30,000 after 36 months and hospital cash.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP26044V092526",
@@ -6514,285 +6514,285 @@
     "policy_term": {
      "label": "Policy term",
      "say": "1, 2 or 3 years",
-     "quote": "Policy Term: 1 Year / 2 Years / 3 Years. ... the premium for such policies can be paid upfront as a ...",
+     "quote": "Policy Term: 1 Year / 2 Years / 3 Years. ... the premium ...",
      "clause": "p. 2",
-     "note": "Long-term premium can be paid upfront; 10% discount on the 2nd year and 12.5% ..."
+     "note": "Long-term premium can be paid upfront; 10% discount on the ..."
     },
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "Emergency: within 24 hours; planned: at least 48 hours before",
-     "quote": "Emergency Hospitalization (Cashless / Reimbursement): Within 24 hours of date and time of ...",
+     "quote": "Emergency Hospitalization (Cashless / Reimbursement): ...",
      "clause": "Excl03(j), p. 36",
-     "note": "Reimbursement claims must be filed within 15 days of discharge; ..."
+     "note": "Reimbursement claims must be filed within 15 days of ..."
     },
     "claim_documents": {
      "label": "Claim documents",
      "say": "Claim form, original hospital papers, discharge summary, bills and receipts, doctor's certificate, PAN, Aadhaar, KYC and bank details",
-     "quote": "a) Duly completed claim form ... b) Pre Admission investigations and treatment papers in original ...",
+     "quote": "a) Duly completed claim form ... b) Pre Admission ...",
      "clause": "Excl03(a), p. 37; Excl03(b), p. 37; Excl03(c), p. 37; Excl03",
-     "note": "Accidental death claims also need death certificate, post-mortem report, FIR, ..."
+     "note": "Accidental death claims also need death certificate, ..."
     },
     "claim_settlement_time": {
      "label": "Claim settlement time promised",
      "say": "Cashless: pre-authorisation within 1 hr, final bill within 3 hrs of all documents",
-     "quote": "TAT for preauthorization of cashless facility: Within 1 hr from the time of receipt of all ...",
+     "quote": "TAT for preauthorization of cashless facility: Within 1 hr ...",
      "clause": "Excl09(d)(i), p. 14; Excl09(d)(ii), p. 15",
      "note": "From the CIS; the policy wording gives no settlement time."
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "Pre-existing diseases (36 months), listed conditions (24 months), first 30 days, plus standard and product exclusions",
-     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications ...",
+     "quote": "Expenses related to the treatment of a pre-existing Disease ...",
      "clause": "Excl01, p. 31; p. 31; p. 32; Excl04, p. 33; p. 33; Excl09, p",
-     "note": "The 36-month pre-existing disease wait can be cut to 12 months with the ..."
+     "note": "The 36-month pre-existing disease wait can be cut to 12 ..."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Star Health grievance cell (gro@starhealth.in), then grievance officer, then Insurance Ombudsman",
-     "quote": "Incase of any grievance the Insured Person may contact the Company through ... E-mail | : ...",
+     "quote": "Incase of any grievance the Insured Person may contact the ...",
      "clause": "p. 42; p. 43",
-     "note": "Phone 044-69006900; senior citizens 044-69007500; post to Grievance Redressal ..."
+     "note": "Phone 044-69006900; senior citizens 044-69007500; post to ..."
     },
     "initial_waiting": {
      "label": "Initial waiting period",
      "say": "30 days",
-     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement ...",
+     "quote": "Expenses related to the treatment of any illness within 30 ...",
      "clause": "p. 32",
-     "note": "Accidents are covered from day one; does not apply with continuous coverage of ..."
+     "note": "Accidents are covered from day one; does not apply with ..."
     },
     "ped_waiting": {
      "label": "Pre-existing disease waiting period",
      "say": "36 months",
-     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications ...",
+     "quote": "Expenses related to the treatment of a pre-existing Disease ...",
      "clause": "Excl01, p. 31; 25, p. 30",
-     "note": "12 months with the optional Buy Back of Pre-Existing Disease Waiting Period ..."
+     "note": "12 months with the optional Buy Back of Pre-Existing ..."
     },
     "specific_waiting": {
      "label": "Specific illness waiting period",
      "say": "24 months",
-     "quote": "Expenses related to the treatment of the listed Conditions, surgeries/ treatments shall be excluded ...",
+     "quote": "Expenses related to the treatment of the listed Conditions, ...",
      "clause": "p. 31; 14(i), p. 14; 15, p. 10",
-     "note": "Not for accidents. Delivery and New Born cover has its own 24-month waiting ..."
+     "note": "Not for accidents. Delivery and New Born cover has its own ..."
     },
     "specific_waiting_list": {
      "label": "Illnesses with a specific waiting period",
      "say": "Cataract, ENT, thyroid, hernia, joint replacement, spine, gall bladder and kidney stones, uterus and prostate diseases, piles, varicose veins, transplants and others",
-     "quote": "i) Treatment of Cataract and diseases of the anterior and posterior chamber of the Eye, Diseases of ...",
+     "quote": "i) Treatment of Cataract and diseases of the anterior and ...",
      "clause": "Excl02, p. 30",
-     "note": "Prospectus list quoted because the wording list has broken table cells; the ..."
+     "note": "Prospectus list quoted because the wording list has broken ..."
     },
     "moratorium": {
      "label": "Moratorium period",
      "say": "60 months",
-     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in ...",
+     "quote": "After completion of sixty continuous months of coverage ...",
      "clause": "Excl31(I)(b)(ii), p. 41",
-     "note": "For an enhanced Sum Insured the sixty months run from the enhancement, on the ..."
+     "note": "For an enhanced Sum Insured the sixty months run from the ..."
     },
     "portability": {
      "label": "Portability",
      "say": "Yes, apply 30 to 60 days before renewal; waiting-period credits transfer",
-     "quote": "The Policyholder has the choice to port his / her policy from one Insurer to another by applying to ...",
+     "quote": "The Policyholder has the choice to port his / her policy ...",
      "clause": "Excl31(I)(b)(i), p. 41; Excl31(I)(b)(ii), p. 41"
     },
     "permanent_exclusions": {
      "label": "Permanent exclusions",
      "say": "Standard exclusions Excl 04 to Excl 18 plus the product's specific exclusions Excl 19 to Excl 38",
-     "quote": "Investigation & Evaluation – Code Excl 04 ... Rest Cure, rehabilitation and respite care – Code ...",
+     "quote": "Investigation & Evaluation – Code Excl 04 ... Rest Cure, ...",
      "clause": "Excl04, p. 31; Excl05, p. 31; Excl06, p. 31; p. 32; Excl15, ",
-     "note": "Quoted from the prospectus; the policy wording (III A) prints the same list in ..."
+     "note": "Quoted from the prospectus; the policy wording (III A) ..."
     },
     "territory": {
      "label": "Where it covers",
      "say": "India only",
-     "quote": "Territorial Limit: All treatments under this policy shall have to be taken in India. ... xi. ...",
+     "quote": "Territorial Limit: All treatments under this policy shall ...",
      "clause": "Excl31(I)(b), p. 44; 23(b), p. 19",
-     "note": "Worldwide applies only to Section II.23 (Accidental Death and Permanent Total ..."
+     "note": "Worldwide applies only to Section II.23 (Accidental Death ..."
     },
     "free_look": {
      "label": "Free-look period",
      "say": "30 days",
-     "quote": "The Free Look Period shall be applicable on new individual health insurance policies and not on ...",
+     "quote": "The Free Look Period shall be applicable on new individual ...",
      "clause": "p. 42",
-     "note": "New individual policies only, not renewals or porting/migration; refund less ..."
+     "note": "New individual policies only, not renewals or ..."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "30 days",
-     "quote": "At the end of the Policy Period, the policy shall terminate and can be renewed within the Grace ...",
+     "quote": "At the end of the Policy Period, the policy shall terminate ...",
      "clause": "Excl31(I)(b)(ii), p. 41",
-     "note": "15 days for monthly instalments; 30 days for quarterly, half-yearly and yearly."
+     "note": "15 days for monthly instalments; 30 days for quarterly, ..."
     },
     "eligibility_entry_age": {
      "label": "Entry age",
      "say": "Adults 18 to 65 years; children 91 days to 25 years",
-     "quote": "i. For Adults – 18years – 65 years ... ii. For Dependent Child - 91 days – 25 years",
+     "quote": "i. For Adults – 18years – 65 years ... ii. For Dependent ...",
      "clause": "p. 2",
-     "note": "Newly wedded spouse, new born baby and legally adopted child can be added ..."
+     "note": "Newly wedded spouse, new born baby and legally adopted ..."
     },
     "optional_covers": {
      "label": "Optional covers",
      "say": "Pre-existing disease waiting period buy-back; add-ons Star Extra Protect and Star Flexi",
-     "quote": "Optional Cover (Buy Back of Pre-Existing ... On payment of additional premium the Insured Person ...",
+     "quote": "Optional Cover (Buy Back of Pre-Existing ... On payment of ...",
      "clause": "25, p. 30; Excl02, p. 28",
-     "note": "The buy-back is for the first purchase only, not renewals or ported policies. ..."
+     "note": "The buy-back is for the first purchase only, not renewals ..."
     },
     "grace_cover": {
      "label": "Cover during the grace period",
      "say": "No (renewal); yes for instalment premiums",
-     "quote": "While coverage is not available during the Grace Period, if the policy is renewed during the Grace ...",
+     "quote": "While coverage is not available during the Grace Period, if ...",
      "clause": "Excl31(I)(b)(ii), p. 41; Excl31(I)(b)(viii), p. 42"
     },
     "room_rent": {
      "label": "Room rent limit",
      "say": "Private Single A/C room",
-     "quote": "i) Room (Private Single A/C room), Boarding and Nursing Expenses as provided by the Hospital / ...",
+     "quote": "i) Room (Private Single A/C room), Boarding and Nursing ...",
      "clause": "1(i), p. 9",
-     "note": "A costlier room leads to proportionate deduction of associated expenses."
+     "note": "A costlier room leads to proportionate deduction of ..."
     },
     "room_category": {
      "label": "Room category allowed",
      "say": "Private Single A/C room",
-     "quote": "i) Room (Private Single A/C room), Boarding and Nursing Expenses ... Private Single A/C Room means ...",
+     "quote": "i) Room (Private Single A/C room), Boarding and Nursing ...",
      "clause": "1(i), p. 9; p. 2"
     },
     "icu_limit": {
      "label": "ICU limit",
      "say": "Up to the Sum Insured",
-     "quote": "up to the Sum Insured specified in the Policy Schedule against this In-Patient treatment: ... ...",
+     "quote": "up to the Sum Insured specified in the Policy Schedule ...",
      "clause": "1, p. 9; 1(iii), p. 9; p. 2",
      "note": "ICU charges are not subject to proportionate deduction."
     },
     "proportionate_deduction": {
      "label": "Proportionate deduction",
      "say": "Yes, on associated medical expenses",
-     "quote": "Any hospitalization expenses arising under this Policy, which vary based on the room rent occupied ...",
+     "quote": "Any hospitalization expenses arising under this Policy, ...",
      "clause": "1(i), p. 9; p. 2"
     },
     "copay": {
      "label": "Co-payment",
      "say": "10% if entry age is 61 or above",
-     "quote": "This policy is subject to co-payment of 10% of each and every claim amount for fresh as well as ...",
+     "quote": "This policy is subject to co-payment of 10% of each and ...",
      "clause": "Excl31(I), p. 39",
-     "note": "Applies to the hospitalisation and related sections (II.1 to II.11, II.15, ..."
+     "note": "Applies to the hospitalisation and related sections (II.1 ..."
     },
     "deductible": {
      "label": "Deductible",
      "say": "None",
-     "quote": "iii) Deductible (It is a specifei d amount: up to which an insurance company will not pay any ...",
+     "quote": "iii) Deductible (It is a specifei d amount: up to which an ...",
      "clause": "Excl09(xiv), p. 9; 22, p. 14",
-     "note": "From the CIS. Hospital Cash Benefit has an excess of the first 24 hours of each ..."
+     "note": "From the CIS. Hospital Cash Benefit has an excess of the ..."
     },
     "disease_sublimits": {
      "label": "Disease or procedure sub-limits",
      "say": "Modern treatments capped by Sum Insured (e.g. robotic surgery Rs. 2,50,000 to 7,50,000); bariatric surgery and home care limits",
-     "quote": "The expenses payable during the entire Policy Period for the following treatment / procedure ...",
+     "quote": "The expenses payable during the entire Policy Period for ...",
      "clause": "4, p. 10; 10, p. 11; 15, p. 10",
-     "note": "Modern treatment limits are per person per Policy Period (individual) or per ..."
+     "note": "Modern treatment limits are per person per Policy Period ..."
     },
     "pre_hospitalisation": {
      "label": "Pre-hospitalisation cover",
      "say": "60 days",
-     "quote": "expenses incurred for a period not exceeding 60 days prior to the date of hospitalization are ...",
+     "quote": "expenses incurred for a period not exceeding 60 days prior ...",
      "clause": "5, p. 11"
     },
     "post_hospitalisation": {
      "label": "Post-hospitalisation cover",
      "say": "90 days",
-     "quote": "expenses incurred for a period up to 90 days from the date of discharge from the hospital wherever ...",
+     "quote": "expenses incurred for a period up to 90 days from the date ...",
      "clause": "6, p. 11"
     },
     "day_care": {
      "label": "Day-care treatments",
      "say": "All day care treatments",
-     "quote": "Medical Expenses incurred in respect of All Day Care Treatments of the Insured Person during the ...",
+     "quote": "Medical Expenses incurred in respect of All Day Care ...",
      "clause": "2, p. 9"
     },
     "domiciliary": {
      "label": "Treatment at home",
      "say": "Yes, for more than three days, with listed exclusions; plus Home Care Treatment",
-     "quote": "for medical treatment (including AYUSH) for a period exceeding three days ... The condition of the ...",
+     "quote": "for medical treatment (including AYUSH) for a period ...",
      "clause": "11, p. 12; 10, p. 11",
-     "note": "Home Care Treatment can be taken cashless from network providers."
+     "note": "Home Care Treatment can be taken cashless from network ..."
     },
     "ayush": {
      "label": "AYUSH treatment",
      "say": "Up to the Sum Insured",
-     "quote": "for Inpatient Hospitalization incurred on treatment under Ayurveda, Yoga and Naturopathy, Unani, ...",
+     "quote": "for Inpatient Hospitalization incurred on treatment under ...",
      "clause": "3, p. 9"
     },
     "modern_treatments": {
      "label": "Modern treatments",
      "say": "Covered with sub-limits by Sum Insured",
-     "quote": "for the following treatment / procedure (either as a day care or as an in-patient exceeding 24hrs ...",
+     "quote": "for the following treatment / procedure (either as a day ...",
      "clause": "4, p. 10",
      "note": "Full table under disease_sublimits."
     },
     "organ_donor": {
      "label": "Organ donor expenses",
      "say": "Yes, plus donor complications up to the Basic Sum Insured",
-     "quote": "hospitalization expenses incurred for organ transplantation from the Donor to the Recipient Insured ...",
+     "quote": "hospitalization expenses incurred for organ transplantation ...",
      "clause": "9, p. 11"
     },
     "ambulance": {
      "label": "Ambulance cover",
      "say": "Road: covered; air: Rs.2,50,000 per hospitalisation, Rs.5,00,000 a year",
-     "quote": "Subject to an admissible ... hospitalization claim, road ambulance expenses incurred for the ...",
+     "quote": "Subject to an admissible ... hospitalization claim, road ...",
      "clause": "7, p. 11; 8, p. 11",
-     "note": "Air ambulance only from the place of first occurrence to the nearest hospital, ..."
+     "note": "Air ambulance only from the place of first occurrence to ..."
     },
     "restoration": {
      "label": "Restoration of sum insured",
      "say": "100%, once a year, same illness allowed",
-     "quote": "There shall be automatic restoration of the Basic Sum Insured by 100% immediately upon exhaustion ...",
+     "quote": "There shall be automatic restoration of the Basic Sum ...",
      "clause": "13, p. 13",
-     "note": "For Sections II.1, II.3, II.5, II.6, II.7, II.8 and II.11; a relapse within 45 ..."
+     "note": "For Sections II.1, II.3, II.5, II.6, II.7, II.8 and II.11; ..."
     },
     "maternity": {
      "label": "Maternity cover",
      "say": "Yes, Rs.15,000 to 1,00,000 per delivery after 24 months",
-     "quote": "Expenses for a Delivery including Delivery by Caesarean Section (including pre-natal and post natal ...",
+     "quote": "Expenses for a Delivery including Delivery by Caesarean ...",
      "clause": "14, p. 9; p. 10",
-     "note": "Waiting period of 24 months applies afresh after a delivery claim. Claims do ..."
+     "note": "Waiting period of 24 months applies afresh after a delivery ..."
     },
     "newborn": {
      "label": "Newborn baby cover",
      "say": "Yes, Rs.1,00,000 to 2,00,000, plus vaccination",
-     "quote": "incurred in a hospital/ nursing home on treatment of the New-born for any disease, illness ...",
+     "quote": "incurred in a hospital/ nursing home on treatment of the ...",
      "clause": "14, p. 9",
-     "note": "For long-term policies, payable only till the policy expiry or anniversary, ..."
+     "note": "For long-term policies, payable only till the policy expiry ..."
     },
     "health_checkup": {
      "label": "Health check-up",
      "say": "Once a year for each adult",
-     "quote": "arrange for a Preventive Health Check-up at Our Network Providers for the applicable package ... ...",
+     "quote": "arrange for a Preventive Health Check-up at Our Network ...",
      "clause": "18, p. 12",
      "note": "Does not reduce the Sum Insured."
     },
     "opd": {
      "label": "Out-patient (OPD) cover",
      "say": "Yes, consultations Rs.1,200 to 5,000 a year; dental and eye Rs.5,000 to 15,000 per 3 years",
-     "quote": "Expenses of Medical Consultations as an Out Patient incurred in a Networked Facility for ... other ...",
+     "quote": "Expenses of Medical Consultations as an Out Patient ...",
      "clause": "16, p. 11; p. 11; 17, p. 11; 17(ii), p. 12; 20, p. 13",
-     "note": "OPD payments do not reduce the Sum Insured. Dental and ophthalmic cover becomes ..."
+     "note": "OPD payments do not reduce the Sum Insured. Dental and ..."
     },
     "cashless": {
      "label": "Cashless treatment",
      "say": "Yes, at network hospitals",
-     "quote": "i) Cashless facility can be availed only in networked Hospitals. ... In non-network hospitals ...",
+     "quote": "i) Cashless facility can be availed only in networked ...",
      "clause": "Excl31(e)(i), p. 37; Excl03(n), p. 37; 15, p. 10",
-     "note": "Home Care Treatment can also be taken cashless from network providers."
+     "note": "Home Care Treatment can also be taken cashless from network ..."
     },
     "claims_handled_by": {
      "label": "Claims handled by",
      "say": "The insurer (Star Health)",
-     "quote": "f) The Company will process the request and call for additional documents / clarifications if the ...",
+     "quote": "f) The Company will process the request and call for ...",
      "clause": "Excl31(f), p. 37; 31, p. 45",
-     "note": "Notification goes to the Company; a clause lets an authorised TPA make or ..."
+     "note": "Notification goes to the Company; a clause lets an ..."
     },
     "family_floater": {
      "label": "Family floater available",
      "say": "Yes",
-     "quote": "Where the policy is issued on floater basis, the Basic Sum Insured, cumulative bonus and other ...",
+     "quote": "Where the policy is issued on floater basis, the Basic Sum ...",
      "clause": "28(ii), p. 45"
     }
    },
@@ -6817,7 +6817,7 @@
    "first_seen": "2026-12-23",
    "approved": "2014-02-26",
    "summary": "Star Comprehensive Insurance Policy is a Star Health indemnity plan for individuals or families on a floater basis, with Sum Insured from Rs.5,00,000 to Rs.1,00,00,000, a Private Single A/C room, 60 days pre and 90 days post hospitalisation, 100% restoration once a Policy Period and a Cumulative Bonus up to 100%. It also pays delivery and new born costs after 24 months, out-patient consultations, dental and eye care, hospital cash and accidental death cover, with a 36-month pre-existing disease wait and 10% co-payment for entry at 61 or above.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP26045V042526",
@@ -7106,7 +7106,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-01-04",
    "summary": "Arogya Sanjeevani is a one-year indemnity health policy on individual or floater basis with sum insured from 0.5 lakh to 10.0 lakhs, sold to proposers aged 18 to 65. Every claim carries a 5% co-payment, room rent is capped at 2% of sum insured (max Rs. 5,000 a day), and pre-existing diseases wait 36 months.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP26047V092526",
@@ -7427,7 +7427,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-05-31",
    "summary": "Medi Classic Insurance Policy (Individual) is a Star Health hospitalisation indemnity policy for treatment in India, with a Basic Sum Insured of Rs.1,50,000 to Rs.15,00,000 (new policies from Rs.5,00,000), room rent capped at 2% of the sum insured up to Rs.5,000 per day and a 10% co-payment for people who join at 61 or above. It has a 30 day initial waiting period, 24 months for listed illnesses and 36 months for pre-existing diseases, caps post-hospitalisation at 7% of hospitalisation expenses up to Rs.5,000, restores 200% of the sum insured once a year, and offers a Gold Plan with higher lim",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP26048V032526",
@@ -7750,7 +7750,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-04-22",
    "summary": "Star Health Assure is an individual or family floater indemnity health policy with Sum Insured from Rs. 5 lakh to Rs. 2 crore, a 36 month PED wait (30 months on a 3 year term) and a 10% co-pay for entry age 61 and above. It restores the Sum Insured unlimited times a year and covers delivery, assisted reproduction and new born treatment with sub-limits.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP27046V102627",
@@ -8081,7 +8081,7 @@
    "first_seen": "2026-12-23",
    "approved": "2013-08-08",
    "summary": "Family Health Optima Insurance Plan is a Star Health family floater hospitalisation policy for one or two years, sold with sum insured of Rs.5,00,000 to Rs.25,00,000 and covering treatment in India only. It restores the sum insured 3 times at 100% for unrelated illnesses, adds a loyalty bonus of 10% a year up to 100% irrespective of claims, and applies a 20% co-payment to members who join at age 61 or above.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP27049V022627",
@@ -8094,290 +8094,290 @@
     "policy_term": {
      "label": "Policy term",
      "say": "1, 2, 3, 4 or 5 years",
-     "quote": "Policy Term: One year / Two year / Three year / Four year / Five year",
+     "quote": "Policy Term: One year / Two year / Three year / Four year / ...",
      "clause": "p. 2",
-     "note": "From the prospectus. Long-term discounts of 10% (2nd year) to 16% (5th year) ..."
+     "note": "From the prospectus. Long-term discounts of 10% (2nd year) ..."
     },
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "Within 24 hours (emergency); at least 48 hours before (planned)",
-     "quote": "Within 24 hours of date and time of Hospitalization if the Insured Person has been hospitalized in ...",
+     "quote": "Within 24 hours of date and time of Hospitalization if the ...",
      "clause": "p. 39; p. 39",
-     "note": "Applies to both cashless and reimbursement. The company may relax the time ..."
+     "note": "Applies to both cashless and reimbursement. The company may ..."
     },
     "claim_documents": {
      "label": "Claim documents",
      "say": "Claim form, original bills and reports, discharge summary, PAN, Aadhaar, KYC, bank details",
-     "quote": "i) Duly completed claim form, and ... ii) Pre Admission investigations and treatment papers in ...",
+     "quote": "i) Duly completed claim form, and ... ii) Pre Admission ...",
      "clause": "p. 40",
-     "note": "The company may call for additional documents; a fuller list is on the ..."
+     "note": "The company may call for additional documents; a fuller ..."
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "Pre-existing diseases (36 months), listed conditions (24 months), first 30 days, cosmetic surgery, maternity, infertility, non-medical items and others",
-     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications ...",
+     "quote": "Expenses related to the treatment of a pre-existing Disease ...",
      "clause": "1, p. 34; 2, p. 34; 4, p. 36; 8, p. 36; 9, p. 36; Excl09, p.",
-     "note": "Section III (3) is the optional Coverage for Non-medical Items (Consumables). ..."
+     "note": "Section III (3) is the optional Coverage for Non-medical ..."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Star Health grievance cell (gro@starhealth.in, 044-69006900), then grievance officer (044-43664600), then Ombudsman",
-     "quote": "grievance the Insured Person may contact the Company through ... Website | : www.starhealth.in ... ...",
+     "quote": "grievance the Insured Person may contact the Company ...",
      "clause": "15, p. 44; p. 46; 35(c)(xv), p. 48",
-     "note": "The wording prints the gro e-mail with spaces between the letters; the ..."
+     "note": "The wording prints the gro e-mail with spaces between the ..."
     },
     "initial_waiting": {
      "label": "Initial waiting period",
      "say": "30 days (accidents covered from day 1)",
-     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement ...",
+     "quote": "Expenses related to the treatment of any illness within 30 ...",
      "clause": "2, p. 34",
-     "note": "Code Excl 03. Does not apply if the person has continuous cover for more than ..."
+     "note": "Code Excl 03. Does not apply if the person has continuous ..."
     },
     "ped_waiting": {
      "label": "Pre-existing disease waiting period",
      "say": "36 months",
-     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications ...",
+     "quote": "Expenses related to the treatment of a pre-existing Disease ...",
      "clause": "1, p. 34; 18, p. 32; 2, p. 23",
-     "note": "Optional cover can reduce it to 24 or 12 months (first purchase only, ..."
+     "note": "Optional cover can reduce it to 24 or 12 months (first ..."
     },
     "specific_waiting": {
      "label": "Specific illness waiting period",
      "say": "24 months",
-     "quote": "Expenses related to the treatment of the listed Conditions, surgeries / treatments shall be ...",
+     "quote": "Expenses related to the treatment of the listed Conditions, ...",
      "clause": "2, p. 34; 17, p. 32",
-     "note": "Code Excl 02. An optional cover reduces it from 24 months to 12 months (first ..."
+     "note": "Code Excl 02. An optional cover reduces it from 24 months ..."
     },
     "specific_waiting_list": {
      "label": "Illnesses with a specific waiting period",
      "say": "Cataract, ENT, thyroid, hernia, joint replacement, spine, stones, prostate, piles, varicose veins, transplants and others",
-     "quote": "i) Treatment of Cataract and diseases of the anterior and posterior chamber of the Eye, Diseases of ...",
+     "quote": "i) Treatment of Cataract and diseases of the anterior and ...",
      "clause": "2, p. 34"
     },
     "moratorium": {
      "label": "Moratorium period",
      "say": "60 months",
-     "quote": "After completion of ... sixty continuous months of coverage (including portability and migration) ...",
+     "quote": "After completion of ... sixty continuous months of coverage ...",
      "clause": "11, p. 43",
-     "note": "For an enhanced Sum Insured the sixty months run from the date of enhancement, ..."
+     "note": "For an enhanced Sum Insured the sixty months run from the ..."
     },
     "portability": {
      "label": "Portability",
      "say": "Yes, apply 30 to 60 days before renewal; waiting-period credit carried",
-     "quote": "The Policyholder has the choice to port his / her policy from one Insurer to another by applying to ...",
+     "quote": "The Policyholder has the choice to port his / her policy ...",
      "clause": "8(i), p. 42; 8(ii), p. 42",
-     "note": "Migration to another Star Health product with the same credits is also allowed."
+     "note": "Migration to another Star Health product with the same ..."
     },
     "lifelong_renewal": {
      "label": "Lifelong renewal",
      "say": "Yes, no maximum renewal age",
-     "quote": "The policy shall be renewable provided the product is not withdrawn, except in case of established ...",
+     "quote": "The policy shall be renewable provided the product is not ...",
      "clause": "9, p. 43; p. 2",
-     "note": "No maximum renewal age is printed; renewal can be refused only for established ..."
+     "note": "No maximum renewal age is printed; renewal can be refused ..."
     },
     "claim_loading": {
      "label": "Premium loading after claims",
      "say": "No claim loading printed; a claim ends the Freeze Your Age premium lock",
-     "quote": "Insured age is locked ... at entry when they are Insured for the first time under the policy and ...",
+     "quote": "Insured age is locked ... at entry when they are Insured ...",
      "clause": "19, p. 16",
-     "note": "Freeze Your Age applies only to those who join at age up to 50, and ends at 56 ..."
+     "note": "Freeze Your Age applies only to those who join at age up to ..."
     },
     "permanent_exclusions": {
      "label": "Permanent exclusions",
      "say": "Standard exclusions Excl 04 to Excl 18 plus the policy's own Excl 19 to Excl 38",
-     "quote": "Investigation & Evaluation - Code Excl 04 ... care - Code Excl 05 ... Obesity / Weight Control - ...",
+     "quote": "Investigation & Evaluation - Code Excl 04 ... care - Code ...",
      "clause": "4, p. 36; 5, p. 36; 6, p. 36; 7, p. 36; Excl07, p. 36; 8, p.",
-     "note": "The wording skips codes Excl23, Excl30 and Excl33. Excl37 points to a list on ..."
+     "note": "The wording skips codes Excl23, Excl30 and Excl33. Excl37 ..."
     },
     "territory": {
      "label": "Where it covers",
      "say": "India only",
-     "quote": "All investigations / ... treatments under this policy shall have to be taken in India.",
+     "quote": "All investigations / ... treatments under this policy shall ...",
      "clause": "23, p. 46",
      "note": "The optional Personal Accident Cover applies World Wide."
     },
     "free_look": {
      "label": "Free-look period",
      "say": "30 days",
-     "quote": "The Policyholder shall be allowed free look period of thirty days from date of receipt of the ...",
+     "quote": "The Policyholder shall be allowed free look period of ...",
      "clause": "14, p. 44",
-     "note": "New individual policies only, not renewals or ported/migrated policies; refund ..."
+     "note": "New individual policies only, not renewals or ..."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "30 days (15 days for monthly instalments)",
-     "quote": "For monthly instalment option: Grace Period of 15 days would be given to pay the instalment premium ...",
+     "quote": "For monthly instalment option: Grace Period of 15 days ...",
      "clause": "12, p. 43; 9, p. 43"
     },
     "eligibility_entry_age": {
      "label": "Entry age",
      "say": "18 years to any age; children 91 days to 25 years",
-     "quote": "For Adults - Minimum - 18 years & Maximum - Any age For Dependent Children - Minimum - 91 days & ...",
+     "quote": "For Adults - Minimum - 18 years & Maximum - Any age For ...",
      "clause": "p. 2",
-     "note": "From the prospectus. Optional Personal Accident Cover: entry 18 to 65 years, ..."
+     "note": "From the prospectus. Optional Personal Accident Cover: ..."
     },
     "optional_covers": {
      "label": "Optional covers",
      "say": "Smart Network, Quick Shield, consumables, maternity, PA, voluntary co-pay or deductible, Limitless Care, Super Star Bonus and more",
-     "quote": "1 | Smart Network ... 2 | Quick shield ... 3 | Coverage for Non-Medical Items (Consumables cover ...",
+     "quote": "1 | Smart Network ... 2 | Quick shield ... 3 | Coverage for ...",
      "clause": "Row 1, p. 66; Row 2, p. 66; Row 3, p. 66; Row 4, p. 66; Row ",
-     "note": "Smart Network and NRI Advantage are discount options (15% and 10%) with ..."
+     "note": "Smart Network and NRI Advantage are discount options (15% ..."
     },
     "grace_cover": {
      "label": "Cover during the grace period",
      "say": "Not covered (renewal); covered for instalment payers",
-     "quote": "While coverage is not available during the Grace Period, if the policy is renewed during the Grace ...",
+     "quote": "While coverage is not available during the Grace Period, if ...",
      "clause": "9, p. 43; 12, p. 43"
     },
     "room_rent": {
      "label": "Room rent limit",
      "say": "Any room, no limit",
-     "quote": "Room Rent (Any Room), Boarding, Nursing Expenses as provided by the Hospital / Nursing Home",
+     "quote": "Room Rent (Any Room), Boarding, Nursing Expenses as ...",
      "clause": "1, p. 10",
-     "note": "With the optional Room Rent Modification (premium reduction) eligibility ..."
+     "note": "With the optional Room Rent Modification (premium ..."
     },
     "room_category": {
      "label": "Room category allowed",
      "say": "Any room",
-     "quote": "Room Rent (Any Room), Boarding, Nursing Expenses ... 1 | Room, Boarding and Nursing charges | Any ...",
+     "quote": "Room Rent (Any Room), Boarding, Nursing Expenses ... 1 | ...",
      "clause": "1, p. 10; p. 54",
-     "note": "Optional Room Rent Modification limits it to Single Private AC Room, Shared ..."
+     "note": "Optional Room Rent Modification limits it to Single Private ..."
     },
     "icu_limit": {
      "label": "ICU limit",
      "say": "Up to Sum Insured",
-     "quote": "2 | ICU/Operation Theatre Charges | Covered up to Sum Insured",
+     "quote": "2 | ICU/Operation Theatre Charges | Covered up to Sum ...",
      "clause": "p. 54; 1, p. 10"
     },
     "proportionate_deduction": {
      "label": "Proportionate deduction",
      "say": "None by default (any room); applies only with optional Room Rent Modification",
-     "quote": "Room Rent (Any Room) ... the Insured shall have an option to modify the room rent eligibility to ...",
+     "quote": "Room Rent (Any Room) ... the Insured shall have an option ...",
      "clause": "1, p. 10; 12, p. 31",
-     "note": "Proportionate deduction does not apply in hospitals without differential ..."
+     "note": "Proportionate deduction does not apply in hospitals without ..."
     },
     "copay": {
      "label": "Co-payment",
      "say": "None",
      "quote": "Mandatory Co-Pay: Not Applicable",
      "clause": "p. 3; 10, p. 30; 1(ii), p. 23",
-     "note": "Optional Voluntary Co-payment of 10% to 50% for a premium reduction. With the ..."
+     "note": "Optional Voluntary Co-payment of 10% to 50% for a premium ..."
     },
     "deductible": {
      "label": "Deductible",
      "say": "None unless opted",
-     "quote": "11 Voluntary Deductible: In case Voluntary ... Deductible is opted as mentioned in the Policy ...",
+     "quote": "11 Voluntary Deductible: In case Voluntary ... Deductible ...",
      "clause": "11, p. 30; p. 67",
-     "note": "Voluntary Deductible options: 10k / 25k / 50k / 1L / 2L / 3L / 4L / 5L, applied ..."
+     "note": "Voluntary Deductible options: 10k / 25k / 50k / 1L / 2L / ..."
     },
     "pre_hospitalisation": {
      "label": "Pre-hospitalisation cover",
      "say": "90 days",
-     "quote": "Pre-Hospitalization Expenses: Medical ... expenses incurred up to 90 days immediately before the ...",
+     "quote": "Pre-Hospitalization Expenses: Medical ... expenses incurred ...",
      "clause": "3, p. 10"
     },
     "post_hospitalisation": {
      "label": "Post-hospitalisation cover",
      "say": "180 days",
-     "quote": "Post Hospitalization Expenses: Medical ... expenses incurred up to 180 days immediately after the ...",
+     "quote": "Post Hospitalization Expenses: Medical ... expenses ...",
      "clause": "4, p. 10"
     },
     "day_care": {
      "label": "Day-care treatments",
      "say": "All day care treatments, up to Sum Insured",
-     "quote": "Medical Expenses incurred in respect of All Day Care Treatments of the Insured Person during the ...",
+     "quote": "Medical Expenses incurred in respect of All Day Care ...",
      "clause": "2, p. 10"
     },
     "domiciliary": {
      "label": "Treatment at home",
      "say": "Covered up to Sum Insured (more than 3 days, listed exceptions)",
-     "quote": "Domiciliary Hospitalization: Coverage ... for medical treatment (including AYUSH) for a period ...",
+     "quote": "Domiciliary Hospitalization: Coverage ... for medical ...",
      "clause": "11, p. 12; 11(i), p. 12; 11(ii), p. 12; p. 54"
     },
     "ayush": {
      "label": "AYUSH treatment",
      "say": "Up to Sum Insured (in-patient)",
-     "quote": "for Inpatient Hospitalization incurred on treatment under Ayurveda, Yoga and Naturopathy, Unani, ...",
+     "quote": "for Inpatient Hospitalization incurred on treatment under ...",
      "clause": "6, p. 10"
     },
     "modern_treatments": {
      "label": "Modern treatments",
      "say": "Covered up to Sum Insured",
-     "quote": "following procedures will be covered (wherever medically indicated) either as in-patient or as part ...",
+     "quote": "following procedures will be covered (wherever medically ...",
      "clause": "5, p. 10"
     },
     "organ_donor": {
      "label": "Organ donor expenses",
      "say": "Covered, in addition to the Sum Insured",
-     "quote": "In-patient ... hospitalization expenses incurred for organ transplantation (including Screening ...",
+     "quote": "In-patient ... hospitalization expenses incurred for organ ...",
      "clause": "9, p. 11"
     },
     "ambulance": {
      "label": "Ambulance cover",
      "say": "Road: up to Sum Insured; air: up to Rs.5,00,000 a year",
-     "quote": "8 | Road Ambulance Charges (per Policy Period) | Covered up to Sum Insured ... 9 | Air Ambulance | ...",
+     "quote": "8 | Road Ambulance Charges (per Policy Period) | Covered up ...",
      "clause": "p. 54; 8, p. 11; 7, p. 11"
     },
     "restoration": {
      "label": "Restoration of sum insured",
      "say": "Unlimited times, up to 100% each time",
-     "quote": "Sum Insured will be restored unlimited number of times and maximum up to 100% each time, which can ...",
+     "quote": "Sum Insured will be restored unlimited number of times and ...",
      "clause": "15(i), p. 13; 15(ii), p. 13; 15(vi), p. 14; 15(vii), p. 14; ",
-     "note": "Not available with Unlimited Sum Insured. Hospitalisation for the same illness ..."
+     "note": "Not available with Unlimited Sum Insured. Hospitalisation ..."
     },
     "consumables": {
      "label": "Consumables and non-medical items",
      "say": "Excluded unless the optional consumables cover is bought",
-     "quote": "Coverage for Non-medical Items ... (Consumables): Items as per List I will become payable If there ...",
+     "quote": "Coverage for Non-medical Items ... (Consumables): Items as ...",
      "clause": "3, p. 24; p. 50",
-     "note": "The optional cover can be taken within the first three policy years."
+     "note": "The optional cover can be taken within the first three ..."
     },
     "maternity": {
      "label": "Maternity cover",
      "say": "Not covered unless the optional Maternity cover is bought",
-     "quote": "Maternity – Code Excl 18 (Except to the extent covered under Section III (5) Option – A & B): i) ...",
+     "quote": "Maternity – Code Excl 18 (Except to the extent covered ...",
      "clause": "18, p. 37; Row 5, p. 66; 5(iii), p. 24; 5(iv), p. 25; Excl03",
-     "note": "Optional cover only: Option A (24 months wait) pays up to Rs.50,000 or ..."
+     "note": "Optional cover only: Option A (24 months wait) pays up to ..."
     },
     "newborn": {
      "label": "Newborn baby cover",
      "say": "From the 91st day if added; from birth only with the optional maternity cover",
-     "quote": "Midterm Inclusion of Newly Married Spouse, Legally adopted child and New Born baby is Permissible ...",
+     "quote": "Midterm Inclusion of Newly Married Spouse, Legally adopted ...",
      "clause": "21, p. 45; p. 29",
-     "note": "With the optional Maternity cover: newborn covered from Day 1 to the end of the ..."
+     "note": "With the optional Maternity cover: newborn covered from Day ..."
     },
     "health_checkup": {
      "label": "Health check-up",
      "say": "None unless the optional Annual Health Check-up is bought",
-     "quote": "9 | Annual Health Check-up | Within the first three policy years ... Annual Health Check-up: ...",
+     "quote": "9 | Annual Health Check-up | Within the first three policy ...",
      "clause": "p. 67; 10(iii), p. 30; 17, p. 15",
-     "note": "The optional check-up can be opted within the first three policy years; its ..."
+     "note": "The optional check-up can be opted within the first three ..."
     },
     "opd": {
      "label": "Out-patient (OPD) cover",
      "say": "Unlimited tele-consultations and a dental check-up (2nd and 3rd year)",
-     "quote": "There shall be no maximum limit on the count of Tele-Consultations that can be availed in a Policy ...",
+     "quote": "There shall be no maximum limit on the count of ...",
      "clause": "15(ix), p. 14; 17, p. 15; 7, p. 27",
-     "note": "High-end Diagnostics is optional (extra premium): brain perfusion imaging, CT ..."
+     "note": "High-end Diagnostics is optional (extra premium): brain ..."
     },
     "cashless": {
      "label": "Cashless treatment",
      "say": "Yes, at network hospitals",
-     "quote": "Cashless facility can be availed only in networked Hospitals. ... In non-network hospitals payment ...",
+     "quote": "Cashless facility can be availed only in networked ...",
      "clause": "p. 39",
-     "note": "Home Care Treatment is also available on cashless basis from network providers."
+     "note": "Home Care Treatment is also available on cashless basis ..."
     },
     "claims_handled_by": {
      "label": "Claims handled by",
      "say": "The insurer (Star Health)",
-     "quote": "This form is submitted to the Company. f) The Company will process the request and call for ...",
+     "quote": "This form is submitted to the Company. f) The Company will ...",
      "clause": "p. 39"
     },
     "family_floater": {
      "label": "Family floater available",
      "say": "Yes",
-     "quote": "Type of Policy: Individual policy, Floater policy and Multi-Individual policy",
+     "quote": "Type of Policy: Individual policy, Floater policy and ...",
      "clause": "p. 2",
-     "note": "Floater covers up to 2 adults and 4 children (self, spouse or live-in partner, ..."
+     "note": "Floater covers up to 2 adults and 4 children (self, spouse ..."
     }
    },
    "documents": [
@@ -8401,7 +8401,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Super Star is a Star Health individual, floater or multi-individual hospitalisation policy with Sum Insured from Rs.5,00,000 to Unlimited, any room, 90 days pre and 180 days post hospitalisation and unlimited automatic restoration of the Sum Insured. It has a 30 day initial wait, a 36 months pre-existing disease wait and a 24 months listed-illness wait, a 50% a year cumulative bonus up to 100%, and maternity, consumables and health check-ups only as optional covers.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHLIP27051V032627",
@@ -8414,174 +8414,174 @@
     "policy_term": {
      "label": "Policy term",
      "say": "1, 2 or 3 years",
-     "quote": "Policy Term: One year / Two year / Three year. ... If the Insured is a Surrogate Mother : The ...",
+     "quote": "Policy Term: One year / Two year / Three year. ... If the ...",
      "clause": "6, p. 1; 6(b), p. 1; 6(c), p. 1; 6(d), p. 1",
-     "note": "From the prospectus. A Surrogate Mother gets a three year term only; an Oocyte ..."
+     "note": "From the prospectus. A Surrogate Mother gets a three year ..."
     },
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "Within 24 hours",
-     "quote": "In case of emergency hospitalization information to be given within 24 hours after hospitalization ...",
+     "quote": "In case of emergency hospitalization information to be ...",
      "clause": "2(h), p. 10; 2(j), p. 10; Excl21, p. 10; Excl31, p. 10",
-     "note": "The Company says it will examine and relax the time limit depending on the ..."
+     "note": "The Company says it will examine and relax the time limit ..."
     },
     "claim_documents": {
      "label": "Claim documents",
      "say": "Claim form, discharge summary, bills and receipts, test reports, doctor's certificate, KYC and bank (NEFT) details",
-     "quote": "a) Duly completed claim form, and b) Pre Admission investigations and treatment papers. c) ...",
+     "quote": "a) Duly completed claim form, and b) Pre Admission ...",
      "clause": "Excl31, p. 10",
-     "note": "The Company reserves the right to call for additional documents."
+     "note": "The Company reserves the right to call for additional ..."
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "Pre-existing diseases for 24 months, listed conditions for 24 months, first 30 days, plus standard and specific exclusions",
-     "quote": "Pre-Existing Diseases - Code Excl 01 ... until the expiry of 24 months of continuous coverage after ...",
+     "quote": "Pre-Existing Diseases - Code Excl 01 ... until the expiry ...",
      "clause": "1, p. 9; 2, p. 9; 2(a), p. 9; p. 9; 4, p. 9; 5, p. 9; 6(b)(i",
-     "note": "Benefit waiting periods: bariatric surgery 24 months, assisted reproduction 36 ..."
+     "note": "Benefit waiting periods: bariatric surgery 24 months, ..."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Star Health grievance cell (grievances@starhealth.in, 044-69006900 or 1800 425 2255), then grievance officer 044-43664600, then the Insurance Ombudsman",
-     "quote": "Incase of any grievance the insured person may contact ... the Company through ... E-mail | : ...",
+     "quote": "Incase of any grievance the insured person may contact ... ...",
      "clause": "15, p. 11; p. 11; p. 12; p. 12",
-     "note": "Senior citizens may call 044-69007500. Grievances can also be lodged on IRDAI ..."
+     "note": "Senior citizens may call 044-69007500. Grievances can also ..."
     },
     "initial_waiting": {
      "label": "Initial waiting period",
      "say": "30 days",
-     "quote": "30-day waiting period - Code Excl 03 (Not Applicable for Accidents) ... Expenses related to the ...",
+     "quote": "30-day waiting period - Code Excl 03 (Not Applicable for ...",
      "clause": "p. 9",
-     "note": "Does not apply after more than twelve months of continuous coverage; applies ..."
+     "note": "Does not apply after more than twelve months of continuous ..."
     },
     "ped_waiting": {
      "label": "Pre-existing disease waiting period",
      "say": "24 months",
-     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications ...",
+     "quote": "Expenses related to the treatment of a pre-existing Disease ...",
      "clause": "1, p. 9",
-     "note": "Applies afresh to the extent of any sum insured increase; reduced by prior ..."
+     "note": "Applies afresh to the extent of any sum insured increase; ..."
     },
     "specific_waiting": {
      "label": "Specific illness waiting period",
      "say": "24 months",
-     "quote": "Expenses related to the treatment of the listed Conditions, surgeries/treatments shall be excluded ...",
+     "quote": "Expenses related to the treatment of the listed Conditions, ...",
      "clause": "2(a), p. 9",
-     "note": "Benefit-specific waiting periods: bariatric surgery 24 months, voluntary ..."
+     "note": "Benefit-specific waiting periods: bariatric surgery 24 ..."
     },
     "specific_waiting_list": {
      "label": "Illnesses with a specific waiting period",
      "say": "Cataract, ENT, thyroid, benign breast disease, joints and spine, gall bladder and kidney stones, hernia, uterus and ovary diseases, prostate, piles and fistula, varicose veins, transplants and others",
-     "quote": "1. Treatment of Cataract and diseases of the anterior and posterior chamber of the Eye, Diseases of ...",
+     "quote": "1. Treatment of Cataract and diseases of the anterior and ...",
      "clause": "Excl02(f), p. 9",
-     "note": "Quoted from the prospectus: the same list in the policy wording (Excl 02 f) is ..."
+     "note": "Quoted from the prospectus: the same list in the policy ..."
     },
     "moratorium": {
      "label": "Moratorium period",
      "say": "60 months",
-     "quote": "Moratorium Period: After completion of sixty continuous months of coverage ... (including ...",
+     "quote": "Moratorium Period: After completion of sixty continuous ...",
      "clause": "11, p. 11",
-     "note": "For an enhanced sum insured, the sixty months run from the date of enhancement ..."
+     "note": "For an enhanced sum insured, the sixty months run from the ..."
     },
     "portability": {
      "label": "Portability",
      "say": "Yes, apply 30 to 60 days before renewal",
-     "quote": "Portability: The insured person will have the option to port the policy to other ... insurers by ...",
+     "quote": "Portability: The insured person will have the option to ...",
      "clause": "8, p. 11",
-     "note": "Migration to another Star Health product: apply at least 30 days before renewal."
+     "note": "Migration to another Star Health product: apply at least 30 ..."
     },
     "claim_loading": {
      "label": "Premium loading after claims",
      "say": "No loading for claims",
-     "quote": "Renewal shall not be denied on the ground that the insured person had made a claim or claims in the ...",
+     "quote": "Renewal shall not be denied on the ground that the insured ...",
      "clause": "8, p. 11",
-     "note": "The Company may revise premium rates under the guidelines with 30 days notice."
+     "note": "The Company may revise premium rates under the guidelines ..."
     },
     "permanent_exclusions": {
      "label": "Permanent exclusions",
      "say": "Standard exclusions Excl 04 to Excl 18 plus the policy's specific exclusions Excl 19 to Excl 38",
-     "quote": "Investigation & Evaluation - Code Excl 04 ... Rest Cure, rehabilitation (except to the extent ...",
+     "quote": "Investigation & Evaluation - Code Excl 04 ... Rest Cure, ...",
      "clause": "Excl04, p. 9; Excl05, p. 9; p. 10",
-     "note": "Quoted from the prospectus, whose exclusion list is printed in order; the ..."
+     "note": "Quoted from the prospectus, whose exclusion list is printed ..."
     },
     "territory": {
      "label": "Where it covers",
      "say": "India only",
-     "quote": "Territorial Limit : All investigations/treatments under this policy shall have to be ... taken in ...",
+     "quote": "Territorial Limit : All investigations/treatments under ...",
      "clause": "23, p. 12",
-     "note": "Air ambulance also requires the insured to be in India with treatment in India."
+     "note": "Air ambulance also requires the insured to be in India with ..."
     },
     "free_look": {
      "label": "Free-look period",
      "say": "30 days",
-     "quote": "The insured person shall be allowed free look period of thirty days from date of receipt of the ...",
+     "quote": "The insured person shall be allowed free look period of ...",
      "clause": "14, p. 11",
-     "note": "New individual policies only, not renewals or porting/migration. Refund less ..."
+     "note": "New individual policies only, not renewals or ..."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "30 days",
-     "quote": "At the end of the policy period, the policy shall terminate and can be renewed within the Grace ...",
+     "quote": "At the end of the policy period, the policy shall terminate ...",
      "clause": "8, p. 11; 12(I), p. 11",
-     "note": "Both documents' instalment clauses also give 15 days for a monthly instalment ..."
+     "note": "Both documents' instalment clauses also give 15 days for a ..."
     },
     "eligibility_entry_age": {
      "label": "Entry age",
      "say": "18 to 75 years (women); children 91 days to 25 years",
-     "quote": "Individual Sum Insured: Only females aged between 18 years to 75 years. Floater Sum Insured: Adult ...",
+     "quote": "Individual Sum Insured: Only females aged between 18 years ...",
      "clause": "p. 1",
-     "note": "From the prospectus. An unmarried and/or unemployed daughter can stay as a ..."
+     "note": "From the prospectus. An unmarried and/or unemployed ..."
     },
     "optional_covers": {
      "label": "Optional covers",
      "say": "Lump sum on diagnosis of Cancer",
-     "quote": "Optional Cover (Lump sum on diagnosis of Cancer): (Available on payment of additional premium and ...",
+     "quote": "Optional Cover (Lump sum on diagnosis of Cancer): ...",
      "clause": "p. 8",
-     "note": "Sum insured 5/10/15/20/25 lakh; individual basis only; female insured aged 91 ..."
+     "note": "Sum insured 5/10/15/20/25 lakh; individual basis only; ..."
     },
     "grace_cover": {
      "label": "Cover during the grace period",
      "say": "No on renewal; yes for instalment premiums",
-     "quote": "Coverage is not available during the grace period. ... For premium paid in instalments during the ...",
+     "quote": "Coverage is not available during the grace period. ... For ...",
      "clause": "8, p. 11; 12(I), p. 11"
     },
     "room_rent": {
      "label": "Room rent limit",
      "say": "Up to 1% of sum insured per day (Rs 5,00,000); any room except suite (Rs 10,00,000 to 25,00,000); any room (Rs 50,00,000 and above)",
-     "quote": "Room, Boarding, Nursing Expenses all inclusive as provided by the Hospital / Nursing Home as per ...",
+     "quote": "Room, Boarding, Nursing Expenses all inclusive as provided ...",
      "clause": "6(b), p. 1; 17, p. 3",
-     "note": "Quoted from the prospectus; the same table in the policy wording is interleaved ..."
+     "note": "Quoted from the prospectus; the same table in the policy ..."
     },
     "room_category": {
      "label": "Room category allowed",
      "say": "Any room except suite (Rs 10,00,000 to 25,00,000); any room (Rs 50,00,000 and above)",
-     "quote": "10,00,000/-, 15,00,000/-, 20,00,000/- and 25,00,000/- | Any Room (except suite or above category) ...",
+     "quote": "10,00,000/-, 15,00,000/-, 20,00,000/- and 25,00,000/- | Any ...",
      "clause": "6(b), p. 1",
      "note": "From the prospectus table."
     },
     "proportionate_deduction": {
      "label": "Proportionate deduction",
      "say": "Yes, on associated medical expenses",
-     "quote": "If Policy Holder chooses a higher room category above the eligibility defined in policy, then ...",
+     "quote": "If Policy Holder chooses a higher room category above the ...",
      "clause": "p. 2; 1(iii), p. 3",
-     "note": "Relevant mainly for the Rs 5 lakh sum insured, the only one with a per-day room ..."
+     "note": "Relevant mainly for the Rs 5 lakh sum insured, the only one ..."
     },
     "disease_sublimits": {
      "label": "Disease or procedure sub-limits",
      "say": "Caps on bariatric surgery, modern treatments, rehabilitation and pain management, assisted reproduction, delivery, newborn and air ambulance",
-     "quote": "This maximum limit of Rs.2,50,000/- and Rs.5,00,000/- are inclusive of pre-hospitalization and ...",
+     "quote": "This maximum limit of Rs.2,50,000/- and Rs.5,00,000/- are ...",
      "clause": "8, p. 2; 13, p. 2; 14, p. 2; 18, p. 3; 19, p. 3; 20, p. 4; 2",
-     "note": "Quoted from the prospectus, as the wording's tables are interleaved in the PDF ..."
+     "note": "Quoted from the prospectus, as the wording's tables are ..."
     },
     "pre_hospitalisation": {
      "label": "Pre-hospitalisation cover",
      "say": "60 days",
-     "quote": "Pre-hospitalization Expenses: Medical expenses incurred up to 60 days immediately before the ...",
+     "quote": "Pre-hospitalization Expenses: Medical expenses incurred up ...",
      "clause": "1(iii), p. 3",
      "note": "Not applicable to Delivery Expenses."
     },
     "post_hospitalisation": {
      "label": "Post-hospitalisation cover",
      "say": "90 days",
-     "quote": "Post Hospitalization Expenses: Medical expenses incurred up to 90 days immediately after the ...",
+     "quote": "Post Hospitalization Expenses: Medical expenses incurred up ...",
      "clause": "1(iii), p. 3",
      "note": "Not applicable to Delivery Expenses."
     },
@@ -8594,90 +8594,90 @@
     "ayush": {
      "label": "AYUSH treatment",
      "say": "Up to the sum insured (Yoga and Naturopathy excluded)",
-     "quote": "AYUSH Treatment: In patient Hospitalization Expenses incurred for treatment of diseases / illness / ...",
+     "quote": "AYUSH Treatment: In patient Hospitalization Expenses ...",
      "clause": "1(iii), p. 3"
     },
     "modern_treatments": {
      "label": "Modern treatments",
      "say": "Covered, up to 50% / 40% / 30% of sum insured",
-     "quote": "Coverage for Modern Treatment: The following expenses are payable during the policy period for ...",
+     "quote": "Coverage for Modern Treatment: The following expenses are ...",
      "clause": "14, p. 2",
-     "note": "The prospectus table prints seven sum insured columns (5, 10, 15, 20, 25, 50 ..."
+     "note": "The prospectus table prints seven sum insured columns (5, ..."
     },
     "organ_donor": {
      "label": "Organ donor expenses",
      "say": "Yes, plus donor complications over and above the sum insured",
-     "quote": "Organ Donor Expenses: In patient hospitalization expenses incurred for organ transplantation from ...",
+     "quote": "Organ Donor Expenses: In patient hospitalization expenses ...",
      "clause": "1(iii), p. 3"
     },
     "ambulance": {
      "label": "Ambulance cover",
      "say": "Road ambulance covered; air ambulance up to 10% of sum insured (Rs 10,00,000 and above)",
-     "quote": "Road ambulance expenses: Subject to an admissible hospitalization claim, road ambulance expenses ...",
+     "quote": "Road ambulance expenses: Subject to an admissible ...",
      "clause": "1, p. 3; 1(i), p. 3; 1(iii), p. 3",
-     "note": "No rupee limit is printed for road ambulance. The prospectus carries the same ..."
+     "note": "No rupee limit is printed for road ambulance. The ..."
     },
     "restoration": {
      "label": "Restoration of sum insured",
      "say": "Once a year, 100%, for all subsequent claims",
-     "quote": "Automatic Restoration of Sum Insured: There shall be automatic restoration of the Sum Insured once ...",
+     "quote": "Automatic Restoration of Sum Insured: There shall be ...",
      "clause": "15, p. 3",
-     "note": "Quoted from the prospectus; the wording's clause is interleaved with a table."
+     "note": "Quoted from the prospectus; the wording's clause is ..."
     },
     "consumables": {
      "label": "Consumables and non-medical items",
      "say": "Yes, List I items payable",
-     "quote": "Coverage for Non-medical Items: If there is an admissible claim under the policy, then Items as per ...",
+     "quote": "Coverage for Non-medical Items: If there is an admissible ...",
      "clause": "1, p. 3; p. 14"
     },
     "maternity": {
      "label": "Maternity cover",
      "say": "Up to Rs 25,000 to Rs 1,00,000 per delivery; 24 or 12 months wait",
-     "quote": "Delivery Expenses: Expenses for a Delivery including Delivery by Caesarean section (including ...",
+     "quote": "Delivery Expenses: Expenses for a Delivery including ...",
      "clause": "p. 1; 20, p. 4; 24, p. 5; p. 5",
-     "note": "Quoted from the prospectus; the wording's table (clause 10108) gives the same ..."
+     "note": "Quoted from the prospectus; the wording's table (clause ..."
     },
     "newborn": {
      "label": "Newborn baby cover",
      "say": "From day 1, up to 25% of sum insured in the birth year",
-     "quote": "Birth of New born baby during the policy year: In-patient hospitalization expenses (Including ...",
+     "quote": "Birth of New born baby during the policy year: In-patient ...",
      "clause": "10(a), p. 5; p. 1; 6(b), p. 1; 25, p. 5; 25(a), p. 5",
-     "note": "Subject to an admissible delivery claim, or scan reports accepted at inception. ..."
+     "note": "Subject to an admissible delivery claim, or scan reports ..."
     },
     "health_checkup": {
      "label": "Health check-up",
      "say": "Every policy year, Rs 1,000 to Rs 5,000 by age and gender",
-     "quote": "Preventive Health Check Up: Expenses incurred towards cost of preventive health check-up for the ...",
+     "quote": "Preventive Health Check Up: Expenses incurred towards cost ...",
      "clause": "27, p. 5; p. 8",
-     "note": "From the prospectus; the wording's table is garbled in the PDF text. Not part ..."
+     "note": "From the prospectus; the wording's table is garbled in the ..."
     },
     "opd": {
      "label": "Out-patient (OPD) cover",
      "say": "Consultations up to Rs 2,500 to Rs 5,000 a year (women)",
-     "quote": "Expenses of Medical Consultations as an Outpatient up to the limits mentioned in the table below ...",
+     "quote": "Expenses of Medical Consultations as an Outpatient up to ...",
      "clause": "26, p. 5",
-     "note": "From the prospectus; the wording lists 'Medical Consultations as an Outpatient' ..."
+     "note": "From the prospectus; the wording lists 'Medical ..."
     },
     "cashless": {
      "label": "Cashless treatment",
      "say": "Yes, at network hospitals",
-     "quote": "Cashless facility can be availed only in networked Hospitals. ... In non-network hospitals payment ...",
+     "quote": "Cashless facility can be availed only in networked ...",
      "clause": "2(i), p. 10; 2(j), p. 10",
-     "note": "Bariatric surgery claims are processed only on cashless basis."
+     "note": "Bariatric surgery claims are processed only on cashless ..."
     },
     "claims_handled_by": {
      "label": "Claims handled by",
      "say": "Star Health (in-house)",
-     "quote": "This form is submitted to the Company ... The Company will process the request and call for ...",
+     "quote": "This form is submitted to the Company ... The Company will ...",
      "clause": "2(e), p. 10; 2(f), p. 10",
      "note": "No TPA is named for claims."
     },
     "family_floater": {
      "label": "Family floater available",
      "say": "Yes",
-     "quote": "Where the policy is issued on floater basis, the Sum Insured floats amongst the insured members. ...",
+     "quote": "Where the policy is issued on floater basis, the Sum ...",
      "clause": "p. 2; 29(b), p. 12; 6(d), p. 1",
-     "note": "At least one adult female must be in the family. Family means self, spouse and ..."
+     "note": "At least one adult female must be in the family. Family ..."
     }
    },
    "documents": [
@@ -8701,7 +8701,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-03-03",
    "summary": "Star Women Care is a Star Health indemnity hospitalisation policy for women on an individual basis, or for families with at least one adult woman on a floater basis, with sum insured from Rs 5,00,000 to Rs 1,00,00,000 and treatment in India only. It pays delivery expenses of Rs 25,000 to Rs 1,00,000 after a 24 or 12 month wait, assisted reproduction after 36 months, newborn in-patient care up to 25% of the sum insured, a 100% restoration once and a 20% cumulative bonus up to 100%, with a 24 month pre-existing disease wait.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "SHAHMIP22038V032122",

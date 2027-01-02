@@ -3382,227 +3382,262 @@
      "say": "1 year",
      "quote": "Policy Period | 1 year",
      "clause": "p. 20",
-     "note": "The cumulative bonus clause mentions two or three year ..."
+     "note": "The cumulative bonus clause mentions two or three year policy periods, but the ..."
     },
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "Emergency: within 24 hours or before discharge, whichever is earlier. Planned: at least 48 hours before admission",
-     "quote": "Within 24 hours from the date of emergency hospitalization ...",
+     "quote": "Within 24 hours from the date of emergency hospitalization required or before the Insured Person’s ...",
      "clause": "2, p. 19; 3, p. 19; 4, p. 20",
-     "note": "Reimbursement documents within 30 days of discharge ..."
+     "note": "Reimbursement documents within 30 days of discharge (post-hospitalisation bills ..."
+    },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, photo ID, admission prescription, itemised original bills, payment receipts, discharge summary and others",
+     "quote": "i) Duly Completed claim form ... ii) Photo Identity proof of the patient ... iii) Medical ...",
+     "clause": "4, p. 20",
+     "note": "Bills must be in the insured person's name. Copies certified by another insurer ..."
     },
     "claim_settlement_time": {
      "label": "Claim settlement time promised",
      "say": "Within 15 days of receipt of intimation; interest at 2% above bank rate if delayed",
-     "quote": "The Company shall settle or reject a claim, as the case may ...",
+     "quote": "The Company shall settle or reject a claim, as the case may be, within 15 days from the date of ...",
      "clause": "3.9, p. 16; Excl12(a), p. 8; Excl12(b), p. 9",
-     "note": "CIS adds: cashless pre-authorisation decision within 1 hour ..."
+     "note": "CIS adds: cashless pre-authorisation decision within 1 hour of request, and ..."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "PED (36 months), 30-day initial wait, listed conditions (24/36 months), diagnostic admissions, rest cure, non-qualifying obesity surgery and others",
+     "quote": "excluded until the expiry of 36months of continuous coverage ... Expenses related to the treatment ...",
+     "clause": "1.1, p. 9; 1.2, p. 9; 1.3, p. 10; 2.1, p. 11; 2.2, p. 11; 2.",
+     "note": "Also excluded: breach of law, excluded providers, health hydros and spas, ..."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "Company first (022 6158 2020 / 022 6234 6234, www.hdfcergo.com), then the Complaints & Grievance Cell (grievance@hdfcergo.com), then the Chief Grievance Officer (cgo@hdfcergo.com)",
-     "quote": "First Point of Contact | Call us at 022 6158 2020 / 022 ...",
+     "quote": "First Point of Contact | Call us at 022 6158 2020 / 022 6234 6234/www.hdfcergo.com ... Write to The ...",
      "clause": "3.11, p. 16",
-     "note": "Level 1 also has 18002677444. Escalate to Level 2 if no ..."
+     "note": "Level 1 also has 18002677444. Escalate to Level 2 if no response within 15 ..."
     },
     "initial_waiting": {
      "label": "Initial waiting period",
      "say": "30 days",
-     "quote": "Expenses related to the treatment of any illness within 30 ...",
+     "quote": "Expenses related to the treatment of any illness within 30 days from the first policy commencement ...",
      "clause": "1.2, p. 9",
-     "note": "Accidents are covered from day one. Does not apply with ..."
+     "note": "Accidents are covered from day one. Does not apply with continuous coverage of ..."
     },
     "ped_waiting": {
      "label": "Pre-existing disease waiting period",
      "say": "36 months",
-     "quote": "Expenses related to the treatment of a pre-existing Disease ...",
+     "quote": "Expenses related to the treatment of a pre-existing Disease (PED) and its direct complications ...",
      "clause": "1.1, p. 9",
-     "note": "Only PEDs declared and accepted are covered after 36 ..."
+     "note": "Only PEDs declared and accepted are covered after 36 months. Applies afresh to ..."
     },
     "specific_waiting": {
      "label": "Specific illness waiting period",
      "say": "24 months",
-     "quote": "Expenses related to the treatment of the following listed ...",
+     "quote": "Expenses related to the treatment of the following listed conditions, surgeries/treatments shall be ...",
      "clause": "1.3, p. 10; 1.3(e)(i), p. 10; 1.3(e)(ii), p. 10; 3.3(e), p. ",
-     "note": "Policy wording and CIS: 24 months for most listed ..."
+     "note": "Policy wording and CIS: 24 months for most listed conditions, 36 months for ..."
+    },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Benign ENT disorders, tonsillectomy, adenoidectomy, mastoidectomy, tympanoplasty, hysterectomy, cataract, hernia, joint replacement and others",
+     "quote": "1. Benign ENT disorders 2. Tonsillectomy 3. Adenoidectomy 4. Mastoidectomy 5. Tympanoplasty 6. ...",
+     "clause": "1.3(e)(i), p. 10; 1.3(e)(ii), p. 10; 3.3(e), p. 4",
+     "note": "Wording: the first 19 items carry 24 months; the last two carry 36 months. ..."
     },
     "moratorium": {
      "label": "Moratorium period",
      "say": "60 months",
-     "quote": "After completion of sixty continuous months of coverage ...",
+     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in ...",
      "clause": "3.10, p. 16",
-     "note": "Applies to the first policy's sum insured; for any ..."
+     "note": "Applies to the first policy's sum insured; for any increase, the sixty months ..."
     },
     "portability": {
      "label": "Portability",
      "say": "Yes, apply 30 to 60 days before renewal; waiting-period credit carried over",
-     "quote": "The Insured Person will have the option to port the Policy ...",
+     "quote": "The Insured Person will have the option to port the Policy to other insurers by applying to ...",
      "clause": "3.2, p. 14",
-     "note": "Credit depends on continuous cover without lapses. ..."
+     "note": "Credit depends on continuous cover without lapses. Migration to another HDFC ..."
     },
     "lifelong_renewal": {
      "label": "Lifelong renewal",
      "say": "Yes",
-     "quote": "A health insurance policy shall be renewable except on ...",
+     "quote": "A health insurance policy shall be renewable except on grounds of established fraud or ...",
      "clause": "3.3, p. 15; Annexure A, p. 21",
-     "note": "No maximum renewal age is printed and the premium chart ..."
+     "note": "No maximum renewal age is printed and the premium chart runs to the over-80 age ..."
     },
     "claim_loading": {
      "label": "Premium loading after claims",
      "say": "No loading for claims at renewal",
-     "quote": "No loading shall apply on renewals based on individual ...",
+     "quote": "No loading shall apply on renewals based on individual claims experience",
      "clause": "3.3, p. 15",
-     "note": "Premium rates can be revised for all with IRDAI approval, ..."
+     "note": "Premium rates can be revised for all with IRDAI approval, with three months' ..."
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Standard IRDAI exclusions (Investigation & Evaluation, Rest Cure, Obesity, Gender change, Cosmetic, Adventure sports and others)",
+     "quote": "Investigation & Evaluation ... Rest Cure, rehabilitation and respite care ... Obesity/ Weight ...",
+     "clause": "2.1, p. 11; 2.2, p. 11; 2.3, p. 11; 2.4, p. 11; 2.5, p. 11; ",
+     "note": "Standard exclusions Excl04 to Excl18 plus the policy's specific exclusions. ..."
     },
     "territory": {
      "label": "Where it covers",
      "say": "India only",
-     "quote": "All medical treatment for the purpose of this insurance ...",
+     "quote": "All medical treatment for the purpose of this insurance will have to be taken in India only. ... ...",
      "clause": "p. 18; 3.4, p. 13",
-     "note": "The CIS has a stray line on cashless claims outside India, ..."
+     "note": "The CIS has a stray line on cashless claims outside India, but the wording ..."
     },
     "free_look": {
      "label": "Free-look period",
      "say": "30 days",
-     "quote": "The insured person shall be allowed free look period of ...",
+     "quote": "The insured person shall be allowed free look period of thirty days from date of receipt of the ...",
      "clause": "3.6, p. 15",
-     "note": "New individual policies only, not renewals or ..."
+     "note": "New individual policies only, not renewals or ported/migrated policies. Refund ..."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "30 days (15 days for other payment modes)",
-     "quote": "Grace Period | For Yearly payment of mode, a fixed period ...",
+     "quote": "Grace Period | For Yearly payment of mode, a fixed period of 30 days is to be allowed as Grace ...",
      "clause": "Def. 15, p. 3; 3.4, p. 15; 6(iii), p. 21",
-     "note": "30 days for yearly payment; 15 days for half-yearly, ..."
+     "note": "30 days for yearly payment; 15 days for half-yearly, quarterly or monthly ..."
     },
     "eligibility_entry_age": {
      "label": "Entry age",
      "say": "18 to 65 years (proposer); children 3 months to 25 years",
-     "quote": "Policy can be availed by persons between the age of 18 ...",
+     "quote": "Policy can be availed by persons between the age of 18 years and 65years, as Proposer. Proposer ...",
      "clause": "p. 20; 6(iii), p. 21",
-     "note": "A proposer older than 65 can buy for the family without ..."
+     "note": "A proposer older than 65 can buy for the family without covering self. A ..."
     },
     "grace_cover": {
      "label": "Cover during the grace period",
      "say": "Yes if paying by instalments; otherwise no cover for the unpaid period",
-     "quote": "If premium is paid in instalments then coverage will be ...",
+     "quote": "If premium is paid in instalments then coverage will be available during the grace period also. ...",
      "clause": "3.4, p. 15",
-     "note": "Continuity of waiting periods is kept if premium is paid ..."
+     "note": "Continuity of waiting periods is kept if premium is paid within the grace ..."
     },
     "room_rent": {
      "label": "Room rent limit",
      "say": "2% of sum insured, up to Rs. 5,000 per day",
-     "quote": "Room Rent, Boarding, Nursing Expenses as provided by the ...",
+     "quote": "Room Rent, Boarding, Nursing Expenses as provided by the Hospital / Nursing Home up to 2% of the ...",
      "clause": "1.1, p. 7",
-     "note": "A costlier room leads to proportionate reduction of ..."
+     "note": "A costlier room leads to proportionate reduction of associated medical expenses."
     },
     "icu_limit": {
      "label": "ICU limit",
      "say": "5% of sum insured, up to Rs. 10,000 per day",
-     "quote": "Intensive Care Unit (ICU) / Intensive Cardiac Care Unit ...",
+     "quote": "Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured ...",
      "clause": "1.1, p. 7"
     },
     "proportionate_deduction": {
      "label": "Proportionate deduction",
      "say": "Yes, associated medical expenses cut in proportion",
-     "quote": "In case Room Rent during Hospitalization of Insured Person ...",
+     "quote": "In case Room Rent during Hospitalization of Insured Person exceeds the aforesaid limits, the ...",
      "clause": "1.1.1(v), p. 7",
-     "note": "Associated Medical Expenses: consultation fees, operation ..."
+     "note": "Associated Medical Expenses: consultation fees, operation theatre, surgical ..."
     },
     "copay": {
      "label": "Co-payment",
      "say": "5% on every claim",
-     "quote": "Each and every claim under the Policy shall be subject to a ...",
+     "quote": "Each and every claim under the Policy shall be subject to a Co-payment of 5% applicable to claim ...",
      "clause": "5, p. 20",
      "note": "Applies at all ages; not linked to zone or hospital."
+    },
+    "disease_sublimits": {
+     "label": "Disease or procedure sub-limits",
+     "say": "Cataract: 25% of Sum Insured or Rs.40,000 per eye (lower); listed modern treatments: up to 50% of Sum Insured",
+     "quote": "subject to a limit of 25% of Sum Insured or Rs.40,000/-, whichever is lower, per each eye in one ...",
+     "clause": "1.3, p. 8; 1.6, p. 8; 1.6(I), p. 8",
+     "note": "Room rent, ICU and road ambulance carry their own caps (see those fields). Stem ..."
     },
     "pre_hospitalisation": {
      "label": "Pre-hospitalisation cover",
      "say": "30 days",
-     "quote": "for a fixed period of 30 days prior to the date of ...",
+     "quote": "for a fixed period of 30 days prior to the date of admissible hospitalization covered under the ...",
      "clause": "1.4, p. 8",
-     "note": "Only for expenses related to an admissible in-patient ..."
+     "note": "Only for expenses related to an admissible in-patient hospitalisation."
     },
     "post_hospitalisation": {
      "label": "Post-hospitalisation cover",
      "say": "60 days",
-     "quote": "for a fixed period of 60 days from the date of discharge ...",
+     "quote": "for a fixed period of 60 days from the date of discharge from the hospital, following an admissible ...",
      "clause": "1.5, p. 8",
-     "note": "Claim post-hospitalisation bills within fifteen days of ..."
+     "note": "Claim post-hospitalisation bills within fifteen days of completing that ..."
     },
     "day_care": {
      "label": "Day-care treatments",
      "say": "All day care treatments covered",
      "quote": "iv) All the day care treatments",
      "clause": "1.1.1(iv), p. 7",
-     "note": "The 24-hour admission rule does not apply to day care ..."
+     "note": "The 24-hour admission rule does not apply to day care treatment."
     },
     "domiciliary": {
      "label": "Treatment at home",
      "say": "Not covered",
-     "quote": "Any expenses incurred on Domiciliary Hospitalization and ...",
+     "quote": "Any expenses incurred on Domiciliary Hospitalization and OPD treatment",
      "clause": "3.3, p. 13"
     },
     "ayush": {
      "label": "AYUSH treatment",
      "say": "In-patient, up to sum insured",
-     "quote": "The Company shall indemnify medical expenses incurred only ...",
+     "quote": "The Company shall indemnify medical expenses incurred only for inpatient care treatment under ...",
      "clause": "1.2, p. 8"
     },
     "modern_treatments": {
      "label": "Modern treatments",
      "say": "Covered up to 50% of sum insured",
-     "quote": "The following procedures will be covered (wherever ...",
+     "quote": "The following procedures will be covered (wherever medically indicated) either as in patient or as ...",
      "clause": "1.6, p. 8; 1.6(I), p. 8",
-     "note": "Stem cell therapy limited to hematopoietic stem cells for ..."
+     "note": "Stem cell therapy limited to hematopoietic stem cells for bone marrow ..."
     },
     "ambulance": {
      "label": "Ambulance cover",
      "say": "Road ambulance up to Rs. 2,000 per hospitalisation",
-     "quote": "Expenses incurred on road Ambulance subject to a maximum of ...",
+     "quote": "Expenses incurred on road Ambulance subject to a maximum of Rs.2000/- per hospitalisation.",
      "clause": "1.1.1(v), p. 7",
-     "note": "Air ambulance not mentioned. Annexure A List I also lists ..."
+     "note": "Air ambulance not mentioned. Annexure A List I also lists 'AMBULANCE' among ..."
     },
     "consumables": {
      "label": "Consumables and non-medical items",
      "say": "Not covered (List I items such as gloves and masks)",
-     "quote": "The expenses that are not covered in this policy are placed ...",
+     "quote": "The expenses that are not covered in this policy are placed under List-I of Annexure A. ... List I ...",
      "clause": "1.7, p. 8; Annexure A, p. 22",
-     "note": "Items in Lists II to IV are payable only as part of room, ..."
+     "note": "Items in Lists II to IV are payable only as part of room, procedure or ..."
     },
     "maternity": {
      "label": "Maternity cover",
      "say": "Not covered (except ectopic pregnancy)",
-     "quote": "Medical treatment expenses traceable to childbirth ...",
+     "quote": "Medical treatment expenses traceable to childbirth (including complicated deliveries and caesarean ...",
      "clause": "2.15, p. 12",
      "note": "Miscarriage due to an accident is not excluded."
     },
     "opd": {
      "label": "Out-patient (OPD) cover",
      "say": "Not covered",
-     "quote": "Any expenses incurred on Domiciliary Hospitalization and ...",
+     "quote": "Any expenses incurred on Domiciliary Hospitalization and OPD treatment",
      "clause": "3.3, p. 13"
     },
     "cashless": {
      "label": "Cashless treatment",
      "say": "Yes, at network hospitals with pre-authorisation",
-     "quote": "Treatment may be taken in a network provider and is subject ...",
+     "quote": "Treatment may be taken in a network provider and is subject to pre authorization by the Company",
      "clause": "1(i), p. 19",
-     "note": "If cashless is denied, treatment can be taken and claimed ..."
+     "note": "If cashless is denied, treatment can be taken and claimed by reimbursement. ..."
     },
     "claims_handled_by": {
      "label": "Claims handled by",
      "say": "HDFC ERGO (the Company)",
-     "quote": "Cashless request form available with the network provider ...",
+     "quote": "Cashless request form available with the network provider and shall be completed and sent to the ...",
      "clause": "1(i), p. 19; 3, p. 19",
-     "note": "No TPA is named; definitions mention a TPA only in general ..."
+     "note": "No TPA is named; definitions mention a TPA only in general terms."
     },
     "family_floater": {
      "label": "Family floater available",
      "say": "Yes",
-     "quote": "Product Type | Individual/ Floater ... On Floater basis – ...",
+     "quote": "Product Type | Individual/ Floater ... On Floater basis – SI shall apply to the entire family",
      "clause": "p. 20",
-     "note": "Family: spouse, parents, parents-in-law and dependent ..."
+     "note": "Family: spouse, parents, parents-in-law and dependent children."
     }
    },
    "documents": [
@@ -3626,7 +3661,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-03-31",
    "summary": "Arogya Sanjeevani Policy, HDFC ERGO is a one-year indemnity health policy on an individual or family floater basis, with sum insured from Rs 50,000 to Rs 10 lakhs and treatment in India only. Every claim carries a 5% co-payment, room rent is capped at 2% of sum insured up to Rs 5,000 a day, and declared pre-existing diseases are covered after 36 months.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP21131V012021",
@@ -3639,308 +3674,308 @@
     "plan_variants": {
      "label": "Plans and variants",
      "say": "Platinum, Titanium, Super top up",
-     "quote": "S. No | Coverages | Koti Suraksha - Platinum | Koti Suraksha - Titanium | Koti Suraksha - Super top ...",
+     "quote": "S. No | Coverages | Koti Suraksha - Platinum | Koti ...",
      "clause": "p. 59",
-     "note": "From the plan chart in the prospectus (Annexure I); the policy wording does not ..."
+     "note": "From the plan chart in the prospectus (Annexure I); the ..."
     },
     "policy_term": {
      "label": "Policy term",
      "say": "1, 2 or 3 years",
      "quote": "This policy can be issued for 1 year/ 2 years/ 3 years.",
      "clause": "p. 47",
-     "note": "From the prospectus. The policy is renewable at the end of each term."
+     "note": "From the prospectus. The policy is renewable at the end of ..."
     },
     "claim_intimation": {
      "label": "Claim intimation deadline",
      "say": "Within 24 hours (emergency) or 72 hours before (planned); reimbursement within 48 hours of admission or before discharge",
-     "quote": "Claim Intimation Timelines | Within 24 hours of the Hospitalization | At least 72 hours prior to ...",
+     "quote": "Claim Intimation Timelines | Within 24 hours of the ...",
      "clause": "1, p. 32",
-     "note": "Home Healthcare claims: immediately on diagnosis of Illness. Late notice can be ..."
+     "note": "Home Healthcare claims: immediately on diagnosis of ..."
     },
     "claim_documents": {
      "label": "Claim documents",
      "say": "Claim form, ID and age proof, discharge summary, original bills, reports, KYC, NEFT form and more",
-     "quote": "i) Completely filled claim form, duly signed (by claimant/proposer) and stamped (by hospital). ... ...",
+     "quote": "i) Completely filled claim form, duly signed (by ...",
      "clause": "2, p. 33",
-     "note": "List for reimbursement claims under Section 1 (Health). It also asks for ..."
+     "note": "List for reimbursement claims under Section 1 (Health). It ..."
     },
     "claim_settlement_time": {
      "label": "Claim settlement time promised",
      "say": "15 days from receipt of intimation",
-     "quote": "The Company shall settle or reject a claim, as the case may be, within 15 days from the date of ...",
+     "quote": "The Company shall settle or reject a claim, as the case may ...",
      "clause": "4, p. 63; Section 2(i), p. 21; Section 2(ii), p. 21",
-     "note": "CIS: cashless pre-authorisation decision within 1 hour; final bill ..."
+     "note": "CIS: cashless pre-authorisation decision within 1 hour; ..."
     },
     "exclusions_main": {
      "label": "Main exclusions",
      "say": "Waiting periods, standard IRDAI exclusions, OPD, non-medical expenses, war, self-injury",
-     "quote": "i) Pre-existing Diseases: Code – Excl01: ... shall be excluded until the expiry of 36 months of ...",
+     "quote": "i) Pre-existing Diseases: Code – Excl01: ... shall be ...",
      "clause": "Section 1, p. 25; p. 27; 1, p. 29; Excl16, p. 30; p. 31",
-     "note": "Section 1 (Health) exclusions. Non-medical expenses are paid up to the limit if ..."
+     "note": "Section 1 (Health) exclusions. Non-medical expenses are ..."
     },
     "grievance": {
      "label": "Grievance route",
      "say": "HDFC ERGO: 022 6158 2020 / 022 6234 6234, then grievance@hdfcergo.com, then cgo@hdfcergo.com",
-     "quote": "First Point of Contact | Call us at 022 6158 2020 / 022 6234 6234/www.hdfcergo.com ... Level 1 | ...",
+     "quote": "First Point of Contact | Call us at 022 6158 2020 / 022 ...",
      "clause": "7, p. 65",
-     "note": "Senior citizens: seniorcitizen@hdfcergo.com. The prospectus and CIS list a ..."
+     "note": "Senior citizens: seniorcitizen@hdfcergo.com. The prospectus ..."
     },
     "initial_waiting": {
      "label": "Initial waiting period",
      "say": "30 days",
-     "quote": "ii) 30-day waiting period: Code – Excl03: a) Expenses related to the treatment of any illness ...",
+     "quote": "ii) 30-day waiting period: Code – Excl03: a) Expenses ...",
      "clause": "p. 27",
-     "note": "Does not apply to accidents, or if the Insured Person has continuous coverage ..."
+     "note": "Does not apply to accidents, or if the Insured Person has ..."
     },
     "ped_waiting": {
      "label": "Pre-existing disease waiting period",
      "say": "36 months",
-     "quote": "i) Pre-existing Diseases: Code – Excl01: a) Expenses related to the treatment of a pre-existing ...",
+     "quote": "i) Pre-existing Diseases: Code – Excl01: a) Expenses ...",
      "clause": "Section 1, p. 25",
-     "note": "Reduced by prior continuous coverage under portability. Applies afresh to any ..."
+     "note": "Reduced by prior continuous coverage under portability. ..."
     },
     "specific_waiting": {
      "label": "Specific illness waiting period",
      "say": "24 months",
-     "quote": "ii) Specified Disease/Procedure waiting period: Code – Excl02: a) Expenses related to the treatment ...",
+     "quote": "ii) Specified Disease/Procedure waiting period: Code – ...",
      "clause": "Section 1, p. 25",
-     "note": "Not applicable to accidents. If a listed condition is also pre-existing, the ..."
+     "note": "Not applicable to accidents. If a listed condition is also ..."
     },
     "specific_waiting_list": {
      "label": "Illnesses with a specific waiting period",
      "say": "Listed illnesses and surgeries (see list)",
-     "quote": "Non infective Arthritis | Pilonidal sinus ... Diseases of gall bladder including cholecystitis | ...",
+     "quote": "Non infective Arthritis | Pilonidal sinus ... Diseases of ...",
      "clause": "p. 27",
-     "note": "The table prints 'Fissure/fistula in anus, Haemorrhoids including Gout and ..."
+     "note": "The table prints 'Fissure/fistula in anus, Haemorrhoids ..."
     },
     "moratorium": {
      "label": "Moratorium period",
      "say": "60 months",
-     "quote": "After completion of sixty continuous months of coverage (including portability and migration) in ...",
+     "quote": "After completion of sixty continuous months of coverage ...",
      "clause": "1(VI), p. 60",
-     "note": "Counted separately for any enhanced sum insured, from the date of enhancement. ..."
+     "note": "Counted separately for any enhanced sum insured, from the ..."
     },
     "portability": {
      "label": "Portability",
      "say": "Yes, with waiting-period credit; apply 30 to 60 days before renewal",
-     "quote": "IX) Portability (Applicable to Section 1 – Health) The Insured Person will have the option to port ...",
+     "quote": "IX) Portability (Applicable to Section 1 – Health) The ...",
      "clause": "1(IX), p. 62",
-     "note": "Applies to Section 1 (Health). Migration to another HDFC ERGO product is also ..."
+     "note": "Applies to Section 1 (Health). Migration to another HDFC ..."
     },
     "lifelong_renewal": {
      "label": "Lifelong renewal",
      "say": "Yes, lifetime renewal",
-     "quote": "Entry age limit of 65 years with lifetime renewal ... A health insurance policy shall be renewable ...",
+     "quote": "Entry age limit of 65 years with lifetime renewal ... A ...",
      "clause": "4, p. 1; 1(VIII), p. 61",
-     "note": "The words 'lifetime renewal' are in the prospectus; the wording sets no maximum ..."
+     "note": "The words 'lifetime renewal' are in the prospectus; the ..."
     },
     "claim_loading": {
      "label": "Premium loading after claims",
      "say": "No loading for claims",
-     "quote": "iii) No loading shall apply on renewals based on individual claims experience ... We will not apply ...",
+     "quote": "iii) No loading shall apply on renewals based on individual ...",
      "clause": "1(iii), p. 62; 7(III), p. 66; 1(i), p. 61",
-     "note": "Medical underwriting loading set at inception (up to 100% per condition, 150% ..."
+     "note": "Medical underwriting loading set at inception (up to 100% ..."
     },
     "permanent_exclusions": {
      "label": "Permanent exclusions",
      "say": "Standard exclusions Excl04 to Excl18 and the policy's own specific exclusions",
-     "quote": "i) Investigation & Evaluation: Code - Excl04: ... ii. Rest Cure, rehabilitation and respite care: ...",
+     "quote": "i) Investigation & Evaluation: Code - Excl04: ... ii. Rest ...",
      "clause": "p. 27; 1, p. 29; Excl16, p. 30; p. 31; 11(d), p. 15",
-     "note": "Section 1 (Health). Excl15 and Excl16 are quoted from the prospectus because ..."
+     "note": "Section 1 (Health). Excl15 and Excl16 are quoted from the ..."
     },
     "territory": {
      "label": "Where it covers",
      "say": "India (Health); worldwide (Personal Accident)",
-     "quote": "Section 1- Health This Policy provides coverage in India, except under the policies with Emergency ...",
+     "quote": "Section 1- Health This Policy provides coverage in India, ...",
      "clause": "p. 66",
-     "note": "Emergency Worldwide Coverage (25% of Base SI, max 25 lacs) and Overseas ..."
+     "note": "Emergency Worldwide Coverage (25% of Base SI, max 25 lacs) ..."
     },
     "free_look": {
      "label": "Free-look period",
      "say": "30 days",
-     "quote": "The Insured Person shall be allowed free look period of 30 days from date of receipt of the policy ...",
+     "quote": "The Insured Person shall be allowed free look period of 30 ...",
      "clause": "1(I), p. 59",
-     "note": "New individual policies only, not renewals or porting/migration. Refund less ..."
+     "note": "New individual policies only, not renewals or ..."
     },
     "grace_period": {
      "label": "Grace period",
      "say": "30 days (15 days for monthly instalments)",
-     "quote": "i) A Grace Period of 30 days is available for Renewal of the Policy. ... Monthly | 15 days",
+     "quote": "i) A Grace Period of 30 days is available for Renewal of ...",
      "clause": "p. 67",
-     "note": "Monthly instalments: 15 days; yearly, half-yearly and quarterly: 30 days."
+     "note": "Monthly instalments: 15 days; yearly, half-yearly and ..."
     },
     "eligibility_entry_age": {
      "label": "Entry age",
      "say": "18 to 65 years (children 91 days to 25 years)",
-     "quote": "• Minimum Entry Age – 18 Years • Maximum Entry Age – 65 Years ... • Minimum Entry Age – 91 days • ...",
+     "quote": "• Minimum Entry Age – 18 Years • Maximum Entry Age – 65 ...",
      "clause": "p. 46",
-     "note": "From the prospectus. Critical Illness and Hospital Cash add-ons: entry from 18 ..."
+     "note": "From the prospectus. Critical Illness and Hospital Cash ..."
     },
     "optional_covers": {
      "label": "Optional covers",
      "say": "11 Health options, Personal Accident options, Critical Illness and Hospital Cash add-ons",
-     "quote": "IV. | Optional Covers under Section 1 | 22 ... 1. | Non-Medical Expenses cover | 23 ... 2. | ...",
+     "quote": "IV. | Optional Covers under Section 1 | 22 ... 1. | ...",
      "clause": "p. 1; p. 9; Section A, p. 60",
-     "note": "Availability depends on the plan: Titanium and Super top up include several of ..."
+     "note": "Availability depends on the plan: Titanium and Super top up ..."
     },
     "grace_cover": {
      "label": "Cover during the grace period",
      "say": "Yes for instalment premiums; no for annual renewal",
-     "quote": "Any Illness, disease or condition contracted during Grace Period will not be covered and will be ...",
+     "quote": "Any Illness, disease or condition contracted during Grace ...",
      "clause": "p. 67"
     },
     "room_rent": {
      "label": "Room rent limit",
      "say": "Single Standard AC Room (Platinum); actuals (Titanium, Super top up)",
-     "quote": "Insured Person is eligible for Room Rent category of up to Single Standard AC Room. ... i | Room ...",
+     "quote": "Insured Person is eligible for Room Rent category of up to ...",
      "clause": "1(a)(i), p. 16; Section A, p. 60",
-     "note": "Plan chart from the prospectus. Platinum can remove the cap with the optional ..."
+     "note": "Plan chart from the prospectus. Platinum can remove the cap ..."
     },
     "room_category": {
      "label": "Room category allowed",
      "say": "Single Standard AC Room",
-     "quote": "Insured Person is eligible for Room Rent category of up to Single Standard AC Room. ... i | Room ...",
+     "quote": "Insured Person is eligible for Room Rent category of up to ...",
      "clause": "1(a)(i), p. 16; Section A, p. 60",
      "note": "Titanium and Super top up: actuals (plan chart)."
     },
     "icu_limit": {
      "label": "ICU limit",
      "say": "Actual",
-     "quote": "ii) Intensive Care Unit charges ... ii | ICU | Actual | Actual | Actual",
+     "quote": "ii) Intensive Care Unit charges ... ii | ICU | Actual | ...",
      "clause": "1, p. 15; Section A, p. 60",
      "note": "From the plan chart in the prospectus."
     },
     "proportionate_deduction": {
      "label": "Proportionate deduction",
      "say": "Yes, if the room is above the eligible category",
-     "quote": "In case of admission to a room exceeding the aforesaid category, the reimbursement/payment of Room ...",
+     "quote": "In case of admission to a room exceeding the aforesaid ...",
      "clause": "1(a)(i), p. 16",
-     "note": "Relevant to Platinum, which has the room limit; Titanium and Super top up pay ..."
+     "note": "Relevant to Platinum, which has the room limit; Titanium ..."
     },
     "copay": {
      "label": "Co-payment",
      "say": "20% (PED or entry age above 60); 20% zone co-pay",
-     "quote": "Co-payment –Mandatory 20% Co-Payment for all lives with PED at inception (if applicable), and lives ...",
+     "quote": "Co-payment –Mandatory 20% Co-Payment for all lives with PED ...",
      "clause": "p. 47; Section A, p. 60; p. 68; p. 27",
-     "note": "Super top up: not applicable. PED co-pay only during the PED waiting period. ..."
+     "note": "Super top up: not applicable. PED co-pay only during the ..."
     },
     "deductible": {
      "label": "Deductible",
      "say": "None unless opted (Super top up: Rs 5, 10 or 25 lakh aggregate)",
-     "quote": "2 | Aggregate Deductible | Not Applicable | Not Applicable | Optional 5 lacs/10lacs/25lacs ... the ...",
+     "quote": "2 | Aggregate Deductible | Not Applicable | Not Applicable ...",
      "clause": "Section A, p. 60; p. 23",
-     "note": "Can be chosen only at first inception and cannot be removed later. The plan ..."
+     "note": "Can be chosen only at first inception and cannot be removed ..."
     },
     "disease_sublimits": {
      "label": "Disease or procedure sub-limits",
      "say": "Rs 75,000 each for 8 listed procedures",
-     "quote": "Procedure | Sub-Limits (Rs) Cataract per eye | 75,000 Surgeries forBenign - Tumors / Cysts / Nodule ...",
+     "quote": "Procedure | Sub-Limits (Rs) Cataract per eye | 75,000 ...",
      "clause": "1(a)(ii), p. 16",
-     "note": "The plan chart shows Disease Capping 'Applicable' in all three plans, but ..."
+     "note": "The plan chart shows Disease Capping 'Applicable' in all ..."
     },
     "pre_hospitalisation": {
      "label": "Pre-hospitalisation cover",
      "say": "60 days",
-     "quote": "We will pay for the Pre- Hospitalization Medical Expenses incurred during the 60 days immediately ...",
+     "quote": "We will pay for the Pre- Hospitalization Medical Expenses ...",
      "clause": "4, p. 17"
     },
     "post_hospitalisation": {
      "label": "Post-hospitalisation cover",
      "say": "180 days",
-     "quote": "We will pay for the Post Hospitalization Medical Expenses incurred upto180 days from the date ...",
+     "quote": "We will pay for the Post Hospitalization Medical Expenses ...",
      "clause": "5, p. 17; Section 1, p. 1"
     },
     "day_care": {
      "label": "Day-care treatments",
      "say": "All day care procedures covered",
-     "quote": "We will pay for the Medical Expenses under Section 1.A.I.1 on Hospitalization of Insured Person in ...",
+     "quote": "We will pay for the Medical Expenses under Section 1.A.I.1 ...",
      "clause": "6, p. 17; Section 1, p. 1"
     },
     "domiciliary": {
      "label": "Treatment at home",
      "say": "Yes",
-     "quote": "We will pay the Medical Expenses incurred on Domiciliary Hospitalization of the Insured Person ...",
+     "quote": "We will pay the Medical Expenses incurred on Domiciliary ...",
      "clause": "3, p. 17; 2, p. 17"
     },
     "ayush": {
      "label": "AYUSH treatment",
      "say": "Covered; Rs 50,000 (Platinum), actuals (Titanium, Super top up)",
-     "quote": "We will indemnify the Medical Expenses covered under Section 1.A.I.1 only on In-patient care of ...",
+     "quote": "We will indemnify the Medical Expenses covered under ...",
      "clause": "9, p. 18; Section A, p. 60",
-     "note": "Limits from the plan chart in the prospectus. The CIS describes Alternative ..."
+     "note": "Limits from the plan chart in the prospectus. The CIS ..."
     },
     "organ_donor": {
      "label": "Organ donor expenses",
      "say": "Yes; 5% of Sum Insured (Platinum), actuals (others)",
-     "quote": "We will pay Medical Expenses covered under Section 1.A.I.1 towards organ donor’s Hospitalization ...",
+     "quote": "We will pay Medical Expenses covered under Section 1.A.I.1 ...",
      "clause": "8, p. 18; Section A, p. 60"
     },
     "ambulance": {
      "label": "Ambulance cover",
      "say": "Road: up to 2,000 (Platinum) or 10,000 (others)",
-     "quote": "For each admissible Claim under Section 1.A.I.1 and A.I.6, We will pay for expenses incurred on ...",
+     "quote": "For each admissible Claim under Section 1.A.I.1 and A.I.6, ...",
      "clause": "7, p. 17; Section A, p. 60; Section A, p. 60",
-     "note": "Medical Evacuation (air ambulance) is optional for Platinum and covered in ..."
+     "note": "Medical Evacuation (air ambulance) is optional for Platinum ..."
     },
     "restoration": {
      "label": "Restoration of sum insured",
      "say": "Only with Sum Insured Rebound (built in for Titanium)",
-     "quote": "We will add to the Sum Insured, an amount equivalent to the Claim amount paid under Basic Sum ...",
+     "quote": "We will add to the Sum Insured, an amount equivalent to the ...",
      "clause": "p. 24; Row 1(i), p. 24; Section A, p. 60",
-     "note": "Plan chart: covered in Titanium, not applicable in Platinum and Super top up. ..."
+     "note": "Plan chart: covered in Titanium, not applicable in Platinum ..."
     },
     "consumables": {
      "label": "Consumables and non-medical items",
      "say": "Only with the Non-Medical Expenses cover (up to 5% of claim)",
-     "quote": "v) Medicines, drugs and consumables ... xiii) Non-Medical expenses such as Food charges (other than ...",
+     "quote": "v) Medicines, drugs and consumables ... xiii) Non-Medical ...",
      "clause": "1, p. 15; p. 31; Annexure I, p. 73; p. 23; p. 9; Section A, ",
-     "note": "Plan chart: optional in Platinum, covered in Titanium and Super top up."
+     "note": "Plan chart: optional in Platinum, covered in Titanium and ..."
     },
     "maternity": {
      "label": "Maternity cover",
      "say": "Not covered",
-     "quote": "xv. Maternity: Code – Excl18: a) Medical treatment expenses traceable to childbirth (including ...",
+     "quote": "xv. Maternity: Code – Excl18: a) Medical treatment expenses ...",
      "clause": "Excl16, p. 30"
     },
     "mental_illness": {
      "label": "Mental illness",
      "say": "Covered in a Mental Health Establishment",
-     "quote": "iii) Mental Illness The Coverage for Mental illness is applicable if done in Mental Health ...",
+     "quote": "iii) Mental Illness The Coverage for Mental illness is ...",
      "clause": "1(a)(iii), p. 17"
     },
     "health_checkup": {
      "label": "Health check-up",
      "say": "Every policy year, at network providers",
-     "quote": "Insured Person will be entitled for below list of tests after completion of each Policy ...",
+     "quote": "Insured Person will be entitled for below list of tests ...",
      "clause": "p. 19; Section A, p. 60",
      "note": "Covered in all three plans (plan chart)."
     },
     "opd": {
      "label": "Out-patient (OPD) cover",
      "say": "Not covered",
-     "quote": "xiv) Treatment taken on Outpatient basis ... • Discounts: on OPD, Pharmaceuticals, pharmacy, ...",
+     "quote": "xiv) Treatment taken on Outpatient basis ... • Discounts: ...",
      "clause": "p. 31; 9(ii), p. 19"
     },
     "cashless": {
      "label": "Cashless treatment",
      "say": "Yes, at network hospitals",
-     "quote": "i) Cashless facility can be availed only at Our Network Provider. ... iv) We will make payment for ...",
+     "quote": "i) Cashless facility can be availed only at Our Network ...",
      "clause": "3, p. 34",
-     "note": "Pre-authorisation is valid for 15 days. Cashless claims for hospitalisation ..."
+     "note": "Pre-authorisation is valid for 15 days. Cashless claims for ..."
     },
     "claims_handled_by": {
      "label": "Claims handled by",
      "say": "The insurer (HDFC ERGO)",
-     "quote": "You shall intimate the Claims to us through any available mode of communication as specified in the ...",
+     "quote": "You shall intimate the Claims to us through any available ...",
      "clause": "1, p. 32; Section D, p. 69",
-     "note": "No TPA is named in the documents; TPA appears only in standard definitions."
+     "note": "No TPA is named in the documents; TPA appears only in ..."
     },
     "family_floater": {
      "label": "Family floater available",
      "say": "Yes (Health section)",
-     "quote": "Floater Sum Insured Option: Self, Spouse, dependent children* and dependent parents/parents in law ...",
+     "quote": "Floater Sum Insured Option: Self, Spouse, dependent ...",
      "clause": "p. 47; Row 4, p. 1",
-     "note": "Floater applies to Section A (Health) and the Hospital Cash add-on; Personal ..."
+     "note": "Floater applies to Section A (Health) and the Hospital Cash ..."
     }
    },
    "documents": [
@@ -3964,7 +3999,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-07-30",
    "summary": "my:health Koti Suraksha is an HDFC ERGO health policy with a hospitalisation section (Platinum, Titanium and Super top up plans, sum insured Rs 50 lacs or Rs 1 Crore) and a Personal Accident section. It has a 30 day initial, 24 month specific and 36 month pre-existing disease waiting period, pays 60 days pre and 180 days post hospitalisation costs, and prices the premium by city tier.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP21270V032021",
@@ -4332,7 +4367,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-09-25",
    "summary": "HDFC ERGO Critical Illness Insurance pays the Sum Insured as a lump sum on first diagnosis of a listed critical illness, after a 90-day initial waiting period and a survival period of 30 or 15 days. It has Silver, Gold and Platinum plans covering 8, 11 or 15 illnesses, and the policy ends after the first claim.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP21467V022021",
@@ -4534,7 +4569,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-09-27",
    "summary": "Health Suraksha Top Up Plus from HDFC ERGO is an indemnity top-up that pays hospital expenses in India above an aggregate deductible of Rs. 1 to 5 lakh per policy year, for sums insured of Rs. 2 to 10 lakh on an individual or family floater basis. It has a 30-day initial waiting period, 24 months for listed illnesses, 36 months for pre-existing diseases and no loading for claims at renewal.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP21494V022021",
@@ -4956,7 +4991,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-05-19",
    "summary": "my:health Medisure Super Top Up Insurance is an HDFC ERGO indemnity super top-up health policy that pays hospitalisation expenses above an aggregate deductible of Rs 2, 3, 4 or 5 lakh per policy year, on an individual or floater sum insured. It has a 30-day initial waiting period, 24 months for listed illnesses, 36 months for pre-existing diseases, and a 10% co-pay for insured persons above age 80.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP22142V032122",
@@ -5374,7 +5409,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-08-06",
    "summary": "my:health Critical Suraksha Plus is an individual HDFC ERGO critical illness policy that pays a lump sum on diagnosis of listed illnesses under Cancer, Heart, Nervous System and Other Major Organ covers, in four single pay plans and three Multi Pay plans. Sum insured ranges from Rs 1 lakh to 5 crore, entry age is 18 to 65 years, and claims need a 7-day survival period after a 90-day waiting period (180 days for Minor stage conditions).",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP23192V012223",
@@ -5694,12 +5729,26 @@
      "clause": "p. 29; 4.01(III), p. 14",
      "note": "Prospectus says: 'Please contact our designated TPA atleast 7 days prior to an event which might give rise to a claim' ..."
     },
+    "claim_documents": {
+     "label": "Claim documents",
+     "say": "Claim form, original bills and receipts, medical reports and discharge summary, precise diagnosis, itemised breakup, prescriptions and others",
+     "quote": "i) Our claim form, duly completed and signed for on behalf of the Insured Person. ... ii) Original Bills (including but not limited to pharmacy purchase bill, consultation bill, and diagnostic bill) and any attachments thereto like receipts or prescriptions in support of any amount claimed ... iii) ...",
+     "clause": "p. 29; 4.01(III), p. 14",
+     "note": "Documents are to be given within 15 days of the insurer's request or of discharge or completion of treatment; the ..."
+    },
     "claim_settlement_time": {
      "label": "Claim settlement time promised",
      "say": "Within 15 days of receiving intimation",
      "quote": "(1) The Company shall settle or reject a claim, as the case may be, within 15 days from the date of receipt intimation. ... (2) In the case of delay in the payment of a claim, the Company shall be liable to pay interest to the policyholder from the date of receipt of intimation to the date of ...",
      "clause": "16, p. 29",
      "note": "Interest at 2% above the bank rate for delayed payment."
+    },
+    "exclusions_main": {
+     "label": "Main exclusions",
+     "say": "Listed conditions (24 months, Excl02), PED (24 months, Excl01), diagnostic admissions (Excl04), rest cure (Excl05), cosmetic surgery (Excl08), adventure sports (Excl09) and others",
+     "quote": "shall be excluded until the expiry of 24 months of continuous coverage after the date of inception of the first Policy with us ... i) Specified disease/procedure waiting period: Code - Excl02 ... ii.Pre-Existing Diseases: Code - Excl01 ... a) Expenses related to the treatment of a pre-existing ...",
+     "clause": "1(a), p. 16; 1(i), p. 16; 1(f), p. 17; 1(a), p. 19; 2, p. 19",
+     "note": "Complications of Type 2 Diabetes, IFG, IGT, Type 1 Diabetes and Hypertension are not part of the pre-existing disease ..."
     },
     "grievance": {
      "label": "Grievance route",
@@ -5729,6 +5778,13 @@
      "clause": "1(a), p. 16; 1(c), p. 17",
      "note": "Does not apply to claims from an Accident. If a listed condition is also pre-existing, the longer waiting period ..."
     },
+    "specific_waiting_list": {
+     "label": "Illnesses with a specific waiting period",
+     "say": "Sinusitis, rhinitis, tonsillitis, ENT surgeries, cataract, hernia, piles, gallstones, hysterectomy, joint replacement and others",
+     "quote": "• Sinusitis • Rhinitis • Tonsillitis | • Adenoidectomy • Mastoidectomy • Tonsillectomy • Tympanoplasty • Surgery for nasal septum deviation • Surgery for Turbinate hypertrophy • Nasal concha resection • Nasal polypectomy ... • cysts, polyps including breast lumps • Polycystic ovarian disease • ...",
+     "clause": "1(f), p. 17",
+     "note": "Alcoholic cirrhosis is permanently excluded. The prospectus adds examples for benign tumors: cysts, nodules, polyps, ..."
+    },
     "moratorium": {
      "label": "Moratorium period",
      "say": "60 months",
@@ -5756,6 +5812,13 @@
      "quote": "iii) No loading shall apply on renewals based on individual claims experience ... The maximum risk loading applicable for an individual will not exceed 100% per diagnosis / medical condition and an overall risk loading of 150% per individual. ... Please note that your premium at renewal may change ...",
      "clause": "8, p. 26; p. 29; p. 19",
      "note": "Risk loading (up to 100% per condition, 150% overall) can apply at commencement, renewal or sum insured increase based ..."
+    },
+    "permanent_exclusions": {
+     "label": "Permanent exclusions",
+     "say": "Standard IRDAI exclusions (Excl04 to Excl18) plus product-specific permanent exclusions",
+     "quote": "i) Investigation & Evaluation: Code - Excl04: ... ii) Rest Cure, rehabilitation and respite care: Code – Excl05 ... iii) Obesity/Weight control: Code – Excl06 ... iv) Change-of-Gender treatments: Code – Excl07 ... v) Cosmetic or plastic surgery: Code – Excl08 ... vi) Breach of Law: Code – Excl10 ...",
+     "clause": "2, p. 19; 2(I)(d)(ii), p. 20; Excl14, p. 21; Excl14(ii), p. ",
+     "note": "Excl14 code is printed in the prospectus; in the wording the code is cut off. Time bound exclusions of up to 36 months ..."
     },
     "territory": {
      "label": "Where it covers",
@@ -5829,7 +5892,7 @@
    "first_seen": "2026-12-23",
    "approved": "2018-03-28",
    "summary": "Energy is an HDFC ERGO hospitalisation policy for people aged 18 to 65 with Type 1 or Type 2 diabetes, IFG, IGT and/or hypertension, sold as Silver and Gold plans with sums insured from Rs. 2 lakh to Rs. 50 lakh for treatment in India only. Pre-existing diseases and listed illnesses wait 24 months, conditions linked to diabetes and hypertension are not part of the pre-existing disease waiting period, and there is no initial waiting period.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP26054V102526",
@@ -6130,7 +6193,7 @@
    "first_seen": "2026-12-23",
    "approved": "2022-05-20",
    "summary": "Easy Health is an HDFC ERGO indemnity health policy sold in Standard and Exclusive plans, on an individual or family floater basis, with sum insured from Rs. 1 lakh to Rs. 50 lakh and cover in India only. It has a 30-day initial wait, 24 months for listed illnesses, 36 months for pre-existing diseases, and a 10% yearly cumulative bonus up to 100% irrespective of claims.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP26055V102526",
@@ -6439,7 +6502,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-01-14",
    "summary": "Optima Restore from HDFC ERGO is an indemnity health policy for individuals or families, with basic sum insured from Rs 3 lakh to Rs 100 lakh and cover in India only. It restores 100% of the basic sum insured once a year and adds a multiplier of 50% of the base sum insured at each renewal irrespective of claims, up to 100%.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP26058V082526",
@@ -6448,313 +6511,7 @@
    "category": "health-indemnity",
    "page": "https://indiainsurances.com/policy/hdfc-ergo-general-insurance/my-optima-secure-hdfhlip26058v082526",
    "read": "twice",
-   "facts": {
-    "plan_variants": {
-     "label": "Plans and variants",
-     "say": "Eight plans: Optima Suraksha, Optima Secure, Optima Super Secure, Optima Secure Global, Optima Secure Global Plus, Optima Select, Optima Lite, Optima Secure +",
-     "quote": "Optima Suraksha | Optima Secure | Optima Super Secure | ...",
-     "clause": "Annexure C, p. 61; 2.11, p. 24",
-     "note": "Benefits, sum insured options, room rent, bonus type and ..."
-    },
-    "policy_term": {
-     "label": "Policy term",
-     "say": "Multi-year terms allowed (two/three years mentioned; a 4-year tenure is illustrated)",
-     "quote": "If the Policy Period is of two/three years, any CB that has ...",
-     "clause": "1.8, p. 13; 1.28(f), p. 48",
-     "note": "No clause lists the allowed terms; each Policy Year is ..."
-    },
-    "claim_intimation": {
-     "label": "Claim intimation deadline",
-     "say": "Emergency: within 24 hours or before discharge; planned: 48 hours before admission",
-     "quote": "a) Within 24 hours from the date of emergency ...",
-     "clause": "1.1, p. 49",
-     "note": "Reimbursement documents are due within 30 days of discharge ..."
-    },
-    "claim_documents": {
-     "label": "Claim documents",
-     "say": "Claim form, ID, discharge summary, bills, reports, prescriptions, KYC, NEFT form and others",
-     "quote": "a) Duly Completed claim form, b) Photo ID and Age Proof, c) ...",
-     "clause": "1.7, p. 50; 1.7(t)(i), p. 52; 1.7(t)(ii), p. 52",
-     "note": "Bills must be in the insured person's name; certified ..."
-    },
-    "claim_settlement_time": {
-     "label": "Claim settlement time promised",
-     "say": "Within 15 days of claim intimation (reimbursement); cashless decision within 1 hour, final bill within 3 hours",
-     "quote": "a) The Company shall (other than cashless), within 15 days ...",
-     "clause": "1.3(a), p. 36; 1.3(b), p. 36; B.2.1, p. 6; B.2.1(i), p. 6; B",
-     "note": "The wording clause D.1.3(a) is truncated in the document; ..."
-    },
-    "exclusions_main": {
-     "label": "Main exclusions",
-     "say": "Pre-existing diseases (36 months), listed conditions (24 months), first 30 days, maternity, infertility, cosmetic surgery, substance abuse, OPD, non-medical items, spectacles and others",
-     "quote": "Pre-Existing Diseases: Code – Excl01 ... shall be excluded ...",
-     "clause": "1, p. 30; p. 32; 2, p. 32; 3, p. 34",
-     "note": "Non-medical expenses are paid under Protect Benefit where ..."
-    },
-    "grievance": {
-     "label": "Grievance route",
-     "say": "HDFC ERGO first, then Complaints & Grievance Cell, then Chief Grievance Officer, then Ombudsman",
-     "quote": "First Point of Contact | Call us at 022 6158 2020 / 022 ...",
-     "clause": "1.17, p. 41",
-     "note": "Escalate to Level 2 if no response within 15 days. ..."
-    },
-    "initial_waiting": {
-     "label": "Initial waiting period",
-     "say": "30 days (accidents covered)",
-     "quote": "Expenses related to the treatment of any illness within 30 ...",
-     "clause": "p. 32",
-     "note": "Does not apply if the insured has continuous coverage for ..."
-    },
-    "ped_waiting": {
-     "label": "Pre-existing disease waiting period",
-     "say": "36 months",
-     "quote": "Expenses related to the treatment of a pre-existing disease ...",
-     "clause": "1, p. 30; 2.12, p. 26",
-     "note": "Can be reduced to 24 or 12 months through the PED waiting ..."
-    },
-    "specific_waiting": {
-     "label": "Specific illness waiting period",
-     "say": "24 months",
-     "quote": "Expenses related to the treatment of the listed Conditions, ...",
-     "clause": "1, p. 30",
-     "note": "Not applicable to accident claims; if a listed condition is ..."
-    },
-    "specific_waiting_list": {
-     "label": "Illnesses with a specific waiting period",
-     "say": "Listed illnesses and surgical procedures, including cataract, hernia, joint replacement, kidney stone and hysterectomy",
-     "quote": "Non infective Arthritis | Pilonidal sinus Diseases of gall ...",
-     "clause": "p. 31; p. 32",
-     "note": "The document prints 'Fissure/fistula in anus, Haemorrhoids ..."
-    },
-    "moratorium": {
-     "label": "Moratorium period",
-     "say": "sixty continuous months",
-     "quote": "After completion of sixty continuous months of coverage ...",
-     "clause": "1.6, p. 37",
-     "note": "Runs afresh on any enhanced Sum Insured from the date of ..."
-    },
-    "portability": {
-     "label": "Portability",
-     "say": "Yes; apply 30 to 60 days before renewal, waiting-period credit carried over",
-     "quote": "The Insured Person will have the option to port the Policy ...",
-     "clause": "1.10, p. 38",
-     "note": "Migration to other HDFC ERGO products is also allowed ..."
-    },
-    "lifelong_renewal": {
-     "label": "Lifelong renewal",
-     "say": "Yes, no maximum cover ceasing age",
-     "quote": "There is no maximum cover ceasing age on renewals.",
-     "clause": "1.27, p. 44",
-     "note": "Renewal can be refused for established fraud, ..."
-    },
-    "claim_loading": {
-     "label": "Premium loading after claims",
-     "say": "No claim-based loading; claims-free discount reduces after claims",
-     "quote": "c) No loading shall apply on renewals based on individual ...",
-     "clause": "1.9, p. 38; 1.28, p. 46",
-     "note": "Discount for 2+ years served: 10% with no claims, 6% with a ..."
-    },
-    "permanent_exclusions": {
-     "label": "Permanent exclusions",
-     "say": "Standard exclusions Excl04 to Excl18 plus specific exclusions such as war, self-injury, OPD, non-medical items and spectacles",
-     "quote": "Investigation & Evaluation: Code Excl04 ... Rest Cure, ...",
-     "clause": "2, p. 32; 3, p. 34",
-     "note": "Excl01 to Excl03 are waiting periods, not permanent. ..."
-    },
-    "territory": {
-     "label": "Where it covers",
-     "say": "India; worldwide including India in the two Global plans",
-     "quote": "This Policy provides coverage throughout the territory of ...",
-     "clause": "1.20, p. 43; Annexure C, p. 61",
-     "note": "Overseas cover: emergency only in Optima Secure Global, ..."
-    },
-    "free_look": {
-     "label": "Free-look period",
-     "say": "thirty days from receipt of the policy document",
-     "quote": "The insured person shall be allowed free look period of ...",
-     "clause": "1.8, p. 37; E.2, p. 7",
-     "note": "New individual policies only, not renewals or ..."
-    },
-    "grace_period": {
-     "label": "Grace period",
-     "say": "30 days (15 days for monthly instalments)",
-     "quote": "Option 1 | Multi-Year / Yearly | 30 days Option 2 | Half ...",
-     "clause": "1.13, p. 39",
-     "note": "15 days where premium is paid monthly. Cover continues ..."
-    },
-    "eligibility_entry_age": {
-     "label": "Entry age",
-     "say": "Adults 18 years and above, no maximum; children 91 days to 25 years",
-     "quote": "The minimum entry age for an adult is 18 years and there is ...",
-     "clause": "1.27, p. 44",
-     "note": "A child aged 91 days to 5 years can be insured only if a ..."
-    },
-    "optional_covers": {
-     "label": "Optional covers",
-     "say": "Optional by plan: Protect Benefit, Plus Benefit, Aggregate Deductible, Overseas Travel Secure, PED and room-rent modifications, Infinite Benefit, health check-up; add-ons: Critical Illness, Hospital Cash, Personal Accident, Unlimited Restore, Optima Wellbeing, ABCD Chronic Care, Limitless, Parenthood",
-     "quote": "‘Optional’ means that particular benefit is NOT an inbuilt ...",
-     "clause": "p. 68; 1.1.1, p. 62; 2.11, p. 24; 1.1.1(h), p. 69; 4, p. 69;",
-     "note": "Which covers are optional depends on the plan (Annexure C): ..."
-    },
-    "grace_cover": {
-     "label": "Cover during the grace period",
-     "say": "Yes for instalment premiums; not for a non-instalment premium until it is paid",
-     "quote": "b) If premium is paid in instalments then coverage will be ...",
-     "clause": "1.13, p. 39",
-     "note": "Waiting-period continuity is kept if premium is paid within ..."
-    },
-    "room_rent": {
-     "label": "Room rent limit",
-     "say": "At Actuals (Optima Select: Single Private room; Optima Lite: 1% of base sum insured per day)",
-     "quote": "Room rent limit shall be ‘At Actuals’ unless otherwise ...",
-     "clause": "1.1, p. 11; Annexure C, p. 61",
-     "note": "Optional 'Modification of Room Rent': Secure, Super Secure ..."
-    },
-    "room_category": {
-     "label": "Room category allowed",
-     "say": "At Actuals, no category limit (Optima Select: up to Single Private room)",
-     "quote": "Room rent limit shall be ‘At Actuals’ unless otherwise ...",
-     "clause": "1.1, p. 11; Annexure C, p. 61; 2.13(ii), p. 26; 1.1.1, p. 62",
-     "note": "Optional 'Modification of Room Rent': Optima Secure, Super ..."
-    },
-    "icu_limit": {
-     "label": "ICU limit",
-     "say": "At Actuals (Optima Lite: 2% of base sum insured per day)",
-     "quote": "ICU limit (including ICCU) for bed charges shall be ‘At ...",
-     "clause": "1.1, p. 11; Annexure C, p. 61"
-    },
-    "proportionate_deduction": {
-     "label": "Proportionate deduction",
-     "say": "Yes, where a room limit applies; not on ICU, pharmacy, consumables, implants or diagnostics",
-     "quote": "In case the Insured Person is admitted in a room that ...",
-     "clause": "1.1.1(iv), p. 11; Def. 5, p. 8",
-     "note": "Only relevant where a room limit applies (Optima Select, ..."
-    },
-    "copay": {
-     "label": "Co-payment",
-     "say": "None stated; no co-payment for treatment in a higher-tier city",
-     "quote": "No co-payment shall apply if Insured Person from a lower ...",
-     "clause": "1.24, p. 43",
-     "note": "Only the zone/tier co-payment is expressly ruled out; the ..."
-    },
-    "deductible": {
-     "label": "Deductible",
-     "say": "None unless opted (Global plans: Rs. 10,000 per claim outside India)",
-     "quote": "2.7 | Aggregate Deductible# (Optional) ... Aggregate ...",
-     "clause": "1.1.1, p. 62; 1.1.1(e), p. 68; B.2.1, p. 6; 2.7, p. 19; 1.1.",
-     "note": "Optional Aggregate Deductible of INR 10,000 to 25,00,000 a ..."
-    },
-    "pre_hospitalisation": {
-     "label": "Pre-hospitalisation cover",
-     "say": "60 days (Optima Lite: 30 days)",
-     "quote": "Such expenses shall be indemnified if the same were ...",
-     "clause": "1.5, p. 13; 1.1.1, p. 62",
-     "note": "Optima Lite: 30 days. Must relate to an admissible ..."
-    },
-    "post_hospitalisation": {
-     "label": "Post-hospitalisation cover",
-     "say": "180 days (Optima Lite: 60 days)",
-     "quote": "Such expenses shall be indemnified if the same were ...",
-     "clause": "1.6, p. 13; 1.1.1, p. 62",
-     "note": "Optima Lite: 60 days. Must relate to an admissible ..."
-    },
-    "day_care": {
-     "label": "Day-care treatments",
-     "say": "All day care treatments, up to sum insured",
-     "quote": "iv) All Day Care Treatments. ... 1.1.1. iv. | Day Care ...",
-     "clause": "1.1.1(iv), p. 11; 1.1.1, p. 62"
-    },
-    "domiciliary": {
-     "label": "Treatment at home",
-     "say": "Yes, up to sum insured (plus cashless Home Health Care)",
-     "quote": "a) the condition of the Insured Person is such that he/she ...",
-     "clause": "1.3, p. 12; 1.1.1, p. 62; 1.2, p. 12",
-     "note": "In the two Global plans these covers apply in India only. ..."
-    },
-    "ayush": {
-     "label": "AYUSH treatment",
-     "say": "In-patient care, covered up to sum insured",
-     "quote": "The Company shall indemnify the Medical Expenses incurred ...",
-     "clause": "1.4, p. 12; 1.1.1, p. 62",
-     "note": "The wording refers to a sub-limit in the Policy Schedule; ..."
-    },
-    "organ_donor": {
-     "label": "Organ donor expenses",
-     "say": "Yes, donor's harvesting hospitalisation, up to sum insured",
-     "quote": "which are incurred by the Insured Person during the Policy ...",
-     "clause": "1.7, p. 13; 1.1.1, p. 62",
-     "note": "The recipient's claim must be admissible."
-    },
-    "ambulance": {
-     "label": "Ambulance cover",
-     "say": "Road: up to sum insured; air: up to 500,000 (not in Optima Select)",
-     "quote": "i) Expenses incurred on road Ambulance if the Insured ...",
-     "clause": "1.1.1(i), p. 11; 1.1.1, p. 62",
-     "note": "Air ambulance must be advised in writing, from the site of ..."
-    },
-    "restoration": {
-     "label": "Restoration of sum insured",
-     "say": "100% of Base Sum Insured, once a year (unlimited in Select, Lite and Secure +), same illness allowed",
-     "quote": "The company shall instantly add 100% of the Base Sum ...",
-     "clause": "2.6, p. 18; p. 18; 1.1.1, p. 62",
-     "note": "Restored amount only for later claims in the same year; a ..."
-    },
-    "consumables": {
-     "label": "Consumables and non-medical items",
-     "say": "Paid under Protect Benefit (default in most plans); otherwise non-medical items excluded",
-     "quote": "The Company shall indemnify the Insured Person for the ...",
-     "clause": "2.3, p. 16; 1.1.1, p. 62; 1.1, p. 11; Annexure A, p. 53; p. ",
-     "note": "Without Protect Benefit, specific exclusion (k) excludes ..."
-    },
-    "maternity": {
-     "label": "Maternity cover",
-     "say": "Not covered (Excl18)",
-     "quote": "Maternity: Code – Excl18: i) Medical treatment expenses ...",
-     "clause": "2, p. 32",
-     "note": "The separate 'Parenthood' add-on covers maternity after a ..."
-    },
-    "newborn": {
-     "label": "Newborn baby cover",
-     "say": "Not from birth; children covered from 91 days",
-     "quote": "This Policy covers Insured Persons in the age group of 91 ...",
-     "clause": "1.27, p. 44"
-    },
-    "health_checkup": {
-     "label": "Health check-up",
-     "say": "Every year after the first: Rs. 1,500 to Rs. 8,000 (individual), Rs. 2,500 to Rs. 15,000 (floater)",
-     "quote": "This benefit is available every Policy Year post completion ...",
-     "clause": "3(i), p. 29; 3(vi), p. 30",
-     "note": "Inbuilt in all plans except Optima Select (optional); India ..."
-    },
-    "opd": {
-     "label": "Out-patient (OPD) cover",
-     "say": "Not covered",
-     "quote": "l) Treatment taken on outpatient basis.",
-     "clause": "3, p. 34",
-     "note": "The separate 'Optima Wellbeing' add-on covers outpatient ..."
-    },
-    "cashless": {
-     "label": "Cashless treatment",
-     "say": "Yes, at Network Providers in India with pre-authorisation",
-     "quote": "Cashless facility can be availed only at Company’s Network ...",
-     "clause": "1.5, p. 50; 1.2, p. 49; 2.9(iii), p. 22",
-     "note": "Pre-authorisation is valid for 15 days. Home Health Care is ..."
-    },
-    "claims_handled_by": {
-     "label": "Claims handled by",
-     "say": "HDFC ERGO itself (no TPA named)",
-     "quote": "The Company upon getting cashless request form and related ...",
-     "clause": "1.2, p. 49",
-     "note": "Claim intimation goes to the Company's customer service and ..."
-    },
-    "family_floater": {
-     "label": "Family floater available",
-     "say": "Yes",
-     "quote": "In case of Family Floater policies, a common Base Sum ...",
-     "clause": "Def. 8, p. 8",
-     "note": "Up to 4 adults and 6 dependent children in one floater ..."
-    }
-   },
+   "facts": {},
    "documents": [
     {
      "kind": "wording",
@@ -6776,7 +6533,7 @@
    "first_seen": "2026-12-23",
    "approved": "2021-05-12",
    "summary": "my:Optima Secure is an HDFC ERGO indemnity health policy with eight plans, Base Sum Insured from 5 to 200 Lakhs depending on plan, and cover in India (worldwide in the two Global plans). Most plans pay room rent at actuals, pre- and post-hospitalisation for 60 and 180 days and restore 100% of the Base Sum Insured, while pre-existing diseases wait 36 months, listed illnesses 24 months and other illnesses 30 days.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDFHLIP27065V032627",
@@ -8925,7 +8682,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "HDFC ERGO Explorer is an overseas travel policy sold as Single Trip or Annual Multi Trip in Silver, Gold and Platinum plans, with emergency medical cover from USD 40,000 to 10,00,000. Claims from pre-existing disease are excluded unless an optional extension is bought, and Gold and Platinum add baggage, passport, flight and trip covers.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDHHLIP21318V022021",
@@ -11158,7 +10915,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-09-21",
    "summary": "HDFC ERGO Individual Personal Accident is an accident-only policy in five plans (Standard, Premium, Essential, Advanced, Elite) that pays the sum insured for accidental death within 365 days and a table percentage for permanent disablement, with sum insured from Rs. 100,000 to Rs.10,00,00,000 by plan. It covers accidents worldwide, entry age is 91 days to 69 years, renewal is lifelong, and temporary total disablement is an optional cover.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "HDHHLIP21379V022021",
@@ -11406,7 +11163,7 @@
    "first_seen": "2026-12-23",
    "approved": "2020-09-22",
    "summary": "Optima Senior from HDFC ERGO is an individual hospitalisation indemnity policy for people aged 61 and above, paying in-patient, day care, domiciliary and pre and post hospitalisation costs in India, with a sum insured of Rs. 2, 3 or 5 lakh per person and a policy period of 1, 2 or 3 years. Every claim carries a co-payment of 15% in a shared room or 30% in a single room, with 30% instead on listed surgeries, and a pre-policy check-up is required.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "IRDAN125A0004V02201112",
@@ -13631,7 +13388,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "HDFC ERGO's Two Wheeler Package Policy is an annual package policy for two wheelers covering loss of or damage to the vehicle up to its Insured's Declared Value, liability to third parties and personal accident cover of up to Rs. 15 lakhs for the owner-driver. Own damage claims carry a compulsory deductible of Rs 100 and depreciation on replaced parts, and a no claim bonus of 20% to 50% applies to the own damage premium.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "IRDAN125RP0010V01200203",
@@ -15691,7 +15448,7 @@
    "first_seen": "2026-12-23",
    "approved": null,
    "summary": "Private Car Policy, Package from HDFC ERGO covers loss of or damage to the car from fire, theft, riot, earthquake, flood and storms, accidents, malicious and terrorist acts, transit and landslide, together with legal liability to third parties as the Motor Vehicles Act 1988 requires and mandatory personal accident cover for an individual owner-insured. The car's Insured's Declared Value is the sum insured, replaced parts carry depreciation of nil to 50% by age and material, and the area of cover is India with an optional extension to neighbouring countries.",
-   "checked": "2026-12-24"
+   "checked": "2027-01-02"
   },
   {
    "uin": "IRDAN146RPMT0119V01202627",
